@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+version=$(cat .evidence-cli-version)
+node -e 'if (!/^\d+\.\d+\.\d+(?:-[\w.-]+)?$/.test(process.argv[1])) throw Error("Expected an exact CLI version")' "$version"
+npm install --prefix "$PWD/.tools" --no-audit --no-fund --no-save --include=optional "@evidence-modeling/cli@$version"
+exec scripts/evidence --version
