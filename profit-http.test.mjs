@@ -83,9 +83,6 @@ function evidence(t, assertion, observation) {
 test('acceptance derives profit, rejects a 50-million-fen override and leaves the same request usable', async (t) => {
   const call = await client(t);
   const { ids } = await deliver(call);
-  const missing = await call('requestSalesPaymentRequest', ids, { expired_at: deadline }, { at: acceptanceAt, status: 409 });
-  assert.equal(missing.body.code, 'request.preconditionFailed');
-  evidence(t, 'missing-customer-acceptance', errorView(missing));
   const rejected = await call('confirmEquipmentSalesAcceptance', ids, { accepted: true, profit_fen: 50000000 }, { at: acceptanceAt, status: 422 });
   assert.equal(rejected.body.code, 'input.forbiddenField');
   assert.equal(rejected.body.errors[0].pointer, '/profit_fen');
@@ -97,6 +94,26 @@ test('acceptance derives profit, rejects a 50-million-fen override and leaves th
   evidence(t, 'case-profit', { status: accepted.status, ...amounts(accepted.body) });
   const read = await call('readEquipmentSalesAcceptance', { equipmentSalesAcceptanceId: accepted.body.id }, undefined, { at: acceptanceAt, status: 200 });
   assert.deepEqual(amounts(read.body), amounts(accepted.body));
+});
+
+test('customer refusal does not create a receivable and the same delivery can still be accepted', async (t) => {
+  const call = await client(t);
+  const { ids } = await deliver(call);
+  const rejected = await call('confirmEquipmentSalesAcceptance', ids, { accepted: false }, { at: acceptanceAt, status: 409 });
+  assert.equal(rejected.body.code, 'guard.rejected');
+  assert.equal(rejected.body.failedRuleRef, 'equipment-sales.acceptance-after-delivery');
+  assert.equal(rejected.body.errors[0].pointer, '/accepted');
+  evidence(t, 'customer-refuses-delivery', errorView(rejected));
+
+  const missing = await call('requestSalesPaymentRequest', ids, { expired_at: deadline }, { at: acceptanceAt, status: 409 });
+  assert.equal(missing.body.code, 'request.preconditionFailed');
+  evidence(t, 'missing-customer-acceptance', errorView(missing));
+
+  const accepted = await call('confirmEquipmentSalesAcceptance', ids, { accepted: true }, { at: acceptanceAt });
+  assert.deepEqual(amounts(accepted.body), { revenue_fen: 100000000, cost_fen: 80000000, profit_fen: 20000000 });
+  const receivable = await call('requestSalesPaymentRequest', ids, { expired_at: deadline }, { at: acceptanceAt });
+  assert.equal(receivable.body.receivable_fen, accepted.body.revenue_fen);
+  evidence(t, 'receivable-after-qualified-acceptance', { status: receivable.status, receivable_fen: receivable.body.receivable_fen });
 });
 
 test('changed upstream cost changes profit without rewriting the fixed contractual price', async (t) => {

@@ -300,7 +300,11 @@ function makeLedger(contract, identities) {
           break;
         }
         case 'EquipmentSalesAcceptance': {
-          requireInput(input.accepted === true, 'accepted', 'Rejected delivery cannot recognize revenue.');
+          if (!input.accepted) {
+            const refusal = new Problem(409, 'guard.rejected', 'Rejected delivery cannot recognize revenue.', 'accepted');
+            refusal.failedRuleRef = 'equipment-sales.acceptance-after-delivery';
+            throw refusal;
+          }
           const delivery = need(prior('EquipmentSalesDeliveryRequest'), 'Delivery has not been confirmed.');
           const receipt = need(byKind.get('TaskFinishedReceipt')?.find(({ data }) => data.id === delivery.data.production_receipt_id), 'The finished-batch cost is missing.');
           data.revenue_fen = data.contract_price_fen = agreement.data.price_fen;
@@ -391,6 +395,7 @@ export async function startProfitService(contract, { flowId, port = 0 } = {}) {
       send(status, {
         type: `https://evidence.local/problems/${code}`, title: code, status,
         detail: status === 500 ? 'Reference service failed.' : error.message, instance: path, code,
+        ...(error instanceof Problem && error.failedRuleRef ? { failedRuleRef: error.failedRuleRef } : {}),
         ...(field === undefined ? {} : { errors: [{ pointer: `/${field.replaceAll('~', '~0').replaceAll('/', '~1')}`, code, detail: error.message }] }),
       });
     }
