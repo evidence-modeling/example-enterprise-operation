@@ -2,7 +2,7 @@
   "type": "story",
   "id": "partial-payment",
   "title": "客户到期仅回款四十万元",
-  "kind": "primary",
+  "kind": "breach_branch",
   "primaryContextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
   "prerequisites": [
     {
@@ -26,55 +26,44 @@
       "alias": "payroll"
     }
   ],
+  "forkedFrom": {
+    "storyId": "full-payment",
+    "stepId": "request",
+    "reason": "同一笔销售请款在到期核对时仍有欠款。"
+  },
   "steps": [
     {
-      "id": "request",
-      "sequence": 1,
-      "actorRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
-      "activity": "请款",
-      "workObjectRef": "03ac2707-4c1d-4df9-9d5c-fad5cd1bddde",
-      "asOf": "2026-06-20T11:00:00+08:00",
-      "basedOn": [
-        "sale#sign",
-        "sale#accept"
-      ],
-      "values": {
-        "expired_at": "2026-07-08T10:00:00+08:00"
-      },
-      "narration": "远山制造凭《客户合格验收确认》发出回款请求。"
-    },
-    {
       "id": "credit",
-      "sequence": 2,
+      "sequence": 1,
       "actorRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
       "activity": "确认到账",
       "workObjectRef": "cbe7296e-9947-4f61-a8d0-b86131c1bcfe",
       "asOf": "2026-07-01T09:00:00+08:00",
       "basedOn": [
-        "request"
+        "full-payment#request"
       ],
       "values": {
         "paid_fen": 40000000,
         "bank_reference": "SIM-PARTIAL-001"
       },
-      "narration": "客户凭银行流水确认首笔回款到账。"
+      "narration": "客户凭银行流水确认原请款已部分到账。"
     },
     {
       "id": "review",
-      "sequence": 3,
+      "sequence": 2,
       "actorRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
       "activity": "核对",
       "workObjectRef": "931e651b-6f12-4eee-bcb8-04742c60b935",
       "asOf": "2026-07-08T10:00:00+08:00",
       "basedOn": [
-        "request",
+        "full-payment#request",
         "credit",
         "device#pay",
         "materials#payable",
         "payroll#payable"
       ],
       "values": {},
-      "narration": "双方到期核对客户尚有欠款及应付资金缺口。",
+      "narration": "双方凭原回单和应付凭证到期核对欠款及资金缺口。",
       "expect": {
         "$.receivable_fen": 100000000,
         "$.collected_fen": 40000000,

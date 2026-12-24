@@ -17,8 +17,8 @@ headers {
 }
 
 vars:post-response {
-  address_332_134: req.getUrl()
-  address_332_134_1: res.body?._links?.["ev:request-task-wage-request"]
+  address_334_134: req.getUrl()
+  address_334_134_1: res.body?._links?.["ev:request-task-wage-request"]
 }
 
 assert {
@@ -26,7 +26,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_332_124", "address_332_124_2", null);
+  globalThis.followEvidenceLink("address_334_124", "address_334_124_2", null);
 }
 
 tests {

@@ -1,5 +1,5 @@
 meta {
-  name: payment#credit#discover
+  name: no-payment#review#discover
   type: http
   seq: 198
 }
@@ -13,12 +13,12 @@ get {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
-  x-evidence-asof: {{asOf_45}}
+  x-evidence-asof: {{asOf_44}}
 }
 
 vars:post-response {
   address_33_198: req.getUrl()
-  address_33_198_1: res.body?._links?.["ev:confirm-sales-payment-credit"]
+  address_33_198_1: res.body?._links?.["ev:confirm-sales-payment-deadline-review"]
 }
 
 assert {

@@ -137,7 +137,13 @@ for (const flow of ['full-payment', 'split-payment', 'partial-payment']) {
     const { book, cash } = delivery(t);
     const full = flow !== 'partial-payment';
     const due = supplier.payable_fen + wages;
-    const request = card(flow, 'request');
+    const story = stories.find(s => s.flowId === flow);
+    if (!full) {
+      assert.equal(story.forkedFrom.storyId, 'full-payment');
+      assert.equal(story.forkedFrom.stepId, 'request');
+      assert.deepEqual(story.scenes.map(s => s.stepRef), ['partial-payment#credit', 'partial-payment#review']);
+    }
+    const request = card(story.forkedFrom?.storyId ?? flow, 'request');
     const review = card(flow, 'review');
     assert.equal(request.receivable_fen, revenue);
     assert.equal(Date.parse(request.expired_at), deadline);

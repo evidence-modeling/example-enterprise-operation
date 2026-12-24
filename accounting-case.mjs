@@ -113,7 +113,7 @@ export function replayAccounting(stories, { paymentFlow = 'partial-payment', dis
     const id = `${flow}#${step}`;
     const scene = byFlow.get(flow)?.scenes.find(scene => scene.origin === 'local' && scene.stepId === step);
     const card = scene?.documentCard;
-    if (scene?.acceptanceStatus !== 'compiled' || !card || card.isBreach) throw Error(`Missing compiled source document: ${id}`);
+    if (scene?.acceptanceStatus !== 'compiled' || !card || scene.stepRef !== id) throw Error(`Missing compiled source document: ${id}`);
     const fields = {};
     for (const [origin, entries] of [['submitted', card.submittedFields], ['system', card.systemFields]]) {
       for (const { name, rawValue } of entries) fields[name] = { origin, value: rawValue };
@@ -166,7 +166,8 @@ export function replayAccounting(stories, { paymentFlow = 'partial-payment', dis
   const steps = { 'partial-payment': ['credit'], 'full-payment': ['credit'],
     'split-payment': ['credit-one', 'credit-two'], 'no-payment': [] };
   if (!Object.hasOwn(steps, paymentFlow)) throw Error(`Unknown collection branch: ${paymentFlow}`);
-  const request = doc(paymentFlow, 'request');
+  const fork = byFlow.get(paymentFlow)?.forkedFrom;
+  const request = fork ? doc(fork.storyId, fork.stepId) : doc(paymentFlow, 'request');
   const review = doc(paymentFlow, 'review');
   const deadline = at(request, 'expired_at');
   if (paymentFlow === 'no-payment' && byFlow.get(paymentFlow).scenes.some(scene =>

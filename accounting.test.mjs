@@ -189,7 +189,7 @@ test('分笔合计按真实流水去重，恰逢截止仍入账，迟到和零�
   const first = split.scenes.find(scene => scene.stepId === 'credit-one').documentCard.submittedFields.find(field => field.name === 'bank_reference');
   assert.throws(() => replayAccounting(replaceField('split-payment', 'credit-two', 'bank_reference', first.rawValue),
     { paymentFlow: 'split-payment' }), /Duplicate posting/);
-  const deadline = Date.parse(documents['partial-payment#request'].fields.expired_at.value);
+  const deadline = Date.parse(documents['full-payment#request'].fields.expired_at.value);
   assert.throws(() => replayAccounting(replaceField('partial-payment', 'credit', 'confirmed_at', new Date(deadline + 1).toISOString())),
     /Receipt outside collection window/);
 });

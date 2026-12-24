@@ -120,9 +120,9 @@
   "kind": "ImplementationProtocol",
   "source": {
     "kind": "publication",
-    "modelDigest": "sha256:05dd091b69a1a3acecf095ed7e37d1f0c9c010dbdc40308d4727b900707e0068",
+    "modelDigest": "sha256:db33907575ff8c2fbef8fd1626464477a4a7563c19eb2aee711cf887db711203",
     "modelId": "model-my0vyop5",
-    "planDigest": "sha256:d56e04b4f158eb64c639a7f105ca35576e07df6187e7bcc6d46a0b71bbdca19f",
+    "planDigest": "sha256:8abbd964fa416e1df8e8e8150c0b784fe41da1d24be52aabc697ac2ee25e1f50",
     "policyDigest": "sha256:69a5b2235e1bfdaa9bd1190afe7930de858591e82e4ae59629ca50e61c42c661"
   }
 }

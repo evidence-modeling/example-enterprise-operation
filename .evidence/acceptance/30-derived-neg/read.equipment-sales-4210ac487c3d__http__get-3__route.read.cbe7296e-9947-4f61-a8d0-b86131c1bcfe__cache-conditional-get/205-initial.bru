@@ -5,7 +5,7 @@ meta {
 }
 
 get {
-  url: {{host}}/sales-payment-credits/{{capture_353_199_1}}
+  url: {{host}}/sales-payment-credits/{{capture_329_199_1}}
   body: none
   auth: none
 }
@@ -21,7 +21,7 @@ assert {
 }
 
 script:post-response {
-  bru.setVar("conditional_etag_353_205", res.getHeader("etag"));
+  bru.setVar("conditional_etag_329_205", res.getHeader("etag"));
 }
 
 tests {

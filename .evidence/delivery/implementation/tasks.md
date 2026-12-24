@@ -27,7 +27,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-6026b090c8602bf06fa3a0c6a5fe4254a0a063eca6fd58e61dab000a84307810"></a>
+<a id="implementation-task-3072b2c13c12cbebabfdafa642a2ae5c7aaebb82b747e69e159daff596028ab3"></a>
 
 #### [Verify 签署原料赊购协议，双方权责自此成立](slices/cap-write-sign-1b03c229-d8fc-45aa-8430-dee3f-8840471f8df44a9c08fe7284bc99089432558cacaddbd37272e3ebabf127bfcd.json)
 
@@ -63,7 +63,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-5d72d74a27874f7760dd01e72d352e58c307601e5adfdb01cdb8703a0624f0c8"></a>
+<a id="implementation-task-53421ae81aa9be14c7da5d39a7a034043bafc4505679e7233a3a175b946cb9e2"></a>
 
 #### [Verify 发起原料采购请求，开启一个有截止时间的履约窗口](slices/cap-write-route-request-0972f75c-1ef3-493b-9-7a66c802495eae02bdfbfa1125943b69a71b03d8410a7dac42f95e13a6249341.json)
 
@@ -99,7 +99,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-5691cf21c061cf15b5a81840ce75692a7fe6b165d8ec415396a1f4d1443c8625"></a>
+<a id="implementation-task-0ececf535bfa9d65643df971fca492036b84e05f2c69586f26ceeaebada9a0ba"></a>
 
 #### [Verify 登记原料验收入库确认](slices/cap-write-route-confirm-58fb574a-7a13-4116-9-5eb631e81128dd5e32ac4c158d71134add008716cbd226a1040b1c2e8125e20b.json)
 
@@ -133,7 +133,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-8b6a2d8387136be06a5cd9fcc8800bc6a089c23e37c42548a6893dbbb5d10a76"></a>
+<a id="implementation-task-c604adbff17ff21838539484798beaf2200a8bb051e2bc5f9c5ffab611d63fea"></a>
 
 #### [Verify 签署内部生产任务单，双方权责自此成立](slices/cap-write-sign-f0fe41bf-fd5e-4a31-ae96-7c93e-c41eb332d502d28dcafe8c8ee0c1ca977f5f891609bd1aa0556c308fa0c1f03a.json)
 
@@ -169,7 +169,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-d75885c1cb2698db01a0e0c68f6beb20aa0cae990b71f70dd3d0ba16acca667b"></a>
+<a id="implementation-task-424b1db6bb912a9dcd7c9a956f7b7b52dc524c4c71f80fa43de863b36a6e6d3e"></a>
 
 #### [Verify 发起整批领料请求，开启一个有截止时间的履约窗口](slices/cap-write-route-request-eb8c09b1-4b01-4b77-9-494afe48e76cf4566bf782efd3b7c38a1481f52358227fea986d70afe7645aa2.json)
 
@@ -205,7 +205,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-f3e4c87ec312fc6753615ccf5c0e62a2f1810a404f6ef7992568af205248856d"></a>
+<a id="implementation-task-4e3e78a0dafa39420fd789b37a3b18759ba9be0b513e38cf880de35175b0b0a4"></a>
 
 #### [Verify 登记整批领料确认](slices/cap-write-route-confirm-4f60bc8b-a282-4c2d-8-3f415d9ee123a64ac21e716fbd829832bc7226cd98c80b91dca13cbcc152d333.json)
 
@@ -241,7 +241,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-4fcf7868588422792026d6189e1e758ac2211fdacc98a01ce888cd551cd3e357"></a>
+<a id="implementation-task-6e00490cd156279ded3ea0cd1a0d78a0883d6c3502ca0892b9c706f0c1b98072"></a>
 
 #### [Verify 发起报工核实请求，开启一个有截止时间的履约窗口](slices/cap-write-route-request-a2bc1222-f4f1-4a78-b-933f6109a102f02fc6692c3f523b1a2af11ef0b997e661fcd7f8ce2e3a8fd548.json)
 
@@ -277,7 +277,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-a3b2f403f124f500c2854b10f8b21388bbcaf3b28dbb3708c295de263ffa284d"></a>
+<a id="implementation-task-575c8b176923a2a885d686576b0555ab0a4091ca0d3ec50a715241793ad6625a"></a>
 
 #### [Verify 登记工时确认](slices/cap-write-route-confirm-74411016-da6f-4dff-a-3eee422f8b60aa6035f03f510043bbdc258bd61933ac9925959874597754f6a0.json)
 
@@ -313,7 +313,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-9be0e86b0fbbb340fd7fae751b5cb02425ff035aac3417ba6e2892d301cdb3df"></a>
+<a id="implementation-task-e7951cd34c5c6d6f2729d68d97ac65583723af20141f7364c5fba6a308b12f79"></a>
 
 #### [Verify 发起直接工资核定请求，开启一个有截止时间的履约窗口](slices/cap-write-route-request-02c4c604-107b-49a7-9-e84c980631cdc07bd39eabe722118f51039f4850e5b670864a09e27ce8324f67.json)
 
@@ -421,7 +421,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-0bab720f760d606d4240b6d31fbaf7aa6bd2abd83dba61beaf5247d8377f059d"></a>
+<a id="implementation-task-ade09d625a891de6141eed19cec35e43d1d27c543b50d1eccf343563be8c3245"></a>
 
 #### [Verify 登记直接工资核定](slices/cap-write-route-confirm-6f3f5732-3d73-41dc-9-6a60157e920cbc51698434893cde314496cc9d89dc28873df722766e1616661c.json)
 
@@ -457,7 +457,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-2bc32daf944ec3a6c13af5b35c0d5944555dcad107d039dad612fdccb3450b42"></a>
+<a id="implementation-task-74efebdf62be19d017ac67ac65a317a53f0e45ed7cebb22ef17920a0fa7dbd7c"></a>
 
 #### [Verify 发起完工入库请求，开启一个有截止时间的履约窗口](slices/cap-write-route-request-108f34a7-ae90-41fe-a-7690a2114ca7418ef528224249074e335a2d6a8e992e5f6dbae0f2bbeb87d527.json)
 
@@ -527,7 +527,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-33b2b351c698338ef35b1f325fa4f289c923f006cf24f6aa13a07f7a312510b4"></a>
+<a id="implementation-task-07058469995313e7dc2d73f3b568e8850b7a5ef6d4e12e90c5e353d0043c030d"></a>
 
 #### [Verify 签署设备采购协议，双方权责自此成立](slices/cap-write-sign-20269861-66ce-472b-a8c9-84980-64051cb565896d8ad92889722744127f5b3a6fb2164036fd3372eae3ba502d59.json)
 
@@ -563,7 +563,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-d48adbd9e6c4a4c9920298e035a08bc2e85ff4234c40ab25363c5fd5c8652aa3"></a>
+<a id="implementation-task-ba5af1e6c95acdc66a936d3ef8fd4efde72cbe404ca1859ea58d40a3b934f9e6"></a>
 
 #### [Verify 发起设备采购请求，开启一个有截止时间的履约窗口](slices/cap-write-route-request-36365bb7-e974-4460-8-5fed288442cf2d0ee8d01fb0cc564285d02777278ac584e8a2b173b6f380e3e6.json)
 
@@ -633,7 +633,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-573c4f42f288114817d87cb0c60b56653facfc5876e552984e645b216945fbaf"></a>
+<a id="implementation-task-17f461102a923e141d206a43f6881c4df46015bd0e8c4b8056472db5242b22c1"></a>
 
 #### [Verify 签署借款约定，双方权责自此成立](slices/cap-write-sign-205550e3-9f9b-43e5-8216-2a66f-a07504520df5af6898d4c1549753c64a3cd2a2420070956960c8990bebcaea42.json)
 
@@ -669,7 +669,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-76c373c11dcef44d45114630f795f2c183905e8bf33af53fd9aa50cd0015508b"></a>
+<a id="implementation-task-e42fa12e4b2ef234a74049c0e5918438f4b099c4912b713d68fb5e553bae96b8"></a>
 
 #### [Verify 发起银行放款请求，开启一个有截止时间的履约窗口](slices/cap-write-route-request-c3648bc8-9634-418c-9-f672b1c69c1b05eaa16ab8af8ecd76cfa7f27076530d7baed721c7958828ee53.json)
 
@@ -705,7 +705,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-5187853cf2542075da666960b3ca4cf23ae30b9c411e83a2a648ff12797ba94d"></a>
+<a id="implementation-task-bb3e07c70ed416880ed5d2eaaf89f5936db0be1238db90f9c532f0c713c02820"></a>
 
 #### [Verify 登记放款到账确认](slices/cap-write-route-confirm-1f7ad444-a795-4fd3-b-3b949f93295e81541eb4c9a51bd87e4f349f50ea244bae64ed277bd9e66d348a.json)
 
@@ -739,7 +739,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-7a487057fd17a60478d91b8c14d73aa1503ea11cbd3c211b2ff852340157dbf5"></a>
+<a id="implementation-task-0a347f472816a7d8d2c1eacd47bacbd2b0b7eca6a7d94732413080df45529f4f"></a>
 
 #### [Verify 签署出资约定，双方权责自此成立](slices/cap-write-sign-755a5b60-4ffb-41c0-a7db-64640-2cdd37f5854162180f1963b82200d4b89f85dde103b13e410ff1f46c3a69454a.json)
 
@@ -775,7 +775,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-b70838c7fb5d24d44ae0663edfb972bbbef9dd1c3d420b3717b2b4ae8c3c17bb"></a>
+<a id="implementation-task-b208240d4db764ab919030098f2a52e5c53dab10d5a2bf77bf6e96d7d9ef0c90"></a>
 
 #### [Verify 发起出资缴付请求，开启一个有截止时间的履约窗口](slices/cap-write-route-request-ae554522-b1aa-42aa-a-50a96d84b323a9a0610b5f2f46a6dc5d5ba9dbe3e9ac3bd7d1f7ad8ebc1076a7.json)
 
@@ -811,7 +811,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-042e61a679345e60d2947f5f43491d081a695c39dc0228b75ce782470f22a42a"></a>
+<a id="implementation-task-3b750aa4eee90772540a563389029ac5211aeebc949d566dc88cd7a081689742"></a>
 
 #### [Verify 登记出资到账确认](slices/cap-write-route-confirm-bbe773bd-f917-4cb1-9-1b23f785fa4115ac00422382369dd507abf116df4142070fdda30f574a84aafd.json)
 
@@ -847,7 +847,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-aa5d46627b001e0fbf83558a9a6cfb611632ec163a6f3c3b5126e03de0ab0b3e"></a>
+<a id="implementation-task-9146b55033d1ddb20cd8ec68362737202382f7808b6a09f5cb8d9b0c0ce05d82"></a>
 
 #### [Verify 登记设备验收确认](slices/cap-write-route-confirm-3d8fb10b-98f4-4c02-a-bf3e9c64b36eb978afe52cbf2cc297d18d08625b3b5b32a76221e33c67e6b6f3.json)
 
@@ -883,7 +883,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-e5be4604d62185e7d5be5921ee874172b3a071db5ea0fb0ddabf073ecdfe942c"></a>
+<a id="implementation-task-15c0a7d65258ce68fde44a24c3e4b3c505832bf4faa923fc9988d8364f2ee0eb"></a>
 
 #### [Verify 发起设备现付请求，开启一个有截止时间的履约窗口](slices/cap-write-route-request-63ba4fcf-fe7b-4398-a-aac2b22835eeeed146cb48de44f6de697b8951bed789057f21a9196bb40212d2.json)
 
@@ -919,7 +919,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-b1e615857a4c082c78fd7aa965bd154a3f8b28e40352e6936b8ac772f855ce5f"></a>
+<a id="implementation-task-f0a7858f389c17b3df030b8fb6bd8c638063400bb58819ea7a12807425e05113"></a>
 
 #### [Verify 登记设备付款凭证](slices/cap-write-route-confirm-8c95bb70-b06f-45f4-9-f4214ff67e39ee4745db7862bd4f8fb4ddc17040dce59d858151ac3a40c85174.json)
 
@@ -955,7 +955,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-f9487d07850faeb3673916160b9fbd9d04ac07df0c4180026999a93a604d839c"></a>
+<a id="implementation-task-bfc389a261e8078edaa6f5d81a3a236d862d8936862d48ecb335769357eb7803"></a>
 
 #### [Verify 登记完工入库确认](slices/cap-write-route-confirm-dcb6147a-b0ce-4dbf-9-cf4b9c2ed299e5a5417e2db3dc57d9450970e9e12a313774444335d3493865a6.json)
 
@@ -989,7 +989,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-e414447b9ade8babcff2e58ee30259fa7d9c2e6c7c31a4dbbf4b4b6f73ce72cf"></a>
+<a id="implementation-task-17c1098c5e00662f66ec43e0d6ab4a8cc96eaaea99108e447e2c3587348d4c40"></a>
 
 #### [Verify 签署整批设备销售协议，双方权责自此成立](slices/cap-write-sign-149562a2-f52c-4721-92d7-c77f5-3c4355d9738405cb33bc46b915b1450873ee3a7a94aa558ed13b2bdfa2fe5b0e.json)
 
@@ -1025,7 +1025,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-dd9da75f03842fe14d7e45d74f1e379d37ed8efc7053bc7d884144b2a55ccca0"></a>
+<a id="implementation-task-de51bcbe24a4e6ea1f93e6437e5daf952ffb3c51321505f8184f526ee180dc42"></a>
 
 #### [Verify 发起整批设备交付请求，开启一个有截止时间的履约窗口](slices/cap-write-route-request-571e4161-6c21-488e-b-9c4dcb9da2b1c03e66e394c32caeac6c82d8def6669deb5abf80d66ef1cddb1f.json)
 
@@ -1061,7 +1061,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-8199db51ce7aa736d7eba5036a2e2231d2ae002a0525c7d25d3e414a518b99d8"></a>
+<a id="implementation-task-f36d9171c2b1a9422dd84f2e5b1b324da94b0df8a9c481e0d0d3d36a3cb51e36"></a>
 
 #### [Verify 登记整批设备交付确认](slices/cap-write-route-confirm-2dcc443d-af81-4614-9-57f0de4957f92b4d221bafa871bee6a6aaab1294f70b24c641380f8131dee3e0.json)
 
@@ -1097,7 +1097,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-e00f73dc4e5a8e14c65ea723205f9e4c72eaa46073e6c1318951848ad862c320"></a>
+<a id="implementation-task-659f17b082d255d317bf401c0dd8f65e51aacce5206a51b19d0dad0c0cd77d8c"></a>
 
 #### [Verify 发起客户验收请求，开启一个有截止时间的履约窗口](slices/cap-write-route-request-5bc32b62-298d-42d7-8-080c193ae4052a520b21ecd438694e689ea8d46ecd070ddc32f63457a6ad7360.json)
 
@@ -1133,7 +1133,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-f6ca8f24fda091b1369c8f0f502a222d3ed6e7c39432106663ec80c1008f1c80"></a>
+<a id="implementation-task-ffc19b5bcdee1de54c51e2ad23e95e7b447b01998110d17f6eb50f0ab79889a7"></a>
 
 #### [Verify 登记客户合格验收确认](slices/cap-write-route-confirm-a629a41e-66b1-4c65-8-66dce9d5734b1de7b082e90e589be54faa4c62dc3380955ca3fc0a00e6ead63f.json)
 
@@ -1146,18 +1146,18 @@
 
 ### 前端对接
 
-<a id="implementation-task-5ba48635227d62a12cedfecfad720f1e25087ca8fd5c82b307fa617554b14058"></a>
+<a id="implementation-task-4aca086768db5b61cb4d597c7b32c613a5942895c4a02d2f3a1a14ebd96cf1f9"></a>
 
 #### [Implement client interactions for 发起销售回款请求，开启一个有截止时间的履约窗口](slices/cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a.json)
 
 - **先完成** [Implement client interactions for 签署整批设备销售协议，双方权责自此成立](#implementation-task-84f27ba13561f34ca9e491dd82964b6a2562b4a4929a74585896c721faea5300) · [Implement client interactions for 登记客户合格验收确认](#implementation-task-3ff78c74de448929258a3c54b815b5f5f9034de1a6a1347730ef508d7513b253)
 - **调用入口** `POST /equipment-sales-termses/{contractId}/sales-payment-request`
-- **业务场景** [`financial-accounting.handoff` / `payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-02ee23b071116d20b9edb7e8793702692e58708ccb5de241fecff772e1a6772a--db2d346f790a66946e53ff84a1937a634896b1ca71419e3838ffe84b1ca1787b) · [`read.financial-accounting-handoff-a72e9865227a` / `payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-02ee23b071116d20b9edb7e8793702692e58708ccb5de241fecff772e1a6772a--3026abd0ba2ac04ca305b1954e66e474a4fdd2bc81cbf7ce784d1ff3cd441a99) · [`financial-accounting` / `payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-07b40f8a8f3e9af5a354a715b4ed3be58bade0ea4111e8c3b8bccf4f0f3e4ea2--12eee825f4e84b9d99691fdc1f97a96c1b683fea5e0d9df1b4105b011c6f0d25) · [`full-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-27fed469deb8fccb6c0845a2cc7d698e9eb2efa550ea68f3b27de165abf573d6--1f9ac1cb7398db80d34d4df7f396c64194f9bbdc818c150fa58fabc5055efb8d) · [`read.equipment-sales-4210ac487c3d` / `full-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-27fed469deb8fccb6c0845a2cc7d698e9eb2efa550ea68f3b27de165abf573d6--a95bf8d04411b3f5b154ca637f14021740674618247d66853b50c84f1f92479f) · [`split-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-8027a2c05e069e041863851b5fd6a39e71e7744c4d0ad844b1b121b585ece887--50530b88d72fd9ec45b9175dba7e7129193db082e8c0332dc0fb2e30bd14848b) · [`partial-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-ddaa511c543cb26ebc7c7a299be023519ba2863ac1dfc412bc0946cdeff3f7c5--851f2d4dea253a5293a494f50cda2c7a73dd1bc02679d28235ec8c986a5cc377) · [`no-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-f4038d67f565e3d1cf46c0a12a3e7899bd6be183966d5955a5c528ccf24e8acf--d679765458f9e4be69518ef478d46e3ee8624dce63e5f57b4a5fe23b18b88101) · [`read.equipment-sales-9a2e143db3ce` / `no-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-f4038d67f565e3d1cf46c0a12a3e7899bd6be183966d5955a5c528ccf24e8acf--57d0c8a4cfb6bc91f13357bbcbf5e95ab9fed664970fb0dcd7eaad44726b48ee) · [`bridge-financing` / `partial-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-f9ca43eef7bc0718658a4bc62dd45c1aae48487fc364e28bafbdb5958e567c38--63483fda7f153d7bfc5bddcaf4cc1daa4d8a70618932afb288797b0c201c3f7c) · [`bridge-financing.arrears` / `partial-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-f9ca43eef7bc0718658a4bc62dd45c1aae48487fc364e28bafbdb5958e567c38--8575d0aaa13e70da442711fe71d5fd34cb386f54e561586847107ec3198d9bba) · [`bridge-financing.draw` / `partial-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-f9ca43eef7bc0718658a4bc62dd45c1aae48487fc364e28bafbdb5958e567c38--0dca6fa602bba77deb86315690eaf7be9da197acf5dc06e385e96fa377447d72) · [`bridge-financing.materials` / `partial-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-f9ca43eef7bc0718658a4bc62dd45c1aae48487fc364e28bafbdb5958e567c38--4c1f641505fb1270d6d122d82848234a2c36b7ec9165d0387fba35ac24879a0a) · [`bridge-financing.payroll` / `partial-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-f9ca43eef7bc0718658a4bc62dd45c1aae48487fc364e28bafbdb5958e567c38--5e84edf43a35f183c10eea91f519e556dae88d5ee1d86c8ecbc9dda15f4cbefc) · [`read.equipment-sales-6802f52f9f3a` / `partial-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-f9ca43eef7bc0718658a4bc62dd45c1aae48487fc364e28bafbdb5958e567c38--096d405b793a219e9391f0319c9e16fe1b28ce097a244321134d7157b8723f82) · [`read.materials-procurement-061852b376e2` / `partial-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-f9ca43eef7bc0718658a4bc62dd45c1aae48487fc364e28bafbdb5958e567c38--54f9837cbf3ea198d24f2bec4c7a12dbc12005edd252b5fd634680a99457caad) · [`read.payroll-agreement-08eb930ddde6` / `partial-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-f9ca43eef7bc0718658a4bc62dd45c1aae48487fc364e28bafbdb5958e567c38--cd7ff17ed85ec4e5ef22b3f459b9ee912a203a06ec17f88aed262648214b6915) · [`read.temporary-bank-loan-281bcb6c73fd` / `partial-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-f9ca43eef7bc0718658a4bc62dd45c1aae48487fc364e28bafbdb5958e567c38--c923038d8780795f395d0c4e8e88edca2bfce190debea8958d081dad8630a5c3) · [`read.temporary-bank-loan-5928b54eac50` / `partial-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-f9ca43eef7bc0718658a4bc62dd45c1aae48487fc364e28bafbdb5958e567c38--fe3e5d16548468f39ebdcb00c3d10a9f55ad925221a51321ebe5001edb365a3e)
+- **业务场景** [`financial-accounting` / `payment/full-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-0b5a178f3c1df71fa01712fcaed17cd0f73ad83b318091bb725f50ecd527f163--c8a7f19367a75841fd59dc62c3e0f870610a13859742c39f951e148dac1779c3) · [`full-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-27fed469deb8fccb6c0845a2cc7d698e9eb2efa550ea68f3b27de165abf573d6--1f9ac1cb7398db80d34d4df7f396c64194f9bbdc818c150fa58fabc5055efb8d) · [`read.equipment-sales-4210ac487c3d` / `full-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-27fed469deb8fccb6c0845a2cc7d698e9eb2efa550ea68f3b27de165abf573d6--a95bf8d04411b3f5b154ca637f14021740674618247d66853b50c84f1f92479f) · [`split-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-8027a2c05e069e041863851b5fd6a39e71e7744c4d0ad844b1b121b585ece887--50530b88d72fd9ec45b9175dba7e7129193db082e8c0332dc0fb2e30bd14848b) · [`partial-payment` / `full-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-d3eb8c99742de0f3b9dd5e5d9516f219ca6d21f36dd595c0df8ca2088c307f84--ec0f01fb34c7f9a218689a6d3ba2145d5527757ea80cd157ba378288f357d4a6) · [`bridge-financing` / `full-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-e28e0f15f854b9d39cd4e164d27ac11c39e4da280bbdda5035b059e71bc83ef6--3ff8eb6c8bf5fc8f926f4a151d08df6da4b06045f6679c8da338463ee2d9cc07) · [`bridge-financing.arrears` / `full-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-e28e0f15f854b9d39cd4e164d27ac11c39e4da280bbdda5035b059e71bc83ef6--37198656b8c8e962e8771110d343c7c3a7bbd6bb6bf8b45eabf764fb926a7d95) · [`bridge-financing.draw` / `full-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-e28e0f15f854b9d39cd4e164d27ac11c39e4da280bbdda5035b059e71bc83ef6--c18d93fca62131e5ff3df8821bbea94d68b85fbe4d263745e3fb5774f4131fc3) · [`bridge-financing.materials` / `full-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-e28e0f15f854b9d39cd4e164d27ac11c39e4da280bbdda5035b059e71bc83ef6--ba2db070ea8e6e1d40d7c5e897f9bd383fb47dbf4db7269582dfd2b009ac67bd) · [`bridge-financing.payroll` / `full-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-e28e0f15f854b9d39cd4e164d27ac11c39e4da280bbdda5035b059e71bc83ef6--33f9f75cf37be2d721b45ca846ab3c87d2aa3af45fb48b5be6dbf677988ca85d) · [`read.equipment-sales-6802f52f9f3a` / `full-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-e28e0f15f854b9d39cd4e164d27ac11c39e4da280bbdda5035b059e71bc83ef6--ad9d5f0e01fa26b9c43637e3669c05b067646cb7d8b079a8499e810e218c2ec1) · [`read.materials-procurement-061852b376e2` / `full-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-e28e0f15f854b9d39cd4e164d27ac11c39e4da280bbdda5035b059e71bc83ef6--99902baa2d0792a1c9de2297b0718bc5e3ef706b4d2863531db10056d4ced7b0) · [`read.payroll-agreement-08eb930ddde6` / `full-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-e28e0f15f854b9d39cd4e164d27ac11c39e4da280bbdda5035b059e71bc83ef6--da1d4ef7976dd44c670fead6f94685c0c45f038d411991e80113c7e9b8f95dd4) · [`read.temporary-bank-loan-281bcb6c73fd` / `full-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-e28e0f15f854b9d39cd4e164d27ac11c39e4da280bbdda5035b059e71bc83ef6--436fdbd983d632ea3afa431ac86b65c3fc05e69b8e4430ab4d0adda27ab3e8cc) · [`read.temporary-bank-loan-5928b54eac50` / `full-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-e28e0f15f854b9d39cd4e164d27ac11c39e4da280bbdda5035b059e71bc83ef6--5b69170e9d09d75dd2fdad35833517cecd2829c2f463872fe3a285e6d4bc0c7d) · [`financial-accounting.handoff` / `payment/full-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-ea4a01fc3ba9915cced185db618a9c98bbb0ed530967f6df85a7c40cf7607d8e--6845ee4c7781e24019646e7ac768281511f434a43c4567d3deee8480576099f4) · [`read.financial-accounting-handoff-a72e9865227a` / `payment/full-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-ea4a01fc3ba9915cced185db618a9c98bbb0ed530967f6df85a7c40cf7607d8e--dd52a5371b56eec72a0ed1a59b93bd238a5a99044aabfe3dbfcd0d9e65c83eb0) · [`no-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-f4038d67f565e3d1cf46c0a12a3e7899bd6be183966d5955a5c528ccf24e8acf--d679765458f9e4be69518ef478d46e3ee8624dce63e5f57b4a5fe23b18b88101) · [`read.equipment-sales-9a2e143db3ce` / `no-payment#request`](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-f4038d67f565e3d1cf46c0a12a3e7899bd6be183966d5955a5c528ccf24e8acf--57d0c8a4cfb6bc91f13357bbcbf5e95ab9fed664970fb0dcd7eaad44726b48ee)
 - **完成判据** 按场景中的角色、前置和字段责任发起调用，处理可读取的结果与拒绝响应。
 
 ### 服务端
 
-<a id="implementation-task-e16e8c34413c5b03f091f4fed555b3d5346fa9e4f7fd1db3fb87294f61919081"></a>
+<a id="implementation-task-19db032f4612c0357280af64935ee871a209a6543ce68f3c8684817cdda1c500"></a>
 
 #### [Implement 发起销售回款请求，开启一个有截止时间的履约窗口](slices/cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a.json)
 
@@ -1169,11 +1169,11 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-103b56fbab64d632891eedd7eb037212917b1010ac406260966cd7bd5162acb7"></a>
+<a id="implementation-task-76ec64a64bd2a2f51a4664be616e3a53820cc3a3f36139bc33211ec0a55f42df"></a>
 
 #### [Verify 发起销售回款请求，开启一个有截止时间的履约窗口](slices/cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a.json)
 
-- **先完成** [Implement 发起销售回款请求，开启一个有截止时间的履约窗口](#implementation-task-e16e8c34413c5b03f091f4fed555b3d5346fa9e4f7fd1db3fb87294f61919081)
+- **先完成** [Implement 发起销售回款请求，开启一个有截止时间的履约窗口](#implementation-task-19db032f4612c0357280af64935ee871a209a6543ce68f3c8684817cdda1c500)
 - **调用入口** `POST /equipment-sales-termses/{contractId}/sales-payment-request`
 - **业务场景** [发起销售回款请求，开启一个有截止时间的履约窗口](interactions.md#cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a)
 - **完成判据** [1610 项 HTTP 断言](../../acceptance/evidence-acceptance.json)全部通过。
@@ -1186,18 +1186,18 @@
 
 #### [Implement client interactions for 登记客户回款到账确认](slices/cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8.json)
 
-- **先完成** [Implement client interactions for 发起销售回款请求，开启一个有截止时间的履约窗口](#implementation-task-5ba48635227d62a12cedfecfad720f1e25087ca8fd5c82b307fa617554b14058)
+- **先完成** [Implement client interactions for 发起销售回款请求，开启一个有截止时间的履约窗口](#implementation-task-4aca086768db5b61cb4d597c7b32c613a5942895c4a02d2f3a1a14ebd96cf1f9)
 - **调用入口** `POST /equipment-sales-termses/{contractId}/sales-payment-credits`
 - **业务场景** [`split-payment#credit-two`](interactions.md#cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8--interaction-6370f591c939e1c63d1758b340ba510b6d323d2b73755e0917bc8bd5862fbfb3--d9a986c78043f91ca3d19d2d49973578c42d20001996a4e2ff754c988be566b3) · [`full-payment#credit`](interactions.md#cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8--interaction-ab2a085eb8613d7c609ad1eef83e259af0a12b0ad01621de24710ef3cc2e992f--95b4c3a80d16b9c11822b1c33e054e8f4da175cf76ff68114c2a86f896c6a33d) · [`read.equipment-sales-4210ac487c3d` / `full-payment#credit`](interactions.md#cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8--interaction-ab2a085eb8613d7c609ad1eef83e259af0a12b0ad01621de24710ef3cc2e992f--7140b4ac7bf8d1f15cc5c115c34df182ce248a0fa306f7229a054acb3f599ef4) · [`partial-payment#credit`](interactions.md#cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8--interaction-b04208adb79cc23070f7c938678e322d0f5fdac14583ac2bef109f3240dc3f3b--c0238e23c3b303623d0b1a0d19c7dc9f8f3ddb0111e8d5e3c9aa0b8d81a7e72d) · [`bridge-financing` / `partial-payment#credit`](interactions.md#cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8--interaction-d78d42125d875c7b9cfce0ff6733de283b3b0e12a9c751df6275b720a8445eb1--95efb0367c21466dbb262fa331d617f5fd9ea3a6eb7184b94171e39e05f46839) · [`bridge-financing.arrears` / `partial-payment#credit`](interactions.md#cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8--interaction-d78d42125d875c7b9cfce0ff6733de283b3b0e12a9c751df6275b720a8445eb1--ec563ec9f070d9d4479273632181f9f968b9731b23d0c12152a5b2d34ea934b9) · [`bridge-financing.draw` / `partial-payment#credit`](interactions.md#cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8--interaction-d78d42125d875c7b9cfce0ff6733de283b3b0e12a9c751df6275b720a8445eb1--5b2d56e3b45286b32106efb9d9fa69430179029b5a3d945f91ced923fb6e97f0) · [`bridge-financing.materials` / `partial-payment#credit`](interactions.md#cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8--interaction-d78d42125d875c7b9cfce0ff6733de283b3b0e12a9c751df6275b720a8445eb1--cd1103313ccc22c89ce5f9feee4e84edc3bc0329a82e82204a510281553a3cff) · [`bridge-financing.payroll` / `partial-payment#credit`](interactions.md#cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8--interaction-d78d42125d875c7b9cfce0ff6733de283b3b0e12a9c751df6275b720a8445eb1--afcd23ca0028aefce0a21072e1f69e6687505c9daf3e021b6b277e392a5e97cd) · [`read.equipment-sales-6802f52f9f3a` / `partial-payment#credit`](interactions.md#cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8--interaction-d78d42125d875c7b9cfce0ff6733de283b3b0e12a9c751df6275b720a8445eb1--855da860dd7d4c308b78af436f60f8e1dbb25ec81fb39543bf87d4ed4f8dcc7b) · [`read.materials-procurement-061852b376e2` / `partial-payment#credit`](interactions.md#cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8--interaction-d78d42125d875c7b9cfce0ff6733de283b3b0e12a9c751df6275b720a8445eb1--c1ed1683a7ea96c870a6f6e07de572a84c897b1d30a3e92bdc17dc8532632d2a) · [`read.payroll-agreement-08eb930ddde6` / `partial-payment#credit`](interactions.md#cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8--interaction-d78d42125d875c7b9cfce0ff6733de283b3b0e12a9c751df6275b720a8445eb1--46bfb1fb3ca56cd2f642e004c5bd19b262b1a0415f8922844bf8f2384e5f04b7) · [`read.temporary-bank-loan-281bcb6c73fd` / `partial-payment#credit`](interactions.md#cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8--interaction-d78d42125d875c7b9cfce0ff6733de283b3b0e12a9c751df6275b720a8445eb1--46387c1dbeead556f3d08fd5531f1ef3bfdcafbcff29bca079b71fbf33ae63ca) · [`read.temporary-bank-loan-5928b54eac50` / `partial-payment#credit`](interactions.md#cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8--interaction-d78d42125d875c7b9cfce0ff6733de283b3b0e12a9c751df6275b720a8445eb1--ebde10f3cfc7317e15f660fda62c62625786c69dba3f44e8ff072c6f9c8a9674) · [`financial-accounting` / `payment#credit`](interactions.md#cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8--interaction-dcb7c376413dfb996fa5675de9f7f76643c2002ab6b51f03b83d2dc908d8390d--7c5e61146142f03bc784adef7baad5d359d0f30975a36683d95198f7c98673fd) · [`financial-accounting.handoff` / `payment#credit`](interactions.md#cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8--interaction-e6e7216b615a94bcf3a283264e6c7d78c0b63f29641aa7d6bcc6070c3f99dbb1--5fbdff42a20bd1e2dfee385432e3fddd8ab3802211f0d503946d2f108d7c3057) · [`read.financial-accounting-handoff-a72e9865227a` / `payment#credit`](interactions.md#cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8--interaction-e6e7216b615a94bcf3a283264e6c7d78c0b63f29641aa7d6bcc6070c3f99dbb1--bca504e36d0fa212d9ad2a3037898b29e7dbab9da27e0103a522af50a9df03cc) · [`split-payment#credit-one`](interactions.md#cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8--interaction-f16fb348770c5ba04accd253aefaa506a9aae46c46fa020241c1394a942cac85--5d4afae888055cd7669d2ef39f05206f40097c7b010a56c960889ec8852f7993)
 - **完成判据** 按场景中的角色、前置和字段责任发起调用，处理可读取的结果与拒绝响应。
 
 ### 服务端
 
-<a id="implementation-task-d3ce8f77807b1662feb17506c68c5353a1a638a23b461212ebf286bdc28628cc"></a>
+<a id="implementation-task-eaf2b95d8c1ab2d1ed4bdad0ba30a3b7bf385fe20e7d67e2bef2d3ca58e08417"></a>
 
 #### [Implement 登记客户回款到账确认](slices/cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8.json)
 
-- **先完成** [Implement 发起销售回款请求，开启一个有截止时间的履约窗口](#implementation-task-e16e8c34413c5b03f091f4fed555b3d5346fa9e4f7fd1db3fb87294f61919081)
+- **先完成** [Implement 发起销售回款请求，开启一个有截止时间的履约窗口](#implementation-task-19db032f4612c0357280af64935ee871a209a6543ce68f3c8684817cdda1c500)
 - **调用入口** `POST /equipment-sales-termses/{contractId}/sales-payment-credits`
 - **业务场景** [登记客户回款到账确认](interactions.md#cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8)
 - **关联验收** [1208 项 HTTP 断言](../../acceptance/evidence-acceptance.json)
@@ -1205,11 +1205,11 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-030605935573fc513cd67222e42cf30339ce6dfad1dfe49ea78ddc3bcd79c496"></a>
+<a id="implementation-task-a086bb8f2dab02e185ff786491e3971274b2c2d5261c9acaa4d2347e5ecbbbc0"></a>
 
 #### [Verify 登记客户回款到账确认](slices/cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8.json)
 
-- **先完成** [Implement 登记客户回款到账确认](#implementation-task-d3ce8f77807b1662feb17506c68c5353a1a638a23b461212ebf286bdc28628cc)
+- **先完成** [Implement 登记客户回款到账确认](#implementation-task-eaf2b95d8c1ab2d1ed4bdad0ba30a3b7bf385fe20e7d67e2bef2d3ca58e08417)
 - **调用入口** `POST /equipment-sales-termses/{contractId}/sales-payment-credits`
 - **业务场景** [登记客户回款到账确认](interactions.md#cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8)
 - **完成判据** [1208 项 HTTP 断言](../../acceptance/evidence-acceptance.json)全部通过。
@@ -1239,7 +1239,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-b577248d8ddb694ed7cea8be8d5775fbb00218672ed22c14e5ae5c7aa90a6bbf"></a>
+<a id="implementation-task-7bcfde6515a5c8ece619ff5bb02dbd0e8041932b47f327348052d937f9193356"></a>
 
 #### [Verify 签署薪酬协议，双方权责自此成立](slices/cap-write-sign-5506b871-9077-4470-922c-318c0-27b780d081fd30d60b4972e6875bcda57165515a79899cb6f9a83e3706fb4b90.json)
 
@@ -1275,7 +1275,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-f23cc62a65c9fa21a797cb9624f4da31c35014fb56e15eee8c5b7354042656bd"></a>
+<a id="implementation-task-af834d1ec162f18fbb9e5dd93b81da0c912d796a1c574557ba29a2cffc341ecd"></a>
 
 #### [Verify 发起直接工资应付请求，开启一个有截止时间的履约窗口](slices/cap-write-route-request-302bf0b7-2f56-4159-a-9573ac9f814d1351c01d7439f679e40119723d599a65e33ad382d8bc2c01d22c.json)
 
@@ -1311,7 +1311,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-4f694cd85f8bec4415de6db541c974b0d963e4bc044e548848f40760f4a8b5d9"></a>
+<a id="implementation-task-e4f9b5494cb4a5646cffbb05d9081b6d7eb35f21da82c1bc0eed0fedeedba22c"></a>
 
 #### [Verify 发起原料应付请求，开启一个有截止时间的履约窗口](slices/cap-write-route-request-f962d915-8e86-4b54-b-2863e8af8178ff15f14dbdee7f022d90072ed92200f4f4e76263ba710b24f546.json)
 
@@ -1328,7 +1328,7 @@
 
 #### [Implement client interactions for 登记到期回款核对确认](slices/cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e.json)
 
-- **先完成** [Implement client interactions for 发起销售回款请求，开启一个有截止时间的履约窗口](#implementation-task-5ba48635227d62a12cedfecfad720f1e25087ca8fd5c82b307fa617554b14058) · [Implement client interactions for 登记设备付款凭证](#implementation-task-2097317784c231c53f82431590501ea9548602f491f2654293af2d32fef3fa0d) · [Implement client interactions for 发起原料应付请求，开启一个有截止时间的履约窗口](#implementation-task-a09bb7df1cf746f5c7d0f29c5553a0d4957b2ddef26105b685e18ed466bc1fca) · [Implement client interactions for 发起直接工资应付请求，开启一个有截止时间的履约窗口](#implementation-task-d6d022b231e95feb8b829780eb97d9421241dd6e12730b706d03f0062574bc9a) · [Implement client interactions for 登记客户回款到账确认](#implementation-task-7046c263043fb61641e1a93cafd85ac7503e9a67dc6d1e11a6a87bc2848827f0)
+- **先完成** [Implement client interactions for 发起销售回款请求，开启一个有截止时间的履约窗口](#implementation-task-4aca086768db5b61cb4d597c7b32c613a5942895c4a02d2f3a1a14ebd96cf1f9) · [Implement client interactions for 登记设备付款凭证](#implementation-task-2097317784c231c53f82431590501ea9548602f491f2654293af2d32fef3fa0d) · [Implement client interactions for 发起原料应付请求，开启一个有截止时间的履约窗口](#implementation-task-a09bb7df1cf746f5c7d0f29c5553a0d4957b2ddef26105b685e18ed466bc1fca) · [Implement client interactions for 发起直接工资应付请求，开启一个有截止时间的履约窗口](#implementation-task-d6d022b231e95feb8b829780eb97d9421241dd6e12730b706d03f0062574bc9a) · [Implement client interactions for 登记客户回款到账确认](#implementation-task-7046c263043fb61641e1a93cafd85ac7503e9a67dc6d1e11a6a87bc2848827f0)
 - **调用入口** `POST /equipment-sales-termses/{contractId}/sales-payment-request/confirmation`
 - **业务场景** [`no-payment#review`](interactions.md#cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e--interaction-5123a30382bc3f901e2c6fd2493932b013f13226b90de5214bcafdc22f8d7c27--99e51d04b24474928551b1971809b96f3f704ccd7709a9be81e2aa1244fe02a2) · [`read.equipment-sales-9a2e143db3ce` / `no-payment#review`](interactions.md#cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e--interaction-5123a30382bc3f901e2c6fd2493932b013f13226b90de5214bcafdc22f8d7c27--de90ad7f51422faf4dec93d98cf88b9b2d834b62783720ab440fccea116d5883) · [`financial-accounting.handoff` / `payment#review`](interactions.md#cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e--interaction-7dfb7e86cc1e35940ecd64ac572b5ac73c0735f61cc6e206120f7133cebd8662--7b223a24485dd3fd2ea93cc7bb57a2e33b1f2efb23ec487f513adfb9ed050b88) · [`read.financial-accounting-handoff-a72e9865227a` / `payment#review`](interactions.md#cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e--interaction-7dfb7e86cc1e35940ecd64ac572b5ac73c0735f61cc6e206120f7133cebd8662--79141e7af55a83bcc62c682987bd7bd4d91f6802fdbe78158eb1d03b287e62c8) · [`partial-payment#review`](interactions.md#cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e--interaction-851fd4e47be8a60525d2a671940ff4298408df1954d4ae906d03dfab83dd5269--e89d63fab5b0414703358644ca181e10d8b98212b6b7025e11ff9a643cabec5e) · [`split-payment#review`](interactions.md#cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e--interaction-974a9711f2de448e41b6eb1087b74a263e1f52ea2f7eeeab7d0b4751e7a26f8d--c9015cd6336affc5a69d797861bfbc1501c665d5188039e0049e50fdf4f486d3) · [`full-payment#review`](interactions.md#cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e--interaction-9f38f9790b328cc255c7d93a5802964ff203ca11b8b59931b55b1e5a25915239--4774ddfdf43a23b9243b471d6a77652a97596ebd1474913faf91aaaf1a0ce1ab) · [`read.equipment-sales-4210ac487c3d` / `full-payment#review`](interactions.md#cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e--interaction-9f38f9790b328cc255c7d93a5802964ff203ca11b8b59931b55b1e5a25915239--54504728019ae74f9fc82f900522f233b579b9b9e25485526861ad2a81e44fb3) · [`bridge-financing` / `partial-payment#review`](interactions.md#cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e--interaction-ab85e66004efbbc3d30565d16d2544a332e9e049b52044b2cc980eb9137faf00--ef39687b052d246bee4ee23ff846b0a5c1b7858a3ee3651e3587ba2cc438f7f5) · [`bridge-financing.arrears` / `partial-payment#review`](interactions.md#cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e--interaction-ab85e66004efbbc3d30565d16d2544a332e9e049b52044b2cc980eb9137faf00--7f22b21bceb160ccffa9cca17e60275cdfd7189d40e737a31379629de4549bca) · [`bridge-financing.draw` / `partial-payment#review`](interactions.md#cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e--interaction-ab85e66004efbbc3d30565d16d2544a332e9e049b52044b2cc980eb9137faf00--b248a13d9bdf5ef109dfa6ee7bf78912a99ca33f82492b341e3c622e6b2eaf9f) · [`bridge-financing.materials` / `partial-payment#review`](interactions.md#cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e--interaction-ab85e66004efbbc3d30565d16d2544a332e9e049b52044b2cc980eb9137faf00--7535cfbc91e804949cd37f26c2fa54b47645d6676f92af460d5ddb0ed182120d) · [`bridge-financing.payroll` / `partial-payment#review`](interactions.md#cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e--interaction-ab85e66004efbbc3d30565d16d2544a332e9e049b52044b2cc980eb9137faf00--3897fd4a8122d0dc336d992355f4c73af864954c7cc58576b8687a266e402ac8) · [`read.equipment-sales-6802f52f9f3a` / `partial-payment#review`](interactions.md#cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e--interaction-ab85e66004efbbc3d30565d16d2544a332e9e049b52044b2cc980eb9137faf00--b3a0993fcba9929d90690a46329ffa22e9923e7be0856cfdfb7b975497c84b0c) · [`read.materials-procurement-061852b376e2` / `partial-payment#review`](interactions.md#cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e--interaction-ab85e66004efbbc3d30565d16d2544a332e9e049b52044b2cc980eb9137faf00--f4d7a17b1c23a38cf4f9fdfc800d9a8ce8024d4a66b11bc1c67208b22d7bc5e6) · [`read.payroll-agreement-08eb930ddde6` / `partial-payment#review`](interactions.md#cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e--interaction-ab85e66004efbbc3d30565d16d2544a332e9e049b52044b2cc980eb9137faf00--6626ab01d82435d20e24ce83f0c65020c2034c8211692b66fb44447e1d562f71) · [`read.temporary-bank-loan-281bcb6c73fd` / `partial-payment#review`](interactions.md#cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e--interaction-ab85e66004efbbc3d30565d16d2544a332e9e049b52044b2cc980eb9137faf00--5193a86232374bc5f14c84e0cd90164196f4c22735c01f248ff8be1515333bda) · [`read.temporary-bank-loan-5928b54eac50` / `partial-payment#review`](interactions.md#cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e--interaction-ab85e66004efbbc3d30565d16d2544a332e9e049b52044b2cc980eb9137faf00--4a9a4f50178420807462c86c234c399a09b31995b0b2d496849973663b0db7e7) · [`financial-accounting` / `payment#review`](interactions.md#cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e--interaction-b92115762407bb52c310d2759a9edc4dd01763bcd6186a066981243ab3e041f7--4adfc71a62ca02843c09bed4e389eacfc804df665c90064322ea1e00f04d7765)
 - **完成判据** 按场景中的角色、前置和字段责任发起调用，处理可读取的结果与拒绝响应。
@@ -1339,7 +1339,7 @@
 
 #### [Implement 登记到期回款核对确认](slices/cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e.json)
 
-- **先完成** [Implement 登记设备付款凭证](#implementation-task-27083d70e7bc500183d9d54f48976addb6f02a1e98defc682d765107f9719d18) · [Implement 登记客户回款到账确认](#implementation-task-d3ce8f77807b1662feb17506c68c5353a1a638a23b461212ebf286bdc28628cc) · [Implement 发起销售回款请求，开启一个有截止时间的履约窗口](#implementation-task-e16e8c34413c5b03f091f4fed555b3d5346fa9e4f7fd1db3fb87294f61919081) · [Implement 发起直接工资应付请求，开启一个有截止时间的履约窗口](#implementation-task-fe807769b947930835fe3e0e4bdb403fa91b53fc3c808bd855732b6933570cf3) · [Implement 发起原料应付请求，开启一个有截止时间的履约窗口](#implementation-task-489584d1dc59cc0851eaffc972c1d00669395a28bc13bec219278b14898f5448)
+- **先完成** [Implement 登记设备付款凭证](#implementation-task-27083d70e7bc500183d9d54f48976addb6f02a1e98defc682d765107f9719d18) · [Implement 登记客户回款到账确认](#implementation-task-eaf2b95d8c1ab2d1ed4bdad0ba30a3b7bf385fe20e7d67e2bef2d3ca58e08417) · [Implement 发起销售回款请求，开启一个有截止时间的履约窗口](#implementation-task-19db032f4612c0357280af64935ee871a209a6543ce68f3c8684817cdda1c500) · [Implement 发起直接工资应付请求，开启一个有截止时间的履约窗口](#implementation-task-fe807769b947930835fe3e0e4bdb403fa91b53fc3c808bd855732b6933570cf3) · [Implement 发起原料应付请求，开启一个有截止时间的履约窗口](#implementation-task-489584d1dc59cc0851eaffc972c1d00669395a28bc13bec219278b14898f5448)
 - **调用入口** `POST /equipment-sales-termses/{contractId}/sales-payment-request/confirmation`
 - **业务场景** [登记到期回款核对确认](interactions.md#cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e)
 - **关联验收** [3477 项 HTTP 断言](../../acceptance/evidence-acceptance.json)
@@ -2562,7 +2562,7 @@
 
 #### [Implement 读取资源集合](slices/cap-read-route-list-cbe7296e-9947-4f61-a8d0--125273f14ad86fcfb93f8135842d6ef64f26e23b70d9777ed60e1dc5182cd4bd.json)
 
-- **先完成** [Implement 登记客户回款到账确认](#implementation-task-d3ce8f77807b1662feb17506c68c5353a1a638a23b461212ebf286bdc28628cc) · [Implement 签署整批设备销售协议，双方权责自此成立](#implementation-task-a8c34cc8a0ef5ec99ca4aeeb9331d3b7ff27bc19dc666559c2fd3a6c367a58a6)
+- **先完成** [Implement 登记客户回款到账确认](#implementation-task-eaf2b95d8c1ab2d1ed4bdad0ba30a3b7bf385fe20e7d67e2bef2d3ca58e08417) · [Implement 签署整批设备销售协议，双方权责自此成立](#implementation-task-a8c34cc8a0ef5ec99ca4aeeb9331d3b7ff27bc19dc666559c2fd3a6c367a58a6)
 - **调用入口** `GET /equipment-sales-termses/{contractId}/sales-payment-credits`
 - **业务场景** [读取资源集合](interactions.md#cap-read-route-list-cbe7296e-9947-4f61-a8d0--125273f14ad86fcfb93f8135842d6ef64f26e23b70d9777ed60e1dc5182cd4bd)
 - **关联验收** [8 项 HTTP 断言](../../acceptance/evidence-acceptance.json)
@@ -2676,7 +2676,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-4bfc0cb129162568665a1a7b86dc8d6a01cc8d25122909c5ba0492fff81801da"></a>
+<a id="implementation-task-8404a8fba17d9bf7f8453a9d42ab91b24633cd7b389d13e96881e65334b67c44"></a>
 
 #### [Verify 读取资源详情](slices/cap-read-route-read-02c4c604-107b-49a7-9e6b--7826d7df7c0f792d5c166c8d6b8157275e6cb9e889e0ec3a39ad0067284b1927.json)
 
@@ -2693,7 +2693,7 @@
 
 #### [Implement client interactions for 读取资源详情](slices/cap-read-route-read-03ac2707-4c1d-4df9-9d5c--2d6e4d6575a89bbfdec732da6a9ff408a237bd1254af8ffecbd2d109f7390fb6.json)
 
-- **先完成** [Implement client interactions for 发起销售回款请求，开启一个有截止时间的履约窗口](#implementation-task-5ba48635227d62a12cedfecfad720f1e25087ca8fd5c82b307fa617554b14058)
+- **先完成** [Implement client interactions for 发起销售回款请求，开启一个有截止时间的履约窗口](#implementation-task-4aca086768db5b61cb4d597c7b32c613a5942895c4a02d2f3a1a14ebd96cf1f9)
 - **调用入口** `GET /sales-payment-requests/{salesPaymentRequestId}`
 - **业务场景** [`read.equipment-sales-9a2e143db3ce#get-7`](interactions.md#cap-read-route-read-03ac2707-4c1d-4df9-9d5c--2d6e4d6575a89bbfdec732da6a9ff408a237bd1254af8ffecbd2d109f7390fb6--interaction-1f0e32d15c012a2f0d477c8dadf012349311444b1910ad33b9cc151fda5e3389--9d1c1da4cd4a2c2dc1cc51d35b19ad53222c67f275c4e8569ddee479e0f0f23f) · [`read.equipment-sales-9a2e143db3ce#get-8`](interactions.md#cap-read-route-read-03ac2707-4c1d-4df9-9d5c--2d6e4d6575a89bbfdec732da6a9ff408a237bd1254af8ffecbd2d109f7390fb6--interaction-974332d988b06c3b39a82b39cbb78d8894f8f6e453aef99c507dd8ff46c1ee12--7a19ccae4cc60c2994981a09ceecd87a2492cb95ef81127c368475c87929c3ee)
 - **完成判据** 按场景中的角色、前置和字段责任发起调用，处理可读取的结果与拒绝响应。
@@ -2704,7 +2704,7 @@
 
 #### [Implement 读取资源详情](slices/cap-read-route-read-03ac2707-4c1d-4df9-9d5c--2d6e4d6575a89bbfdec732da6a9ff408a237bd1254af8ffecbd2d109f7390fb6.json)
 
-- **先完成** [Implement 登记设备付款凭证](#implementation-task-27083d70e7bc500183d9d54f48976addb6f02a1e98defc682d765107f9719d18) · [Implement 登记到期回款核对确认](#implementation-task-85a5da9c9842f3275de0cda8aa8beed22626d4992e1f4e046ca15a1e2565af68) · [Implement 登记客户回款到账确认](#implementation-task-d3ce8f77807b1662feb17506c68c5353a1a638a23b461212ebf286bdc28628cc) · [Implement 发起销售回款请求，开启一个有截止时间的履约窗口](#implementation-task-e16e8c34413c5b03f091f4fed555b3d5346fa9e4f7fd1db3fb87294f61919081) · [Implement 发起直接工资应付请求，开启一个有截止时间的履约窗口](#implementation-task-fe807769b947930835fe3e0e4bdb403fa91b53fc3c808bd855732b6933570cf3) · [Implement 发起原料应付请求，开启一个有截止时间的履约窗口](#implementation-task-489584d1dc59cc0851eaffc972c1d00669395a28bc13bec219278b14898f5448)
+- **先完成** [Implement 登记设备付款凭证](#implementation-task-27083d70e7bc500183d9d54f48976addb6f02a1e98defc682d765107f9719d18) · [Implement 登记到期回款核对确认](#implementation-task-85a5da9c9842f3275de0cda8aa8beed22626d4992e1f4e046ca15a1e2565af68) · [Implement 登记客户回款到账确认](#implementation-task-eaf2b95d8c1ab2d1ed4bdad0ba30a3b7bf385fe20e7d67e2bef2d3ca58e08417) · [Implement 发起销售回款请求，开启一个有截止时间的履约窗口](#implementation-task-19db032f4612c0357280af64935ee871a209a6543ce68f3c8684817cdda1c500) · [Implement 发起直接工资应付请求，开启一个有截止时间的履约窗口](#implementation-task-fe807769b947930835fe3e0e4bdb403fa91b53fc3c808bd855732b6933570cf3) · [Implement 发起原料应付请求，开启一个有截止时间的履约窗口](#implementation-task-489584d1dc59cc0851eaffc972c1d00669395a28bc13bec219278b14898f5448)
 - **调用入口** `GET /sales-payment-requests/{salesPaymentRequestId}`
 - **业务场景** [读取资源详情](interactions.md#cap-read-route-read-03ac2707-4c1d-4df9-9d5c--2d6e4d6575a89bbfdec732da6a9ff408a237bd1254af8ffecbd2d109f7390fb6)
 - **关联验收** [1999 项 HTTP 断言](../../acceptance/evidence-acceptance.json)
@@ -2712,7 +2712,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-ba263ccf78dea54967c91048b511690793d4d43d62473bd84696a3cc29c12a06"></a>
+<a id="implementation-task-e24481871f0c14a6e38d9cabe00c42ac45c2c4dfc95166340ac2570a50c5f727"></a>
 
 #### [Verify 读取资源详情](slices/cap-read-route-read-03ac2707-4c1d-4df9-9d5c--2d6e4d6575a89bbfdec732da6a9ff408a237bd1254af8ffecbd2d109f7390fb6.json)
 
@@ -2871,7 +2871,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-44cc9c6d291a239bd74d87e25ff7be39517448c704bc7e43677b218a10ef3146"></a>
+<a id="implementation-task-11413721c2b62d7e92fc181641406f924264ed2fcb6d76cc848ff1640d002fe2"></a>
 
 #### [Verify 读取资源详情](slices/cap-read-route-read-0972f75c-1ef3-493b-9cef--c1a520476aebf88ef5bcef368bc2f945fd856a8b71e2ab7105a07be398086a06.json)
 
@@ -2907,7 +2907,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-18310676c0674550cbd29f51ab6d782cc2b9000b819492ab0f8497277622b76a"></a>
+<a id="implementation-task-9b161e6e4a804b7be1f81e61068fd25cc64724f7a7504c06e2cdf364d20c0406"></a>
 
 #### [Verify 读取资源详情](slices/cap-read-route-read-108f34a7-ae90-41fe-a85e--16dec325589ec0644c536b54ff9965d52b98bf16b623278f9bc96926f93581e8.json)
 
@@ -2943,7 +2943,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-9988e1a4d419c423c65a564d61bbcb7d8fe7ae800b81ef8de2ca040ece5f921e"></a>
+<a id="implementation-task-1e0b388055a05bfb60ff0efd484fa128ea73e263da39f845a7e9548067f29837"></a>
 
 #### [Verify 读取资源详情](slices/cap-read-route-read-149562a2-f52c-4721-92d7--faf73b8f15e391177168c8bed3462c0f5fd895388da53ea5c880292faffd684c.json)
 
@@ -3146,7 +3146,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-db5ee24c3931a83db8ea22d8563a9560d44b72238ff73a024812dad59852cbda"></a>
+<a id="implementation-task-164ff3038f3a969847046ada651198b31162b1428250f6b1200da22f751c29b9"></a>
 
 #### [Verify 读取资源详情](slices/cap-read-route-read-29c2a598-a769-4f2d-860f--ef598270bca49e3e09d649f77c121b4786472857eb551aaeff729aa46f467e32.json)
 
@@ -3253,7 +3253,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-8e04bc527a0c1a76584740095d858b6f0f5318beefa06ae82dea90022b7a4596"></a>
+<a id="implementation-task-dd930c6ada8cbf8a2acfd708c208228f30f7fd86f30cf624df371a4d734fd589"></a>
 
 #### [Verify 读取资源详情](slices/cap-read-route-read-36365bb7-e974-4460-89f2--0981fd46380db75b3a9f469dbaec5417de300ba397da6f73b6bf31201e4e9263.json)
 
@@ -3348,7 +3348,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-cc1ad976727f07868f2d25d7ec3145f42dfa51265159e08937438a834ac25e8c"></a>
+<a id="implementation-task-5232df71b601022e46a0c4f9f3fe335cc6f8a55bc4a89a8a2747049aa889b205"></a>
 
 #### [Verify 读取资源详情](slices/cap-read-route-read-46db05ba-a135-43db-b777--8b9d12a6a25a2e536bfa5c694879b11921515488216baf0ce4acce1fe427c9fe.json)
 
@@ -3447,7 +3447,7 @@
 
 #### [Implement 发起财务明细交接单，开启一个有截止时间的履约窗口](slices/cap-write-route-request-a258153d-79ba-4010-9-c3e3ae0d769809e08ddb2609c54c5f2cf61fafaa6c5bbd0000319478c87c4a61.json)
 
-- **先完成** [Implement 登记到期回款核对确认](#implementation-task-85a5da9c9842f3275de0cda8aa8beed22626d4992e1f4e046ca15a1e2565af68) · [Implement 登记客户回款到账确认](#implementation-task-d3ce8f77807b1662feb17506c68c5353a1a638a23b461212ebf286bdc28628cc) · [Implement 签署财务核算交接约定，双方权责自此成立](#implementation-task-bc3803646814041350afaa4e177759254f58e63204955104af6e5702eb3282c5)
+- **先完成** [Implement 登记到期回款核对确认](#implementation-task-85a5da9c9842f3275de0cda8aa8beed22626d4992e1f4e046ca15a1e2565af68) · [Implement 登记客户回款到账确认](#implementation-task-eaf2b95d8c1ab2d1ed4bdad0ba30a3b7bf385fe20e7d67e2bef2d3ca58e08417) · [Implement 签署财务核算交接约定，双方权责自此成立](#implementation-task-bc3803646814041350afaa4e177759254f58e63204955104af6e5702eb3282c5)
 - **调用入口** `POST /financial-handoff-termses/{contractId}/financial-handoff-requests`
 - **业务场景** [发起财务明细交接单，开启一个有截止时间的履约窗口](interactions.md#cap-write-route-request-a258153d-79ba-4010-9-c3e3ae0d769809e08ddb2609c54c5f2cf61fafaa6c5bbd0000319478c87c4a61)
 - **关联验收** [166 项 HTTP 断言](../../acceptance/evidence-acceptance.json)
@@ -3483,7 +3483,7 @@
 
 #### [Implement 登记财务核对结果](slices/cap-write-route-confirm-4e5748e1-6d6e-4cbe-9-34d8447900c5a491881a79dadf0138b544622bb7cbbb857b73ef103a35110366.json)
 
-- **先完成** [Implement 登记到期回款核对确认](#implementation-task-85a5da9c9842f3275de0cda8aa8beed22626d4992e1f4e046ca15a1e2565af68) · [Implement 登记客户回款到账确认](#implementation-task-d3ce8f77807b1662feb17506c68c5353a1a638a23b461212ebf286bdc28628cc) · [Implement 发起财务明细交接单，开启一个有截止时间的履约窗口](#implementation-task-1ad7627940a03d231400db3bd2df7f94281e98c61e2b1e373b61d08e5a728afb)
+- **先完成** [Implement 登记到期回款核对确认](#implementation-task-85a5da9c9842f3275de0cda8aa8beed22626d4992e1f4e046ca15a1e2565af68) · [Implement 登记客户回款到账确认](#implementation-task-eaf2b95d8c1ab2d1ed4bdad0ba30a3b7bf385fe20e7d67e2bef2d3ca58e08417) · [Implement 发起财务明细交接单，开启一个有截止时间的履约窗口](#implementation-task-1ad7627940a03d231400db3bd2df7f94281e98c61e2b1e373b61d08e5a728afb)
 - **调用入口** `POST /financial-handoff-requests/{financialHandoffRequestId}/confirmation`
 - **业务场景** [登记财务核对结果](interactions.md#cap-write-route-confirm-4e5748e1-6d6e-4cbe-9-34d8447900c5a491881a79dadf0138b544622bb7cbbb857b73ef103a35110366)
 - **关联验收** [182 项 HTTP 断言](../../acceptance/evidence-acceptance.json)
@@ -3586,7 +3586,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-8fa85216122d4bd0df34b27cf040d3707a8baf1fb46e814ded0ab11c48a7f6cd"></a>
+<a id="implementation-task-f90bf8c4bdf1d2fe18a9da9bffaa79bfea7d1d583de86f8ea7078f67e3492014"></a>
 
 #### [Verify 读取资源详情](slices/cap-read-route-read-50065e3f-2c40-442a-bb76--f4e774e0fb1e3011a9be77b5fcfce0cf6b67283a2dee3da962fe3b8bab942bd4.json)
 
@@ -3621,7 +3621,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-586fcdf6ab67162dc4ccd13d299ee070f5f40c169061fe6eaeaec64d94d06ab5"></a>
+<a id="implementation-task-eab016063c642b5e4d0551031296d5b4bfb4e424be6ef7b26742bbd9b123e453"></a>
 
 #### [Verify 读取资源详情](slices/cap-read-route-read-5506b871-9077-4470-922c--9d5dd290d46807ce637c141b19fd765ac4a48b2592e262e26de5ab41f532b0f0.json)
 
@@ -3680,7 +3680,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-29cabe1d63876a1562a44e7d52a5a62e32fbfce31e4ba9f98582d3d113305504"></a>
+<a id="implementation-task-dcaaf0158a7b9d647babd2ae24d7b6444d77a931320ec225d07a3adaa17e9090"></a>
 
 #### [Verify 读取资源详情](slices/cap-read-route-read-571e4161-6c21-488e-b247--20d40bc76064c59f2397d6a6704241d8110e45cbeae02544dbb8887f62505cc9.json)
 
@@ -3752,7 +3752,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-1b97b6cecee27114bbb2d4133fe33675689e9bce16d576ac464d2cb7795ef3a1"></a>
+<a id="implementation-task-e886ccb0f3dd79611b1233042358be618de1e33f51b7135e7479469fa485f2b4"></a>
 
 #### [Verify 读取资源详情](slices/cap-read-route-read-5bc32b62-298d-42d7-8e2b--65309829bbac9001ef01399ba0be68d58e09a49f2c1f62d7223e62f728895007.json)
 
@@ -3788,7 +3788,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-40d36501b188928378478240418fc9401b9e5197f8e485eadb4f56ba008c097e"></a>
+<a id="implementation-task-19af97b981de40ff3890afcea7db8bc27480038f3557cb19eeae9748ead78bd5"></a>
 
 #### [Verify 读取资源详情](slices/cap-read-route-read-63ba4fcf-fe7b-4398-a299--0455fe72cde61df19ed3716201878da20e0fc095c945c6f402c3eb571dc8e084.json)
 
@@ -3991,7 +3991,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-ac386aa7e8b935c5b525fc4e0420864338a5525202872b1bcb15aaaf175af4f6"></a>
+<a id="implementation-task-5b8279655aef3cc2b28f061402982a2263596c0069e4929e32830c4420f38f9d"></a>
 
 #### [Verify 读取资源详情](slices/cap-read-route-read-8138081f-bc36-4e34-a8ce--44dca03a5c8f36cdd62f79029374aa0dbed66805bc412efc3c91a1e9f5d1befa.json)
 
@@ -4198,7 +4198,7 @@
 
 #### [Implement 读取资源详情](slices/cap-read-route-read-a258153d-79ba-4010-9598--e26639f2ddd974289fd9123313f85975b9ab15c4bc36eb40e50d0c0dfaae0a13.json)
 
-- **先完成** [Implement 登记财务核对结果](#implementation-task-66cca706ff2afb2df6f8857e55d971e4e874b613afb92dc8ee6b5514e70f1a16) · [Implement 登记到期回款核对确认](#implementation-task-85a5da9c9842f3275de0cda8aa8beed22626d4992e1f4e046ca15a1e2565af68) · [Implement 登记客户回款到账确认](#implementation-task-d3ce8f77807b1662feb17506c68c5353a1a638a23b461212ebf286bdc28628cc) · [Implement 发起财务明细交接单，开启一个有截止时间的履约窗口](#implementation-task-1ad7627940a03d231400db3bd2df7f94281e98c61e2b1e373b61d08e5a728afb)
+- **先完成** [Implement 登记财务核对结果](#implementation-task-66cca706ff2afb2df6f8857e55d971e4e874b613afb92dc8ee6b5514e70f1a16) · [Implement 登记到期回款核对确认](#implementation-task-85a5da9c9842f3275de0cda8aa8beed22626d4992e1f4e046ca15a1e2565af68) · [Implement 登记客户回款到账确认](#implementation-task-eaf2b95d8c1ab2d1ed4bdad0ba30a3b7bf385fe20e7d67e2bef2d3ca58e08417) · [Implement 发起财务明细交接单，开启一个有截止时间的履约窗口](#implementation-task-1ad7627940a03d231400db3bd2df7f94281e98c61e2b1e373b61d08e5a728afb)
 - **调用入口** `GET /financial-handoff-requests/{financialHandoffRequestId}`
 - **业务场景** [读取资源详情](interactions.md#cap-read-route-read-a258153d-79ba-4010-9598--e26639f2ddd974289fd9123313f85975b9ab15c4bc36eb40e50d0c0dfaae0a13)
 - **关联验收** [138 项 HTTP 断言](../../acceptance/evidence-acceptance.json)
@@ -4242,7 +4242,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-569bfbd657fb9c1f59958247974646f08e5cf3205f1c69e9e61d6af3cb17a60a"></a>
+<a id="implementation-task-1c883e56865a99421f498e1207dd92d752b3edd5b84c94a130873e0f670f34e8"></a>
 
 #### [Verify 读取资源详情](slices/cap-read-route-read-a2bc1222-f4f1-4a78-b204--f620854132968f3e1e28501682408aff2c4eafc357e059f07c04831ca80f2ebd.json)
 
@@ -4350,7 +4350,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-4a8defd25199b463957cd2461877817a0eb88a0dcff1deb1948abd1a1f17c132"></a>
+<a id="implementation-task-42f6db225f7b9de2d74b7f5525dbdb15dc2e51da22f379af770402453def8f2c"></a>
 
 #### [Verify 读取资源详情](slices/cap-read-route-read-ae554522-b1aa-42aa-a5cf--6ca1923e74534c046df5bbe7f0777560ba2bf5ca7aae61f1e3cd9312bfd2737a.json)
 
@@ -4422,7 +4422,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-8d1eab70149c357081c60f04f0db7691cfcf3a4eac17955899335687ae55791e"></a>
+<a id="implementation-task-84729672c228f82de0485a72b99c5f99c5b44922d380fa9c9c51c6ad08f47267"></a>
 
 #### [Verify 读取资源详情](slices/cap-read-route-read-c3648bc8-9634-418c-949f--365c86ee58da4743b700f2bbaadea6d79b470fa95e18d2f5536597fd6f90e3ce.json)
 
@@ -4482,11 +4482,11 @@
 
 ### 服务端
 
-<a id="implementation-task-aa01d6501cc9f30a02b40a43e20465e554dc651bb7b877dde0b77661418aede7"></a>
+<a id="implementation-task-b66bf54f29cf937f31d79b5e5e79bab145316da3f82176dc260a21c940b66fab"></a>
 
 #### [Implement 读取资源详情](slices/cap-read-route-read-cbe7296e-9947-4f61-a8d0--3a1d2fe8f44830a9badd0b162b401ae91acef4c28a10a9b4cd8b4a46cec6e872.json)
 
-- **先完成** [Implement 登记客户回款到账确认](#implementation-task-d3ce8f77807b1662feb17506c68c5353a1a638a23b461212ebf286bdc28628cc)
+- **先完成** [Implement 登记客户回款到账确认](#implementation-task-eaf2b95d8c1ab2d1ed4bdad0ba30a3b7bf385fe20e7d67e2bef2d3ca58e08417)
 - **调用入口** `GET /sales-payment-credits/{salesPaymentCreditId}`
 - **业务场景** [读取资源详情](interactions.md#cap-read-route-read-cbe7296e-9947-4f61-a8d0--3a1d2fe8f44830a9badd0b162b401ae91acef4c28a10a9b4cd8b4a46cec6e872)
 - **关联验收** [20 项 HTTP 断言](../../acceptance/evidence-acceptance.json)
@@ -4494,11 +4494,11 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-58501a3ec05f52296430f2a678b3f98db57ae126f8faefb53612afffee8699e1"></a>
+<a id="implementation-task-61ddc7d87ecd9417949945fdf94d0a3d21b88079ca0c2fd5b622cbd2c02e0a08"></a>
 
 #### [Verify 读取资源详情](slices/cap-read-route-read-cbe7296e-9947-4f61-a8d0--3a1d2fe8f44830a9badd0b162b401ae91acef4c28a10a9b4cd8b4a46cec6e872.json)
 
-- **先完成** [Implement 读取资源详情](#implementation-task-aa01d6501cc9f30a02b40a43e20465e554dc651bb7b877dde0b77661418aede7)
+- **先完成** [Implement 读取资源详情](#implementation-task-b66bf54f29cf937f31d79b5e5e79bab145316da3f82176dc260a21c940b66fab)
 - **调用入口** `GET /sales-payment-credits/{salesPaymentCreditId}`
 - **业务场景** [读取资源详情](interactions.md#cap-read-route-read-cbe7296e-9947-4f61-a8d0--3a1d2fe8f44830a9badd0b162b401ae91acef4c28a10a9b4cd8b4a46cec6e872)
 - **完成判据** [20 项 HTTP 断言](../../acceptance/evidence-acceptance.json)全部通过。
@@ -4638,7 +4638,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-a4fba3dc25c6a7c4b1092882f40b0bdff06e7cd3283b3eaa1594e19ee7bae476"></a>
+<a id="implementation-task-7220d279906e62fb57d3128617157a42e231e50241eb92f77f1e57734d36ba7d"></a>
 
 #### [Verify 读取资源详情](slices/cap-read-route-read-eb8c09b1-4b01-4b77-9d60--6ed855e552b183e122068d12eb1c912e3e2ea47c13b386baa84cdb3598b08bdd.json)
 
@@ -4674,7 +4674,7 @@
 
 ### HTTP 验收
 
-<a id="implementation-task-c889b49664b23a085c173d642df6adb6bd710197e26eb386f7317f8254355d63"></a>
+<a id="implementation-task-8f3ad410920577e96bee42b5c8c7901927e960becb40a810864ac101ab8f6eb9"></a>
 
 #### [Verify 读取资源详情](slices/cap-read-route-read-f0fe41bf-fd5e-4a31-ae96--7ea21e251714804f59badcf92bce01f79cd6656ca66480445924ce734a0b3ec7.json)
 
@@ -5074,7 +5074,7 @@
 
 #### [Implement client interactions for 读取资源详情](slices/cap-read-route-read-from-149562a2-f52c-4721--93c7c9dc56ad1c304b8a0f115c8021bb78dcc78732c5005eadcb90f758fcde55.json)
 
-- **先完成** [Implement client interactions for 发起销售回款请求，开启一个有截止时间的履约窗口](#implementation-task-5ba48635227d62a12cedfecfad720f1e25087ca8fd5c82b307fa617554b14058) · [Implement client interactions for 签署整批设备销售协议，双方权责自此成立](#implementation-task-84f27ba13561f34ca9e491dd82964b6a2562b4a4929a74585896c721faea5300)
+- **先完成** [Implement client interactions for 发起销售回款请求，开启一个有截止时间的履约窗口](#implementation-task-4aca086768db5b61cb4d597c7b32c613a5942895c4a02d2f3a1a14ebd96cf1f9) · [Implement client interactions for 签署整批设备销售协议，双方权责自此成立](#implementation-task-84f27ba13561f34ca9e491dd82964b6a2562b4a4929a74585896c721faea5300)
 - **调用入口** `GET /equipment-sales-termses/{contractId}/sales-payment-request`
 - **业务场景** [`read.equipment-sales-9a2e143db3ce#get-2`](interactions.md#cap-read-route-read-from-149562a2-f52c-4721--93c7c9dc56ad1c304b8a0f115c8021bb78dcc78732c5005eadcb90f758fcde55--interaction-02d1c39ea6535d9690eed78d7fe553fbf7af432716015a293148ae1250a49957--e92b122b428bc8eea234b0db43e483c38353c965e4712b65746265a5cab2e340) · [`read.equipment-sales-9a2e143db3ce#get-1`](interactions.md#cap-read-route-read-from-149562a2-f52c-4721--93c7c9dc56ad1c304b8a0f115c8021bb78dcc78732c5005eadcb90f758fcde55--interaction-94945d3566f3bfc6c1f95bdca59be2db657e70c4d3c8dece0853c61b117fc7e9--96335697b90251eb490b3407de3a271c170769f56859e992d115866b27b41b56)
 - **完成判据** 按场景中的角色、前置和字段责任发起调用，处理可读取的结果与拒绝响应。
@@ -5085,7 +5085,7 @@
 
 #### [Implement 读取资源详情](slices/cap-read-route-read-from-149562a2-f52c-4721--93c7c9dc56ad1c304b8a0f115c8021bb78dcc78732c5005eadcb90f758fcde55.json)
 
-- **先完成** [Implement 发起销售回款请求，开启一个有截止时间的履约窗口](#implementation-task-e16e8c34413c5b03f091f4fed555b3d5346fa9e4f7fd1db3fb87294f61919081) · [Implement 签署整批设备销售协议，双方权责自此成立](#implementation-task-a8c34cc8a0ef5ec99ca4aeeb9331d3b7ff27bc19dc666559c2fd3a6c367a58a6)
+- **先完成** [Implement 发起销售回款请求，开启一个有截止时间的履约窗口](#implementation-task-19db032f4612c0357280af64935ee871a209a6543ce68f3c8684817cdda1c500) · [Implement 签署整批设备销售协议，双方权责自此成立](#implementation-task-a8c34cc8a0ef5ec99ca4aeeb9331d3b7ff27bc19dc666559c2fd3a6c367a58a6)
 - **调用入口** `GET /equipment-sales-termses/{contractId}/sales-payment-request`
 - **业务场景** [读取资源详情](interactions.md#cap-read-route-read-from-149562a2-f52c-4721--93c7c9dc56ad1c304b8a0f115c8021bb78dcc78732c5005eadcb90f758fcde55)
 - **关联验收** [12 项 HTTP 断言](../../acceptance/evidence-acceptance.json)

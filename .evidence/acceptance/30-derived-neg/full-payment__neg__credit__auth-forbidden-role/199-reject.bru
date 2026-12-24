@@ -1,0 +1,40 @@
+meta {
+  name: full-payment__neg__credit__auth-forbidden-role#reject
+  type: http
+  seq: 199
+}
+
+post {
+  url: {{host}}/equipment-sales-termses/{{capture_312_187_1}}/sales-payment-credits
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_0f6cce20e6dedbf8}}
+  x-evidence-asof: {{asOf_44}}
+}
+
+body:json {
+  {
+    "bank_reference": "SIM-FULL-001",
+    "paid_fen": 100000000
+  }
+}
+
+assert {
+  res.status: eq 403
+  res.body?.code: eq "role.forbidden"
+  res.body?.status: eq 403
+  res.body?.type: eq "https://evidence.local/problems/role.forbidden"
+}
+
+tests {
+  evidenceChecks.response(403);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

@@ -1839,6 +1839,8 @@ flowchart TD
 
 </details>
 
+## 异常与补救旅程
+
 <a id="journey-financial-accounting"></a>
 
 ### 财务核算全程
@@ -2185,7 +2187,7 @@ flowchart TD
 | <a id="journey-financial-accounting-step-105"></a>105 | 整批设备销售约定 · [整批设备交付与客户验收](story.md#story-equipment-sales.accepted-delivery) | `payment/sale#deliver` | 销售方 · 整批设备交付确认 | [`confirmEquipmentSalesDelivery`](../delivery/release/openapi.json#/paths/~1equipment-sales-termses~1%7BcontractId%7D~1equipment-sales-delivery-request~1confirmation/post) · `ev:confirm-equipment-sales-delivery` |
 | <a id="journey-financial-accounting-step-106"></a>106 | 整批设备销售约定 · [整批设备交付与客户验收](story.md#story-equipment-sales.accepted-delivery) | `payment/sale#request-acceptance` | 销售方 · 客户验收请求 | [`requestEquipmentSalesAcceptanceRequest`](../delivery/release/openapi.json#/paths/~1equipment-sales-termses~1%7BcontractId%7D~1equipment-sales-acceptance-request/post) · `ev:request-equipment-sales-acceptance-request` |
 | <a id="journey-financial-accounting-step-107"></a>107 | 整批设备销售约定 · [整批设备交付与客户验收](story.md#story-equipment-sales.accepted-delivery) | `payment/sale#accept` | 购买方 · 客户合格验收确认 | [`confirmEquipmentSalesAcceptance`](../delivery/release/openapi.json#/paths/~1equipment-sales-termses~1%7BcontractId%7D~1equipment-sales-acceptance-request~1confirmation/post) · `ev:confirm-equipment-sales-acceptance` |
-| <a id="journey-financial-accounting-step-108"></a>108 | 整批设备销售约定 · [客户到期仅回款四十万元](story.md#story-partial-payment) | `payment#request` | 销售方 · 销售回款请求 | [`requestSalesPaymentRequest`](../delivery/release/openapi.json#/paths/~1equipment-sales-termses~1%7BcontractId%7D~1sales-payment-request/post) · `ev:request-sales-payment-request` |
+| <a id="journey-financial-accounting-step-108"></a>108 | 整批设备销售约定 · [客户一次足额回款](story.md#story-full-payment) | `payment/full-payment#request` | 销售方 · 销售回款请求 | [`requestSalesPaymentRequest`](../delivery/release/openapi.json#/paths/~1equipment-sales-termses~1%7BcontractId%7D~1sales-payment-request/post) · `ev:request-sales-payment-request` |
 | <a id="journey-financial-accounting-step-109"></a>109 | 整批设备销售约定 · [客户到期仅回款四十万元](story.md#story-partial-payment) | `payment#credit` | 购买方 · 客户回款到账确认 | [`confirmSalesPaymentCredit`](../delivery/release/openapi.json#/paths/~1equipment-sales-termses~1%7BcontractId%7D~1sales-payment-credits/post) · `ev:confirm-sales-payment-credit` |
 | <a id="journey-financial-accounting-step-110"></a>110 | 整批设备销售约定 · [客户到期仅回款四十万元](story.md#story-partial-payment) | `payment#review` | 购买方 · 到期回款核对确认 | [`confirmSalesPaymentDeadlineReview`](../delivery/release/openapi.json#/paths/~1equipment-sales-termses~1%7BcontractId%7D~1sales-payment-request~1confirmation/post) · `ev:confirm-sales-payment-deadline-review` |
 | <a id="journey-financial-accounting-step-111"></a>111 | 财务核算 · [财务核算](story.md#story-financial-accounting.handoff) | `financial-accounting.handoff#sign` | 财务人员 · 财务核算交接约定 | [`signFinancialHandoffTerms`](../delivery/release/openapi.json#/paths/~1financial-handoff-termses/post) · `ev:sign-financial-handoff-terms` |
@@ -2208,21 +2210,22 @@ flowchart TD
 | 10 | 银行放款到账（payment） | 银行借款约定 | 3 | 放款到账确认（贷款实收（分） 50000000） | 第 15 幕 |
 | 11 | 设备验收后现付（payment） | 设备采购约定 | 5 | 设备付款凭证（实付设备款（分） 60000000、本次核对的付款后现金（分） 20000000、出资实收（分） 30000000、放款实收（分） 50000000） | — |
 | 12 | 设备验收后现付（payment） | 设备采购约定 | 5 | 设备付款凭证（实付设备款（分） 60000000、本次核对的付款后现金（分） 20000000、出资实收（分） 30000000、放款实收（分） 50000000） | — |
-| 13 | 设备验收后现付（payment） | 设备采购约定 | 5 | 设备付款凭证（实付设备款（分） 60000000、本次核对的付款后现金（分） 20000000、出资实收（分） 30000000、放款实收（分） 50000000） | 第 26 幕 |
+| 13 | 设备验收后现付（payment） | 设备采购约定 | 5 | 设备付款凭证（实付设备款（分） 60000000、本次核对的付款后现金（分） 20000000、出资实收（分） 30000000、放款实收（分） 50000000） | 第 27 幕 |
 | 14 | 设备验收后现付（payment） | 设备采购约定 | 5 | 设备付款凭证（实付设备款（分） 60000000、本次核对的付款后现金（分） 20000000、出资实收（分） 30000000、放款实收（分） 50000000） | — |
 | 15 | 设备验收后现付（payment） | 设备采购约定 | 5 | 设备付款凭证（实付设备款（分） 60000000、本次核对的付款后现金（分） 20000000、出资实收（分） 30000000、放款实收（分） 50000000） | — |
 | 16 | 原料验收入库并确认应付（payment） | 原料赊购约定 | 4 | 原料赊购协议（一批原材料价款（分） 60000000）、原料验收入库确认（实际入库批数 1）、原料应付请求（原料应付款（分） 60000000） | 第 20 幕 |
 | 17 | 原料验收入库并确认应付（payment） | 原料赊购约定 | 4 | 原料赊购协议（一批原材料价款（分） 60000000）、原料验收入库确认（实际入库批数 1）、原料应付请求（原料应付款（分） 60000000） | 第 21 幕 |
-| 18 | 原料验收入库并确认应付（payment） | 原料赊购约定 | 4 | 原料应付请求（原料应付款（分） 60000000） | 第 26 幕 |
+| 18 | 原料验收入库并确认应付（payment） | 原料赊购约定 | 4 | 原料应付请求（原料应付款（分） 60000000） | 第 27 幕 |
 | 19 | 原料验收入库并确认应付（payment） | 原料赊购约定 | 4 | 原料赊购协议（一批原材料价款（分） 60000000）、原料验收入库确认（实际入库批数 1）、原料应付请求（原料应付款（分） 60000000） | 第 22 幕 |
 | 20 | 整批领料、工时核薪与完工入库（payment） | 内部生产任务约定 | 9 | 工时确认（确认工时 40）、直接工资核定（核定直接工资（分） 20000000）、完工入库确认（完工入库批数 1、完工成本（分） 80000000） | 第 23 幕 |
 | 21 | 整批领料、工时核薪与完工入库（payment） | 内部生产任务约定 | 9 | 完工入库确认（完工入库批数 1、完工成本（分） 80000000） | 第 25 幕 |
 | 22 | 整批领料、工时核薪与完工入库（payment） | 内部生产任务约定 | 9 | 工时确认（确认工时 40）、直接工资核定（核定直接工资（分） 20000000）、完工入库确认（完工入库批数 1、完工成本（分） 80000000） | 第 24 幕 |
 | 23 | 凭工时核定直接工资应付（payment） | 薪酬约定 | 2 | 直接工资应付请求（核定工资应付（分） 20000000） | — |
-| 24 | 凭工时核定直接工资应付（payment） | 薪酬约定 | 2 | 直接工资应付请求（核定工资应付（分） 20000000） | 第 26 幕 |
+| 24 | 凭工时核定直接工资应付（payment） | 薪酬约定 | 2 | 直接工资应付请求（核定工资应付（分） 20000000） | 第 27 幕 |
 | 25 | 整批设备交付与客户验收（payment） | 整批设备销售约定 | 5 | 整批设备销售协议（合同总价（分） 100000000）、客户合格验收确认（本笔合同价（分） 100000000、结转成本（分） 80000000、本批完工成本（分） 80000000、销售利润（分） 20000000、确认收入（分） 100000000） | 第 26 幕 |
-| 26 | 客户到期仅回款四十万元（payment） | 整批设备销售约定 | 3 | 客户回款到账确认（实收款（分） 40000000）、到期回款核对确认（预计结余（分） 0、截止现金（分） 60000000、截止实收（分） 40000000、到期应付合计（分） 80000000、到期资金缺口（分） 20000000、原料应付（分） 60000000、设备付款后现金（分） 20000000、未收应收（分） 60000000、验收应收（分） 100000000、工资应付（分） 20000000） | 第 27 幕 |
-| 27 | 财务核算 | 财务核算 | 3 | 财务核对结果（银行实收（分） 40000000、已结转成本（分） 80000000、未收金额（分） 60000000、利润（分） 20000000、已验收收入（分） 100000000） | — |
+| 26 | 客户一次足额回款（payment） | 整批设备销售约定 | 1 | 销售回款请求（验收应收（分） 100000000） | 第 27 幕 |
+| 27 | 客户到期仅回款四十万元（payment） | 整批设备销售约定 | 2 | 客户回款到账确认（实收款（分） 40000000）、到期回款核对确认（预计结余（分） 0、截止现金（分） 60000000、截止实收（分） 40000000、到期应付合计（分） 80000000、到期资金缺口（分） 20000000、原料应付（分） 60000000、设备付款后现金（分） 20000000、未收应收（分） 60000000、验收应收（分） 100000000、工资应付（分） 20000000） | 第 28 幕 |
+| 28 | 财务核算 | 财务核算 | 3 | 财务核对结果（银行实收（分） 40000000、已结转成本（分） 80000000、未收金额（分） 60000000、利润（分） 20000000、已验收收入（分） 100000000） | — |
 
 <details>
 <summary>第 1 幕 · 股东出资到账（payment）</summary>
@@ -4252,7 +4255,7 @@ flowchart TD
 </details>
 
 <details>
-<summary>第 26 幕 · 客户到期仅回款四十万元（payment）</summary>
+<summary>第 26 幕 · 客户一次足额回款（payment）</summary>
 
 #### 1. 销售方请款《销售回款请求》
 
@@ -4273,7 +4276,12 @@ flowchart TD
 
 > **协同待办**：待购买方于2026年7月8日 10:00 UTC\+08:00前接续客户回款到账确认、到期回款核对确认。
 
-#### 2. 购买方确认到账《客户回款到账确认》
+</details>
+
+<details>
+<summary>第 27 幕 · 客户到期仅回款四十万元（payment）</summary>
+
+#### 1. 购买方确认到账《客户回款到账确认》
 
 2026年7月1日 09:00 UTC\+08:00 · 购买方（客户）
 
@@ -4281,7 +4289,7 @@ flowchart TD
 
 - **承接第 26 幕第 1 步**：销售方请款《销售回款请求》
 
-客户凭银行流水确认首笔回款到账。
+客户凭银行流水确认原请款已部分到账。
 
 ##### 客户回款到账确认（扮演：银行到账依据）
 
@@ -4291,7 +4299,7 @@ flowchart TD
 
 > **协同待办**：待接续到期回款核对确认、财务明细交接单、财务核对结果，责任方待明确。
 
-#### 3. 购买方核对《到期回款核对确认》
+#### 2. 购买方核对《到期回款核对确认》
 
 2026年7月8日 10:00 UTC\+08:00 · 购买方（客户）
 
@@ -4301,9 +4309,9 @@ flowchart TD
 - **承接第 18 幕第 4 步**：原料供货方请款《原料应付请求》
 - **承接第 24 幕第 2 步**：员工请款《直接工资应付请求》
 - **承接第 26 幕第 1 步**：销售方请款《销售回款请求》
-- **承接第 26 幕第 2 步**：购买方确认到账《客户回款到账确认》
+- **承接第 27 幕第 1 步**：购买方确认到账《客户回款到账确认》
 
-双方到期核对客户尚有欠款及应付资金缺口。
+双方凭原回单和应付凭证到期核对欠款及资金缺口。
 
 ##### 到期回款核对确认（扮演：到期回款核对依据）
 
@@ -4326,7 +4334,7 @@ flowchart TD
 </details>
 
 <details open>
-<summary>第 27 幕 · 财务核算</summary>
+<summary>第 28 幕 · 财务核算</summary>
 
 #### 1. 财务人员签署《财务核算交接约定》
 
@@ -4349,9 +4357,9 @@ flowchart TD
 
 [`requestFinancialHandoffRequest`](../delivery/release/openapi.json#/paths/~1financial-handoff-termses~1%7BcontractId%7D~1financial-handoff-requests/post) · `ev:request-financial-handoff-request`
 
-- **承接第 26 幕第 2 步**：购买方确认到账《客户回款到账确认》
-- **承接第 26 幕第 3 步**：购买方核对《到期回款核对确认》
-- **承接第 27 幕第 1 步**：财务人员签署《财务核算交接约定》
+- **承接第 27 幕第 1 步**：购买方确认到账《客户回款到账确认》
+- **承接第 27 幕第 2 步**：购买方核对《到期回款核对确认》
+- **承接第 28 幕第 1 步**：财务人员签署《财务核算交接约定》
 
 财务人员凭同一套验收、银行回单及到期核对资料提交三笔明细。
 
@@ -4368,9 +4376,9 @@ flowchart TD
 
 [`confirmFinancialHandoffResult`](../delivery/release/openapi.json#/paths/~1financial-handoff-requests~1%7BfinancialHandoffRequestId%7D~1confirmation/post) · `ev:confirm-financial-handoff-result`
 
-- **承接第 26 幕第 2 步**：购买方确认到账《客户回款到账确认》
-- **承接第 26 幕第 3 步**：购买方核对《到期回款核对确认》
-- **承接第 27 幕第 2 步**：财务人员提交《财务明细交接单》
+- **承接第 27 幕第 1 步**：购买方确认到账《客户回款到账确认》
+- **承接第 27 幕第 2 步**：购买方核对《到期回款核对确认》
+- **承接第 28 幕第 2 步**：财务人员提交《财务明细交接单》
 
 财务负责人核对三笔明细并签发《财务核对结果》。
 

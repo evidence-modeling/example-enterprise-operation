@@ -1,5 +1,5 @@
 meta {
-  name: sale/payroll/production/materials/device#accept#discover
+  name: payroll/production#issue#discover
   type: http
   seq: 57
 }
@@ -12,13 +12,13 @@ get {
 
 headers {
   Content-Type: application/json
-  Authorization: Bearer {{auth_primary_e9b9ede16399f05a}}
-  x-evidence-asof: {{asOf_21}}
+  Authorization: Bearer {{auth_primary_a9673baf18856ce7}}
+  x-evidence-asof: {{asOf_29}}
 }
 
 vars:post-response {
   address_29_57: req.getUrl()
-  address_29_57_1: res.body?._links?.["ev:confirm-equipment-acceptance"]
+  address_29_57_1: res.body?._links?.["ev:confirm-task-material-issue"]
 }
 
 assert {
@@ -31,7 +31,7 @@ script:pre-request {
 }
 
 tests {
-  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self","curies","ev:contract","ev:confirm-equipment-acceptance"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self","curies","ev:contract","ev:confirm-task-material-issue"],"curieHref":"https://evidence.local/rels/{rel}"});
 }
 
 settings {

@@ -1,0 +1,49 @@
+meta {
+  name: equipment-sales.accepted-delivery#request-delivery
+  type: http
+  seq: 98
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
+  x-evidence-asof: {{asOf_39}}
+}
+
+body:json {
+  {
+    "expired_at": "2026-06-20T17:00:00+08:00"
+  }
+}
+
+vars:post-response {
+  capture_29_98_1: res.body?.id
+  address_29_98: req.getUrl()
+  address_29_98_1: res.headers.location
+  identity_29_98: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_29_97", "address_29_97_1", "ev:request-equipment-sales-delivery-request", null, {"contractId":"capture_29_96_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract"],"forbidden":["ev:confirm-equipment-sales-delivery"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"expired_at\"]", () => res.body?.expired_at, () => "2026-06-20T17:00:00+08:00", false);
+  evidenceChecks.value("$[\"started_at\"]", () => res.body?.started_at, () => "2026-06-20T08:30:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

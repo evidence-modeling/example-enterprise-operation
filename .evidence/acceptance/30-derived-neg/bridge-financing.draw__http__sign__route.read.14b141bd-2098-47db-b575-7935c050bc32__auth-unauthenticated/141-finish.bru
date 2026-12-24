@@ -23,7 +23,7 @@ body:json {
 }
 
 vars:post-response {
-  identity_339_141: res.body?.id
+  identity_341_141: res.body?.id
 }
 
 assert {
@@ -33,7 +33,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_339_140", "address_339_140_1", "ev:confirm-task-finished-receipt", null, {"taskFinishRequestId":"capture_339_139_1"});
+  globalThis.followEvidenceLink("address_341_140", "address_341_140_1", "ev:confirm-task-finished-receipt", null, {"taskFinishRequestId":"capture_341_139_1"});
 }
 
 tests {

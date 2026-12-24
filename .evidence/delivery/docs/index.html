@@ -5131,7 +5131,7 @@
         }
       },
       "route_read_sales-payment-credit_financial-accounting_payment_credit_5": {
-        "description": "客户凭银行流水确认首笔回款到账。",
+        "description": "客户凭银行流水确认原请款已部分到账。",
         "summary": "financial-accounting/payment#credit",
         "value": {
           "_links": {
@@ -5183,7 +5183,7 @@
         }
       },
       "route_read_sales-payment-credit_partial-payment_credit_2": {
-        "description": "客户凭银行流水确认首笔回款到账。",
+        "description": "客户凭银行流水确认原请款已部分到账。",
         "summary": "partial-payment#credit",
         "value": {
           "_links": {
@@ -5261,7 +5261,7 @@
         }
       },
       "route_read_sales-payment-deadline-review_financial-accounting_payment_review_5": {
-        "description": "双方到期核对客户尚有欠款及应付资金缺口。",
+        "description": "双方凭原回单和应付凭证到期核对欠款及资金缺口。",
         "summary": "financial-accounting/payment#review",
         "value": {
           "_links": {
@@ -5369,7 +5369,7 @@
         }
       },
       "route_read_sales-payment-deadline-review_partial-payment_review_3": {
-        "description": "双方到期核对客户尚有欠款及应付资金缺口。",
+        "description": "双方凭原回单和应付凭证到期核对欠款及资金缺口。",
         "summary": "partial-payment#review",
         "value": {
           "_links": {
@@ -5440,9 +5440,9 @@
           "wages_due_fen": 20000000
         }
       },
-      "route_read_sales-payment-request_financial-accounting_payment_request_5": {
+      "route_read_sales-payment-request_financial-accounting_payment_full-payment_request_4": {
         "description": "远山制造凭《客户合格验收确认》发出回款请求。",
-        "summary": "financial-accounting/payment#request",
+        "summary": "financial-accounting/payment/full-payment#request",
         "value": {
           "_links": {
             "curies": [
@@ -5461,7 +5461,7 @@
             }
           },
           "expired_at": "2026-07-08T10:00:00+08:00",
-          "id": "story-70-61-79-6d-65-6e-74-23-72-65-71-75-65-73-74",
+          "id": "story-70-61-79-6d-65-6e-74-2f-66-75-6c-6c-2d-70-61-79-6d-65-6e-74-23-72-65-71-75-65-73-74",
           "receivable_fen": 100000000,
           "started_at": "2026-06-20T11:00:00+08:00"
         }
@@ -5518,33 +5518,7 @@
           "started_at": "2026-06-20T11:00:00+08:00"
         }
       },
-      "route_read_sales-payment-request_partial-payment_request_3": {
-        "description": "远山制造凭《客户合格验收确认》发出回款请求。",
-        "summary": "partial-payment#request",
-        "value": {
-          "_links": {
-            "curies": [
-              {
-                "href": "https://evidence.local/rels/{rel}",
-                "name": "ev",
-                "templated": true
-              }
-            ],
-            "self": {
-              "href": "/sales-payment-requests/{salesPaymentRequestId}",
-              "templated": true
-            },
-            "start": {
-              "href": "/"
-            }
-          },
-          "expired_at": "2026-07-08T10:00:00+08:00",
-          "id": "story-70-61-72-74-69-61-6c-2d-70-61-79-6d-65-6e-74-23-72-65-71-75-65-73-74",
-          "receivable_fen": 100000000,
-          "started_at": "2026-06-20T11:00:00+08:00"
-        }
-      },
-      "route_read_sales-payment-request_split-payment_request_4": {
+      "route_read_sales-payment-request_split-payment_request_3": {
         "description": "远山制造凭《客户合格验收确认》发出回款请求。",
         "summary": "split-payment#request",
         "value": {
@@ -18389,28 +18363,6 @@
               }
             },
             "expired_at": "2026-07-08T10:00:00+08:00",
-            "id": "story-70-61-72-74-69-61-6c-2d-70-61-79-6d-65-6e-74-23-72-65-71-75-65-73-74",
-            "receivable_fen": 100000000,
-            "started_at": "2026-06-20T11:00:00+08:00"
-          },
-          {
-            "_links": {
-              "curies": [
-                {
-                  "href": "https://evidence.local/rels/{rel}",
-                  "name": "ev",
-                  "templated": true
-                }
-              ],
-              "self": {
-                "href": "/sales-payment-requests/{salesPaymentRequestId}",
-                "templated": true
-              },
-              "start": {
-                "href": "/"
-              }
-            },
-            "expired_at": "2026-07-08T10:00:00+08:00",
             "id": "story-73-70-6c-69-74-2d-70-61-79-6d-65-6e-74-23-72-65-71-75-65-73-74",
             "receivable_fen": 100000000,
             "started_at": "2026-06-20T11:00:00+08:00"
@@ -18433,7 +18385,7 @@
               }
             },
             "expired_at": "2026-07-08T10:00:00+08:00",
-            "id": "story-70-61-79-6d-65-6e-74-23-72-65-71-75-65-73-74",
+            "id": "story-70-61-79-6d-65-6e-74-2f-66-75-6c-6c-2d-70-61-79-6d-65-6e-74-23-72-65-71-75-65-73-74",
             "receivable_fen": 100000000,
             "started_at": "2026-06-20T11:00:00+08:00"
           }
@@ -45058,7 +45010,7 @@
               "application/hal+json": {
                 "examples": {
                   "route_list_sales-payment-credit_financial-accounting_payment_credit_5": {
-                    "description": "客户凭银行流水确认首笔回款到账。",
+                    "description": "客户凭银行流水确认原请款已部分到账。",
                     "summary": "financial-accounting/payment#credit",
                     "value": {
                       "_embedded": {
@@ -45184,7 +45136,7 @@
                     }
                   },
                   "route_list_sales-payment-credit_partial-payment_credit_2": {
-                    "description": "客户凭银行流水确认首笔回款到账。",
+                    "description": "客户凭银行流水确认原请款已部分到账。",
                     "summary": "partial-payment#credit",
                     "value": {
                       "_embedded": {
@@ -45547,7 +45499,7 @@
             "application/json": {
               "examples": {
                 "route_confirm_sales-payment-credit_financial-accounting_payment_credit_5": {
-                  "description": "客户凭银行流水确认首笔回款到账。",
+                  "description": "客户凭银行流水确认原请款已部分到账。",
                   "summary": "financial-accounting/payment#credit",
                   "value": {
                     "bank_reference": "SIM-PARTIAL-001",
@@ -45563,7 +45515,7 @@
                   }
                 },
                 "route_confirm_sales-payment-credit_partial-payment_credit_2": {
-                  "description": "客户凭银行流水确认首笔回款到账。",
+                  "description": "客户凭银行流水确认原请款已部分到账。",
                   "summary": "partial-payment#credit",
                   "value": {
                     "bank_reference": "SIM-PARTIAL-001",
@@ -45618,7 +45570,7 @@
               "application/hal+json": {
                 "examples": {
                   "route_confirm_sales-payment-credit_financial-accounting_payment_credit_5": {
-                    "description": "客户凭银行流水确认首笔回款到账。",
+                    "description": "客户凭银行流水确认原请款已部分到账。",
                     "summary": "financial-accounting/payment#credit",
                     "value": {
                       "_links": {
@@ -45692,7 +45644,7 @@
                     }
                   },
                   "route_confirm_sales-payment-credit_partial-payment_credit_2": {
-                    "description": "客户凭银行流水确认首笔回款到账。",
+                    "description": "客户凭银行流水确认原请款已部分到账。",
                     "summary": "partial-payment#credit",
                     "value": {
                       "_links": {
@@ -46009,9 +45961,9 @@
             "content": {
               "application/hal+json": {
                 "examples": {
-                  "route_read-from-equipment-sales-terms_sales-payment-request_financial-accounting_payment_request_5": {
+                  "route_read-from-equipment-sales-terms_sales-payment-request_financial-accounting_payment_full-payment_request_4": {
                     "description": "远山制造凭《客户合格验收确认》发出回款请求。",
-                    "summary": "financial-accounting/payment#request",
+                    "summary": "financial-accounting/payment/full-payment#request",
                     "value": {
                       "_links": {
                         "curies": [
@@ -46066,7 +46018,7 @@
                         }
                       },
                       "expired_at": "2026-07-08T10:00:00+08:00",
-                      "id": "story-70-61-79-6d-65-6e-74-23-72-65-71-75-65-73-74",
+                      "id": "story-70-61-79-6d-65-6e-74-2f-66-75-6c-6c-2d-70-61-79-6d-65-6e-74-23-72-65-71-75-65-73-74",
                       "receivable_fen": 100000000,
                       "started_at": "2026-06-20T11:00:00+08:00"
                     }
@@ -46195,69 +46147,7 @@
                       "started_at": "2026-06-20T11:00:00+08:00"
                     }
                   },
-                  "route_read-from-equipment-sales-terms_sales-payment-request_partial-payment_request_3": {
-                    "description": "远山制造凭《客户合格验收确认》发出回款请求。",
-                    "summary": "partial-payment#request",
-                    "value": {
-                      "_links": {
-                        "curies": [
-                          {
-                            "href": "https://evidence.local/rels/{rel}",
-                            "name": "ev",
-                            "templated": true
-                          }
-                        ],
-                        "ev:confirm-sales-payment-credit": {
-                          "href": "/equipment-sales-termses/{contractId}/sales-payment-credits",
-                          "title": "登记客户回款到账确认"
-                        },
-                        "ev:confirm-sales-payment-deadline-review": {
-                          "href": "/equipment-sales-termses/{contractId}/sales-payment-request/confirmation",
-                          "title": "登记到期回款核对确认"
-                        },
-                        "ev:confirmations": [
-                          {
-                            "href": "/equipment-sales-termses/{contractId}/sales-payment-credits",
-                            "name": "sales-payment-credit",
-                            "templated": true
-                          },
-                          {
-                            "href": "/equipment-sales-termses/{contractId}/sales-payment-request/confirmation",
-                            "name": "sales-payment-deadline-review",
-                            "templated": true
-                          }
-                        ],
-                        "ev:contract": {
-                          "href": "/equipment-sales-termses/{contractId}",
-                          "templated": true
-                        },
-                        "ev:result": [
-                          {
-                            "href": "/sales-payment-credits/{salesPaymentCreditId}",
-                            "name": "sales-payment-credit",
-                            "templated": true
-                          },
-                          {
-                            "href": "/sales-payment-deadline-reviews/{salesPaymentDeadlineReviewId}",
-                            "name": "sales-payment-deadline-review",
-                            "templated": true
-                          }
-                        ],
-                        "self": {
-                          "href": "/sales-payment-requests/{salesPaymentRequestId}",
-                          "templated": true
-                        },
-                        "start": {
-                          "href": "/"
-                        }
-                      },
-                      "expired_at": "2026-07-08T10:00:00+08:00",
-                      "id": "story-70-61-72-74-69-61-6c-2d-70-61-79-6d-65-6e-74-23-72-65-71-75-65-73-74",
-                      "receivable_fen": 100000000,
-                      "started_at": "2026-06-20T11:00:00+08:00"
-                    }
-                  },
-                  "route_read-from-equipment-sales-terms_sales-payment-request_split-payment_request_4": {
+                  "route_read-from-equipment-sales-terms_sales-payment-request_split-payment_request_3": {
                     "description": "远山制造凭《客户合格验收确认》发出回款请求。",
                     "summary": "split-payment#request",
                     "value": {
@@ -46474,9 +46364,9 @@
           "content": {
             "application/json": {
               "examples": {
-                "route_request_sales-payment-request_financial-accounting_payment_request_5": {
+                "route_request_sales-payment-request_financial-accounting_payment_full-payment_request_4": {
                   "description": "远山制造凭《客户合格验收确认》发出回款请求。",
-                  "summary": "financial-accounting/payment#request",
+                  "summary": "financial-accounting/payment/full-payment#request",
                   "value": {
                     "expired_at": "2026-07-08T10:00:00+08:00"
                   }
@@ -46495,14 +46385,7 @@
                     "expired_at": "2026-07-08T10:00:00+08:00"
                   }
                 },
-                "route_request_sales-payment-request_partial-payment_request_3": {
-                  "description": "远山制造凭《客户合格验收确认》发出回款请求。",
-                  "summary": "partial-payment#request",
-                  "value": {
-                    "expired_at": "2026-07-08T10:00:00+08:00"
-                  }
-                },
-                "route_request_sales-payment-request_split-payment_request_4": {
+                "route_request_sales-payment-request_split-payment_request_3": {
                   "description": "远山制造凭《客户合格验收确认》发出回款请求。",
                   "summary": "split-payment#request",
                   "value": {
@@ -46534,9 +46417,9 @@
             "content": {
               "application/hal+json": {
                 "examples": {
-                  "route_request_sales-payment-request_financial-accounting_payment_request_5": {
+                  "route_request_sales-payment-request_financial-accounting_payment_full-payment_request_4": {
                     "description": "远山制造凭《客户合格验收确认》发出回款请求。",
-                    "summary": "financial-accounting/payment#request",
+                    "summary": "financial-accounting/payment/full-payment#request",
                     "value": {
                       "_links": {
                         "curies": [
@@ -46591,7 +46474,7 @@
                         }
                       },
                       "expired_at": "2026-07-08T10:00:00+08:00",
-                      "id": "story-70-61-79-6d-65-6e-74-23-72-65-71-75-65-73-74",
+                      "id": "story-70-61-79-6d-65-6e-74-2f-66-75-6c-6c-2d-70-61-79-6d-65-6e-74-23-72-65-71-75-65-73-74",
                       "receivable_fen": 100000000,
                       "started_at": "2026-06-20T11:00:00+08:00"
                     }
@@ -46720,69 +46603,7 @@
                       "started_at": "2026-06-20T11:00:00+08:00"
                     }
                   },
-                  "route_request_sales-payment-request_partial-payment_request_3": {
-                    "description": "远山制造凭《客户合格验收确认》发出回款请求。",
-                    "summary": "partial-payment#request",
-                    "value": {
-                      "_links": {
-                        "curies": [
-                          {
-                            "href": "https://evidence.local/rels/{rel}",
-                            "name": "ev",
-                            "templated": true
-                          }
-                        ],
-                        "ev:confirm-sales-payment-credit": {
-                          "href": "/equipment-sales-termses/{contractId}/sales-payment-credits",
-                          "title": "登记客户回款到账确认"
-                        },
-                        "ev:confirm-sales-payment-deadline-review": {
-                          "href": "/equipment-sales-termses/{contractId}/sales-payment-request/confirmation",
-                          "title": "登记到期回款核对确认"
-                        },
-                        "ev:confirmations": [
-                          {
-                            "href": "/equipment-sales-termses/{contractId}/sales-payment-credits",
-                            "name": "sales-payment-credit",
-                            "templated": true
-                          },
-                          {
-                            "href": "/equipment-sales-termses/{contractId}/sales-payment-request/confirmation",
-                            "name": "sales-payment-deadline-review",
-                            "templated": true
-                          }
-                        ],
-                        "ev:contract": {
-                          "href": "/equipment-sales-termses/{contractId}",
-                          "templated": true
-                        },
-                        "ev:result": [
-                          {
-                            "href": "/sales-payment-credits/{salesPaymentCreditId}",
-                            "name": "sales-payment-credit",
-                            "templated": true
-                          },
-                          {
-                            "href": "/sales-payment-deadline-reviews/{salesPaymentDeadlineReviewId}",
-                            "name": "sales-payment-deadline-review",
-                            "templated": true
-                          }
-                        ],
-                        "self": {
-                          "href": "/sales-payment-requests/{salesPaymentRequestId}",
-                          "templated": true
-                        },
-                        "start": {
-                          "href": "/"
-                        }
-                      },
-                      "expired_at": "2026-07-08T10:00:00+08:00",
-                      "id": "story-70-61-72-74-69-61-6c-2d-70-61-79-6d-65-6e-74-23-72-65-71-75-65-73-74",
-                      "receivable_fen": 100000000,
-                      "started_at": "2026-06-20T11:00:00+08:00"
-                    }
-                  },
-                  "route_request_sales-payment-request_split-payment_request_4": {
+                  "route_request_sales-payment-request_split-payment_request_3": {
                     "description": "远山制造凭《客户合格验收确认》发出回款请求。",
                     "summary": "split-payment#request",
                     "value": {
@@ -47068,7 +46889,7 @@
               "application/hal+json": {
                 "examples": {
                   "route_read-from-sales-payment-request_sales-payment-deadline-review_financial-accounting_payment_review_5": {
-                    "description": "双方到期核对客户尚有欠款及应付资金缺口。",
+                    "description": "双方凭原回单和应付凭证到期核对欠款及资金缺口。",
                     "summary": "financial-accounting/payment#review",
                     "value": {
                       "_links": {
@@ -47221,7 +47042,7 @@
                     }
                   },
                   "route_read-from-sales-payment-request_sales-payment-deadline-review_partial-payment_review_3": {
-                    "description": "双方到期核对客户尚有欠款及应付资金缺口。",
+                    "description": "双方凭原回单和应付凭证到期核对欠款及资金缺口。",
                     "summary": "partial-payment#review",
                     "value": {
                       "_links": {
@@ -47545,7 +47366,7 @@
             "application/json": {
               "examples": {
                 "route_confirm_sales-payment-deadline-review_financial-accounting_payment_review_5": {
-                  "description": "双方到期核对客户尚有欠款及应付资金缺口。",
+                  "description": "双方凭原回单和应付凭证到期核对欠款及资金缺口。",
                   "summary": "financial-accounting/payment#review",
                   "value": {}
                 },
@@ -47560,7 +47381,7 @@
                   "value": {}
                 },
                 "route_confirm_sales-payment-deadline-review_partial-payment_review_3": {
-                  "description": "双方到期核对客户尚有欠款及应付资金缺口。",
+                  "description": "双方凭原回单和应付凭证到期核对欠款及资金缺口。",
                   "summary": "partial-payment#review",
                   "value": {}
                 },
@@ -47585,7 +47406,7 @@
               "application/hal+json": {
                 "examples": {
                   "route_confirm_sales-payment-deadline-review_financial-accounting_payment_review_5": {
-                    "description": "双方到期核对客户尚有欠款及应付资金缺口。",
+                    "description": "双方凭原回单和应付凭证到期核对欠款及资金缺口。",
                     "summary": "financial-accounting/payment#review",
                     "value": {
                       "_links": {
@@ -47738,7 +47559,7 @@
                     }
                   },
                   "route_confirm_sales-payment-deadline-review_partial-payment_review_3": {
-                    "description": "双方到期核对客户尚有欠款及应付资金缺口。",
+                    "description": "双方凭原回单和应付凭证到期核对欠款及资金缺口。",
                     "summary": "partial-payment#review",
                     "value": {
                       "_links": {
@@ -80616,7 +80437,7 @@
               "application/hal+json": {
                 "examples": {
                   "route_read_sales-payment-credit_financial-accounting_payment_credit_5": {
-                    "description": "客户凭银行流水确认首笔回款到账。",
+                    "description": "客户凭银行流水确认原请款已部分到账。",
                     "summary": "financial-accounting/payment#credit",
                     "value": {
                       "_links": {
@@ -80690,7 +80511,7 @@
                     }
                   },
                   "route_read_sales-payment-credit_partial-payment_credit_2": {
-                    "description": "客户凭银行流水确认首笔回款到账。",
+                    "description": "客户凭银行流水确认原请款已部分到账。",
                     "summary": "partial-payment#credit",
                     "value": {
                       "_links": {
@@ -81042,7 +80863,7 @@
               "application/hal+json": {
                 "examples": {
                   "route_read_sales-payment-deadline-review_financial-accounting_payment_review_5": {
-                    "description": "双方到期核对客户尚有欠款及应付资金缺口。",
+                    "description": "双方凭原回单和应付凭证到期核对欠款及资金缺口。",
                     "summary": "financial-accounting/payment#review",
                     "value": {
                       "_links": {
@@ -81195,7 +81016,7 @@
                     }
                   },
                   "route_read_sales-payment-deadline-review_partial-payment_review_3": {
-                    "description": "双方到期核对客户尚有欠款及应付资金缺口。",
+                    "description": "双方凭原回单和应付凭证到期核对欠款及资金缺口。",
                     "summary": "partial-payment#review",
                     "value": {
                       "_links": {
@@ -81521,9 +81342,9 @@
             "content": {
               "application/hal+json": {
                 "examples": {
-                  "route_read_sales-payment-request_financial-accounting_payment_request_5": {
+                  "route_read_sales-payment-request_financial-accounting_payment_full-payment_request_4": {
                     "description": "远山制造凭《客户合格验收确认》发出回款请求。",
-                    "summary": "financial-accounting/payment#request",
+                    "summary": "financial-accounting/payment/full-payment#request",
                     "value": {
                       "_links": {
                         "curies": [
@@ -81578,7 +81399,7 @@
                         }
                       },
                       "expired_at": "2026-07-08T10:00:00+08:00",
-                      "id": "story-70-61-79-6d-65-6e-74-23-72-65-71-75-65-73-74",
+                      "id": "story-70-61-79-6d-65-6e-74-2f-66-75-6c-6c-2d-70-61-79-6d-65-6e-74-23-72-65-71-75-65-73-74",
                       "receivable_fen": 100000000,
                       "started_at": "2026-06-20T11:00:00+08:00"
                     }
@@ -81707,69 +81528,7 @@
                       "started_at": "2026-06-20T11:00:00+08:00"
                     }
                   },
-                  "route_read_sales-payment-request_partial-payment_request_3": {
-                    "description": "远山制造凭《客户合格验收确认》发出回款请求。",
-                    "summary": "partial-payment#request",
-                    "value": {
-                      "_links": {
-                        "curies": [
-                          {
-                            "href": "https://evidence.local/rels/{rel}",
-                            "name": "ev",
-                            "templated": true
-                          }
-                        ],
-                        "ev:confirm-sales-payment-credit": {
-                          "href": "/equipment-sales-termses/{contractId}/sales-payment-credits",
-                          "title": "登记客户回款到账确认"
-                        },
-                        "ev:confirm-sales-payment-deadline-review": {
-                          "href": "/equipment-sales-termses/{contractId}/sales-payment-request/confirmation",
-                          "title": "登记到期回款核对确认"
-                        },
-                        "ev:confirmations": [
-                          {
-                            "href": "/equipment-sales-termses/{contractId}/sales-payment-credits",
-                            "name": "sales-payment-credit",
-                            "templated": true
-                          },
-                          {
-                            "href": "/equipment-sales-termses/{contractId}/sales-payment-request/confirmation",
-                            "name": "sales-payment-deadline-review",
-                            "templated": true
-                          }
-                        ],
-                        "ev:contract": {
-                          "href": "/equipment-sales-termses/{contractId}",
-                          "templated": true
-                        },
-                        "ev:result": [
-                          {
-                            "href": "/sales-payment-credits/{salesPaymentCreditId}",
-                            "name": "sales-payment-credit",
-                            "templated": true
-                          },
-                          {
-                            "href": "/sales-payment-deadline-reviews/{salesPaymentDeadlineReviewId}",
-                            "name": "sales-payment-deadline-review",
-                            "templated": true
-                          }
-                        ],
-                        "self": {
-                          "href": "/sales-payment-requests/{salesPaymentRequestId}",
-                          "templated": true
-                        },
-                        "start": {
-                          "href": "/"
-                        }
-                      },
-                      "expired_at": "2026-07-08T10:00:00+08:00",
-                      "id": "story-70-61-72-74-69-61-6c-2d-70-61-79-6d-65-6e-74-23-72-65-71-75-65-73-74",
-                      "receivable_fen": 100000000,
-                      "started_at": "2026-06-20T11:00:00+08:00"
-                    }
-                  },
-                  "route_read_sales-payment-request_split-payment_request_4": {
+                  "route_read_sales-payment-request_split-payment_request_3": {
                     "description": "远山制造凭《客户合格验收确认》发出回款请求。",
                     "summary": "split-payment#request",
                     "value": {

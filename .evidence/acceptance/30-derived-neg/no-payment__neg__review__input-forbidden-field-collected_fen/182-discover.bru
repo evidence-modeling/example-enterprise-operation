@@ -17,8 +17,8 @@ headers {
 }
 
 vars:post-response {
-  address_317_182: req.getUrl()
-  address_317_182_1: res.body?._links?.["ev:request-payroll-wage-payable"]
+  address_318_182: req.getUrl()
+  address_318_182_1: res.body?._links?.["ev:request-payroll-wage-payable"]
 }
 
 assert {
@@ -26,7 +26,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_317_181", "address_317_181_1", null);
+  globalThis.followEvidenceLink("address_318_181", "address_318_181_1", null);
 }
 
 tests {

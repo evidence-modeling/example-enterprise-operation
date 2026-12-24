@@ -1,6 +1,6 @@
 {
   "documentation": {
-    "index.html": "f52fbf64b5354bff212ace60b6e0f84f6517523a2bdf282a1ef0035ed3a7ccaa",
+    "index.html": "d83d60ed7e72b817f3344d52ea96b04751141f0848e78903c01f13dc917ca8d7",
     "reference.js": "9be3e3bdfddd8ea54673a6c81ec60d617f85e11244fcea5b9e4a53725884ef3c",
     "scalar.LICENSE.txt": "380cd0a6ad700e1f821f2a509f0dd9ff835041cee2d43daf5dedc1adb2bcc620",
     "scalar.js": "022dce79c4b43771ac3cc1e2e258c6c6267eab683aaa00369e9a358aa7ba1ecd"
@@ -217,11 +217,11 @@
       "targetRef": "f962d915-8e86-4b54-beeb-8bcd55b2de96"
     }
   ],
-  "modelDigest": "sha256:05dd091b69a1a3acecf095ed7e37d1f0c9c010dbdc40308d4727b900707e0068",
+  "modelDigest": "sha256:db33907575ff8c2fbef8fd1626464477a4a7563c19eb2aee711cf887db711203",
   "modelId": "model-my0vyop5",
   "outputs": {
     "interaction-map.json": "78c99586d6b1f63a940abe02b4285da6eca9db3a927f963cfc4473fb3fd67e7f",
-    "openapi.json": "3e0b667924ae30f4bc8a03ceeed7ad9b2aeec50d3a4e4da06b51ef550a05cd63",
+    "openapi.json": "fd846a5f51333c46eda3cd007e8a3a16d778cd34ad8a1e30ebb465092d3eaeb2",
     "topology.json": "29db32077946fed0090257515e677cbf34f49e623087bd76f0cf8a24422689ef"
   },
   "pendingAssumptions": [],

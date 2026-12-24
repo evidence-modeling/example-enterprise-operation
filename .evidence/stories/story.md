@@ -14,8 +14,8 @@
   - 客户清偿销售欠款 \(bridge\-financing\.arrears\)
   - 整批设备交付与客户验收 \(equipment\-sales\.accepted\-delivery\)
   - 客户一次足额回款 \(full\-payment\)
+    - 客户到期仅回款四十万元 \(partial\-payment\) ← full\-payment\#request
   - 客户到期零回款的催款与对账 \(no\-payment\)
-  - 客户到期仅回款四十万元 \(partial\-payment\)
   - 客户到期前分两笔付清 \(split\-payment\)
 - **原料赊购约定**
   - 以临时放款清偿原料款 \(bridge\-financing\.materials\)
@@ -401,6 +401,8 @@
 
 ### 客户一次足额回款
 
+**端到端旅程** [财务核算全程](journeys.md#journey-financial-accounting-step-108)
+
 **业务目标**：逐步核对客户一次足额回款中的单据流转、经办责任与履约依据。
 
 #### 1. 销售方请款《销售回款请求》
@@ -518,36 +520,18 @@
 
 ### 客户到期仅回款四十万元
 
-**端到端旅程** [财务核算全程](journeys.md#journey-financial-accounting-step-108)
+**端到端旅程** [财务核算全程](journeys.md#journey-financial-accounting-step-109)
 
 **业务目标**：逐步核对客户到期仅回款四十万元中的单据流转、经办责任与履约依据。
 
-#### 1. 销售方请款《销售回款请求》
-
-2026年6月20日 11:00 UTC\+08:00 · 销售方（远山制造）
-
-[`requestSalesPaymentRequest`](../delivery/release/openapi.json#/paths/~1equipment-sales-termses~1%7BcontractId%7D~1sales-payment-request/post) · `ev:request-sales-payment-request`
-
-
-远山制造凭《客户合格验收确认》发出回款请求。
-
-##### 销售回款请求
-
-- 发起时间：2026年6月20日 11:00 UTC\+08:00
-- 截止时间：2026年7月8日 10:00 UTC\+08:00
-- 验收应收（分）：100000000（引自《客户合格验收确认》）
-
-> **协同待办**：待购买方于2026年7月8日 10:00 UTC\+08:00前接续客户回款到账确认、到期回款核对确认。
-
-#### 2. 购买方确认到账《客户回款到账确认》
+#### 1. 购买方确认到账《客户回款到账确认》
 
 2026年7月1日 09:00 UTC\+08:00 · 购买方（客户）
 
 [`confirmSalesPaymentCredit`](../delivery/release/openapi.json#/paths/~1equipment-sales-termses~1%7BcontractId%7D~1sales-payment-credits/post) · `ev:confirm-sales-payment-credit`
 
-- **承接第 1 步**：销售方请款《销售回款请求》
 
-客户凭银行流水确认首笔回款到账。
+客户凭银行流水确认原请款已部分到账。
 
 ##### 客户回款到账确认（扮演：银行到账依据）
 
@@ -557,16 +541,15 @@
 
 > **协同待办**：待购买方接续到期回款核对确认。
 
-#### 3. 购买方核对《到期回款核对确认》
+#### 2. 购买方核对《到期回款核对确认》
 
 2026年7月8日 10:00 UTC\+08:00 · 购买方（客户）
 
 [`confirmSalesPaymentDeadlineReview`](../delivery/release/openapi.json#/paths/~1equipment-sales-termses~1%7BcontractId%7D~1sales-payment-request~1confirmation/post) · `ev:confirm-sales-payment-deadline-review`
 
-- **承接第 1 步**：销售方请款《销售回款请求》
-- **承接第 2 步**：购买方确认到账《客户回款到账确认》
+- **承接第 1 步**：购买方确认到账《客户回款到账确认》
 
-双方到期核对客户尚有欠款及应付资金缺口。
+双方凭原回单和应付凭证到期核对欠款及资金缺口。
 
 ##### 到期回款核对确认（扮演：到期回款核对依据）
 

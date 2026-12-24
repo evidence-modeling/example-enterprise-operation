@@ -1,5 +1,5 @@
 meta {
-  name: partial-payment#credit
+  name: full-payment#credit
   type: http
   seq: 199
 }
@@ -13,25 +13,26 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
-  x-evidence-asof: {{asOf_45}}
+  x-evidence-asof: {{asOf_44}}
 }
 
 body:json {
   {
-    "bank_reference": "SIM-PARTIAL-001",
-    "paid_fen": 40000000
+    "bank_reference": "SIM-FULL-001",
+    "paid_fen": 100000000
   }
 }
 
 vars:post-response {
+  capture_32_199_1: res.body?.id
   identity_32_199: res.body?.id
   collection_32_199: req.getUrl()
 }
 
 assert {
   res.status: eq 201
-  res.body?.bank_reference: eq "SIM-PARTIAL-001"
-  res.body?.paid_fen: eq 40000000
+  res.body?.bank_reference: eq "SIM-FULL-001"
+  res.body?.paid_fen: eq 100000000
 }
 
 script:pre-request {
@@ -40,7 +41,7 @@ script:pre-request {
 
 tests {
   evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract","ev:request"],"curieHref":"https://evidence.local/rels/{rel}"});
-  evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-07-01T09:00:00+08:00", false);
+  evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-07-08T10:00:00+08:00", false);
 }
 
 settings {

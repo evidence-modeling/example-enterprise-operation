@@ -5,7 +5,7 @@ meta {
 }
 
 get {
-  url: {{host}}/equipment-sales-termses/{{capture_331_187_1}}/sales-payment-request/confirmation
+  url: {{host}}/equipment-sales-termses/{{capture_327_187_1}}/sales-payment-request/confirmation
   body: none
   auth: none
 }
@@ -21,7 +21,7 @@ assert {
 }
 
 script:post-response {
-  bru.setVar("conditional_etag_331_202", res.getHeader("etag"));
+  bru.setVar("conditional_etag_327_202", res.getHeader("etag"));
 }
 
 tests {

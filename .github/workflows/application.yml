@@ -1,0 +1,42 @@
+name: Case application acceptance
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  acceptance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.24.0
+      - name: Install the pinned public Evidence CLI
+        run: scripts/install-evidence
+      - name: Verify published contract integrity without regeneration
+        run: scripts/evidence export --verify
+      - name: Assert case business rules over real HTTP
+        run: |
+          set -o pipefail
+          node --test profit-http.test.mjs | tee .tools/profit-http.tap
+      - name: Replay the published sales acceptance plans over real HTTP
+        run: |
+          set -o pipefail
+          node scripts/profit-acceptance.mjs | tee .tools/profit-cli.json
+      - name: Preserve successful acceptance evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: sales-acceptance-evidence
+          path: |
+            .tools/profit-http.tap
+            .tools/profit-cli.json
+          if-no-files-found: error

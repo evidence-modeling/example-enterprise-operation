@@ -24,9 +24,9 @@ body:json {
 }
 
 vars:post-response {
-  address_335_115: req.getUrl()
-  address_335_115_1: res.body?._links?.["ev:request-materials-payable"]
-  identity_335_115: res.body?.id
+  address_337_115: req.getUrl()
+  address_337_115_1: res.body?._links?.["ev:request-materials-payable"]
+  identity_337_115: res.body?.id
 }
 
 assert {
@@ -36,7 +36,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_335_114", "address_335_114_1", "ev:confirm-materials-receipt", null, {"materialsPurchaseRequestId":"capture_335_113_1"});
+  globalThis.followEvidenceLink("address_337_114", "address_337_114_1", "ev:confirm-materials-receipt", null, {"materialsPurchaseRequestId":"capture_337_113_1"});
 }
 
 tests {
