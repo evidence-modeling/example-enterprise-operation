@@ -46,6 +46,28 @@
       "required": true,
       "keyData": true,
       "timeRole": "occurrence"
+    },
+    {
+      "name": "finished_batches",
+      "label": "本批完工入库批数",
+      "meaning": "引用交付所依据的同一完工入库确认。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "reference",
+        "entityRef": "dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9",
+        "attribute": "finished_batches"
+      }
+    },
+    {
+      "name": "remaining_finished_batches",
+      "label": "交付后成品余量（批）",
+      "meaning": "本批完工入库批数减本次实际交付批数。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "derivedByRuleRef": "equipment-sales.finished-remaining"
     }
   ],
   "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",

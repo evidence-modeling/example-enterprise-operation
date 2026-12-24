@@ -1,0 +1,19 @@
+{
+  "id": "production-task.material-remaining",
+  "label": "领料后原料余量",
+  "description": "本批实收入库减本次领用。",
+  "expression": "issue.received_batches - issue.issued_batches",
+  "bindings": {
+    "issue": {
+      "ref": "4f60bc8b-a282-4c2d-837f-4ade3f168e31"
+    }
+  },
+  "resultType": "int",
+  "type": "rule",
+  "kind": "derivation",
+  "contextRef": "199679a2-73ec-4607-8d90-3bfbdc568e43",
+  "target": {
+    "entityRef": "4f60bc8b-a282-4c2d-837f-4ade3f168e31",
+    "attribute": "remaining_material_batches"
+  }
+}

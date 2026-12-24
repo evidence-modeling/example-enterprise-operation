@@ -1,0 +1,19 @@
+{
+  "id": "equipment-sales.finished-remaining",
+  "label": "交付后成品余量",
+  "description": "本批完工入库减本次交付。",
+  "expression": "delivery.finished_batches - delivery.delivered_batches",
+  "bindings": {
+    "delivery": {
+      "ref": "2dcc443d-af81-4614-9489-9c92d017a9d1"
+    }
+  },
+  "resultType": "int",
+  "type": "rule",
+  "kind": "derivation",
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+  "target": {
+    "entityRef": "2dcc443d-af81-4614-9489-9c92d017a9d1",
+    "attribute": "remaining_finished_batches"
+  }
+}

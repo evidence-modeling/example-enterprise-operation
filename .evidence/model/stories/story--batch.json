@@ -64,7 +64,8 @@
       "narration": "生产部门凭《原料验收入库确认》领用整批原料。",
       "expect": {
         "$.material_fen": 60000000,
-        "$.stock_batch_id": "materials-2026-06"
+        "$.stock_batch_id": "materials-2026-06",
+        "$.remaining_material_batches": 0
       }
     },
     {

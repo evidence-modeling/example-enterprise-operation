@@ -18,5 +18,16 @@
     "subjectRef": "2dcc443d-af81-4614-9489-9c92d017a9d1"
   },
   "kind": "precondition",
-  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c"
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+  "counterexamples": [
+    {
+      "id": "deliver-two-of-one",
+      "title": "完工入库一批却交付两批",
+      "storyId": "equipment-sales.accepted-delivery",
+      "atStepId": "deliver",
+      "inputs": {
+        "delivered_batches": 2
+      }
+    }
+  ]
 }

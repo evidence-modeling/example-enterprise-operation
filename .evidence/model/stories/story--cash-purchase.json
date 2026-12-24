@@ -112,13 +112,18 @@
       "asOf": "2026-06-05T10:05:00+08:00",
       "basedOn": [
         "request-payment",
-        "payment-account"
+        "payment-account",
+        "equity#credit",
+        "loan#credit"
       ],
       "values": {
         "paid_fen": 60000000,
         "bank_debit_reference": "SIM-EQP-DEBIT-001"
       },
-      "narration": "远山制造现付设备款并留存银行扣账回执。"
+      "narration": "远山制造凭两笔到账回执核对资金，现付设备款。",
+      "expect": {
+        "$.cash_after_payment_fen": 20000000
+      }
     }
   ]
 }

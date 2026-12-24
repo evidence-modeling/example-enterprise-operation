@@ -59,6 +59,28 @@
       "required": true,
       "keyData": true,
       "timeRole": "occurrence"
+    },
+    {
+      "name": "received_batches",
+      "label": "本批实收入库批数",
+      "meaning": "引用同一原料实收入库确认的批数。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "reference",
+        "entityRef": "58fb574a-7a13-4116-9740-e6ce79655c38",
+        "attribute": "received_batches"
+      }
+    },
+    {
+      "name": "remaining_material_batches",
+      "label": "领料后原料余量（批）",
+      "meaning": "本次绑定的实收入库批数减本次实际领料批数。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "derivedByRuleRef": "production-task.material-remaining"
     }
   ],
   "contextRef": "199679a2-73ec-4607-8d90-3bfbdc568e43",

@@ -79,7 +79,10 @@
       "values": {
         "delivered_batches": 1
       },
-      "narration": "远山制造凭《完工入库确认》向客户交付一批设备。"
+      "narration": "远山制造凭《完工入库确认》向客户交付一批设备。",
+      "expect": {
+        "$.remaining_finished_batches": 0
+      }
     },
     {
       "id": "request-acceptance",

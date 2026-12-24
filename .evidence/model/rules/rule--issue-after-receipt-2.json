@@ -18,5 +18,16 @@
     "subjectRef": "4f60bc8b-a282-4c2d-837f-4ade3f168e31"
   },
   "kind": "precondition",
-  "contextRef": "199679a2-73ec-4607-8d90-3bfbdc568e43"
+  "contextRef": "199679a2-73ec-4607-8d90-3bfbdc568e43",
+  "counterexamples": [
+    {
+      "id": "issue-two-of-one",
+      "title": "实收入库一批却领用两批",
+      "storyId": "production-task-agreement.batch",
+      "atStepId": "issue",
+      "inputs": {
+        "issued_batches": 2
+      }
+    }
+  ]
 }

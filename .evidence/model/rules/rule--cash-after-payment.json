@@ -1,0 +1,19 @@
+{
+  "id": "equipment-procurement.cash-after-payment",
+  "label": "设备付款后现金核对",
+  "description": "两张指定原账户到账凭证各取一次实收额，扣减本张设备付款凭证实际扣账金额。",
+  "expression": "payment.equity_credited_fen + payment.loan_credited_fen - payment.paid_fen",
+  "bindings": {
+    "payment": {
+      "ref": "8c95bb70-b06f-45f4-915a-cfa77861daf4"
+    }
+  },
+  "resultType": "int",
+  "type": "rule",
+  "kind": "derivation",
+  "contextRef": "f9c381de-997c-411c-9a15-998b0c9032ff",
+  "target": {
+    "entityRef": "8c95bb70-b06f-45f4-915a-cfa77861daf4",
+    "attribute": "cash_after_payment_fen"
+  }
+}

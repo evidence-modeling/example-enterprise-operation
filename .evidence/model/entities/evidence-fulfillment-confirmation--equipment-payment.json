@@ -47,6 +47,41 @@
       "source": {
         "kind": "fact"
       }
+    },
+    {
+      "name": "equity_credited_fen",
+      "label": "出资实收（分）",
+      "meaning": "本次核对绑定的原账户出资到账凭证实收额。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "reference",
+        "entityRef": "bbe773bd-f917-4cb1-975c-c282ce71dc5e",
+        "attribute": "credited_fen"
+      }
+    },
+    {
+      "name": "loan_credited_fen",
+      "label": "放款实收（分）",
+      "meaning": "本次核对绑定的原账户放款到账凭证实收额。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "reference",
+        "entityRef": "1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc",
+        "attribute": "credited_fen"
+      }
+    },
+    {
+      "name": "cash_after_payment_fen",
+      "label": "本次核对的付款后现金（分）",
+      "meaning": "仅按绑定的两笔实际到账减本笔设备实付，每份凭证计一次。跨实例、跨期与并发幂等由独立账本服务处理。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "derivedByRuleRef": "equipment-procurement.cash-after-payment"
     }
   ],
   "contextRef": "f9c381de-997c-411c-9a15-998b0c9032ff",
