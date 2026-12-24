@@ -1,0 +1,49 @@
+meta {
+  name: payroll/production#finish-request
+  type: http
+  seq: 177
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_03b0c095155fa68b}}
+  x-evidence-asof: {{asOf_27}}
+}
+
+body:json {
+  {
+    "expired_at": "2026-06-16T17:00:00+08:00"
+  }
+}
+
+vars:post-response {
+  capture_307_177_1: res.body?.id
+  address_307_177: req.getUrl()
+  address_307_177_1: res.headers.location
+  identity_307_177: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_307_162", "address_307_162_3", "ev:request-task-finish-request", null, {"contractId":"capture_307_162_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract"],"forbidden":["ev:confirm-task-finished-receipt"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"expired_at\"]", () => res.body?.expired_at, () => "2026-06-16T17:00:00+08:00", false);
+  evidenceChecks.value("$[\"started_at\"]", () => res.body?.started_at, () => "2026-06-16T09:00:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

@@ -1,0 +1,35 @@
+meta {
+  name: sale#sales-batch
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{host}}/finished-equipment-sales-batches/finished-equipment-2026-06
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_b8ffec92cf724403}}
+  x-evidence-asof: {{asOf_31}}
+}
+
+vars:post-response {
+  capture_316_4_1: res.body?.id
+}
+
+assert {
+  res.status: eq 200
+  res.body?.id: eq "finished-equipment-2026-06"
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true}});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

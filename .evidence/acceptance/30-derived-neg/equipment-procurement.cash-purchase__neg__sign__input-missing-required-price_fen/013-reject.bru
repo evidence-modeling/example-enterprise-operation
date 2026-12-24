@@ -1,0 +1,39 @@
+meta {
+  name: equipment-procurement.cash-purchase__neg__sign__input-missing-required-price_fen#reject
+  type: http
+  seq: 13
+}
+
+post {
+  url: {{host}}/equipment-agreements
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_71265530dcf2368c}}
+  x-evidence-asof: {{asOf_12}}
+}
+
+body:json {
+  {}
+}
+
+assert {
+  res.status: eq 422
+  res.body?.code: eq "input.invalid"
+  res.body?.errors?.[0]?.code: eq "input.invalid"
+  res.body?.errors?.[0]?.pointer: eq "/price_fen"
+  res.body?.status: eq 422
+  res.body?.type: eq "https://evidence.local/problems/input.invalid"
+}
+
+tests {
+  evidenceChecks.response(422);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

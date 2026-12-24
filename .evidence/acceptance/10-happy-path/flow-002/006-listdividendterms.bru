@@ -1,0 +1,30 @@
+meta {
+  name: listDividendTerms
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{collection_5_1}}
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/hal+json
+  Authorization: Bearer {{auth_primary_0a35856f20b0ed37}}
+  x-evidence-asof: {{asOf_7}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+tests {
+  evidenceChecks.summary("ev:dividend-termses", "\u007b\"type\":\"object\",\"properties\":\u007b\"_links\":\u007b\"$ref\":\"#/components/schemas/HALLinks\"},\"id\":\u007b\"type\":\"string\",\"title\":\"实例编号\",\"description\":\"服务端生成的资源实例唯一标识。\",\"readOnly\":true},\"distribution_terms\":\u007b\"type\":\"string\",\"title\":\"分配条件\",\"description\":\"先预留到期未偿本金。凭明确的有效分配决议，在预留后可用现金和可分利润范围内支付，实付凭银行扣款回执确认，未支付的利润留存。\"},\"signed_at\":\u007b\"type\":\"string\",\"format\":\"date-time\",\"title\":\"发生时间\",\"description\":\"该凭证的业务发生时间。\",\"readOnly\":true}},\"required\":[\"_links\",\"id\"],\"additionalProperties\":false,\"components\":\u007b\"schemas\":\u007b\"HALLink\":\u007b\"type\":\"object\",\"properties\":\u007b\"href\":\u007b\"type\":\"string\"},\"templated\":\u007b\"type\":\"boolean\"},\"name\":\u007b\"type\":\"string\"},\"title\":\u007b\"type\":\"string\"},\"type\":\u007b\"type\":\"string\"},\"deprecation\":\u007b\"type\":\"string\"},\"profile\":\u007b\"type\":\"string\"},\"hreflang\":\u007b\"type\":\"string\"}},\"required\":[\"href\"],\"additionalProperties\":false},\"HALLinks\":\u007b\"type\":\"object\",\"properties\":\u007b\"self\":\u007b\"$ref\":\"#/components/schemas/HALLink\"},\"start\":\u007b\"$ref\":\"#/components/schemas/HALLink\"},\"collection\":\u007b\"$ref\":\"#/components/schemas/HALLink\"},\"status\":\u007b\"$ref\":\"#/components/schemas/HALLink\"},\"curies\":\u007b\"type\":\"array\",\"items\":\u007b\"type\":\"object\",\"properties\":\u007b\"href\":\u007b\"type\":\"string\"},\"templated\":\u007b\"type\":\"boolean\",\"enum\":[true]},\"name\":\u007b\"type\":\"string\"},\"title\":\u007b\"type\":\"string\"},\"type\":\u007b\"type\":\"string\"},\"deprecation\":\u007b\"type\":\"string\"},\"profile\":\u007b\"type\":\"string\"},\"hreflang\":\u007b\"type\":\"string\"}},\"required\":[\"href\",\"templated\",\"name\"],\"additionalProperties\":false}}},\"required\":[\"self\"],\"additionalProperties\":\u007b\"anyOf\":[\u007b\"$ref\":\"#/components/schemas/HALLink\"},\u007b\"type\":\"array\",\"items\":\u007b\"$ref\":\"#/components/schemas/HALLink\"}}]}}}}}");
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

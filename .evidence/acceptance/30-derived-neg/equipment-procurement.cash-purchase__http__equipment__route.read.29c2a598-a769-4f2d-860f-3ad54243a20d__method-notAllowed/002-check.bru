@@ -1,0 +1,37 @@
+meta {
+  name: equipment-procurement.cash-purchase__http__equipment__route.read.29c2a598-a769-4f2d-860f-3ad54243a20d__method-notAllowed#check
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{host}}/purchased-equipments/equipment-2026-06
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_b8ffec92cf724403}}
+  x-evidence-asof: {{asOf_12}}
+}
+
+body:json {
+  {}
+}
+
+assert {
+  res.status: eq 405
+  res.body?.code: eq "route.methodNotAllowed"
+  res.body?.status: eq 405
+  res.body?.type: eq "https://evidence.local/problems/route.methodNotAllowed"
+}
+
+tests {
+  evidenceChecks.response(405, {"allow":{"expected":["GET"],"method":"POST"}});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

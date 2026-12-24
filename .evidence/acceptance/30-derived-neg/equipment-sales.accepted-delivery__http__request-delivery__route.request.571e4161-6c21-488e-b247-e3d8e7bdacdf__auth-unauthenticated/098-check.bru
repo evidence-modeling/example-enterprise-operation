@@ -1,0 +1,42 @@
+meta {
+  name: equipment-sales.accepted-delivery__http__request-delivery__route.request.571e4161-6c21-488e-b247-e3d8e7bdacdf__auth-unauthenticated#check
+  type: http
+  seq: 98
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_32}}
+}
+
+body:json {
+  {
+    "expired_at": "2026-06-20T17:00:00+08:00"
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_259_97", "address_259_97_1", "ev:request-equipment-sales-delivery-request", null, {"contractId":"capture_259_96_1"});
+}
+
+tests {
+  evidenceChecks.response(401, {"forbidden":["ev:confirm-equipment-sales-delivery"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

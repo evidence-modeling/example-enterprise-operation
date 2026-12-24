@@ -1,0 +1,31 @@
+meta {
+  name: read.equipment-procurement-392f2070aac4__http__get-15__route.read.8c95bb70-b06f-45f4-915a-cfa77861daf4__cache-conditional-get#check
+  type: http
+  seq: 37
+}
+
+get {
+  url: {{host}}/equipment-payments/{{capture_178_20_1}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  If-None-Match: {{conditional_etag_178_36}}
+  Authorization: Bearer {{auth_primary_71265530dcf2368c}}
+  x-evidence-asof: {{asOf_15}}
+}
+
+assert {
+  res.status: eq 304
+}
+
+tests {
+  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_178_36"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

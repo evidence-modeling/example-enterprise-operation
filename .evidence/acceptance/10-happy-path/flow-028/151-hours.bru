@@ -1,0 +1,46 @@
+meta {
+  name: sale/production#hours
+  type: http
+  seq: 151
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_03b0c095155fa68b}}
+  x-evidence-asof: {{asOf_24}}
+}
+
+body:json {
+  {
+    "worked_hours": 40
+  }
+}
+
+vars:post-response {
+  identity_31_151: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.worked_hours: eq 40
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_31_150", "address_31_150_1", "ev:confirm-task-hours-confirmation", null, {"taskHoursRequestId":"capture_31_149_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract","ev:request"],"forbidden":["ev:request-task-wage-request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-06-14T16:00:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

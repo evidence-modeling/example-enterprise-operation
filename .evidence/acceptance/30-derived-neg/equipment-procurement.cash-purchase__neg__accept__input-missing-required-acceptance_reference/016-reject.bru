@@ -1,0 +1,41 @@
+meta {
+  name: equipment-procurement.cash-purchase__neg__accept__input-missing-required-acceptance_reference#reject
+  type: http
+  seq: 16
+}
+
+post {
+  url: {{host}}/equipment-purchase-requests/{{capture_132_14_1}}/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_e9b9ede16399f05a}}
+  x-evidence-asof: {{asOf_14}}
+}
+
+body:json {
+  {
+    "asset_reference": "FA-2026-06-001"
+  }
+}
+
+assert {
+  res.status: eq 422
+  res.body?.code: eq "input.invalid"
+  res.body?.errors?.[0]?.code: eq "input.invalid"
+  res.body?.errors?.[0]?.pointer: eq "/acceptance_reference"
+  res.body?.status: eq 422
+  res.body?.type: eq "https://evidence.local/problems/input.invalid"
+}
+
+tests {
+  evidenceChecks.response(422);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

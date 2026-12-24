@@ -1,0 +1,12 @@
+{
+  "type": "entity",
+  "id": "9a9598d0-960a-463d-9e6d-f4d444490fa6",
+  "key": "dividend-agreement",
+  "kind": "contract",
+  "category": "context",
+  "label": "利润分配约定",
+  "name": "Profit Distribution Agreement Context",
+  "rootRefs": [
+    "e4383a54-6eb7-41e5-b798-1ff4332acaa1"
+  ]
+}

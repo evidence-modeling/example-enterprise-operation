@@ -1,0 +1,34 @@
+meta {
+  name: read.production-task-agreement-3fe42eb75d94__http__get-17__route.read-from-02c4c604-107b-49a7-9e6b-0a384c470c47.6f3f5732-3d73-41dc-968c-4d1cade822c1__cache-conditional-get#check#initial
+  type: http
+  seq: 64
+}
+
+get {
+  url: {{host}}/task-wage-requests/{{capture_244_40_1}}/confirmation
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_a9673baf18856ce7}}
+  x-evidence-asof: {{asOf_28}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+script:post-response {
+  bru.setVar("conditional_etag_244_64", res.getHeader("etag"));
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true},"initialEtag":true});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

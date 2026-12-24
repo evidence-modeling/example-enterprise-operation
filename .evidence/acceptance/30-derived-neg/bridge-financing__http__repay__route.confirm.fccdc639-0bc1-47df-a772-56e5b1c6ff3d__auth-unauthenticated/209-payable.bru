@@ -1,0 +1,35 @@
+meta {
+  name: bridge-financing.materials#pay#completed-materials#payable
+  type: http
+  seq: 209
+}
+
+get {
+  url: {{host}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2e055434b428483b}}
+  x-evidence-asof: {{asOf_43}}
+}
+
+assert {
+  res.status: eq 200
+  res.body?.requestState: eq "completed"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_357_117", "address_357_117_1", null);
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self","curies","ev:confirmations","ev:contract","ev:result"],"forbidden":["ev:confirm-materials-payment"],"curieHref":"https://evidence.local/rels/{rel}"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

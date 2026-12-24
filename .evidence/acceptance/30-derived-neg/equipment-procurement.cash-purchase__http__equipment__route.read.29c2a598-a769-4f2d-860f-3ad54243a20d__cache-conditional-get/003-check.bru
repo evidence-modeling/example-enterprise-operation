@@ -1,0 +1,31 @@
+meta {
+  name: equipment-procurement.cash-purchase__http__equipment__route.read.29c2a598-a769-4f2d-860f-3ad54243a20d__cache-conditional-get#check
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{host}}/purchased-equipments/equipment-2026-06
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  If-None-Match: {{conditional_etag_113_2}}
+  Authorization: Bearer {{auth_primary_b8ffec92cf724403}}
+  x-evidence-asof: {{asOf_12}}
+}
+
+assert {
+  res.status: eq 304
+}
+
+tests {
+  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_113_2"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

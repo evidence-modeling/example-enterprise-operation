@@ -1,0 +1,38 @@
+meta {
+  name: equipment-procurement.cash-purchase__http__sign__route.sign.20269861-66ce-472b-a8c9-84980aa7ff9a__auth-unauthenticated#check
+  type: http
+  seq: 13
+}
+
+post {
+  url: {{host}}/equipment-agreements
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_12}}
+}
+
+body:json {
+  {
+    "price_fen": 60000000
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+tests {
+  evidenceChecks.response(401, {"forbidden":["ev:request-equipment-payment-request"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

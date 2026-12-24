@@ -1,0 +1,31 @@
+meta {
+  name: bank-borrowing.receipt__http__shared-account__route.read.46db05ba-a135-43db-b777-d29fce991d48__cache-conditional-get#check
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{host}}/corporate-bank-accounts/yuanshan-main-account
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  If-None-Match: {{conditional_etag_50_1}}
+  Authorization: Bearer {{auth_primary_175415e6203a7131}}
+  x-evidence-asof: {{asOf}}
+}
+
+assert {
+  res.status: eq 304
+}
+
+tests {
+  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_50_1"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

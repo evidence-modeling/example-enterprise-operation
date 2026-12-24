@@ -1,0 +1,40 @@
+meta {
+  name: materials/device/equity#credit#discover
+  type: http
+  seq: 37
+}
+
+get {
+  url: {{host}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_22e3b75ab0178f54}}
+  x-evidence-asof: {{asOf_6}}
+}
+
+vars:post-response {
+  address_289_37: req.getUrl()
+  address_289_37_1: res.body?._links?.["ev:confirm-contribution-credit"]
+}
+
+assert {
+  res.status: eq 200
+  res.body?.requestState: eq "open"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_289_36", "address_289_36_1", null);
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self","curies","ev:contract","ev:confirm-contribution-credit"],"curieHref":"https://evidence.local/rels/{rel}"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

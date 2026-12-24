@@ -1,0 +1,66 @@
+meta {
+  name: partial-payment#review
+  type: http
+  seq: 201
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
+  x-evidence-asof: {{asOf_37}}
+}
+
+body:json {
+  {}
+}
+
+vars:post-response {
+  identity_36_201: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.available_after_due_fen: eq 0
+  res.body?.can_cover_due_without_overdraft: eq false
+  res.body?.cash_fen: eq 60000000
+  res.body?.collected_fen: eq 40000000
+  res.body?.due_fen: eq 80000000
+  res.body?.funding_gap_fen: eq 20000000
+  res.body?.materials_due_fen: eq 60000000
+  res.body?.outstanding_fen: eq 60000000
+  res.body?.receivable_fen: eq 100000000
+  res.body?.underpaid_at_deadline: eq true
+  res.body?.wages_due_fen: eq 20000000
+  res.body?.opening_cash_fen: eq 20000000
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_36_200", "address_36_200_1", "ev:confirm-sales-payment-deadline-review", null, {"contractId":"capture_36_187_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract","ev:request"],"forbidden":["ev:request-sales-arrears-request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"available_after_due_fen\"]", () => res.body?.available_after_due_fen, () => 0, false);
+  evidenceChecks.value("$[\"can_cover_due_without_overdraft\"]", () => res.body?.can_cover_due_without_overdraft, () => false, false);
+  evidenceChecks.value("$[\"cash_fen\"]", () => res.body?.cash_fen, () => 60000000, false);
+  evidenceChecks.value("$[\"collected_fen\"]", () => res.body?.collected_fen, () => 40000000, false);
+  evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-07-08T10:00:00+08:00", false);
+  evidenceChecks.value("$[\"due_fen\"]", () => res.body?.due_fen, () => 80000000, false);
+  evidenceChecks.value("$[\"funding_gap_fen\"]", () => res.body?.funding_gap_fen, () => 20000000, false);
+  evidenceChecks.value("$[\"materials_due_fen\"]", () => res.body?.materials_due_fen, () => 60000000, false);
+  evidenceChecks.value("$[\"outstanding_fen\"]", () => res.body?.outstanding_fen, () => 60000000, false);
+  evidenceChecks.value("$[\"receivable_fen\"]", () => res.body?.receivable_fen, () => 100000000, false);
+  evidenceChecks.value("$[\"underpaid_at_deadline\"]", () => res.body?.underpaid_at_deadline, () => true, false);
+  evidenceChecks.value("$[\"wages_due_fen\"]", () => res.body?.wages_due_fen, () => 20000000, false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

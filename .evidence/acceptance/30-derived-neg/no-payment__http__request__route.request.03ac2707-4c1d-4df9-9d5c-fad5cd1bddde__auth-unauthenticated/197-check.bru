@@ -1,0 +1,42 @@
+meta {
+  name: no-payment__http__request__route.request.03ac2707-4c1d-4df9-9d5c-fad5cd1bddde__auth-unauthenticated#check
+  type: http
+  seq: 197
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_36}}
+}
+
+body:json {
+  {
+    "expired_at": "2026-07-08T10:00:00+08:00"
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_283_187", "address_283_187_3", "ev:request-sales-payment-request", null, {"contractId":"capture_283_187_1"});
+}
+
+tests {
+  evidenceChecks.response(401, {"forbidden":["ev:confirm-sales-payment-credit","ev:confirm-sales-payment-deadline-review"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

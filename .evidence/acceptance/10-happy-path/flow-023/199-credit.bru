@@ -1,0 +1,49 @@
+meta {
+  name: full-payment#credit
+  type: http
+  seq: 199
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
+  x-evidence-asof: {{asOf_37}}
+}
+
+body:json {
+  {
+    "bank_reference": "SIM-FULL-001",
+    "paid_fen": 100000000
+  }
+}
+
+vars:post-response {
+  identity_26_199: res.body?.id
+  collection_26_199: req.getUrl()
+}
+
+assert {
+  res.status: eq 201
+  res.body?.bank_reference: eq "SIM-FULL-001"
+  res.body?.paid_fen: eq 100000000
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_26_198", "address_26_198_1", "ev:confirm-sales-payment-credit", null, {"contractId":"capture_26_187_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract","ev:request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-07-08T10:00:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

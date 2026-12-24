@@ -1,0 +1,31 @@
+meta {
+  name: read.equipment-sales-6802f52f9f3a__http__get-5__route.read.889c44c5-b04f-4d2c-83f8-76869377a2c2__cache-conditional-get#check
+  type: http
+  seq: 222
+}
+
+get {
+  url: {{host}}/sales-arrears-credits/{{capture_363_215_1}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  If-None-Match: {{conditional_etag_363_221}}
+  Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
+  x-evidence-asof: {{asOf_46}}
+}
+
+assert {
+  res.status: eq 304
+}
+
+tests {
+  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_363_221"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

@@ -1,0 +1,41 @@
+meta {
+  name: materials-procurement.credit-purchase__neg__receive__input-missing-required-received_batches#reject
+  type: http
+  seq: 26
+}
+
+post {
+  url: {{host}}/materials-purchase-requests/{{capture_167_24_1}}/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_b02dbdb041994f87}}
+  x-evidence-asof: {{asOf_18}}
+}
+
+body:json {
+  {
+    "warehouse_receipt_reference": "SIM-MAT-IN-001"
+  }
+}
+
+assert {
+  res.status: eq 422
+  res.body?.code: eq "input.invalid"
+  res.body?.errors?.[0]?.code: eq "input.invalid"
+  res.body?.errors?.[0]?.pointer: eq "/received_batches"
+  res.body?.status: eq 422
+  res.body?.type: eq "https://evidence.local/problems/input.invalid"
+}
+
+tests {
+  evidenceChecks.response(422);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

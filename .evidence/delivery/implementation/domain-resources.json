@@ -1,0 +1,2125 @@
+{
+  "data": {
+    "reads": [
+      {
+        "allowedRoles": [
+          "12027a38-2680-4e94-8b4c-c145e5338ff9"
+        ],
+        "derivedChecks": [
+          {
+            "flowId": "equipment-procurement.cash-purchase__http__equipment__route.read.29c2a598-a769-4f2d-860f-3ad54243a20d__auth-unauthenticated",
+            "occurrenceId": "equipment-procurement.cash-purchase__http__equipment__route.read.29c2a598-a769-4f2d-860f-3ad54243a20d__auth-unauthenticated#check"
+          },
+          {
+            "flowId": "equipment-procurement.cash-purchase__http__equipment__route.read.29c2a598-a769-4f2d-860f-3ad54243a20d__cache-conditional-get",
+            "occurrenceId": "equipment-procurement.cash-purchase__http__equipment__route.read.29c2a598-a769-4f2d-860f-3ad54243a20d__cache-conditional-get#check"
+          },
+          {
+            "flowId": "equipment-procurement.cash-purchase__http__equipment__route.read.29c2a598-a769-4f2d-860f-3ad54243a20d__method-notAllowed",
+            "occurrenceId": "equipment-procurement.cash-purchase__http__equipment__route.read.29c2a598-a769-4f2d-860f-3ad54243a20d__method-notAllowed#check"
+          },
+          {
+            "flowId": "equipment-procurement.cash-purchase__http__equipment__route.read.29c2a598-a769-4f2d-860f-3ad54243a20d__resource-missing",
+            "occurrenceId": "equipment-procurement.cash-purchase__http__equipment__route.read.29c2a598-a769-4f2d-860f-3ad54243a20d__resource-missing#check"
+          },
+          {
+            "flowId": "read.equipment-procurement-domain-392f2070aac4__http__get-1__route.read.29c2a598-a769-4f2d-860f-3ad54243a20d__cache-conditional-get",
+            "occurrenceId": "read.equipment-procurement-domain-392f2070aac4__http__get-1__route.read.29c2a598-a769-4f2d-860f-3ad54243a20d__cache-conditional-get#check"
+          }
+        ],
+        "navigation": [
+          {
+            "cardinality": "single",
+            "hrefTemplate": "/purchased-equipments/{equipmentId}",
+            "kind": "link",
+            "rel": "self",
+            "sourceRouteId": "route.read.29c2a598-a769-4f2d-860f-3ad54243a20d",
+            "targetRouteId": "route.read.29c2a598-a769-4f2d-860f-3ad54243a20d",
+            "targetSliceKey": "cap-read-route-read-29c2a598-a769-4f2d-860f--ef598270bca49e3e09d649f77c121b4786472857eb551aaeff729aa46f467e32",
+            "templated": true
+          }
+        ],
+        "occurrences": [
+          {
+            "flowId": "bridge-financing",
+            "occurrenceId": "sale/payroll/production/materials/device#equipment"
+          },
+          {
+            "flowId": "bridge-financing.arrears",
+            "occurrenceId": "sale/payroll/production/materials/device#equipment"
+          },
+          {
+            "flowId": "bridge-financing.draw",
+            "occurrenceId": "sale/payroll/production/materials/device#equipment"
+          },
+          {
+            "flowId": "bridge-financing.materials",
+            "occurrenceId": "sale/payroll/production/materials/device#equipment"
+          },
+          {
+            "flowId": "bridge-financing.payroll",
+            "occurrenceId": "sale/payroll/production/materials/device#equipment"
+          },
+          {
+            "flowId": "capital-to-delivery",
+            "occurrenceId": "payroll/production/materials/device#equipment"
+          },
+          {
+            "flowId": "equipment-procurement.cash-purchase",
+            "occurrenceId": "equipment-procurement.cash-purchase#equipment"
+          },
+          {
+            "flowId": "equipment-sales.accepted-delivery",
+            "occurrenceId": "payroll/production/materials/device#equipment"
+          },
+          {
+            "flowId": "full-payment",
+            "occurrenceId": "sale/payroll/production/materials/device#equipment"
+          },
+          {
+            "flowId": "materials-procurement.credit-purchase",
+            "occurrenceId": "device#equipment"
+          },
+          {
+            "flowId": "no-payment",
+            "occurrenceId": "sale/payroll/production/materials/device#equipment"
+          },
+          {
+            "flowId": "partial-payment",
+            "occurrenceId": "sale/payroll/production/materials/device#equipment"
+          },
+          {
+            "flowId": "payroll-agreement.accrue",
+            "occurrenceId": "production/materials/device#equipment"
+          },
+          {
+            "flowId": "production-management.cost-to-payroll",
+            "occurrenceId": "production/materials/device#equipment"
+          },
+          {
+            "flowId": "production-task-agreement.batch",
+            "occurrenceId": "materials/device#equipment"
+          },
+          {
+            "flowId": "read.equipment-procurement-392f2070aac4",
+            "occurrenceId": "equipment-procurement.cash-purchase#equipment"
+          },
+          {
+            "flowId": "read.equipment-procurement-domain-392f2070aac4",
+            "occurrenceId": "equipment-procurement.cash-purchase#equipment"
+          },
+          {
+            "flowId": "read.equipment-procurement-domain-392f2070aac4",
+            "occurrenceId": "read.equipment-procurement-domain-392f2070aac4#get-1"
+          },
+          {
+            "flowId": "read.equipment-procurement-domain-65891fc29234",
+            "occurrenceId": "device#equipment"
+          },
+          {
+            "flowId": "read.equipment-sales-4210ac487c3d",
+            "occurrenceId": "sale/payroll/production/materials/device#equipment"
+          },
+          {
+            "flowId": "read.equipment-sales-55896a88c339",
+            "occurrenceId": "payroll/production/materials/device#equipment"
+          },
+          {
+            "flowId": "read.equipment-sales-6802f52f9f3a",
+            "occurrenceId": "sale/payroll/production/materials/device#equipment"
+          },
+          {
+            "flowId": "read.equipment-sales-9a2e143db3ce",
+            "occurrenceId": "sale/payroll/production/materials/device#equipment"
+          },
+          {
+            "flowId": "read.equipment-sales-domain-55896a88c339",
+            "occurrenceId": "payroll/production/materials/device#equipment"
+          },
+          {
+            "flowId": "read.materials-procurement-061852b376e2",
+            "occurrenceId": "sale/payroll/production/materials/device#equipment"
+          },
+          {
+            "flowId": "read.materials-procurement-65891fc29234",
+            "occurrenceId": "device#equipment"
+          },
+          {
+            "flowId": "read.payroll-agreement-08eb930ddde6",
+            "occurrenceId": "sale/payroll/production/materials/device#equipment"
+          },
+          {
+            "flowId": "read.payroll-agreement-68f097c3d75f",
+            "occurrenceId": "production/materials/device#equipment"
+          },
+          {
+            "flowId": "read.production-task-agreement-3fe42eb75d94",
+            "occurrenceId": "materials/device#equipment"
+          },
+          {
+            "flowId": "read.temporary-bank-loan-281bcb6c73fd",
+            "occurrenceId": "sale/payroll/production/materials/device#equipment"
+          },
+          {
+            "flowId": "read.temporary-bank-loan-5928b54eac50",
+            "occurrenceId": "sale/payroll/production/materials/device#equipment"
+          },
+          {
+            "flowId": "split-payment",
+            "occurrenceId": "sale/payroll/production/materials/device#equipment"
+          }
+        ],
+        "operationId": "readPurchasedEquipment",
+        "pointer": "#/paths/~1purchased-equipments~1%7BequipmentId%7D/get",
+        "routeId": "route.read.29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "sliceKey": "cap-read-route-read-29c2a598-a769-4f2d-860f--ef598270bca49e3e09d649f77c121b4786472857eb551aaeff729aa46f467e32"
+      },
+      {
+        "allowedRoles": [
+          "79ffceca-8e90-4a24-9062-883dd3c90a89"
+        ],
+        "derivedChecks": [
+          {
+            "flowId": "bank-borrowing.receipt__http__shared-account__route.read.46db05ba-a135-43db-b777-d29fce991d48__auth-unauthenticated",
+            "occurrenceId": "bank-borrowing.receipt__http__shared-account__route.read.46db05ba-a135-43db-b777-d29fce991d48__auth-unauthenticated#check"
+          },
+          {
+            "flowId": "bank-borrowing.receipt__http__shared-account__route.read.46db05ba-a135-43db-b777-d29fce991d48__cache-conditional-get",
+            "occurrenceId": "bank-borrowing.receipt__http__shared-account__route.read.46db05ba-a135-43db-b777-d29fce991d48__cache-conditional-get#check"
+          },
+          {
+            "flowId": "bank-borrowing.receipt__http__shared-account__route.read.46db05ba-a135-43db-b777-d29fce991d48__method-notAllowed",
+            "occurrenceId": "bank-borrowing.receipt__http__shared-account__route.read.46db05ba-a135-43db-b777-d29fce991d48__method-notAllowed#check"
+          },
+          {
+            "flowId": "bank-borrowing.receipt__http__shared-account__route.read.46db05ba-a135-43db-b777-d29fce991d48__resource-missing",
+            "occurrenceId": "bank-borrowing.receipt__http__shared-account__route.read.46db05ba-a135-43db-b777-d29fce991d48__resource-missing#check"
+          },
+          {
+            "flowId": "read.cash-management-09356d1559ee__http__get-1__route.read.46db05ba-a135-43db-b777-d29fce991d48__cache-conditional-get",
+            "occurrenceId": "read.cash-management-09356d1559ee__http__get-1__route.read.46db05ba-a135-43db-b777-d29fce991d48__cache-conditional-get#check"
+          }
+        ],
+        "navigation": [
+          {
+            "cardinality": "single",
+            "hrefTemplate": "/corporate-bank-accounts/{accountId}",
+            "kind": "link",
+            "rel": "self",
+            "sourceRouteId": "route.read.46db05ba-a135-43db-b777-d29fce991d48",
+            "targetRouteId": "route.read.46db05ba-a135-43db-b777-d29fce991d48",
+            "targetSliceKey": "cap-read-route-read-46db05ba-a135-43db-b777--8b9d12a6a25a2e536bfa5c694879b11921515488216baf0ce4acce1fe427c9fe",
+            "templated": true
+          }
+        ],
+        "occurrences": [
+          {
+            "flowId": "bank-borrowing.receipt",
+            "occurrenceId": "bank-borrowing.receipt#shared-account"
+          },
+          {
+            "flowId": "equity-funding.receipt",
+            "occurrenceId": "equity-funding.receipt#shared-account"
+          },
+          {
+            "flowId": "bridge-financing",
+            "occurrenceId": "sale/payroll/production/materials/device/equity#shared-account"
+          },
+          {
+            "flowId": "bridge-financing.arrears",
+            "occurrenceId": "sale/payroll/production/materials/device/equity#shared-account"
+          },
+          {
+            "flowId": "bridge-financing.draw",
+            "occurrenceId": "sale/payroll/production/materials/device/equity#shared-account"
+          },
+          {
+            "flowId": "bridge-financing.materials",
+            "occurrenceId": "sale/payroll/production/materials/device/equity#shared-account"
+          },
+          {
+            "flowId": "bridge-financing.payroll",
+            "occurrenceId": "sale/payroll/production/materials/device/equity#shared-account"
+          },
+          {
+            "flowId": "capital-to-delivery",
+            "occurrenceId": "payroll/production/materials/device/equity#shared-account"
+          },
+          {
+            "flowId": "equipment-procurement.cash-purchase",
+            "occurrenceId": "equity#shared-account"
+          },
+          {
+            "flowId": "equipment-sales.accepted-delivery",
+            "occurrenceId": "payroll/production/materials/device/equity#shared-account"
+          },
+          {
+            "flowId": "full-payment",
+            "occurrenceId": "sale/payroll/production/materials/device/equity#shared-account"
+          },
+          {
+            "flowId": "materials-procurement.credit-purchase",
+            "occurrenceId": "device/equity#shared-account"
+          },
+          {
+            "flowId": "no-payment",
+            "occurrenceId": "sale/payroll/production/materials/device/equity#shared-account"
+          },
+          {
+            "flowId": "partial-payment",
+            "occurrenceId": "sale/payroll/production/materials/device/equity#shared-account"
+          },
+          {
+            "flowId": "payroll-agreement.accrue",
+            "occurrenceId": "production/materials/device/equity#shared-account"
+          },
+          {
+            "flowId": "production-management.cost-to-payroll",
+            "occurrenceId": "production/materials/device/equity#shared-account"
+          },
+          {
+            "flowId": "production-task-agreement.batch",
+            "occurrenceId": "materials/device/equity#shared-account"
+          },
+          {
+            "flowId": "read.bank-borrowing-09356d1559ee",
+            "occurrenceId": "bank-borrowing.receipt#shared-account"
+          },
+          {
+            "flowId": "read.cash-management-09356d1559ee",
+            "occurrenceId": "bank-borrowing.receipt#shared-account"
+          },
+          {
+            "flowId": "read.cash-management-09356d1559ee",
+            "occurrenceId": "read.cash-management-09356d1559ee#get-1"
+          },
+          {
+            "flowId": "read.equipment-procurement-392f2070aac4",
+            "occurrenceId": "equity#shared-account"
+          },
+          {
+            "flowId": "read.equipment-procurement-domain-392f2070aac4",
+            "occurrenceId": "equity#shared-account"
+          },
+          {
+            "flowId": "read.equipment-procurement-domain-65891fc29234",
+            "occurrenceId": "device/equity#shared-account"
+          },
+          {
+            "flowId": "read.equipment-sales-4210ac487c3d",
+            "occurrenceId": "sale/payroll/production/materials/device/equity#shared-account"
+          },
+          {
+            "flowId": "read.equipment-sales-55896a88c339",
+            "occurrenceId": "payroll/production/materials/device/equity#shared-account"
+          },
+          {
+            "flowId": "read.equipment-sales-6802f52f9f3a",
+            "occurrenceId": "sale/payroll/production/materials/device/equity#shared-account"
+          },
+          {
+            "flowId": "read.equipment-sales-9a2e143db3ce",
+            "occurrenceId": "sale/payroll/production/materials/device/equity#shared-account"
+          },
+          {
+            "flowId": "read.equipment-sales-domain-55896a88c339",
+            "occurrenceId": "payroll/production/materials/device/equity#shared-account"
+          },
+          {
+            "flowId": "read.equity-funding-912c25f339ca",
+            "occurrenceId": "equity-funding.receipt#shared-account"
+          },
+          {
+            "flowId": "read.materials-procurement-061852b376e2",
+            "occurrenceId": "sale/payroll/production/materials/device/equity#shared-account"
+          },
+          {
+            "flowId": "read.materials-procurement-65891fc29234",
+            "occurrenceId": "device/equity#shared-account"
+          },
+          {
+            "flowId": "read.payroll-agreement-08eb930ddde6",
+            "occurrenceId": "sale/payroll/production/materials/device/equity#shared-account"
+          },
+          {
+            "flowId": "read.payroll-agreement-68f097c3d75f",
+            "occurrenceId": "production/materials/device/equity#shared-account"
+          },
+          {
+            "flowId": "read.production-task-agreement-3fe42eb75d94",
+            "occurrenceId": "materials/device/equity#shared-account"
+          },
+          {
+            "flowId": "read.temporary-bank-loan-281bcb6c73fd",
+            "occurrenceId": "sale/payroll/production/materials/device/equity#shared-account"
+          },
+          {
+            "flowId": "read.temporary-bank-loan-5928b54eac50",
+            "occurrenceId": "sale/payroll/production/materials/device/equity#shared-account"
+          },
+          {
+            "flowId": "split-payment",
+            "occurrenceId": "sale/payroll/production/materials/device/equity#shared-account"
+          }
+        ],
+        "operationId": "readCorporateBankAccount",
+        "pointer": "#/paths/~1corporate-bank-accounts~1%7BaccountId%7D/get",
+        "routeId": "route.read.46db05ba-a135-43db-b777-d29fce991d48",
+        "sliceKey": "cap-read-route-read-46db05ba-a135-43db-b777--8b9d12a6a25a2e536bfa5c694879b11921515488216baf0ce4acce1fe427c9fe"
+      },
+      {
+        "allowedRoles": [
+          "12027a38-2680-4e94-8b4c-c145e5338ff9"
+        ],
+        "derivedChecks": [
+          {
+            "flowId": "equipment-sales.accepted-delivery__http__sales-batch__route.read.50065e3f-2c40-442a-bb76-06c49ddb2230__auth-unauthenticated",
+            "occurrenceId": "equipment-sales.accepted-delivery__http__sales-batch__route.read.50065e3f-2c40-442a-bb76-06c49ddb2230__auth-unauthenticated#check"
+          },
+          {
+            "flowId": "equipment-sales.accepted-delivery__http__sales-batch__route.read.50065e3f-2c40-442a-bb76-06c49ddb2230__cache-conditional-get",
+            "occurrenceId": "equipment-sales.accepted-delivery__http__sales-batch__route.read.50065e3f-2c40-442a-bb76-06c49ddb2230__cache-conditional-get#check"
+          },
+          {
+            "flowId": "equipment-sales.accepted-delivery__http__sales-batch__route.read.50065e3f-2c40-442a-bb76-06c49ddb2230__method-notAllowed",
+            "occurrenceId": "equipment-sales.accepted-delivery__http__sales-batch__route.read.50065e3f-2c40-442a-bb76-06c49ddb2230__method-notAllowed#check"
+          },
+          {
+            "flowId": "equipment-sales.accepted-delivery__http__sales-batch__route.read.50065e3f-2c40-442a-bb76-06c49ddb2230__resource-missing",
+            "occurrenceId": "equipment-sales.accepted-delivery__http__sales-batch__route.read.50065e3f-2c40-442a-bb76-06c49ddb2230__resource-missing#check"
+          },
+          {
+            "flowId": "read.equipment-sales-domain-55896a88c339__http__get-1__route.read.50065e3f-2c40-442a-bb76-06c49ddb2230__cache-conditional-get",
+            "occurrenceId": "read.equipment-sales-domain-55896a88c339__http__get-1__route.read.50065e3f-2c40-442a-bb76-06c49ddb2230__cache-conditional-get#check"
+          }
+        ],
+        "navigation": [
+          {
+            "cardinality": "single",
+            "hrefTemplate": "/finished-equipment-sales-batches/{batchId}",
+            "kind": "link",
+            "rel": "self",
+            "sourceRouteId": "route.read.50065e3f-2c40-442a-bb76-06c49ddb2230",
+            "targetRouteId": "route.read.50065e3f-2c40-442a-bb76-06c49ddb2230",
+            "targetSliceKey": "cap-read-route-read-50065e3f-2c40-442a-bb76--f4e774e0fb1e3011a9be77b5fcfce0cf6b67283a2dee3da962fe3b8bab942bd4",
+            "templated": true
+          }
+        ],
+        "occurrences": [
+          {
+            "flowId": "bridge-financing",
+            "occurrenceId": "sale#sales-batch"
+          },
+          {
+            "flowId": "bridge-financing.arrears",
+            "occurrenceId": "sale#sales-batch"
+          },
+          {
+            "flowId": "bridge-financing.draw",
+            "occurrenceId": "sale#sales-batch"
+          },
+          {
+            "flowId": "bridge-financing.materials",
+            "occurrenceId": "sale#sales-batch"
+          },
+          {
+            "flowId": "bridge-financing.payroll",
+            "occurrenceId": "sale#sales-batch"
+          },
+          {
+            "flowId": "capital-to-delivery",
+            "occurrenceId": "equipment-sales.accepted-delivery#sales-batch"
+          },
+          {
+            "flowId": "equipment-sales.accepted-delivery",
+            "occurrenceId": "equipment-sales.accepted-delivery#sales-batch"
+          },
+          {
+            "flowId": "full-payment",
+            "occurrenceId": "sale#sales-batch"
+          },
+          {
+            "flowId": "no-payment",
+            "occurrenceId": "sale#sales-batch"
+          },
+          {
+            "flowId": "partial-payment",
+            "occurrenceId": "sale#sales-batch"
+          },
+          {
+            "flowId": "read.equipment-sales-4210ac487c3d",
+            "occurrenceId": "sale#sales-batch"
+          },
+          {
+            "flowId": "read.equipment-sales-55896a88c339",
+            "occurrenceId": "equipment-sales.accepted-delivery#sales-batch"
+          },
+          {
+            "flowId": "read.equipment-sales-6802f52f9f3a",
+            "occurrenceId": "sale#sales-batch"
+          },
+          {
+            "flowId": "read.equipment-sales-9a2e143db3ce",
+            "occurrenceId": "sale#sales-batch"
+          },
+          {
+            "flowId": "read.equipment-sales-domain-55896a88c339",
+            "occurrenceId": "equipment-sales.accepted-delivery#sales-batch"
+          },
+          {
+            "flowId": "read.equipment-sales-domain-55896a88c339",
+            "occurrenceId": "read.equipment-sales-domain-55896a88c339#get-1"
+          },
+          {
+            "flowId": "read.materials-procurement-061852b376e2",
+            "occurrenceId": "sale#sales-batch"
+          },
+          {
+            "flowId": "read.payroll-agreement-08eb930ddde6",
+            "occurrenceId": "sale#sales-batch"
+          },
+          {
+            "flowId": "read.temporary-bank-loan-281bcb6c73fd",
+            "occurrenceId": "sale#sales-batch"
+          },
+          {
+            "flowId": "read.temporary-bank-loan-5928b54eac50",
+            "occurrenceId": "sale#sales-batch"
+          },
+          {
+            "flowId": "split-payment",
+            "occurrenceId": "sale#sales-batch"
+          }
+        ],
+        "operationId": "readFinishedEquipmentSalesBatch",
+        "pointer": "#/paths/~1finished-equipment-sales-batches~1%7BbatchId%7D/get",
+        "routeId": "route.read.50065e3f-2c40-442a-bb76-06c49ddb2230",
+        "sliceKey": "cap-read-route-read-50065e3f-2c40-442a-bb76--f4e774e0fb1e3011a9be77b5fcfce0cf6b67283a2dee3da962fe3b8bab942bd4"
+      },
+      {
+        "allowedRoles": [
+          "12027a38-2680-4e94-8b4c-c145e5338ff9"
+        ],
+        "derivedChecks": [
+          {
+            "flowId": "materials-procurement.credit-purchase__http__materials__route.read.8138081f-bc36-4e34-a8ce-f941a43a0acc__auth-unauthenticated",
+            "occurrenceId": "materials-procurement.credit-purchase__http__materials__route.read.8138081f-bc36-4e34-a8ce-f941a43a0acc__auth-unauthenticated#check"
+          },
+          {
+            "flowId": "materials-procurement.credit-purchase__http__materials__route.read.8138081f-bc36-4e34-a8ce-f941a43a0acc__cache-conditional-get",
+            "occurrenceId": "materials-procurement.credit-purchase__http__materials__route.read.8138081f-bc36-4e34-a8ce-f941a43a0acc__cache-conditional-get#check"
+          },
+          {
+            "flowId": "materials-procurement.credit-purchase__http__materials__route.read.8138081f-bc36-4e34-a8ce-f941a43a0acc__method-notAllowed",
+            "occurrenceId": "materials-procurement.credit-purchase__http__materials__route.read.8138081f-bc36-4e34-a8ce-f941a43a0acc__method-notAllowed#check"
+          },
+          {
+            "flowId": "materials-procurement.credit-purchase__http__materials__route.read.8138081f-bc36-4e34-a8ce-f941a43a0acc__resource-missing",
+            "occurrenceId": "materials-procurement.credit-purchase__http__materials__route.read.8138081f-bc36-4e34-a8ce-f941a43a0acc__resource-missing#check"
+          },
+          {
+            "flowId": "read.equipment-procurement-domain-65891fc29234__http__get-1__route.read.8138081f-bc36-4e34-a8ce-f941a43a0acc__cache-conditional-get",
+            "occurrenceId": "read.equipment-procurement-domain-65891fc29234__http__get-1__route.read.8138081f-bc36-4e34-a8ce-f941a43a0acc__cache-conditional-get#check"
+          }
+        ],
+        "navigation": [
+          {
+            "cardinality": "single",
+            "hrefTemplate": "/purchased-materialses/{materialsId}",
+            "kind": "link",
+            "rel": "self",
+            "sourceRouteId": "route.read.8138081f-bc36-4e34-a8ce-f941a43a0acc",
+            "targetRouteId": "route.read.8138081f-bc36-4e34-a8ce-f941a43a0acc",
+            "targetSliceKey": "cap-read-route-read-8138081f-bc36-4e34-a8ce--44dca03a5c8f36cdd62f79029374aa0dbed66805bc412efc3c91a1e9f5d1befa",
+            "templated": true
+          }
+        ],
+        "occurrences": [
+          {
+            "flowId": "bridge-financing",
+            "occurrenceId": "sale/payroll/production/materials#materials"
+          },
+          {
+            "flowId": "bridge-financing.arrears",
+            "occurrenceId": "sale/payroll/production/materials#materials"
+          },
+          {
+            "flowId": "bridge-financing.draw",
+            "occurrenceId": "sale/payroll/production/materials#materials"
+          },
+          {
+            "flowId": "bridge-financing.materials",
+            "occurrenceId": "sale/payroll/production/materials#materials"
+          },
+          {
+            "flowId": "bridge-financing.payroll",
+            "occurrenceId": "sale/payroll/production/materials#materials"
+          },
+          {
+            "flowId": "capital-to-delivery",
+            "occurrenceId": "payroll/production/materials#materials"
+          },
+          {
+            "flowId": "equipment-sales.accepted-delivery",
+            "occurrenceId": "payroll/production/materials#materials"
+          },
+          {
+            "flowId": "full-payment",
+            "occurrenceId": "sale/payroll/production/materials#materials"
+          },
+          {
+            "flowId": "materials-procurement.credit-purchase",
+            "occurrenceId": "materials-procurement.credit-purchase#materials"
+          },
+          {
+            "flowId": "no-payment",
+            "occurrenceId": "sale/payroll/production/materials#materials"
+          },
+          {
+            "flowId": "partial-payment",
+            "occurrenceId": "sale/payroll/production/materials#materials"
+          },
+          {
+            "flowId": "payroll-agreement.accrue",
+            "occurrenceId": "production/materials#materials"
+          },
+          {
+            "flowId": "production-management.cost-to-payroll",
+            "occurrenceId": "production/materials#materials"
+          },
+          {
+            "flowId": "production-task-agreement.batch",
+            "occurrenceId": "materials#materials"
+          },
+          {
+            "flowId": "read.equipment-procurement-domain-65891fc29234",
+            "occurrenceId": "materials-procurement.credit-purchase#materials"
+          },
+          {
+            "flowId": "read.equipment-procurement-domain-65891fc29234",
+            "occurrenceId": "read.equipment-procurement-domain-65891fc29234#get-1"
+          },
+          {
+            "flowId": "read.equipment-sales-4210ac487c3d",
+            "occurrenceId": "sale/payroll/production/materials#materials"
+          },
+          {
+            "flowId": "read.equipment-sales-55896a88c339",
+            "occurrenceId": "payroll/production/materials#materials"
+          },
+          {
+            "flowId": "read.equipment-sales-6802f52f9f3a",
+            "occurrenceId": "sale/payroll/production/materials#materials"
+          },
+          {
+            "flowId": "read.equipment-sales-9a2e143db3ce",
+            "occurrenceId": "sale/payroll/production/materials#materials"
+          },
+          {
+            "flowId": "read.equipment-sales-domain-55896a88c339",
+            "occurrenceId": "payroll/production/materials#materials"
+          },
+          {
+            "flowId": "read.materials-procurement-061852b376e2",
+            "occurrenceId": "sale/payroll/production/materials#materials"
+          },
+          {
+            "flowId": "read.materials-procurement-65891fc29234",
+            "occurrenceId": "materials-procurement.credit-purchase#materials"
+          },
+          {
+            "flowId": "read.payroll-agreement-08eb930ddde6",
+            "occurrenceId": "sale/payroll/production/materials#materials"
+          },
+          {
+            "flowId": "read.payroll-agreement-68f097c3d75f",
+            "occurrenceId": "production/materials#materials"
+          },
+          {
+            "flowId": "read.production-task-agreement-3fe42eb75d94",
+            "occurrenceId": "materials#materials"
+          },
+          {
+            "flowId": "read.temporary-bank-loan-281bcb6c73fd",
+            "occurrenceId": "sale/payroll/production/materials#materials"
+          },
+          {
+            "flowId": "read.temporary-bank-loan-5928b54eac50",
+            "occurrenceId": "sale/payroll/production/materials#materials"
+          },
+          {
+            "flowId": "split-payment",
+            "occurrenceId": "sale/payroll/production/materials#materials"
+          }
+        ],
+        "operationId": "readPurchasedMaterials",
+        "pointer": "#/paths/~1purchased-materialses~1%7BmaterialsId%7D/get",
+        "routeId": "route.read.8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "sliceKey": "cap-read-route-read-8138081f-bc36-4e34-a8ce--44dca03a5c8f36cdd62f79029374aa0dbed66805bc412efc3c91a1e9f5d1befa"
+      }
+    ],
+    "reset": "Reset the test ledger and reload seeds before each independent flow, including derived flows and retries.",
+    "seeds": [
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "bank-borrowing.receipt",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "bank-borrowing.receipt#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "bridge-financing",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "sale/payroll/production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "bridge-financing",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "sale/payroll/production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "bridge-financing",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "sale/payroll/production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+        "flowId": "bridge-financing",
+        "instanceId": "finished-equipment-2026-06",
+        "path": "/finished-equipment-sales-batches/finished-equipment-2026-06",
+        "ref": "sale#sales-batch",
+        "values": {
+          "id": "finished-equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "bridge-financing.arrears",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "sale/payroll/production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "bridge-financing.arrears",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "sale/payroll/production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "bridge-financing.arrears",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "sale/payroll/production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+        "flowId": "bridge-financing.arrears",
+        "instanceId": "finished-equipment-2026-06",
+        "path": "/finished-equipment-sales-batches/finished-equipment-2026-06",
+        "ref": "sale#sales-batch",
+        "values": {
+          "id": "finished-equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "bridge-financing.draw",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "sale/payroll/production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "bridge-financing.draw",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "sale/payroll/production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "bridge-financing.draw",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "sale/payroll/production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+        "flowId": "bridge-financing.draw",
+        "instanceId": "finished-equipment-2026-06",
+        "path": "/finished-equipment-sales-batches/finished-equipment-2026-06",
+        "ref": "sale#sales-batch",
+        "values": {
+          "id": "finished-equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "bridge-financing.materials",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "sale/payroll/production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "bridge-financing.materials",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "sale/payroll/production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "bridge-financing.materials",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "sale/payroll/production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+        "flowId": "bridge-financing.materials",
+        "instanceId": "finished-equipment-2026-06",
+        "path": "/finished-equipment-sales-batches/finished-equipment-2026-06",
+        "ref": "sale#sales-batch",
+        "values": {
+          "id": "finished-equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "bridge-financing.payroll",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "sale/payroll/production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "bridge-financing.payroll",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "sale/payroll/production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "bridge-financing.payroll",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "sale/payroll/production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+        "flowId": "bridge-financing.payroll",
+        "instanceId": "finished-equipment-2026-06",
+        "path": "/finished-equipment-sales-batches/finished-equipment-2026-06",
+        "ref": "sale#sales-batch",
+        "values": {
+          "id": "finished-equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "capital-to-delivery",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "payroll/production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "capital-to-delivery",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "payroll/production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "capital-to-delivery",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "payroll/production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+        "flowId": "capital-to-delivery",
+        "instanceId": "finished-equipment-2026-06",
+        "path": "/finished-equipment-sales-batches/finished-equipment-2026-06",
+        "ref": "equipment-sales.accepted-delivery#sales-batch",
+        "values": {
+          "id": "finished-equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "equipment-procurement.cash-purchase",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "equipment-procurement.cash-purchase",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "equipment-procurement.cash-purchase#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "equipment-sales.accepted-delivery",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "payroll/production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "equipment-sales.accepted-delivery",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "payroll/production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "equipment-sales.accepted-delivery",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "payroll/production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+        "flowId": "equipment-sales.accepted-delivery",
+        "instanceId": "finished-equipment-2026-06",
+        "path": "/finished-equipment-sales-batches/finished-equipment-2026-06",
+        "ref": "equipment-sales.accepted-delivery#sales-batch",
+        "values": {
+          "id": "finished-equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "equity-funding.receipt",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "equity-funding.receipt#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "full-payment",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "sale/payroll/production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "full-payment",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "sale/payroll/production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "full-payment",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "sale/payroll/production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+        "flowId": "full-payment",
+        "instanceId": "finished-equipment-2026-06",
+        "path": "/finished-equipment-sales-batches/finished-equipment-2026-06",
+        "ref": "sale#sales-batch",
+        "values": {
+          "id": "finished-equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "materials-procurement.credit-purchase",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "materials-procurement.credit-purchase",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "materials-procurement.credit-purchase",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "materials-procurement.credit-purchase#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "no-payment",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "sale/payroll/production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "no-payment",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "sale/payroll/production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "no-payment",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "sale/payroll/production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+        "flowId": "no-payment",
+        "instanceId": "finished-equipment-2026-06",
+        "path": "/finished-equipment-sales-batches/finished-equipment-2026-06",
+        "ref": "sale#sales-batch",
+        "values": {
+          "id": "finished-equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "partial-payment",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "sale/payroll/production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "partial-payment",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "sale/payroll/production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "partial-payment",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "sale/payroll/production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+        "flowId": "partial-payment",
+        "instanceId": "finished-equipment-2026-06",
+        "path": "/finished-equipment-sales-batches/finished-equipment-2026-06",
+        "ref": "sale#sales-batch",
+        "values": {
+          "id": "finished-equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "payroll-agreement.accrue",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "payroll-agreement.accrue",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "payroll-agreement.accrue",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "production-management.cost-to-payroll",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "production-management.cost-to-payroll",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "production-management.cost-to-payroll",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "production-task-agreement.batch",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "production-task-agreement.batch",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "production-task-agreement.batch",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "read.bank-borrowing-09356d1559ee",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "bank-borrowing.receipt#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "read.cash-management-09356d1559ee",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "bank-borrowing.receipt#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "read.equipment-procurement-392f2070aac4",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "read.equipment-procurement-392f2070aac4",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "equipment-procurement.cash-purchase#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "read.equipment-procurement-domain-392f2070aac4",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "read.equipment-procurement-domain-392f2070aac4",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "equipment-procurement.cash-purchase#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "read.equipment-procurement-domain-65891fc29234",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "read.equipment-procurement-domain-65891fc29234",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "read.equipment-procurement-domain-65891fc29234",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "materials-procurement.credit-purchase#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "read.equipment-sales-4210ac487c3d",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "sale/payroll/production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "read.equipment-sales-4210ac487c3d",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "sale/payroll/production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "read.equipment-sales-4210ac487c3d",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "sale/payroll/production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+        "flowId": "read.equipment-sales-4210ac487c3d",
+        "instanceId": "finished-equipment-2026-06",
+        "path": "/finished-equipment-sales-batches/finished-equipment-2026-06",
+        "ref": "sale#sales-batch",
+        "values": {
+          "id": "finished-equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "read.equipment-sales-55896a88c339",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "payroll/production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "read.equipment-sales-55896a88c339",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "payroll/production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "read.equipment-sales-55896a88c339",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "payroll/production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+        "flowId": "read.equipment-sales-55896a88c339",
+        "instanceId": "finished-equipment-2026-06",
+        "path": "/finished-equipment-sales-batches/finished-equipment-2026-06",
+        "ref": "equipment-sales.accepted-delivery#sales-batch",
+        "values": {
+          "id": "finished-equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "read.equipment-sales-6802f52f9f3a",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "sale/payroll/production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "read.equipment-sales-6802f52f9f3a",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "sale/payroll/production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "read.equipment-sales-6802f52f9f3a",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "sale/payroll/production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+        "flowId": "read.equipment-sales-6802f52f9f3a",
+        "instanceId": "finished-equipment-2026-06",
+        "path": "/finished-equipment-sales-batches/finished-equipment-2026-06",
+        "ref": "sale#sales-batch",
+        "values": {
+          "id": "finished-equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "read.equipment-sales-9a2e143db3ce",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "sale/payroll/production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "read.equipment-sales-9a2e143db3ce",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "sale/payroll/production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "read.equipment-sales-9a2e143db3ce",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "sale/payroll/production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+        "flowId": "read.equipment-sales-9a2e143db3ce",
+        "instanceId": "finished-equipment-2026-06",
+        "path": "/finished-equipment-sales-batches/finished-equipment-2026-06",
+        "ref": "sale#sales-batch",
+        "values": {
+          "id": "finished-equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "read.equipment-sales-domain-55896a88c339",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "payroll/production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "read.equipment-sales-domain-55896a88c339",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "payroll/production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "read.equipment-sales-domain-55896a88c339",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "payroll/production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+        "flowId": "read.equipment-sales-domain-55896a88c339",
+        "instanceId": "finished-equipment-2026-06",
+        "path": "/finished-equipment-sales-batches/finished-equipment-2026-06",
+        "ref": "equipment-sales.accepted-delivery#sales-batch",
+        "values": {
+          "id": "finished-equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "read.equity-funding-912c25f339ca",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "equity-funding.receipt#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "read.materials-procurement-061852b376e2",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "sale/payroll/production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "read.materials-procurement-061852b376e2",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "sale/payroll/production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "read.materials-procurement-061852b376e2",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "sale/payroll/production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+        "flowId": "read.materials-procurement-061852b376e2",
+        "instanceId": "finished-equipment-2026-06",
+        "path": "/finished-equipment-sales-batches/finished-equipment-2026-06",
+        "ref": "sale#sales-batch",
+        "values": {
+          "id": "finished-equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "read.materials-procurement-65891fc29234",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "read.materials-procurement-65891fc29234",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "read.materials-procurement-65891fc29234",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "materials-procurement.credit-purchase#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "read.payroll-agreement-08eb930ddde6",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "sale/payroll/production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "read.payroll-agreement-08eb930ddde6",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "sale/payroll/production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "read.payroll-agreement-08eb930ddde6",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "sale/payroll/production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+        "flowId": "read.payroll-agreement-08eb930ddde6",
+        "instanceId": "finished-equipment-2026-06",
+        "path": "/finished-equipment-sales-batches/finished-equipment-2026-06",
+        "ref": "sale#sales-batch",
+        "values": {
+          "id": "finished-equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "read.payroll-agreement-68f097c3d75f",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "read.payroll-agreement-68f097c3d75f",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "read.payroll-agreement-68f097c3d75f",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "read.production-task-agreement-3fe42eb75d94",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "read.production-task-agreement-3fe42eb75d94",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "read.production-task-agreement-3fe42eb75d94",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "read.temporary-bank-loan-281bcb6c73fd",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "sale/payroll/production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "read.temporary-bank-loan-281bcb6c73fd",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "sale/payroll/production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "read.temporary-bank-loan-281bcb6c73fd",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "sale/payroll/production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+        "flowId": "read.temporary-bank-loan-281bcb6c73fd",
+        "instanceId": "finished-equipment-2026-06",
+        "path": "/finished-equipment-sales-batches/finished-equipment-2026-06",
+        "ref": "sale#sales-batch",
+        "values": {
+          "id": "finished-equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "read.temporary-bank-loan-5928b54eac50",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "sale/payroll/production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "read.temporary-bank-loan-5928b54eac50",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "sale/payroll/production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "read.temporary-bank-loan-5928b54eac50",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "sale/payroll/production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+        "flowId": "read.temporary-bank-loan-5928b54eac50",
+        "instanceId": "finished-equipment-2026-06",
+        "path": "/finished-equipment-sales-batches/finished-equipment-2026-06",
+        "ref": "sale#sales-batch",
+        "values": {
+          "id": "finished-equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "split-payment",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "sale/payroll/production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "split-payment",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "sale/payroll/production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "split-payment",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "sale/payroll/production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+        "flowId": "split-payment",
+        "instanceId": "finished-equipment-2026-06",
+        "path": "/finished-equipment-sales-batches/finished-equipment-2026-06",
+        "ref": "sale#sales-batch",
+        "values": {
+          "id": "finished-equipment-2026-06"
+        }
+      }
+    ]
+  },
+  "kind": "ImplementationDomainResources",
+  "source": {
+    "kind": "publication",
+    "modelDigest": "sha256:36a6aede21392099b82dbffb1147fd2620ce9fbe91012280c299be78218dee8c",
+    "modelId": "model-my0vyop5",
+    "planDigest": "sha256:be167595edec27b0efb3da062b4a5f184be87eaff979882d21ee2108dc06a2a6",
+    "policyDigest": "sha256:69a5b2235e1bfdaa9bd1190afe7930de858591e82e4ae59629ca50e61c42c661"
+  }
+}

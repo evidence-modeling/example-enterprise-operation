@@ -1,0 +1,40 @@
+meta {
+  name: bridge-financing.payroll__neg__pay__state-duplicate-singleton#reject
+  type: http
+  seq: 212
+}
+
+post {
+  url: {{host}}/payroll-termses/{{capture_337_184_1}}/payroll-wage-payable/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_f9a29a72ecff4517}}
+  x-evidence-asof: {{asOf_44}}
+}
+
+body:json {
+  {
+    "paid_fen": 20000000,
+    "payment_reference": "SIM-BRIDGE-PAYROLL"
+  }
+}
+
+assert {
+  res.status: eq 409
+  res.body?.code: eq "state.conflict"
+  res.body?.status: eq 409
+  res.body?.type: eq "https://evidence.local/problems/state.conflict"
+}
+
+tests {
+  evidenceChecks.response(409);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

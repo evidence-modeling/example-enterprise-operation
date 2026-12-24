@@ -1,0 +1,40 @@
+meta {
+  name: sale#deliver#discover
+  type: http
+  seq: 190
+}
+
+get {
+  url: {{host}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_0f6cce20e6dedbf8}}
+  x-evidence-asof: {{asOf_33}}
+}
+
+vars:post-response {
+  address_352_190: req.getUrl()
+  address_352_190_1: res.body?._links?.["ev:confirm-equipment-sales-delivery"]
+}
+
+assert {
+  res.status: eq 200
+  res.body?.requestState: eq "open"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_352_189", "address_352_189_1", null);
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self","curies","ev:contract","ev:confirm-equipment-sales-delivery"],"curieHref":"https://evidence.local/rels/{rel}"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

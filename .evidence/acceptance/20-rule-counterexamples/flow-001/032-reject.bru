@@ -1,0 +1,40 @@
+meta {
+  name: rule__production-task.issue-after-receipt__issue-two-of-one#reject
+  type: http
+  seq: 32
+}
+
+post {
+  url: {{host}}/task-material-requests/{{capture_42_30_1}}/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_a9673baf18856ce7}}
+  x-evidence-asof: {{asOf_22}}
+}
+
+body:json {
+  {
+    "issued_batches": 2
+  }
+}
+
+assert {
+  res.status: eq 409
+  res.body?.code: eq "guard.rejected"
+  res.body?.failedRuleRef: eq "production-task.issue-after-receipt"
+  res.body?.status: eq 409
+  res.body?.type: eq "https://evidence.local/problems/guard.rejected"
+}
+
+tests {
+  evidenceChecks.response(409);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

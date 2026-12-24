@@ -1,0 +1,37 @@
+meta {
+  name: no-payment__neg__review__state-duplicate-singleton#reject
+  type: http
+  seq: 200
+}
+
+post {
+  url: {{host}}/equipment-sales-termses/{{capture_297_187_1}}/sales-payment-request/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
+  x-evidence-asof: {{asOf_37}}
+}
+
+body:json {
+  {}
+}
+
+assert {
+  res.status: eq 409
+  res.body?.code: eq "state.conflict"
+  res.body?.status: eq 409
+  res.body?.type: eq "https://evidence.local/problems/state.conflict"
+}
+
+tests {
+  evidenceChecks.response(409);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

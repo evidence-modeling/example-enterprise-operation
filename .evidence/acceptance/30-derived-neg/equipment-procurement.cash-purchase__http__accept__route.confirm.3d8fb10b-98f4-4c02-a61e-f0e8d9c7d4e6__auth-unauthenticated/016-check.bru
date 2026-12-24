@@ -1,0 +1,43 @@
+meta {
+  name: equipment-procurement.cash-purchase__http__accept__route.confirm.3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6__auth-unauthenticated#check
+  type: http
+  seq: 16
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_14}}
+}
+
+body:json {
+  {
+    "acceptance_reference": "SIM-EQP-ACCEPT-001",
+    "asset_reference": "FA-2026-06-001"
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_131_15", "address_131_15_1", "ev:confirm-equipment-acceptance", null, {"equipmentPurchaseRequestId":"capture_131_14_1"});
+}
+
+tests {
+  evidenceChecks.response(401);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

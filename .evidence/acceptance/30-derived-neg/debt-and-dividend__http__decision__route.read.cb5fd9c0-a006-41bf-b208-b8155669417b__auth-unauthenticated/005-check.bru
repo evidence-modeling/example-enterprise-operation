@@ -1,0 +1,36 @@
+meta {
+  name: debt-and-dividend__http__decision__route.read.cb5fd9c0-a006-41bf-b208-b8155669417b__auth-unauthenticated#check
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{host}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_9}}
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_88_4", "address_88_4_1", null);
+}
+
+tests {
+  evidenceChecks.response(401);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

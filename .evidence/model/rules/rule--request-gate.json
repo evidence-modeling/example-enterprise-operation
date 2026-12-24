@@ -1,0 +1,22 @@
+{
+  "type": "rule",
+  "id": "dividend.request-gate",
+  "label": "凭正额分配决议请款",
+  "description": "具备明确决议和正额批准才可请求支付，在发起时按贷款到期状态核验金额。",
+  "bindings": {
+    "d": {
+      "ref": "cb5fd9c0-a006-41bf-b208-b8155669417b"
+    },
+    "q": {
+      "ref": "77871e17-e8fe-49c0-8c15-ad1ee200bf3c"
+    }
+  },
+  "expression": "has(d.resolution_reference) && size(d.resolution_reference) > 0 && d.approved_fen > 0 && q.started_at >= d.confirmed_at && d.approved_fen <= d.distributable_profit_fen && d.approved_fen <= d.opening_cash_fen - (q.started_at >= d.loan_due_at ? d.unpaid_principal_fen : 0)",
+  "resultType": "bool",
+  "trigger": {
+    "event": "before_emit",
+    "subjectRef": "77871e17-e8fe-49c0-8c15-ad1ee200bf3c"
+  },
+  "kind": "precondition",
+  "contextRef": "9a9598d0-960a-463d-9e6d-f4d444490fa6"
+}

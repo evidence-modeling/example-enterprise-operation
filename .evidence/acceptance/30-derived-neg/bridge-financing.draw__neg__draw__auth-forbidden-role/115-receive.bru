@@ -1,0 +1,50 @@
+meta {
+  name: materials#receive
+  type: http
+  seq: 115
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_b02dbdb041994f87}}
+  x-evidence-asof: {{asOf_18}}
+}
+
+body:json {
+  {
+    "received_batches": 1,
+    "warehouse_receipt_reference": "SIM-MAT-IN-001"
+  }
+}
+
+vars:post-response {
+  address_308_115: req.getUrl()
+  address_308_115_1: res.body?._links?.["ev:request-materials-payable"]
+  identity_308_115: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.received_batches: eq 1
+  res.body?.warehouse_receipt_reference: eq "SIM-MAT-IN-001"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_308_114", "address_308_114_1", "ev:confirm-materials-receipt", null, {"materialsPurchaseRequestId":"capture_308_113_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract","ev:request","ev:request-materials-payable"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-06-08T10:00:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

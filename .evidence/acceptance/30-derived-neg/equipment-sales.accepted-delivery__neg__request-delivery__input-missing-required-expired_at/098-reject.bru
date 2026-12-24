@@ -1,0 +1,39 @@
+meta {
+  name: equipment-sales.accepted-delivery__neg__request-delivery__input-missing-required-expired_at#reject
+  type: http
+  seq: 98
+}
+
+post {
+  url: {{host}}/equipment-sales-termses/{{capture_260_96_1}}/equipment-sales-delivery-request
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
+  x-evidence-asof: {{asOf_32}}
+}
+
+body:json {
+  {}
+}
+
+assert {
+  res.status: eq 422
+  res.body?.code: eq "input.invalid"
+  res.body?.errors?.[0]?.code: eq "input.invalid"
+  res.body?.errors?.[0]?.pointer: eq "/expired_at"
+  res.body?.status: eq 422
+  res.body?.type: eq "https://evidence.local/problems/input.invalid"
+}
+
+tests {
+  evidenceChecks.response(422);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

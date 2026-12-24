@@ -1,0 +1,39 @@
+meta {
+  name: no-payment__neg__request__auth-forbidden-role#reject
+  type: http
+  seq: 197
+}
+
+post {
+  url: {{host}}/equipment-sales-termses/{{capture_282_187_1}}/sales-payment-request
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
+  x-evidence-asof: {{asOf_36}}
+}
+
+body:json {
+  {
+    "expired_at": "2026-07-08T10:00:00+08:00"
+  }
+}
+
+assert {
+  res.status: eq 403
+  res.body?.code: eq "role.forbidden"
+  res.body?.status: eq 403
+  res.body?.type: eq "https://evidence.local/problems/role.forbidden"
+}
+
+tests {
+  evidenceChecks.response(403);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

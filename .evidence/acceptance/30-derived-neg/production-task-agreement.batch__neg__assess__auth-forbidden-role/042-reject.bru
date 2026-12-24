@@ -1,0 +1,39 @@
+meta {
+  name: production-task-agreement.batch__neg__assess__auth-forbidden-role#reject
+  type: http
+  seq: 42
+}
+
+post {
+  url: {{host}}/task-wage-requests/{{capture_213_40_1}}/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_a9673baf18856ce7}}
+  x-evidence-asof: {{asOf_26}}
+}
+
+body:json {
+  {
+    "wage_fen": 20000000
+  }
+}
+
+assert {
+  res.status: eq 403
+  res.body?.code: eq "role.forbidden"
+  res.body?.status: eq 403
+  res.body?.type: eq "https://evidence.local/problems/role.forbidden"
+}
+
+tests {
+  evidenceChecks.response(403);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

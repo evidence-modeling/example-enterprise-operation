@@ -1,0 +1,40 @@
+meta {
+  name: bridge-financing.materials#pay#discover
+  type: http
+  seq: 207
+}
+
+get {
+  url: {{host}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2e055434b428483b}}
+  x-evidence-asof: {{asOf_43}}
+}
+
+vars:post-response {
+  address_335_207: req.getUrl()
+  address_335_207_1: res.body?._links?.["ev:confirm-materials-payment"]
+}
+
+assert {
+  res.status: eq 200
+  res.body?.requestState: eq "open"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_335_117", "address_335_117_1", null);
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self","curies","ev:contract","ev:confirm-materials-payment"],"curieHref":"https://evidence.local/rels/{rel}"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

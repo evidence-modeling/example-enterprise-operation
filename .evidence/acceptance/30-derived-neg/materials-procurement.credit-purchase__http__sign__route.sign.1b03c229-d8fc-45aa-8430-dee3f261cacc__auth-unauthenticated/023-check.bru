@@ -1,0 +1,38 @@
+meta {
+  name: materials-procurement.credit-purchase__http__sign__route.sign.1b03c229-d8fc-45aa-8430-dee3f261cacc__auth-unauthenticated#check
+  type: http
+  seq: 23
+}
+
+post {
+  url: {{host}}/materials-agreements
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_16}}
+}
+
+body:json {
+  {
+    "price_fen": 60000000
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+tests {
+  evidenceChecks.response(401, {"forbidden":["ev:request-materials-payable"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

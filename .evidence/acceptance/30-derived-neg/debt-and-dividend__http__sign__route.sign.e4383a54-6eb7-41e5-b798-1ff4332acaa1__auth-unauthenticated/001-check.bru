@@ -1,0 +1,38 @@
+meta {
+  name: debt-and-dividend__http__sign__route.sign.e4383a54-6eb7-41e5-b798-1ff4332acaa1__auth-unauthenticated#check
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{host}}/dividend-termses
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_7}}
+}
+
+body:json {
+  {
+    "distribution_terms": "先预留到期未偿本金。仅凭明确有效的分配决议，在可用现金和核定可分利润内付款，并凭银行扣款回执确认实付。未支付利润留存。"
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+tests {
+  evidenceChecks.response(401, {"forbidden":["ev:request-dividend-payment-request"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

@@ -1,0 +1,70 @@
+{
+  "type": "entity",
+  "id": "d972eea4-61dc-4365-b494-d2a4e79a349a",
+  "key": "dividend-paid",
+  "kind": "fulfillment_confirmation",
+  "category": "evidence",
+  "label": "利润分配实付凭证",
+  "name": "Dividend Payment Confirmation",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "paid_fen",
+      "label": "实际支付（分）",
+      "meaning": "银行实际扣账的分配金额。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "bank_reference",
+      "label": "银行扣款流水",
+      "meaning": "同笔分配实际扣账的银行回执编号。",
+      "valueType": "string",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "retained_profit_fen",
+      "label": "实付后留存利润（分）",
+      "meaning": "期初核定可分利润扣除实际分配。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "derivedByRuleRef": "dividend.retained-profit"
+    },
+    {
+      "name": "cash_after_payment_fen",
+      "label": "实付后现金（分）",
+      "meaning": "期初核对现金扣除实际分配。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "derivedByRuleRef": "dividend.cash-after-payment"
+    },
+    {
+      "name": "confirmed_at",
+      "label": "发生时间",
+      "meaning": "该凭证的业务发生时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence"
+    }
+  ],
+  "contextRef": "9a9598d0-960a-463d-9e6d-f4d444490fa6",
+  "responsibleRoleRef": "e1f6d52e-15bb-43f7-b4ca-dd820792bc96",
+  "stage": "fulfillment"
+}

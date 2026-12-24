@@ -1,0 +1,40 @@
+meta {
+  name: bank-borrowing.receipt__neg__credit__auth-forbidden-role#reject
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{host}}/loan-agreements/{{capture_85_2_1}}/drawdown-request/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_175415e6203a7131}}
+  x-evidence-asof: {{asOf_3}}
+}
+
+body:json {
+  {
+    "credit_reference": "SIM-LOAN-001",
+    "credited_fen": 50000000
+  }
+}
+
+assert {
+  res.status: eq 403
+  res.body?.code: eq "role.forbidden"
+  res.body?.status: eq 403
+  res.body?.type: eq "https://evidence.local/problems/role.forbidden"
+}
+
+tests {
+  evidenceChecks.response(403);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

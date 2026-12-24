@@ -1,0 +1,31 @@
+meta {
+  name: read.bank-borrowing-09356d1559ee__http__get-11__route.read.1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc__cache-conditional-get#check
+  type: http
+  seq: 18
+}
+
+get {
+  url: {{host}}/loan-credits/{{capture_135_5_1}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  If-None-Match: {{conditional_etag_135_17}}
+  Authorization: Bearer {{auth_primary_175415e6203a7131}}
+  x-evidence-asof: {{asOf_3}}
+}
+
+assert {
+  res.status: eq 304
+}
+
+tests {
+  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_135_17"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

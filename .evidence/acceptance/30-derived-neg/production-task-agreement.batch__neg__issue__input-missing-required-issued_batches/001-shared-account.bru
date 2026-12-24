@@ -1,0 +1,37 @@
+meta {
+  name: materials/device/equity#shared-account
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{host}}/corporate-bank-accounts/yuanshan-main-account
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_175415e6203a7131}}
+  x-evidence-asof: {{asOf_4}}
+}
+
+vars:post-response {
+  capture_192_1_1: res.body?.id
+}
+
+assert {
+  res.status: eq 200
+  res.body?.id: eq "yuanshan-main-account"
+  res.body?.opening_balance_fen: eq 0
+  res.body?.overdraft_allowed: eq false
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true}});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

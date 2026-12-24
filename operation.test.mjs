@@ -3,7 +3,7 @@ import { execFileSync } from 'node:child_process';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { openLedger } from './ledger.mjs';
-import { collections, liquidity } from './collections.mjs';
+import { collections, distribution, liquidity } from './collections.mjs';
 
 const wan = 1_000_000;
 const day = 86_400_000;
@@ -93,6 +93,45 @@ test('收入与成本只在合格验收确认，利润来源为系统派生字�
   assert.equal(accepted.profit_fen, revenue - cost);
 });
 
+test('偿债与分配分别核对原贷款、可用余额、利润与股东决议', () => {
+  const dividend = 'debt-and-dividend';
+  const repayment = card('bridge-financing', 'repay');
+  const maturity = card(dividend + '.debt-due', 'decision');
+  const retained = card(dividend + '.no-resolution', 'decision');
+  const approved = card(dividend, 'decision');
+  for (const decision of [maturity, retained, approved]) {
+    assert.equal(decision.opening_cash_fen, repayment.cash_fen);
+    assert.equal(decision.unpaid_principal_fen, loan.credited_fen);
+    assert.equal(decision.distributable_profit_fen, accepted.profit_fen);
+  }
+  assert.equal(maturity.debt_gap_fen, 10 * wan);
+  assert.equal(maturity.available_cash_fen, 0);
+  assert.equal(maturity.approved_fen, 0);
+  assert.equal(retained.available_cash_fen, 40 * wan);
+  assert.equal(retained.resolution_reference, undefined);
+  assert.equal(retained.approved_fen, 0);
+  const paid = card(dividend, 'pay');
+  assert.equal(paid.paid_fen, approved.approved_fen);
+  const after = distribution({ decision: approved.resolution_reference,
+    conditionsMet: approved.due_principal_fen === 0, retained: accepted.profit_fen,
+    cash: repayment.cash_fen, due: approved.due_principal_fen, amount: paid.paid_fen });
+  assert.equal(after.cash, paid.cash_after_payment_fen);
+  assert.equal(after.retained, paid.retained_profit_fen);
+  assert.deepEqual(after, { cash: 35 * wan, retained: 15 * wan });
+});
+
+test('到期零回款：没有银行回单，欠款和支付义务仍然存在', () => {
+  const unpaid = stories.find(s => s.flowId === 'no-payment');
+  assert.deepEqual(unpaid.scenes.map(s => s.stepId), ['request', 'review']);
+  const review = card('no-payment', 'review');
+  assert.equal(Date.parse(review.confirmed_at), deadline);
+  assert.equal(review.collected_fen, 0);
+  assert.equal(review.outstanding_fen, revenue);
+  assert.equal(review.underpaid_at_deadline, true);
+  assert.equal(review.cash_fen, equipment.cash_after_payment_fen);
+  assert.equal(review.due_fen, supplier.payable_fen + wages);
+  assert.equal(review.funding_gap_fen, 60 * wan);
+});
 for (const flow of ['full-payment', 'split-payment', 'partial-payment']) {
   test(flow, t => {
     const { book, cash } = delivery(t);

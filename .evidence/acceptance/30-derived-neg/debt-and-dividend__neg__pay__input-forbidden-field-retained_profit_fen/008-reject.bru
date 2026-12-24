@@ -1,0 +1,43 @@
+meta {
+  name: debt-and-dividend__neg__pay__input-forbidden-field-retained_profit_fen#reject
+  type: http
+  seq: 8
+}
+
+post {
+  url: {{host}}/dividend-payment-requests/{{capture_107_6_1}}/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_0a35856f20b0ed37}}
+  x-evidence-asof: {{asOf_11}}
+}
+
+body:json {
+  {
+    "bank_reference": "SIM-DIVIDEND-DEBIT-001",
+    "paid_fen": 5000000,
+    "retained_profit_fen": "forged-value"
+  }
+}
+
+assert {
+  res.status: eq 422
+  res.body?.code: eq "input.forbiddenField"
+  res.body?.errors?.[0]?.code: eq "input.forbiddenField"
+  res.body?.errors?.[0]?.pointer: eq "/retained_profit_fen"
+  res.body?.status: eq 422
+  res.body?.type: eq "https://evidence.local/problems/input.forbiddenField"
+}
+
+tests {
+  evidenceChecks.response(422);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

@@ -3,12 +3,7 @@
   "id": "capital-to-delivery",
   "title": "从筹资到整批设备销售验收",
   "rootStoryId": "equipment-sales.accepted-delivery",
-  "prerequisiteBindings": [
-    {
-      "targetRef": "production-task-agreement.batch#materials",
-      "stepId": "payable"
-    }
-  ],
+  "prerequisiteBindings": [],
   "roleBindings": [],
-  "description": "引用既有股东出资到账、银行放款到账和设备付款凭证，沿原料验收入库与应付、生产完工、工资应付回放至客户验收。销售交付和验收共同引用同一完工入库确认。"
+  "description": "沿股东出资、银行放款、设备付款、原料验收入库与应付、生产完工和工资应付回放至客户验收。销售交付和验收共同引用同一完工入库确认。"
 }

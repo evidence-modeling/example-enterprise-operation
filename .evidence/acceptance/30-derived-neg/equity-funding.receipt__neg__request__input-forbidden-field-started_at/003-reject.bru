@@ -1,0 +1,42 @@
+meta {
+  name: equity-funding.receipt__neg__request__input-forbidden-field-started_at#reject
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{host}}/equity-agreements/{{capture_76_2_1}}/contribution-request
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_b8ffec92cf724403}}
+  x-evidence-asof: {{asOf_5}}
+}
+
+body:json {
+  {
+    "expired_at": "2026-06-01T17:00:00+08:00",
+    "started_at": "forged-value"
+  }
+}
+
+assert {
+  res.status: eq 422
+  res.body?.code: eq "input.forbiddenField"
+  res.body?.errors?.[0]?.code: eq "input.forbiddenField"
+  res.body?.errors?.[0]?.pointer: eq "/started_at"
+  res.body?.status: eq 422
+  res.body?.type: eq "https://evidence.local/problems/input.forbiddenField"
+}
+
+tests {
+  evidenceChecks.response(422);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

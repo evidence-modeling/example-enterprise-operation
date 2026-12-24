@@ -1,0 +1,47 @@
+meta {
+  name: sale/payroll/production#task
+  type: http
+  seq: 124
+}
+
+post {
+  url: {{host}}/production-task-termses
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_03b0c095155fa68b}}
+  x-evidence-asof: {{asOf_20}}
+}
+
+body:json {
+  {
+    "task_number": "SIM-PROD-2026-06"
+  }
+}
+
+vars:post-response {
+  capture_362_124_1: res.body?.id
+  address_362_124: req.getUrl()
+  address_362_124_1: res.body?._links?.["ev:request-task-material-request"]
+  address_362_124_2: res.headers.location
+  address_362_124_3: res.body?._links?.["ev:request-task-finish-request"]
+  identity_362_124: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.task_number: eq "SIM-PROD-2026-06"
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","collection","ev:child-task-finish-requests","ev:child-task-hours-requests","ev:child-task-material-requests","ev:child-task-wage-requests","ev:request-task-finish-request","ev:request-task-material-request"],"forbidden":["ev:request-task-hours-request","ev:request-task-wage-request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"signed_at\"]", () => res.body?.signed_at, () => "2026-06-09T08:30:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

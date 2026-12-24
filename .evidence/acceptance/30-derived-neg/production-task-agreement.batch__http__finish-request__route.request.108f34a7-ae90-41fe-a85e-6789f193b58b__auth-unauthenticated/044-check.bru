@@ -1,0 +1,42 @@
+meta {
+  name: production-task-agreement.batch__http__finish-request__route.request.108f34a7-ae90-41fe-a85e-6789f193b58b__auth-unauthenticated#check
+  type: http
+  seq: 44
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_27}}
+}
+
+body:json {
+  {
+    "expired_at": "2026-06-16T17:00:00+08:00"
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_221_29", "address_221_29_3", "ev:request-task-finish-request", null, {"contractId":"capture_221_29_1"});
+}
+
+tests {
+  evidenceChecks.response(401, {"forbidden":["ev:confirm-task-finished-receipt"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

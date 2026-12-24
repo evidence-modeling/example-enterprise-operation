@@ -1,0 +1,43 @@
+meta {
+  name: bank-borrowing.receipt__http__credit__route.confirm.1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc__auth-unauthenticated#check
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_3}}
+}
+
+body:json {
+  {
+    "credit_reference": "SIM-LOAN-001",
+    "credited_fen": 50000000
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_87_4", "address_87_4_1", "ev:confirm-loan-credit", null, {"contractId":"capture_87_2_1"});
+}
+
+tests {
+  evidenceChecks.response(401);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

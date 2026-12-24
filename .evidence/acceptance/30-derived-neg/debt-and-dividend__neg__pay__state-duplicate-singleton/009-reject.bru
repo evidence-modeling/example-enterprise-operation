@@ -1,0 +1,40 @@
+meta {
+  name: debt-and-dividend__neg__pay__state-duplicate-singleton#reject
+  type: http
+  seq: 9
+}
+
+post {
+  url: {{host}}/dividend-payment-requests/{{capture_109_6_1}}/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_0a35856f20b0ed37}}
+  x-evidence-asof: {{asOf_11}}
+}
+
+body:json {
+  {
+    "bank_reference": "SIM-DIVIDEND-DEBIT-001",
+    "paid_fen": 5000000
+  }
+}
+
+assert {
+  res.status: eq 409
+  res.body?.code: eq "state.conflict"
+  res.body?.status: eq 409
+  res.body?.type: eq "https://evidence.local/problems/state.conflict"
+}
+
+tests {
+  evidenceChecks.response(409);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

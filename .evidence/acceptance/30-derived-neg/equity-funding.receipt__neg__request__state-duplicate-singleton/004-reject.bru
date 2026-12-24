@@ -1,0 +1,39 @@
+meta {
+  name: equity-funding.receipt__neg__request__state-duplicate-singleton#reject
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{host}}/equity-agreements/{{capture_84_2_1}}/contribution-request
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_b8ffec92cf724403}}
+  x-evidence-asof: {{asOf_5}}
+}
+
+body:json {
+  {
+    "expired_at": "2026-06-01T17:00:00+08:00"
+  }
+}
+
+assert {
+  res.status: eq 409
+  res.body?.code: eq "state.conflict"
+  res.body?.status: eq 409
+  res.body?.type: eq "https://evidence.local/problems/state.conflict"
+}
+
+tests {
+  evidenceChecks.response(409);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

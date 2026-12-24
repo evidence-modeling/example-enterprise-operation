@@ -1,0 +1,43 @@
+meta {
+  name: debt-and-dividend__http__decision__route.confirm.cb5fd9c0-a006-41bf-b208-b8155669417b__auth-unauthenticated#check
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_9}}
+}
+
+body:json {
+  {
+    "approved_fen": 5000000,
+    "resolution_reference": "SIM-DIVIDEND-RESOLUTION-001"
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_79_3", "address_79_3_1", "ev:confirm-dividend-decision", null, {"dividendReviewRequestId":"capture_79_2_1"});
+}
+
+tests {
+  evidenceChecks.response(401);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

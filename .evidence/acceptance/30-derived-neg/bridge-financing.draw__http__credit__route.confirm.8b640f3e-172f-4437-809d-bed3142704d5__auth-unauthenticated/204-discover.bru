@@ -1,0 +1,40 @@
+meta {
+  name: bridge-financing.draw#credit#discover
+  type: http
+  seq: 204
+}
+
+get {
+  url: {{host}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_9284edbc6a84132f}}
+  x-evidence-asof: {{asOf_42}}
+}
+
+vars:post-response {
+  address_316_204: req.getUrl()
+  address_316_204_1: res.body?._links?.["ev:confirm-temporary-credit"]
+}
+
+assert {
+  res.status: eq 200
+  res.body?.requestState: eq "open"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_316_203", "address_316_203_1", null);
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self","curies","ev:contract","ev:confirm-temporary-credit"],"curieHref":"https://evidence.local/rels/{rel}"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

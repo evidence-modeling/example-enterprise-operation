@@ -1,0 +1,40 @@
+meta {
+  name: payroll/production#assess#discover
+  type: http
+  seq: 174
+}
+
+get {
+  url: {{host}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_03b0c095155fa68b}}
+  x-evidence-asof: {{asOf_26}}
+}
+
+vars:post-response {
+  address_326_174: req.getUrl()
+  address_326_174_1: res.body?._links?.["ev:confirm-task-wage-assessment"]
+}
+
+assert {
+  res.status: eq 200
+  res.body?.requestState: eq "open"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_326_173", "address_326_173_1", null);
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self","curies","ev:contract","ev:confirm-task-wage-assessment"],"curieHref":"https://evidence.local/rels/{rel}"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

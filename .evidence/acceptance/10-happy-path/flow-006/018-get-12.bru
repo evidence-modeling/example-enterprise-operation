@@ -1,0 +1,30 @@
+meta {
+  name: read.equity-funding-912c25f339ca#get-12
+  type: http
+  seq: 18
+}
+
+get {
+  url: {{host}}/equity-agreements/{{capture_9_2_1}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_b8ffec92cf724403}}
+  x-evidence-asof: {{asOf_6}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

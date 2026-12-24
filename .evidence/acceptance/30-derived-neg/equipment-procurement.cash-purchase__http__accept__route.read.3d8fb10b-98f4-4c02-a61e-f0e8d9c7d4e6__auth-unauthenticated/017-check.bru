@@ -1,0 +1,36 @@
+meta {
+  name: equipment-procurement.cash-purchase__http__accept__route.read.3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6__auth-unauthenticated#check
+  type: http
+  seq: 17
+}
+
+get {
+  url: {{host}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_14}}
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_134_16", "address_134_16_1", null);
+}
+
+tests {
+  evidenceChecks.response(401);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

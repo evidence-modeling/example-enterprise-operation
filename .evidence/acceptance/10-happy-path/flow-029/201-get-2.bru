@@ -1,0 +1,30 @@
+meta {
+  name: read.equipment-sales-9a2e143db3ce#get-2
+  type: http
+  seq: 201
+}
+
+get {
+  url: {{host}}/equipment-sales-termses/{{capture_32_187_1}}/sales-payment-request
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_0f6cce20e6dedbf8}}
+  x-evidence-asof: {{asOf_37}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

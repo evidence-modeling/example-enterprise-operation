@@ -1,0 +1,12 @@
+{
+  "type": "relationship",
+  "id": "relation.dividend-review-request-uses-dividend-terms",
+  "kind": "references",
+  "sourceRef": "46e2f6cc-352a-4bca-ad1b-4eed45a543ba",
+  "targetRef": "e4383a54-6eb7-41e5-b798-1ff4332acaa1",
+  "label": "请求依据根合同",
+  "targetCardinality": {
+    "min": 1,
+    "max": 1
+  }
+}

@@ -1,0 +1,34 @@
+meta {
+  name: read.equipment-sales-9a2e143db3ce__http__get-3__route.read-from-03ac2707-4c1d-4df9-9d5c-fad5cd1bddde.931e651b-6f12-4eee-bcb8-04742c60b935__cache-conditional-get#check#initial
+  type: http
+  seq: 202
+}
+
+get {
+  url: {{host}}/equipment-sales-termses/{{capture_305_187_1}}/sales-payment-request/confirmation
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
+  x-evidence-asof: {{asOf_37}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+script:post-response {
+  bru.setVar("conditional_etag_305_202", res.getHeader("etag"));
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true},"initialEtag":true});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

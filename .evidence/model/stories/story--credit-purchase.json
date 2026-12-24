@@ -6,14 +6,9 @@
   "primaryContextRef": "f7e68279-7798-456b-9f25-13214263a672",
   "prerequisites": [
     {
-      "storyId": "equity-funding.receipt",
-      "stepId": "credit",
-      "alias": "equity"
-    },
-    {
-      "storyId": "bank-borrowing.receipt",
-      "stepId": "credit",
-      "alias": "loan"
+      "storyId": "equipment-procurement.cash-purchase",
+      "stepId": "pay",
+      "alias": "device"
     }
   ],
   "description": "模拟演练，会计期为2026年6月。两笔筹资到账后，远山制造赊购一批原材料，实际验收入库确认应付60000000分，30天到期，本期样本未付款、现金不减少。交货计划截止为演练占位。",

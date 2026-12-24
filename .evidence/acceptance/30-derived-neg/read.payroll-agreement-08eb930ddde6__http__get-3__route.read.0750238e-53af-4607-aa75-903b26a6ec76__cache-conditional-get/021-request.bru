@@ -1,0 +1,50 @@
+meta {
+  name: sale/production/materials/device/loan#request
+  type: http
+  seq: 21
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_175415e6203a7131}}
+  x-evidence-asof: {{asOf_2}}
+}
+
+body:json {
+  {
+    "expired_at": "2026-06-02T17:00:00+08:00"
+  }
+}
+
+vars:post-response {
+  capture_346_21_1: res.body?.id
+  address_346_21: req.getUrl()
+  address_346_21_1: res.headers.location
+  identity_346_21: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.requested_fen: eq 50000000
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_346_20", "address_346_20_1", "ev:request-drawdown-request", null, {"contractId":"capture_346_20_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract"],"forbidden":["ev:confirm-loan-credit"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"expired_at\"]", () => res.body?.expired_at, () => "2026-06-02T17:00:00+08:00", false);
+  evidenceChecks.value("$[\"started_at\"]", () => res.body?.started_at, () => "2026-06-02T09:30:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

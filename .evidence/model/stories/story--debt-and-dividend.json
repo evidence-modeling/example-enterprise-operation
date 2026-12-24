@@ -1,0 +1,112 @@
+{
+  "type": "story",
+  "id": "debt-and-dividend",
+  "title": "原贷款未到期，按决议支付利润分配",
+  "kind": "primary",
+  "primaryContextRef": "9a9598d0-960a-463d-9e6d-f4d444490fa6",
+  "description": "模拟演练。独立期初快照由人工核对 bridge-financing#repay 结余、客户合格验收确认利润及原借款约定和未偿状态，按核定值录入。原贷款到期时点为本例假设。",
+  "steps": [
+    {
+      "id": "sign",
+      "sequence": 1,
+      "actorRef": "e1f6d52e-15bb-43f7-b4ca-dd820792bc96",
+      "activity": "签署",
+      "workObjectRef": "e4383a54-6eb7-41e5-b798-1ff4332acaa1",
+      "targetActorRef": "b9723a5c-d8fe-46d4-becf-c5100a82f189",
+      "asOf": "2026-07-24T09:00:00+08:00",
+      "basedOn": [],
+      "values": {
+        "distribution_terms": "先预留到期未偿本金。仅凭明确有效的分配决议，在可用现金和核定可分利润内付款，并凭银行扣款回执确认实付。未支付利润留存。"
+      },
+      "narration": "远山制造与股东签署《利润分配协议》。"
+    },
+    {
+      "id": "review",
+      "sequence": 2,
+      "actorRef": "e1f6d52e-15bb-43f7-b4ca-dd820792bc96",
+      "activity": "提请",
+      "workObjectRef": "46e2f6cc-352a-4bca-ad1b-4eed45a543ba",
+      "targetActorRef": "b9723a5c-d8fe-46d4-becf-c5100a82f189",
+      "asOf": "2026-07-24T10:00:00+08:00",
+      "basedOn": [
+        "sign"
+      ],
+      "values": {
+        "opening_cash_fen": 40000000,
+        "distributable_profit_fen": 20000000,
+        "unpaid_principal_fen": 50000000,
+        "loan_due_at": "2026-08-24T11:00:00+08:00",
+        "snapshot_reference": "独立模拟期初快照。人工核对 bridge-financing#repay 临时本金实付后的现金、equipment-sales.accepted-delivery#accept 验收利润及原《借款约定》的未偿本金。",
+        "expired_at": "2026-07-24T17:00:00+08:00"
+      },
+      "narration": "远山制造核对上游凭证后提请股东核定分配。"
+    },
+    {
+      "id": "decision",
+      "sequence": 3,
+      "actorRef": "b9723a5c-d8fe-46d4-becf-c5100a82f189",
+      "activity": "批准",
+      "workObjectRef": "cb5fd9c0-a006-41bf-b208-b8155669417b",
+      "targetActorRef": "e1f6d52e-15bb-43f7-b4ca-dd820792bc96",
+      "asOf": "2026-07-24T11:00:00+08:00",
+      "basedOn": [
+        "review"
+      ],
+      "values": {
+        "resolution_reference": "SIM-DIVIDEND-RESOLUTION-001",
+        "approved_fen": 5000000
+      },
+      "narration": "股东核定原贷款未到期并作出分配决议。",
+      "expect": {
+        "$.approved_fen": 5000000,
+        "$.due_principal_fen": 0,
+        "$.available_cash_fen": 40000000,
+        "$.distributable_profit_fen": 20000000,
+        "$.debt_gap_fen": 0
+      }
+    },
+    {
+      "id": "request-payment",
+      "sequence": 4,
+      "actorRef": "b9723a5c-d8fe-46d4-becf-c5100a82f189",
+      "activity": "请款",
+      "workObjectRef": "77871e17-e8fe-49c0-8c15-ad1ee200bf3c",
+      "targetActorRef": "e1f6d52e-15bb-43f7-b4ca-dd820792bc96",
+      "asOf": "2026-07-24T11:05:00+08:00",
+      "basedOn": [
+        "sign",
+        "decision"
+      ],
+      "values": {
+        "expired_at": "2026-07-24T17:00:00+08:00"
+      },
+      "narration": "股东凭《利润分配决议核定》向远山制造请款。",
+      "expect": {
+        "$.payable_fen": 5000000
+      }
+    },
+    {
+      "id": "pay",
+      "sequence": 5,
+      "actorRef": "e1f6d52e-15bb-43f7-b4ca-dd820792bc96",
+      "activity": "支付",
+      "workObjectRef": "d972eea4-61dc-4365-b494-d2a4e79a349a",
+      "targetActorRef": "b9723a5c-d8fe-46d4-becf-c5100a82f189",
+      "asOf": "2026-07-24T11:10:00+08:00",
+      "basedOn": [
+        "request-payment",
+        "decision"
+      ],
+      "values": {
+        "paid_fen": 5000000,
+        "bank_reference": "SIM-DIVIDEND-DEBIT-001"
+      },
+      "narration": "远山制造向股东付款并凭银行扣款回执确认。",
+      "expect": {
+        "$.paid_fen": 5000000,
+        "$.cash_after_payment_fen": 35000000,
+        "$.retained_profit_fen": 15000000
+      }
+    }
+  ]
+}

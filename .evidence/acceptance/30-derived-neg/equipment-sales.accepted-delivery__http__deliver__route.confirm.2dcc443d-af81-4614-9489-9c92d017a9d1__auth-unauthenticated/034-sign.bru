@@ -1,0 +1,45 @@
+meta {
+  name: production/materials/device#sign
+  type: http
+  seq: 34
+}
+
+post {
+  url: {{host}}/equipment-agreements
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_71265530dcf2368c}}
+  x-evidence-asof: {{asOf_12}}
+}
+
+body:json {
+  {
+    "price_fen": 60000000
+  }
+}
+
+vars:post-response {
+  capture_265_34_1: res.body?.id
+  address_265_34: req.getUrl()
+  address_265_34_1: res.body?._links?.["ev:request-equipment-purchase-request"]
+  identity_265_34: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.price_fen: eq 60000000
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","collection","ev:child-equipment-payment-requests","ev:child-equipment-purchase-requests","ev:subject","ev:request-equipment-purchase-request"],"forbidden":["ev:request-equipment-payment-request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"signed_at\"]", () => res.body?.signed_at, () => "2026-06-03T09:00:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

@@ -7,7 +7,7 @@
   "prerequisites": [
     {
       "storyId": "production-task-agreement.batch",
-      "stepId": "assess",
+      "stepId": "finish",
       "alias": "production"
     }
   ],

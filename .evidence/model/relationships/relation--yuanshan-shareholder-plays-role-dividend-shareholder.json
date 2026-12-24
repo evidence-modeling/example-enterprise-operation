@@ -1,0 +1,8 @@
+{
+  "sourceRef": "79dccc89-2d78-4c75-bd25-6f383913a519",
+  "targetRef": "b9723a5c-d8fe-46d4-becf-c5100a82f189",
+  "kind": "plays_role",
+  "label": "扮演股东",
+  "type": "relationship",
+  "id": "relation.yuanshan-shareholder-plays-role-dividend-shareholder"
+}

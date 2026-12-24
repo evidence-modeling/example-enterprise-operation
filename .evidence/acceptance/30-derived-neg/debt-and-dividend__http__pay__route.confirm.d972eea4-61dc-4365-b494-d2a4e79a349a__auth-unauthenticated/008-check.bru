@@ -1,0 +1,43 @@
+meta {
+  name: debt-and-dividend__http__pay__route.confirm.d972eea4-61dc-4365-b494-d2a4e79a349a__auth-unauthenticated#check
+  type: http
+  seq: 8
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_11}}
+}
+
+body:json {
+  {
+    "bank_reference": "SIM-DIVIDEND-DEBIT-001",
+    "paid_fen": 5000000
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_105_7", "address_105_7_1", "ev:confirm-dividend-paid", null, {"dividendPaymentRequestId":"capture_105_6_1"});
+}
+
+tests {
+  evidenceChecks.response(401);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

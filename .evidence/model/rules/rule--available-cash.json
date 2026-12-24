@@ -1,0 +1,19 @@
+{
+  "type": "rule",
+  "id": "dividend.available-cash",
+  "label": "预留本金后可用现金",
+  "description": "核对现金超出到期本金的部分。",
+  "bindings": {
+    "d": {
+      "ref": "cb5fd9c0-a006-41bf-b208-b8155669417b"
+    }
+  },
+  "expression": "d.opening_cash_fen > d.due_principal_fen ? d.opening_cash_fen - d.due_principal_fen : 0",
+  "kind": "derivation",
+  "resultType": "int",
+  "target": {
+    "entityRef": "cb5fd9c0-a006-41bf-b208-b8155669417b",
+    "attribute": "available_cash_fen"
+  },
+  "contextRef": "9a9598d0-960a-463d-9e6d-f4d444490fa6"
+}

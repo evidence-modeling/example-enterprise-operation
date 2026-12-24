@@ -1,0 +1,38 @@
+meta {
+  name: payroll-agreement.accrue__http__sign__route.sign.5506b871-9077-4470-922c-318c08776eb0__auth-unauthenticated#check
+  type: http
+  seq: 48
+}
+
+post {
+  url: {{host}}/payroll-termses
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_29}}
+}
+
+body:json {
+  {
+    "wage_due_at": "2026-07-08T10:00:00+08:00"
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+tests {
+  evidenceChecks.response(401, {"forbidden":["ev:request-payroll-wage-payable"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

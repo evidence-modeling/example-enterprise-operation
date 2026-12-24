@@ -1,0 +1,34 @@
+meta {
+  name: read.temporary-bank-loan-281bcb6c73fd__http__get-7__route.read.8b640f3e-172f-4437-809d-bed3142704d5__cache-conditional-get#check#initial
+  type: http
+  seq: 213
+}
+
+get {
+  url: {{host}}/temporary-credits/{{capture_329_205_1}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_dba15cff09ae9c01}}
+  x-evidence-asof: {{asOf_42}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+script:post-response {
+  bru.setVar("conditional_etag_329_213", res.getHeader("etag"));
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true},"initialEtag":true});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

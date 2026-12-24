@@ -1,0 +1,42 @@
+meta {
+  name: materials-procurement.credit-purchase__http__order__route.request.0972f75c-1ef3-493b-9cef-975fb8916e9b__auth-unauthenticated#check
+  type: http
+  seq: 24
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_17}}
+}
+
+body:json {
+  {
+    "expired_at": "2026-06-08T17:00:00+08:00"
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_160_23", "address_160_23_1", "ev:request-materials-purchase-request", null, {"contractId":"capture_160_23_1"});
+}
+
+tests {
+  evidenceChecks.response(401, {"forbidden":["ev:confirm-materials-receipt"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

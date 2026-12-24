@@ -1,0 +1,40 @@
+meta {
+  name: device#pay#discover
+  type: http
+  seq: 79
+}
+
+get {
+  url: {{host}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_71265530dcf2368c}}
+  x-evidence-asof: {{asOf_15}}
+}
+
+vars:post-response {
+  address_352_79: req.getUrl()
+  address_352_79_1: res.body?._links?.["ev:confirm-equipment-payment"]
+}
+
+assert {
+  res.status: eq 200
+  res.body?.requestState: eq "open"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_352_78", "address_352_78_1", null);
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self","curies","ev:contract","ev:confirm-equipment-payment"],"curieHref":"https://evidence.local/rels/{rel}"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

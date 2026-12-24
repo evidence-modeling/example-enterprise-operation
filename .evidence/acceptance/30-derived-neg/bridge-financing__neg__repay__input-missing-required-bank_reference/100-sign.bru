@@ -1,0 +1,45 @@
+meta {
+  name: sale/payroll/production/materials#sign
+  type: http
+  seq: 100
+}
+
+post {
+  url: {{host}}/materials-agreements
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2e055434b428483b}}
+  x-evidence-asof: {{asOf_16}}
+}
+
+body:json {
+  {
+    "price_fen": 60000000
+  }
+}
+
+vars:post-response {
+  capture_359_100_1: res.body?.id
+  address_359_100: req.getUrl()
+  address_359_100_1: res.body?._links?.["ev:request-materials-purchase-request"]
+  identity_359_100: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.price_fen: eq 60000000
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","collection","ev:child-materials-payables","ev:child-materials-purchase-requests","ev:subject","ev:request-materials-purchase-request"],"forbidden":["ev:request-materials-payable"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"signed_at\"]", () => res.body?.signed_at, () => "2026-06-04T09:00:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

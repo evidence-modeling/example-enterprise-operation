@@ -1,0 +1,48 @@
+meta {
+  name: materials/device/loan#credit
+  type: http
+  seq: 43
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_3d30a09e8f28fc8a}}
+  x-evidence-asof: {{asOf_3}}
+}
+
+body:json {
+  {
+    "credit_reference": "SIM-LOAN-001",
+    "credited_fen": 50000000
+  }
+}
+
+vars:post-response {
+  identity_314_43: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.credit_reference: eq "SIM-LOAN-001"
+  res.body?.credited_fen: eq 50000000
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_314_42", "address_314_42_1", "ev:confirm-loan-credit", null, {"contractId":"capture_314_40_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract","ev:request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-06-02T10:00:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

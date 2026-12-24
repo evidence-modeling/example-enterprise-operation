@@ -1,0 +1,49 @@
+meta {
+  name: production-task-agreement.batch#finish
+  type: http
+  seq: 46
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_a9673baf18856ce7}}
+  x-evidence-asof: {{asOf_28}}
+}
+
+body:json {
+  {
+    "finished_batches": 1
+  }
+}
+
+vars:post-response {
+  capture_248_46_1: res.body?.id
+  identity_248_46: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.production_cost_fen: eq 80000000
+  res.body?.finished_batches: eq 1
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_248_45", "address_248_45_1", "ev:confirm-task-finished-receipt", null, {"taskFinishRequestId":"capture_248_44_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract","ev:request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-06-16T10:00:00+08:00", false);
+  evidenceChecks.value("$[\"production_cost_fen\"]", () => res.body?.production_cost_fen, () => 80000000, false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

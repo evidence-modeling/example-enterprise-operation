@@ -16,4 +16,9 @@ if [ "$#" = 1 ] && [ "$1" = --version ]; then
   echo "$actual"
   exit 0
 fi
+# This workspace's generated acceptance and implementation plans exceed the
+# default 4 GiB V8 heap when the CLI renders and verifies them together.
+if [ "${1:-}" = export ]; then
+  exec node --max-old-space-size=10240 "$cli" "$@"
+fi
 exec node "$cli" "$@"

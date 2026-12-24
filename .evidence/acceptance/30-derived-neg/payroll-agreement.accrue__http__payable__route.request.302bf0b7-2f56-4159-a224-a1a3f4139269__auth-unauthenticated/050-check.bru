@@ -1,0 +1,40 @@
+meta {
+  name: payroll-agreement.accrue__http__payable__route.request.302bf0b7-2f56-4159-a224-a1a3f4139269__auth-unauthenticated#check
+  type: http
+  seq: 50
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_30}}
+}
+
+body:json {
+  {}
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_237_49", "address_237_49_1", "ev:request-payroll-wage-payable", null, {"contractId":"capture_237_48_1"});
+}
+
+tests {
+  evidenceChecks.response(401, {"forbidden":["ev:confirm-payroll-wage-payment"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

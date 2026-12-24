@@ -1,0 +1,43 @@
+meta {
+  name: bank-borrowing.receipt__neg__credit__input-forbidden-field-confirmed_at#reject
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{host}}/loan-agreements/{{capture_92_2_1}}/drawdown-request/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_3d30a09e8f28fc8a}}
+  x-evidence-asof: {{asOf_3}}
+}
+
+body:json {
+  {
+    "confirmed_at": "forged-value",
+    "credit_reference": "SIM-LOAN-001",
+    "credited_fen": 50000000
+  }
+}
+
+assert {
+  res.status: eq 422
+  res.body?.code: eq "input.forbiddenField"
+  res.body?.errors?.[0]?.code: eq "input.forbiddenField"
+  res.body?.errors?.[0]?.pointer: eq "/confirmed_at"
+  res.body?.status: eq 422
+  res.body?.type: eq "https://evidence.local/problems/input.forbiddenField"
+}
+
+tests {
+  evidenceChecks.response(422);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

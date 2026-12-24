@@ -1,0 +1,43 @@
+meta {
+  name: bridge-financing__neg__repay__input-forbidden-field-cash_fen#reject
+  type: http
+  seq: 219
+}
+
+post {
+  url: {{host}}/temporary-repays/{{capture_360_217_1}}/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_dba15cff09ae9c01}}
+  x-evidence-asof: {{asOf_48}}
+}
+
+body:json {
+  {
+    "bank_reference": "SIM-BRIDGE-REPAY",
+    "cash_fen": "forged-value",
+    "paid_fen": 20000000
+  }
+}
+
+assert {
+  res.status: eq 422
+  res.body?.code: eq "input.forbiddenField"
+  res.body?.errors?.[0]?.code: eq "input.forbiddenField"
+  res.body?.errors?.[0]?.pointer: eq "/cash_fen"
+  res.body?.status: eq 422
+  res.body?.type: eq "https://evidence.local/problems/input.forbiddenField"
+}
+
+tests {
+  evidenceChecks.response(422);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

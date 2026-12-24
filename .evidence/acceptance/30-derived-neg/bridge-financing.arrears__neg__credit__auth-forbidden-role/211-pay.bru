@@ -1,0 +1,50 @@
+meta {
+  name: bridge-financing.payroll#pay
+  type: http
+  seq: 211
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_f9a29a72ecff4517}}
+  x-evidence-asof: {{asOf_44}}
+}
+
+body:json {
+  {
+    "paid_fen": 20000000,
+    "payment_reference": "SIM-BRIDGE-PAYROLL"
+  }
+}
+
+vars:post-response {
+  identity_344_211: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.bridge_cash_fen: eq 0
+  res.body?.paid_fen: eq 20000000
+  res.body?.payment_reference: eq "SIM-BRIDGE-PAYROLL"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_344_210", "address_344_210_1", "ev:confirm-payroll-wage-payment", null, {"contractId":"capture_344_184_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract","ev:request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"bridge_cash_fen\"]", () => res.body?.bridge_cash_fen, () => 0, false);
+  evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-07-08T10:30:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

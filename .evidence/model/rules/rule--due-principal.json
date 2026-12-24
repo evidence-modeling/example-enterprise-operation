@@ -1,0 +1,19 @@
+{
+  "type": "rule",
+  "id": "dividend.due-principal",
+  "label": "核定时到期本金",
+  "description": "到期时点及之后按本笔未偿本金预留。",
+  "bindings": {
+    "d": {
+      "ref": "cb5fd9c0-a006-41bf-b208-b8155669417b"
+    }
+  },
+  "expression": "d.confirmed_at >= d.loan_due_at ? d.unpaid_principal_fen : 0",
+  "kind": "derivation",
+  "resultType": "int",
+  "target": {
+    "entityRef": "cb5fd9c0-a006-41bf-b208-b8155669417b",
+    "attribute": "due_principal_fen"
+  },
+  "contextRef": "9a9598d0-960a-463d-9e6d-f4d444490fa6"
+}

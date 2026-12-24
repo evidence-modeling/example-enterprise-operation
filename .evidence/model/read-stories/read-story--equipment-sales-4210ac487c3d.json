@@ -30,81 +30,17 @@
       "id": "get-3",
       "sequence": 3,
       "actorRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
-      "targetEntityRef": "03ac2707-4c1d-4df9-9d5c-fad5cd1bddde",
-      "readKind": "contextual_collection",
-      "sourceStepRef": "full-payment#request"
+      "targetEntityRef": "cbe7296e-9947-4f61-a8d0-b86131c1bcfe",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "full-payment#credit"
     },
     {
       "id": "get-4",
       "sequence": 4,
       "actorRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
-      "targetEntityRef": "03ac2707-4c1d-4df9-9d5c-fad5cd1bddde",
-      "readKind": "contextual_collection",
-      "sourceStepRef": "full-payment#request"
-    },
-    {
-      "id": "get-5",
-      "sequence": 5,
-      "actorRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
-      "targetEntityRef": "931e651b-6f12-4eee-bcb8-04742c60b935",
-      "readKind": "contextual_collection",
-      "sourceStepRef": "full-payment#review"
-    },
-    {
-      "id": "get-6",
-      "sequence": 6,
-      "actorRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
-      "targetEntityRef": "931e651b-6f12-4eee-bcb8-04742c60b935",
-      "readKind": "contextual_collection",
-      "sourceStepRef": "full-payment#review"
-    },
-    {
-      "id": "get-7",
-      "sequence": 7,
-      "actorRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
       "targetEntityRef": "cbe7296e-9947-4f61-a8d0-b86131c1bcfe",
       "readKind": "canonical_detail",
       "sourceStepRef": "full-payment#credit"
-    },
-    {
-      "id": "get-8",
-      "sequence": 8,
-      "actorRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
-      "targetEntityRef": "cbe7296e-9947-4f61-a8d0-b86131c1bcfe",
-      "readKind": "canonical_detail",
-      "sourceStepRef": "full-payment#credit"
-    },
-    {
-      "id": "get-9",
-      "sequence": 9,
-      "actorRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
-      "targetEntityRef": "931e651b-6f12-4eee-bcb8-04742c60b935",
-      "readKind": "canonical_detail",
-      "sourceStepRef": "full-payment#review"
-    },
-    {
-      "id": "get-10",
-      "sequence": 10,
-      "actorRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
-      "targetEntityRef": "931e651b-6f12-4eee-bcb8-04742c60b935",
-      "readKind": "canonical_detail",
-      "sourceStepRef": "full-payment#review"
-    },
-    {
-      "id": "get-11",
-      "sequence": 11,
-      "actorRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
-      "targetEntityRef": "03ac2707-4c1d-4df9-9d5c-fad5cd1bddde",
-      "readKind": "canonical_detail",
-      "sourceStepRef": "full-payment#request"
-    },
-    {
-      "id": "get-12",
-      "sequence": 12,
-      "actorRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
-      "targetEntityRef": "03ac2707-4c1d-4df9-9d5c-fad5cd1bddde",
-      "readKind": "canonical_detail",
-      "sourceStepRef": "full-payment#request"
     }
   ]
 }

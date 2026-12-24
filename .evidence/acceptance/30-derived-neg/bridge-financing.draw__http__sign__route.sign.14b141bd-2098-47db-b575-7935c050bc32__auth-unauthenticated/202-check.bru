@@ -1,0 +1,38 @@
+meta {
+  name: bridge-financing.draw__http__sign__route.sign.14b141bd-2098-47db-b575-7935c050bc32__auth-unauthenticated#check
+  type: http
+  seq: 202
+}
+
+post {
+  url: {{host}}/temporary-loan-termses
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_40}}
+}
+
+body:json {
+  {
+    "principal_fen": 20000000
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+tests {
+  evidenceChecks.response(401, {"forbidden":["ev:request-temporary-repay"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

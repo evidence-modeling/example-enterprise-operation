@@ -1,0 +1,40 @@
+meta {
+  name: bridge-financing__neg__repay__auth-forbidden-role#reject
+  type: http
+  seq: 219
+}
+
+post {
+  url: {{host}}/temporary-repays/{{capture_356_217_1}}/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_9284edbc6a84132f}}
+  x-evidence-asof: {{asOf_48}}
+}
+
+body:json {
+  {
+    "bank_reference": "SIM-BRIDGE-REPAY",
+    "paid_fen": 20000000
+  }
+}
+
+assert {
+  res.status: eq 403
+  res.body?.code: eq "role.forbidden"
+  res.body?.status: eq 403
+  res.body?.type: eq "https://evidence.local/problems/role.forbidden"
+}
+
+tests {
+  evidenceChecks.response(403);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

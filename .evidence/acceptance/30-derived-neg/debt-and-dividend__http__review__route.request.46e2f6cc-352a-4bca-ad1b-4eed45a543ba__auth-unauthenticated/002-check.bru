@@ -1,0 +1,47 @@
+meta {
+  name: debt-and-dividend__http__review__route.request.46e2f6cc-352a-4bca-ad1b-4eed45a543ba__auth-unauthenticated#check
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_8}}
+}
+
+body:json {
+  {
+    "distributable_profit_fen": 20000000,
+    "expired_at": "2026-07-24T17:00:00+08:00",
+    "loan_due_at": "2026-08-24T11:00:00+08:00",
+    "opening_cash_fen": 40000000,
+    "snapshot_reference": "独立模拟期初快照。人工核对 bridge-financing#repay 临时本金实付后的现金、equipment-sales.accepted-delivery#accept 验收利润及原《借款约定》的未偿本金。",
+    "unpaid_principal_fen": 50000000
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_57_1", "address_57_1_1", "ev:request-dividend-review-request", null, {"contractId":"capture_57_1_1"});
+}
+
+tests {
+  evidenceChecks.response(401, {"forbidden":["ev:confirm-dividend-decision"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

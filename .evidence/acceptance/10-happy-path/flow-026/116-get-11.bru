@@ -1,0 +1,30 @@
+meta {
+  name: read.equipment-sales-55896a88c339#get-11
+  type: http
+  seq: 116
+}
+
+get {
+  url: {{host}}/equipment-sales-acceptances/{{capture_29_104_1}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
+  x-evidence-asof: {{asOf_35}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true},"required":["self"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

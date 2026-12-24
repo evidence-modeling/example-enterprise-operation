@@ -1,0 +1,43 @@
+meta {
+  name: bridge-financing__http__repay__route.confirm.fccdc639-0bc1-47df-a772-56e5b1c6ff3d__auth-unauthenticated#check
+  type: http
+  seq: 219
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_48}}
+}
+
+body:json {
+  {
+    "bank_reference": "SIM-BRIDGE-REPAY",
+    "paid_fen": 20000000
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_357_218", "address_357_218_1", "ev:confirm-temporary-repaid", null, {"temporaryRepayId":"capture_357_217_1"});
+}
+
+tests {
+  evidenceChecks.response(401);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

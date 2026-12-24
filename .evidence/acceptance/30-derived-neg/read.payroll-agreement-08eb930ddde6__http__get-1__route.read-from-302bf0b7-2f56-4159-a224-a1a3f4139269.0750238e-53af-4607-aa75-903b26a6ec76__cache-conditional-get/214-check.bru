@@ -1,0 +1,31 @@
+meta {
+  name: read.payroll-agreement-08eb930ddde6__http__get-1__route.read-from-302bf0b7-2f56-4159-a224-a1a3f4139269.0750238e-53af-4607-aa75-903b26a6ec76__cache-conditional-get#check
+  type: http
+  seq: 214
+}
+
+get {
+  url: {{host}}/payroll-termses/{{capture_340_184_1}}/payroll-wage-payable/confirmation
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  If-None-Match: {{conditional_etag_340_213}}
+  Authorization: Bearer {{auth_primary_ff96b8c9127b2567}}
+  x-evidence-asof: {{asOf_44}}
+}
+
+assert {
+  res.status: eq 304
+}
+
+tests {
+  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_340_213"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

@@ -1,0 +1,31 @@
+meta {
+  name: read.production-task-agreement-3fe42eb75d94__http__get-13__route.read-from-a2bc1222-f4f1-4a78-b204-38b88ca2f2b1.74411016-da6f-4dff-a1e4-d0b15d50fd78__cache-conditional-get#check
+  type: http
+  seq: 61
+}
+
+get {
+  url: {{host}}/task-hours-requests/{{capture_242_35_1}}/confirmation
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  If-None-Match: {{conditional_etag_242_60}}
+  Authorization: Bearer {{auth_primary_a9673baf18856ce7}}
+  x-evidence-asof: {{asOf_28}}
+}
+
+assert {
+  res.status: eq 304
+}
+
+tests {
+  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_242_60"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

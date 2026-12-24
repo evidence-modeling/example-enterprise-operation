@@ -1,0 +1,30 @@
+meta {
+  name: read.production-task-agreement-3fe42eb75d94#get-22
+  type: http
+  seq: 69
+}
+
+get {
+  url: {{host}}/task-finish-requests/{{capture_247_44_1}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_03b0c095155fa68b}}
+  x-evidence-asof: {{asOf_28}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

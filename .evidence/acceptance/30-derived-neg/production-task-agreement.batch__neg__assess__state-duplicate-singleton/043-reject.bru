@@ -1,0 +1,39 @@
+meta {
+  name: production-task-agreement.batch__neg__assess__state-duplicate-singleton#reject
+  type: http
+  seq: 43
+}
+
+post {
+  url: {{host}}/task-wage-requests/{{capture_219_40_1}}/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_03b0c095155fa68b}}
+  x-evidence-asof: {{asOf_26}}
+}
+
+body:json {
+  {
+    "wage_fen": 20000000
+  }
+}
+
+assert {
+  res.status: eq 409
+  res.body?.code: eq "state.conflict"
+  res.body?.status: eq 409
+  res.body?.type: eq "https://evidence.local/problems/state.conflict"
+}
+
+tests {
+  evidenceChecks.response(409);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

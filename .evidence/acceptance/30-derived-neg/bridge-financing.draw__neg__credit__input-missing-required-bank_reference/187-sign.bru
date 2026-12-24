@@ -1,0 +1,47 @@
+meta {
+  name: sale#sign
+  type: http
+  seq: 187
+}
+
+post {
+  url: {{host}}/equipment-sales-termses
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_0f6cce20e6dedbf8}}
+  x-evidence-asof: {{asOf_31}}
+}
+
+body:json {
+  {
+    "price_fen": 100000000
+  }
+}
+
+vars:post-response {
+  capture_318_187_1: res.body?.id
+  address_318_187: req.getUrl()
+  address_318_187_1: res.headers.location
+  address_318_187_2: res.body?._links?.["ev:request-equipment-sales-acceptance-request"]
+  address_318_187_3: res.body?._links?.["ev:request-sales-payment-request"]
+  identity_318_187: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.price_fen: eq 100000000
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","collection","ev:child-sales-arrears-requests","ev:subject","ev:request-equipment-sales-acceptance-request","ev:request-sales-arrears-request","ev:request-sales-payment-request"],"forbidden":["ev:request-equipment-sales-delivery-request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"signed_at\"]", () => res.body?.signed_at, () => "2026-06-18T09:00:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

@@ -1,0 +1,39 @@
+meta {
+  name: bridge-financing.draw__neg__sign__auth-forbidden-role#reject
+  type: http
+  seq: 202
+}
+
+post {
+  url: {{host}}/temporary-loan-termses
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_8dd9c062e25c9e39}}
+  x-evidence-asof: {{asOf_40}}
+}
+
+body:json {
+  {
+    "principal_fen": 20000000
+  }
+}
+
+assert {
+  res.status: eq 403
+  res.body?.code: eq "role.forbidden"
+  res.body?.status: eq 403
+  res.body?.type: eq "https://evidence.local/problems/role.forbidden"
+}
+
+tests {
+  evidenceChecks.response(403);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

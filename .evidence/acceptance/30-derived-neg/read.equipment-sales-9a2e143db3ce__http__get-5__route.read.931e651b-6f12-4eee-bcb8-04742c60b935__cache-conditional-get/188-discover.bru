@@ -1,0 +1,39 @@
+meta {
+  name: sale#request-delivery#discover
+  type: http
+  seq: 188
+}
+
+get {
+  url: {{host}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
+  x-evidence-asof: {{asOf_32}}
+}
+
+vars:post-response {
+  address_314_188: req.getUrl()
+  address_314_188_1: res.body?._links?.["ev:request-equipment-sales-delivery-request"]
+}
+
+assert {
+  res.status: eq 200
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_314_187", "address_314_187_1", null);
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self","curies","collection","ev:child-sales-arrears-requests","ev:subject","ev:request-equipment-sales-delivery-request"],"forbidden":["ev:request-equipment-sales-acceptance-request","ev:request-sales-arrears-request","ev:request-sales-payment-request"],"curieHref":"https://evidence.local/rels/{rel}"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

@@ -1,0 +1,30 @@
+meta {
+  name: listSalesPaymentCredit
+  type: http
+  seq: 232
+}
+
+get {
+  url: {{collection_38_199}}
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/hal+json
+  Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
+  x-evidence-asof: {{asOf_38}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+tests {
+  evidenceChecks.summary("ev:sales-payment-credits", "\u007b\"type\":\"object\",\"properties\":\u007b\"_links\":\u007b\"$ref\":\"#/components/schemas/HALLinks\"},\"id\":\u007b\"type\":\"string\",\"title\":\"实例编号\",\"description\":\"服务端生成的资源实例唯一标识。\",\"readOnly\":true},\"paid_fen\":\u007b\"type\":\"integer\",\"title\":\"实收款（分）\",\"description\":\"本条银行流水实际到账的正整数分。\",\"minimum\":1},\"bank_reference\":\u007b\"type\":\"string\",\"title\":\"银行流水号\",\"description\":\"同笔回款请求内唯一的银行入账流水号。\"},\"confirmed_at\":\u007b\"type\":\"string\",\"format\":\"date-time\",\"title\":\"发生时间\",\"description\":\"该凭证的业务发生时间。\",\"readOnly\":true}},\"required\":[\"_links\",\"id\"],\"additionalProperties\":false,\"components\":\u007b\"schemas\":\u007b\"HALLink\":\u007b\"type\":\"object\",\"properties\":\u007b\"href\":\u007b\"type\":\"string\"},\"templated\":\u007b\"type\":\"boolean\"},\"name\":\u007b\"type\":\"string\"},\"title\":\u007b\"type\":\"string\"},\"type\":\u007b\"type\":\"string\"},\"deprecation\":\u007b\"type\":\"string\"},\"profile\":\u007b\"type\":\"string\"},\"hreflang\":\u007b\"type\":\"string\"}},\"required\":[\"href\"],\"additionalProperties\":false},\"HALLinks\":\u007b\"type\":\"object\",\"properties\":\u007b\"self\":\u007b\"$ref\":\"#/components/schemas/HALLink\"},\"start\":\u007b\"$ref\":\"#/components/schemas/HALLink\"},\"collection\":\u007b\"$ref\":\"#/components/schemas/HALLink\"},\"status\":\u007b\"$ref\":\"#/components/schemas/HALLink\"},\"curies\":\u007b\"type\":\"array\",\"items\":\u007b\"type\":\"object\",\"properties\":\u007b\"href\":\u007b\"type\":\"string\"},\"templated\":\u007b\"type\":\"boolean\",\"enum\":[true]},\"name\":\u007b\"type\":\"string\"},\"title\":\u007b\"type\":\"string\"},\"type\":\u007b\"type\":\"string\"},\"deprecation\":\u007b\"type\":\"string\"},\"profile\":\u007b\"type\":\"string\"},\"hreflang\":\u007b\"type\":\"string\"}},\"required\":[\"href\",\"templated\",\"name\"],\"additionalProperties\":false}}},\"required\":[\"self\"],\"additionalProperties\":\u007b\"anyOf\":[\u007b\"$ref\":\"#/components/schemas/HALLink\"},\u007b\"type\":\"array\",\"items\":\u007b\"$ref\":\"#/components/schemas/HALLink\"}}]}}}}}");
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

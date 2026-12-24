@@ -1,0 +1,19 @@
+{
+  "type": "rule",
+  "id": "dividend.debt-gap",
+  "label": "原贷款到期资金缺口",
+  "description": "到期未偿本金超过核对现金的部分。",
+  "bindings": {
+    "d": {
+      "ref": "cb5fd9c0-a006-41bf-b208-b8155669417b"
+    }
+  },
+  "expression": "d.due_principal_fen > d.opening_cash_fen ? d.due_principal_fen - d.opening_cash_fen : 0",
+  "kind": "derivation",
+  "resultType": "int",
+  "target": {
+    "entityRef": "cb5fd9c0-a006-41bf-b208-b8155669417b",
+    "attribute": "debt_gap_fen"
+  },
+  "contextRef": "9a9598d0-960a-463d-9e6d-f4d444490fa6"
+}

@@ -1,0 +1,42 @@
+meta {
+  name: debt-and-dividend__http__request-payment__route.request.77871e17-e8fe-49c0-8c15-ad1ee200bf3c__auth-unauthenticated#check
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_10}}
+}
+
+body:json {
+  {
+    "expired_at": "2026-07-24T17:00:00+08:00"
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_97_4", "address_97_4_1", "ev:request-dividend-payment-request", null, {"contractId":"capture_97_1_1"});
+}
+
+tests {
+  evidenceChecks.response(401, {"forbidden":["ev:confirm-dividend-paid"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

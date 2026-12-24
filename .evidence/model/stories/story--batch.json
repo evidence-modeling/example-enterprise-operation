@@ -7,7 +7,7 @@
   "prerequisites": [
     {
       "storyId": "materials-procurement.credit-purchase",
-      "stepId": "receive",
+      "stepId": "payable",
       "alias": "materials"
     }
   ],

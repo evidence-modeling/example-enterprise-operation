@@ -1,0 +1,42 @@
+meta {
+  name: production-task-agreement.batch__http__assess__route.confirm.6f3f5732-3d73-41dc-968c-4d1cade822c1__auth-unauthenticated#check
+  type: http
+  seq: 42
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_26}}
+}
+
+body:json {
+  {
+    "wage_fen": 20000000
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_214_41", "address_214_41_1", "ev:confirm-task-wage-assessment", null, {"taskWageRequestId":"capture_214_40_1"});
+}
+
+tests {
+  evidenceChecks.response(401);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

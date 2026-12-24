@@ -1,0 +1,50 @@
+meta {
+  name: bridge-financing.arrears#credit
+  type: http
+  seq: 215
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
+  x-evidence-asof: {{asOf_46}}
+}
+
+body:json {
+  {
+    "bank_reference": "SIM-BRIDGE-ARREARS",
+    "paid_fen": 60000000
+  }
+}
+
+vars:post-response {
+  identity_359_215: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.cash_fen: eq 60000000
+  res.body?.bank_reference: eq "SIM-BRIDGE-ARREARS"
+  res.body?.paid_fen: eq 60000000
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_359_214", "address_359_214_1", "ev:confirm-sales-arrears-credit", null, {"salesArrearsRequestId":"capture_359_213_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract","ev:request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"cash_fen\"]", () => res.body?.cash_fen, () => 60000000, false);
+  evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-07-23T10:00:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

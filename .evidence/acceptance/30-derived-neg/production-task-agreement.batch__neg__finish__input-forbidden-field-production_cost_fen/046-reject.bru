@@ -1,0 +1,42 @@
+meta {
+  name: production-task-agreement.batch__neg__finish__input-forbidden-field-production_cost_fen#reject
+  type: http
+  seq: 46
+}
+
+post {
+  url: {{host}}/task-finish-requests/{{capture_228_44_1}}/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_a9673baf18856ce7}}
+  x-evidence-asof: {{asOf_28}}
+}
+
+body:json {
+  {
+    "finished_batches": 1,
+    "production_cost_fen": "forged-value"
+  }
+}
+
+assert {
+  res.status: eq 422
+  res.body?.code: eq "input.forbiddenField"
+  res.body?.errors?.[0]?.code: eq "input.forbiddenField"
+  res.body?.errors?.[0]?.pointer: eq "/production_cost_fen"
+  res.body?.status: eq 422
+  res.body?.type: eq "https://evidence.local/problems/input.forbiddenField"
+}
+
+tests {
+  evidenceChecks.response(422);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

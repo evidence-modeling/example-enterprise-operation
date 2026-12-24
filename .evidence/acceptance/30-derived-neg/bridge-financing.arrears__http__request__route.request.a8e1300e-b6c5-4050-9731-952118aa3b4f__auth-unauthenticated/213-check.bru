@@ -1,0 +1,42 @@
+meta {
+  name: bridge-financing.arrears__http__request__route.request.a8e1300e-b6c5-4050-9731-952118aa3b4f__auth-unauthenticated#check
+  type: http
+  seq: 213
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_45}}
+}
+
+body:json {
+  {
+    "expired_at": "2026-07-23T10:00:00+08:00"
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_339_187", "address_339_187_4", "ev:request-sales-arrears-request", null, {"contractId":"capture_339_187_1"});
+}
+
+tests {
+  evidenceChecks.response(401, {"forbidden":["ev:confirm-sales-arrears-credit"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

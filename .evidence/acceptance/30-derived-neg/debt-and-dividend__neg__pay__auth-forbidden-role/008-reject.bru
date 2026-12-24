@@ -1,0 +1,40 @@
+meta {
+  name: debt-and-dividend__neg__pay__auth-forbidden-role#reject
+  type: http
+  seq: 8
+}
+
+post {
+  url: {{host}}/dividend-payment-requests/{{capture_104_6_1}}/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_61690bf1dc04932f}}
+  x-evidence-asof: {{asOf_11}}
+}
+
+body:json {
+  {
+    "bank_reference": "SIM-DIVIDEND-DEBIT-001",
+    "paid_fen": 5000000
+  }
+}
+
+assert {
+  res.status: eq 403
+  res.body?.code: eq "role.forbidden"
+  res.body?.status: eq 403
+  res.body?.type: eq "https://evidence.local/problems/role.forbidden"
+}
+
+tests {
+  evidenceChecks.response(403);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

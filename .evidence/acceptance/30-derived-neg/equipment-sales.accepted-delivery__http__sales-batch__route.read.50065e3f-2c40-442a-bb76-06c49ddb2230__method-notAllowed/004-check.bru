@@ -1,0 +1,37 @@
+meta {
+  name: equipment-sales.accepted-delivery__http__sales-batch__route.read.50065e3f-2c40-442a-bb76-06c49ddb2230__method-notAllowed#check
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{host}}/finished-equipment-sales-batches/finished-equipment-2026-06
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_b8ffec92cf724403}}
+  x-evidence-asof: {{asOf_31}}
+}
+
+body:json {
+  {}
+}
+
+assert {
+  res.status: eq 405
+  res.body?.code: eq "route.methodNotAllowed"
+  res.body?.status: eq 405
+  res.body?.type: eq "https://evidence.local/problems/route.methodNotAllowed"
+}
+
+tests {
+  evidenceChecks.response(405, {"allow":{"expected":["GET"],"method":"POST"}});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

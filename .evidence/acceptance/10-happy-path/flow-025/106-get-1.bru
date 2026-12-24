@@ -1,0 +1,30 @@
+meta {
+  name: read.equipment-sales-domain-55896a88c339#get-1
+  type: http
+  seq: 106
+}
+
+get {
+  url: {{host}}/finished-equipment-sales-batches/{{capture_28_4_1}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_b8ffec92cf724403}}
+  x-evidence-asof: {{asOf_35}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true},"required":["self"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

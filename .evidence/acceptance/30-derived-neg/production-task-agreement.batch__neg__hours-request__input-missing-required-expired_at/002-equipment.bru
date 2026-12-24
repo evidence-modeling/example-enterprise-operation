@@ -1,0 +1,35 @@
+meta {
+  name: materials/device#equipment
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{host}}/purchased-equipments/equipment-2026-06
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_b8ffec92cf724403}}
+  x-evidence-asof: {{asOf_12}}
+}
+
+vars:post-response {
+  capture_199_2_1: res.body?.id
+}
+
+assert {
+  res.status: eq 200
+  res.body?.id: eq "equipment-2026-06"
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true}});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

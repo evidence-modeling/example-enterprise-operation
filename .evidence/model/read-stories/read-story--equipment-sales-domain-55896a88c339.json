@@ -1,0 +1,21 @@
+{
+  "type": "read_story",
+  "id": "read.equipment-sales-domain-55896a88c339",
+  "title": "查阅从筹资到整批设备销售验收 · 整批设备销售约定的基础资料",
+  "origin": "ai_derived",
+  "primaryContextRef": "d99fa3bb-324b-4d60-b1dd-1d96de2fdb75",
+  "prerequisites": [
+    {
+      "storyId": "capital-to-delivery"
+    }
+  ],
+  "steps": [
+    {
+      "id": "get-1",
+      "sequence": 1,
+      "actorRef": "12027a38-2680-4e94-8b4c-c145e5338ff9",
+      "targetEntityRef": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+      "readKind": "canonical_detail"
+    }
+  ]
+}

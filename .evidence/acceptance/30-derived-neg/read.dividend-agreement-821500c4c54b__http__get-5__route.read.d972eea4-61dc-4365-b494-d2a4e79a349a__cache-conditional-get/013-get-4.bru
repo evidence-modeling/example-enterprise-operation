@@ -1,0 +1,30 @@
+meta {
+  name: read.dividend-agreement-821500c4c54b#get-4
+  type: http
+  seq: 13
+}
+
+get {
+  url: {{host}}/dividend-payment-requests/{{capture_126_6_1}}/confirmation
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_61690bf1dc04932f}}
+  x-evidence-asof: {{asOf_11}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true},"required":["self"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

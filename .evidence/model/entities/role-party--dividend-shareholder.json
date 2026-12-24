@@ -1,0 +1,10 @@
+{
+  "type": "entity",
+  "id": "b9723a5c-d8fe-46d4-becf-c5100a82f189",
+  "key": "dividend-shareholder",
+  "kind": "party",
+  "category": "role",
+  "label": "股东",
+  "name": "Dividend Shareholder",
+  "contextRef": "9a9598d0-960a-463d-9e6d-f4d444490fa6"
+}

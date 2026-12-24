@@ -1,0 +1,42 @@
+meta {
+  name: production-task-agreement.batch__http__hours__route.confirm.74411016-da6f-4dff-a1e4-d0b15d50fd78__auth-unauthenticated#check
+  type: http
+  seq: 37
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_24}}
+}
+
+body:json {
+  {
+    "worked_hours": 40
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_203_36", "address_203_36_1", "ev:confirm-task-hours-confirmation", null, {"taskHoursRequestId":"capture_203_35_1"});
+}
+
+tests {
+  evidenceChecks.response(401, {"forbidden":["ev:request-task-wage-request"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

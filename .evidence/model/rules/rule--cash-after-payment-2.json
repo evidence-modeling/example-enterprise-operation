@@ -1,0 +1,22 @@
+{
+  "type": "rule",
+  "id": "dividend.cash-after-payment",
+  "label": "分配实付后现金",
+  "description": "核对期初现金减实际分配金额。",
+  "bindings": {
+    "d": {
+      "ref": "cb5fd9c0-a006-41bf-b208-b8155669417b"
+    },
+    "p": {
+      "ref": "d972eea4-61dc-4365-b494-d2a4e79a349a"
+    }
+  },
+  "expression": "d.opening_cash_fen - p.paid_fen",
+  "kind": "derivation",
+  "resultType": "int",
+  "target": {
+    "entityRef": "d972eea4-61dc-4365-b494-d2a4e79a349a",
+    "attribute": "cash_after_payment_fen"
+  },
+  "contextRef": "9a9598d0-960a-463d-9e6d-f4d444490fa6"
+}

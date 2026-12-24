@@ -1,0 +1,24 @@
+{
+  "id": "dividend.paid",
+  "description": "以本次申请对应的全额实际扣款结清。",
+  "label": "核齐分配实付",
+  "expression": "confirmations.exists(c, c.paid_fen == request.payable_fen && c.paid_fen > 0 && size(c.bank_reference) > 0 && c.confirmed_at >= request.started_at && c.confirmed_at <= request.expired_at)",
+  "type": "rule",
+  "kind": "completion",
+  "contextRef": "9a9598d0-960a-463d-9e6d-f4d444490fa6",
+  "resultType": "bool",
+  "trigger": {
+    "event": "on_emit",
+    "subjectRef": "d972eea4-61dc-4365-b494-d2a4e79a349a",
+    "requestRef": "77871e17-e8fe-49c0-8c15-ad1ee200bf3c"
+  },
+  "bindings": {
+    "request": {
+      "ref": "77871e17-e8fe-49c0-8c15-ad1ee200bf3c"
+    },
+    "confirmations": {
+      "ref": "d972eea4-61dc-4365-b494-d2a4e79a349a",
+      "cardinality": "many"
+    }
+  }
+}

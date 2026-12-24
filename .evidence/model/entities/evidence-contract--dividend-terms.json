@@ -1,0 +1,46 @@
+{
+  "type": "entity",
+  "id": "e4383a54-6eb7-41e5-b798-1ff4332acaa1",
+  "key": "dividend-terms",
+  "kind": "contract",
+  "category": "evidence",
+  "label": "利润分配协议",
+  "name": "Profit Distribution Agreement",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "distribution_terms",
+      "label": "分配条件",
+      "meaning": "先预留到期未偿本金。凭明确的有效分配决议，在预留后可用现金和可分利润范围内支付，实付凭银行扣款回执确认，未支付的利润留存。",
+      "valueType": "string",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "signed_at",
+      "label": "发生时间",
+      "meaning": "该凭证的业务发生时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence",
+      "source": {
+        "kind": "fact"
+      }
+    }
+  ],
+  "contextRef": "9a9598d0-960a-463d-9e6d-f4d444490fa6",
+  "roleRefs": [
+    "e1f6d52e-15bb-43f7-b4ca-dd820792bc96",
+    "b9723a5c-d8fe-46d4-becf-c5100a82f189"
+  ]
+}

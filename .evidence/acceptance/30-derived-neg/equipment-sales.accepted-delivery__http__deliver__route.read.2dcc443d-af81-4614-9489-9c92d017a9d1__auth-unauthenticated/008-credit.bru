@@ -1,0 +1,48 @@
+meta {
+  name: payroll/production/materials/device/equity#credit
+  type: http
+  seq: 8
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_22e3b75ab0178f54}}
+  x-evidence-asof: {{asOf_6}}
+}
+
+body:json {
+  {
+    "credit_reference": "SIM-EQUITY-001",
+    "credited_fen": 30000000
+  }
+}
+
+vars:post-response {
+  identity_268_8: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.credit_reference: eq "SIM-EQUITY-001"
+  res.body?.credited_fen: eq 30000000
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_268_7", "address_268_7_1", "ev:confirm-contribution-credit", null, {"contractId":"capture_268_5_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract","ev:request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-06-01T10:00:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

@@ -1,0 +1,34 @@
+meta {
+  name: read.temporary-bank-loan-281bcb6c73fd__http__get-5__route.read-from-4070d916-6d36-4457-8f4b-9ba0150ecb99.8b640f3e-172f-4437-809d-bed3142704d5__cache-conditional-get#check#initial
+  type: http
+  seq: 211
+}
+
+get {
+  url: {{host}}/temporary-draws/{{capture_328_203_1}}/confirmation
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_dba15cff09ae9c01}}
+  x-evidence-asof: {{asOf_42}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+script:post-response {
+  bru.setVar("conditional_etag_328_211", res.getHeader("etag"));
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true},"initialEtag":true});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

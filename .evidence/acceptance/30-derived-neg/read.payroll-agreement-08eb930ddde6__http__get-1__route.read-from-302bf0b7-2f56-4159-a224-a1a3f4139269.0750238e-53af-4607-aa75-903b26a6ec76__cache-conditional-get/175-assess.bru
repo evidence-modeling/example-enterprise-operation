@@ -1,0 +1,46 @@
+meta {
+  name: payroll/production#assess
+  type: http
+  seq: 175
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_03b0c095155fa68b}}
+  x-evidence-asof: {{asOf_26}}
+}
+
+body:json {
+  {
+    "wage_fen": 20000000
+  }
+}
+
+vars:post-response {
+  identity_340_175: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.wage_fen: eq 20000000
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_340_174", "address_340_174_1", "ev:confirm-task-wage-assessment", null, {"taskWageRequestId":"capture_340_173_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract","ev:request","ev:request-task-finish-request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-06-15T09:00:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

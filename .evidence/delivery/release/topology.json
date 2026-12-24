@@ -1,0 +1,779 @@
+{
+  "asyncSeams": [
+    {
+      "breachRouteIds": [],
+      "confirmRouteIds": [
+        "route.confirm.6f3f5732-3d73-41dc-968c-4d1cade822c1"
+      ],
+      "contextRef": "199679a2-73ec-4607-8d90-3bfbdc568e43",
+      "httpAsyncAcceptance": false,
+      "id": "seam.fulfillment.02c4c604-107b-49a7-9e6b-0a384c470c47",
+      "kind": "fulfillment",
+      "rationale": "履约主张与确认之间可独立持久化业务中间态；超时或失败由明确的违约分支处理。",
+      "requestEntityRef": "02c4c604-107b-49a7-9e6b-0a384c470c47",
+      "requestRouteId": "route.request.02c4c604-107b-49a7-9e6b-0a384c470c47"
+    },
+    {
+      "breachRouteIds": [],
+      "confirmRouteIds": [
+        "route.confirm.931e651b-6f12-4eee-bcb8-04742c60b935",
+        "route.confirm.cbe7296e-9947-4f61-a8d0-b86131c1bcfe"
+      ],
+      "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+      "httpAsyncAcceptance": false,
+      "id": "seam.fulfillment.03ac2707-4c1d-4df9-9d5c-fad5cd1bddde",
+      "kind": "fulfillment",
+      "rationale": "履约主张与确认之间可独立持久化业务中间态；超时或失败由明确的违约分支处理。",
+      "requestEntityRef": "03ac2707-4c1d-4df9-9d5c-fad5cd1bddde",
+      "requestRouteId": "route.request.03ac2707-4c1d-4df9-9d5c-fad5cd1bddde"
+    },
+    {
+      "breachRouteIds": [],
+      "confirmRouteIds": [
+        "route.confirm.58fb574a-7a13-4116-9740-e6ce79655c38"
+      ],
+      "contextRef": "f7e68279-7798-456b-9f25-13214263a672",
+      "httpAsyncAcceptance": false,
+      "id": "seam.fulfillment.0972f75c-1ef3-493b-9cef-975fb8916e9b",
+      "kind": "fulfillment",
+      "rationale": "履约主张与确认之间可独立持久化业务中间态；超时或失败由明确的违约分支处理。",
+      "requestEntityRef": "0972f75c-1ef3-493b-9cef-975fb8916e9b",
+      "requestRouteId": "route.request.0972f75c-1ef3-493b-9cef-975fb8916e9b"
+    },
+    {
+      "breachRouteIds": [],
+      "confirmRouteIds": [
+        "route.confirm.dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9"
+      ],
+      "contextRef": "199679a2-73ec-4607-8d90-3bfbdc568e43",
+      "httpAsyncAcceptance": false,
+      "id": "seam.fulfillment.108f34a7-ae90-41fe-a85e-6789f193b58b",
+      "kind": "fulfillment",
+      "rationale": "履约主张与确认之间可独立持久化业务中间态；超时或失败由明确的违约分支处理。",
+      "requestEntityRef": "108f34a7-ae90-41fe-a85e-6789f193b58b",
+      "requestRouteId": "route.request.108f34a7-ae90-41fe-a85e-6789f193b58b"
+    },
+    {
+      "breachRouteIds": [],
+      "confirmRouteIds": [
+        "route.confirm.0750238e-53af-4607-aa75-903b26a6ec76"
+      ],
+      "contextRef": "010c7771-cda1-497d-b9ea-9b76c83fff4f",
+      "httpAsyncAcceptance": false,
+      "id": "seam.fulfillment.302bf0b7-2f56-4159-a224-a1a3f4139269",
+      "kind": "fulfillment",
+      "rationale": "履约主张与确认之间可独立持久化业务中间态；超时或失败由明确的违约分支处理。",
+      "requestEntityRef": "302bf0b7-2f56-4159-a224-a1a3f4139269",
+      "requestRouteId": "route.request.302bf0b7-2f56-4159-a224-a1a3f4139269"
+    },
+    {
+      "breachRouteIds": [],
+      "confirmRouteIds": [
+        "route.confirm.3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6"
+      ],
+      "contextRef": "f9c381de-997c-411c-9a15-998b0c9032ff",
+      "httpAsyncAcceptance": false,
+      "id": "seam.fulfillment.36365bb7-e974-4460-89f2-efbc1ae095f3",
+      "kind": "fulfillment",
+      "rationale": "履约主张与确认之间可独立持久化业务中间态；超时或失败由明确的违约分支处理。",
+      "requestEntityRef": "36365bb7-e974-4460-89f2-efbc1ae095f3",
+      "requestRouteId": "route.request.36365bb7-e974-4460-89f2-efbc1ae095f3"
+    },
+    {
+      "breachRouteIds": [],
+      "confirmRouteIds": [
+        "route.confirm.8b640f3e-172f-4437-809d-bed3142704d5"
+      ],
+      "contextRef": "6c3e61e2-92ed-4d3e-8707-15efb4e6ff72",
+      "httpAsyncAcceptance": false,
+      "id": "seam.fulfillment.4070d916-6d36-4457-8f4b-9ba0150ecb99",
+      "kind": "fulfillment",
+      "rationale": "履约主张与确认之间可独立持久化业务中间态；超时或失败由明确的违约分支处理。",
+      "requestEntityRef": "4070d916-6d36-4457-8f4b-9ba0150ecb99",
+      "requestRouteId": "route.request.4070d916-6d36-4457-8f4b-9ba0150ecb99"
+    },
+    {
+      "breachRouteIds": [],
+      "confirmRouteIds": [
+        "route.confirm.cb5fd9c0-a006-41bf-b208-b8155669417b"
+      ],
+      "contextRef": "9a9598d0-960a-463d-9e6d-f4d444490fa6",
+      "httpAsyncAcceptance": false,
+      "id": "seam.fulfillment.46e2f6cc-352a-4bca-ad1b-4eed45a543ba",
+      "kind": "fulfillment",
+      "rationale": "履约主张与确认之间可独立持久化业务中间态；超时或失败由明确的违约分支处理。",
+      "requestEntityRef": "46e2f6cc-352a-4bca-ad1b-4eed45a543ba",
+      "requestRouteId": "route.request.46e2f6cc-352a-4bca-ad1b-4eed45a543ba"
+    },
+    {
+      "breachRouteIds": [],
+      "confirmRouteIds": [
+        "route.confirm.2dcc443d-af81-4614-9489-9c92d017a9d1"
+      ],
+      "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+      "httpAsyncAcceptance": false,
+      "id": "seam.fulfillment.571e4161-6c21-488e-b247-e3d8e7bdacdf",
+      "kind": "fulfillment",
+      "rationale": "履约主张与确认之间可独立持久化业务中间态；超时或失败由明确的违约分支处理。",
+      "requestEntityRef": "571e4161-6c21-488e-b247-e3d8e7bdacdf",
+      "requestRouteId": "route.request.571e4161-6c21-488e-b247-e3d8e7bdacdf"
+    },
+    {
+      "breachRouteIds": [],
+      "confirmRouteIds": [
+        "route.confirm.a629a41e-66b1-4c65-87c8-0f2516408299"
+      ],
+      "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+      "httpAsyncAcceptance": false,
+      "id": "seam.fulfillment.5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c",
+      "kind": "fulfillment",
+      "rationale": "履约主张与确认之间可独立持久化业务中间态；超时或失败由明确的违约分支处理。",
+      "requestEntityRef": "5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c",
+      "requestRouteId": "route.request.5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c"
+    },
+    {
+      "breachRouteIds": [],
+      "confirmRouteIds": [
+        "route.confirm.8c95bb70-b06f-45f4-915a-cfa77861daf4"
+      ],
+      "contextRef": "f9c381de-997c-411c-9a15-998b0c9032ff",
+      "httpAsyncAcceptance": false,
+      "id": "seam.fulfillment.63ba4fcf-fe7b-4398-a299-f3440eade48f",
+      "kind": "fulfillment",
+      "rationale": "履约主张与确认之间可独立持久化业务中间态；超时或失败由明确的违约分支处理。",
+      "requestEntityRef": "63ba4fcf-fe7b-4398-a299-f3440eade48f",
+      "requestRouteId": "route.request.63ba4fcf-fe7b-4398-a299-f3440eade48f"
+    },
+    {
+      "breachRouteIds": [],
+      "confirmRouteIds": [
+        "route.confirm.d972eea4-61dc-4365-b494-d2a4e79a349a"
+      ],
+      "contextRef": "9a9598d0-960a-463d-9e6d-f4d444490fa6",
+      "httpAsyncAcceptance": false,
+      "id": "seam.fulfillment.77871e17-e8fe-49c0-8c15-ad1ee200bf3c",
+      "kind": "fulfillment",
+      "rationale": "履约主张与确认之间可独立持久化业务中间态；超时或失败由明确的违约分支处理。",
+      "requestEntityRef": "77871e17-e8fe-49c0-8c15-ad1ee200bf3c",
+      "requestRouteId": "route.request.77871e17-e8fe-49c0-8c15-ad1ee200bf3c"
+    },
+    {
+      "breachRouteIds": [],
+      "confirmRouteIds": [
+        "route.confirm.74411016-da6f-4dff-a1e4-d0b15d50fd78"
+      ],
+      "contextRef": "199679a2-73ec-4607-8d90-3bfbdc568e43",
+      "httpAsyncAcceptance": false,
+      "id": "seam.fulfillment.a2bc1222-f4f1-4a78-b204-38b88ca2f2b1",
+      "kind": "fulfillment",
+      "rationale": "履约主张与确认之间可独立持久化业务中间态；超时或失败由明确的违约分支处理。",
+      "requestEntityRef": "a2bc1222-f4f1-4a78-b204-38b88ca2f2b1",
+      "requestRouteId": "route.request.a2bc1222-f4f1-4a78-b204-38b88ca2f2b1"
+    },
+    {
+      "breachRouteIds": [],
+      "confirmRouteIds": [
+        "route.confirm.889c44c5-b04f-4d2c-83f8-76869377a2c2"
+      ],
+      "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+      "httpAsyncAcceptance": false,
+      "id": "seam.fulfillment.a8e1300e-b6c5-4050-9731-952118aa3b4f",
+      "kind": "fulfillment",
+      "rationale": "履约主张与确认之间可独立持久化业务中间态；超时或失败由明确的违约分支处理。",
+      "requestEntityRef": "a8e1300e-b6c5-4050-9731-952118aa3b4f",
+      "requestRouteId": "route.request.a8e1300e-b6c5-4050-9731-952118aa3b4f"
+    },
+    {
+      "breachRouteIds": [],
+      "confirmRouteIds": [
+        "route.confirm.bbe773bd-f917-4cb1-975c-c282ce71dc5e"
+      ],
+      "contextRef": "c682fba2-f62c-4cc9-ab17-be2dabf932fb",
+      "httpAsyncAcceptance": false,
+      "id": "seam.fulfillment.ae554522-b1aa-42aa-a5cf-57c2d44d06c8",
+      "kind": "fulfillment",
+      "rationale": "履约主张与确认之间可独立持久化业务中间态；超时或失败由明确的违约分支处理。",
+      "requestEntityRef": "ae554522-b1aa-42aa-a5cf-57c2d44d06c8",
+      "requestRouteId": "route.request.ae554522-b1aa-42aa-a5cf-57c2d44d06c8"
+    },
+    {
+      "breachRouteIds": [],
+      "confirmRouteIds": [
+        "route.confirm.1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc"
+      ],
+      "contextRef": "2666b151-7b5a-4455-a75e-caaa0343f321",
+      "httpAsyncAcceptance": false,
+      "id": "seam.fulfillment.c3648bc8-9634-418c-949f-132373609470",
+      "kind": "fulfillment",
+      "rationale": "履约主张与确认之间可独立持久化业务中间态；超时或失败由明确的违约分支处理。",
+      "requestEntityRef": "c3648bc8-9634-418c-949f-132373609470",
+      "requestRouteId": "route.request.c3648bc8-9634-418c-949f-132373609470"
+    },
+    {
+      "breachRouteIds": [],
+      "confirmRouteIds": [
+        "route.confirm.4f60bc8b-a282-4c2d-837f-4ade3f168e31"
+      ],
+      "contextRef": "199679a2-73ec-4607-8d90-3bfbdc568e43",
+      "httpAsyncAcceptance": false,
+      "id": "seam.fulfillment.eb8c09b1-4b01-4b77-9d60-4ff99f8bec44",
+      "kind": "fulfillment",
+      "rationale": "履约主张与确认之间可独立持久化业务中间态；超时或失败由明确的违约分支处理。",
+      "requestEntityRef": "eb8c09b1-4b01-4b77-9d60-4ff99f8bec44",
+      "requestRouteId": "route.request.eb8c09b1-4b01-4b77-9d60-4ff99f8bec44"
+    },
+    {
+      "breachRouteIds": [],
+      "confirmRouteIds": [
+        "route.confirm.fccdc639-0bc1-47df-a772-56e5b1c6ff3d"
+      ],
+      "contextRef": "6c3e61e2-92ed-4d3e-8707-15efb4e6ff72",
+      "httpAsyncAcceptance": false,
+      "id": "seam.fulfillment.f2ed124c-7987-46f5-a9c1-95b87b1431b6",
+      "kind": "fulfillment",
+      "rationale": "履约主张与确认之间可独立持久化业务中间态；超时或失败由明确的违约分支处理。",
+      "requestEntityRef": "f2ed124c-7987-46f5-a9c1-95b87b1431b6",
+      "requestRouteId": "route.request.f2ed124c-7987-46f5-a9c1-95b87b1431b6"
+    },
+    {
+      "breachRouteIds": [],
+      "confirmRouteIds": [
+        "route.confirm.988d1dd2-c9c0-46b9-95e2-a9475410bc18"
+      ],
+      "contextRef": "f7e68279-7798-456b-9f25-13214263a672",
+      "httpAsyncAcceptance": false,
+      "id": "seam.fulfillment.f962d915-8e86-4b54-beeb-8bcd55b2de96",
+      "kind": "fulfillment",
+      "rationale": "履约主张与确认之间可独立持久化业务中间态；超时或失败由明确的违约分支处理。",
+      "requestEntityRef": "f962d915-8e86-4b54-beeb-8bcd55b2de96",
+      "requestRouteId": "route.request.f962d915-8e86-4b54-beeb-8bcd55b2de96"
+    }
+  ],
+  "contexts": [
+    {
+      "consumes": [],
+      "evidenceRefs": [
+        "1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc",
+        "205550e3-9f9b-43e5-8216-2a66fb814a61",
+        "ab43e801-7ff5-4d5a-9e6f-bad1d91a16e3",
+        "c3648bc8-9634-418c-949f-132373609470",
+        "cd9251b9-102d-4842-adea-3f254c01d0a0"
+      ],
+      "id": "2666b151-7b5a-4455-a75e-caaa0343f321",
+      "kind": "fulfillment",
+      "name": "银行借款约定",
+      "notes": "合同上下文：拥有独立的履约账本，异常走补偿履约而非回滚。",
+      "rootRefs": [
+        "205550e3-9f9b-43e5-8216-2a66fb814a61"
+      ],
+      "routePrefixes": [
+        "/drawdown-requests",
+        "/loan-agreements",
+        "/loan-credits"
+      ],
+      "routes": [
+        "route.confirm.1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc",
+        "route.list.205550e3-9f9b-43e5-8216-2a66fb814a61",
+        "route.read-from-205550e3-9f9b-43e5-8216-2a66fb814a61.c3648bc8-9634-418c-949f-132373609470",
+        "route.read-from-c3648bc8-9634-418c-949f-132373609470.1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc",
+        "route.read.1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc",
+        "route.read.205550e3-9f9b-43e5-8216-2a66fb814a61",
+        "route.read.c3648bc8-9634-418c-949f-132373609470",
+        "route.request.c3648bc8-9634-418c-949f-132373609470",
+        "route.sign.205550e3-9f9b-43e5-8216-2a66fb814a61"
+      ],
+      "supplies": []
+    },
+    {
+      "consumes": [],
+      "evidenceRefs": [],
+      "id": "024e5bfa-ca43-4338-bc89-fca4d542177e",
+      "kind": "domain",
+      "name": "资金管理",
+      "notes": "领域上下文：管理持久化主体及标的物，可被多个业务上下文共享。",
+      "rootRefs": [
+        "46db05ba-a135-43db-b777-d29fce991d48"
+      ],
+      "routePrefixes": [
+        "/corporate-bank-accounts"
+      ],
+      "routes": [
+        "route.read.46db05ba-a135-43db-b777-d29fce991d48"
+      ],
+      "supplies": []
+    },
+    {
+      "consumes": [],
+      "evidenceRefs": [
+        "46e2f6cc-352a-4bca-ad1b-4eed45a543ba",
+        "77871e17-e8fe-49c0-8c15-ad1ee200bf3c",
+        "cb5fd9c0-a006-41bf-b208-b8155669417b",
+        "d972eea4-61dc-4365-b494-d2a4e79a349a",
+        "e4383a54-6eb7-41e5-b798-1ff4332acaa1"
+      ],
+      "id": "9a9598d0-960a-463d-9e6d-f4d444490fa6",
+      "kind": "fulfillment",
+      "name": "利润分配约定",
+      "notes": "合同上下文：拥有独立的履约账本，异常走补偿履约而非回滚。",
+      "rootRefs": [
+        "e4383a54-6eb7-41e5-b798-1ff4332acaa1"
+      ],
+      "routePrefixes": [
+        "/dividend-decisions",
+        "/dividend-paids",
+        "/dividend-payment-requests",
+        "/dividend-review-requests",
+        "/dividend-termses"
+      ],
+      "routes": [
+        "route.confirm.cb5fd9c0-a006-41bf-b208-b8155669417b",
+        "route.confirm.d972eea4-61dc-4365-b494-d2a4e79a349a",
+        "route.ledger.46e2f6cc-352a-4bca-ad1b-4eed45a543ba",
+        "route.ledger.77871e17-e8fe-49c0-8c15-ad1ee200bf3c",
+        "route.list.e4383a54-6eb7-41e5-b798-1ff4332acaa1",
+        "route.read-from-46e2f6cc-352a-4bca-ad1b-4eed45a543ba.cb5fd9c0-a006-41bf-b208-b8155669417b",
+        "route.read-from-77871e17-e8fe-49c0-8c15-ad1ee200bf3c.d972eea4-61dc-4365-b494-d2a4e79a349a",
+        "route.read.46e2f6cc-352a-4bca-ad1b-4eed45a543ba",
+        "route.read.77871e17-e8fe-49c0-8c15-ad1ee200bf3c",
+        "route.read.cb5fd9c0-a006-41bf-b208-b8155669417b",
+        "route.read.d972eea4-61dc-4365-b494-d2a4e79a349a",
+        "route.read.e4383a54-6eb7-41e5-b798-1ff4332acaa1",
+        "route.request.46e2f6cc-352a-4bca-ad1b-4eed45a543ba",
+        "route.request.77871e17-e8fe-49c0-8c15-ad1ee200bf3c",
+        "route.sign.e4383a54-6eb7-41e5-b798-1ff4332acaa1"
+      ],
+      "supplies": []
+    },
+    {
+      "consumes": [],
+      "evidenceRefs": [
+        "20269861-66ce-472b-a8c9-84980aa7ff9a",
+        "36365bb7-e974-4460-89f2-efbc1ae095f3",
+        "3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6",
+        "63ba4fcf-fe7b-4398-a299-f3440eade48f",
+        "8c95bb70-b06f-45f4-915a-cfa77861daf4"
+      ],
+      "id": "f9c381de-997c-411c-9a15-998b0c9032ff",
+      "kind": "fulfillment",
+      "name": "设备采购约定",
+      "notes": "合同上下文：拥有独立的履约账本，异常走补偿履约而非回滚。",
+      "rootRefs": [
+        "20269861-66ce-472b-a8c9-84980aa7ff9a"
+      ],
+      "routePrefixes": [
+        "/equipment-acceptances",
+        "/equipment-agreements",
+        "/equipment-payment-requests",
+        "/equipment-payments",
+        "/equipment-purchase-requests"
+      ],
+      "routes": [
+        "route.confirm.3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6",
+        "route.confirm.8c95bb70-b06f-45f4-915a-cfa77861daf4",
+        "route.ledger.36365bb7-e974-4460-89f2-efbc1ae095f3",
+        "route.ledger.63ba4fcf-fe7b-4398-a299-f3440eade48f",
+        "route.list.20269861-66ce-472b-a8c9-84980aa7ff9a",
+        "route.read-from-36365bb7-e974-4460-89f2-efbc1ae095f3.3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6",
+        "route.read-from-63ba4fcf-fe7b-4398-a299-f3440eade48f.8c95bb70-b06f-45f4-915a-cfa77861daf4",
+        "route.read.20269861-66ce-472b-a8c9-84980aa7ff9a",
+        "route.read.36365bb7-e974-4460-89f2-efbc1ae095f3",
+        "route.read.3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6",
+        "route.read.63ba4fcf-fe7b-4398-a299-f3440eade48f",
+        "route.read.8c95bb70-b06f-45f4-915a-cfa77861daf4",
+        "route.request.36365bb7-e974-4460-89f2-efbc1ae095f3",
+        "route.request.63ba4fcf-fe7b-4398-a299-f3440eade48f",
+        "route.sign.20269861-66ce-472b-a8c9-84980aa7ff9a"
+      ],
+      "supplies": []
+    },
+    {
+      "consumes": [],
+      "evidenceRefs": [],
+      "id": "eb3060a1-5020-4617-a25c-7de45cfe1fce",
+      "kind": "domain",
+      "name": "设备采购约定的基础资料",
+      "notes": "领域上下文：管理持久化主体及标的物，可被多个业务上下文共享。",
+      "rootRefs": [
+        "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "954c7328-6fee-4248-aa1a-60f1f9b4e89e"
+      ],
+      "routePrefixes": [
+        "/purchased-equipments",
+        "/purchased-materialses"
+      ],
+      "routes": [
+        "route.read.29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "route.read.8138081f-bc36-4e34-a8ce-f941a43a0acc"
+      ],
+      "supplies": []
+    },
+    {
+      "consumes": [],
+      "evidenceRefs": [
+        "03ac2707-4c1d-4df9-9d5c-fad5cd1bddde",
+        "149562a2-f52c-4721-92d7-c77f54cdedda",
+        "2dcc443d-af81-4614-9489-9c92d017a9d1",
+        "571e4161-6c21-488e-b247-e3d8e7bdacdf",
+        "5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c",
+        "889c44c5-b04f-4d2c-83f8-76869377a2c2",
+        "931e651b-6f12-4eee-bcb8-04742c60b935",
+        "a629a41e-66b1-4c65-87c8-0f2516408299",
+        "a8e1300e-b6c5-4050-9731-952118aa3b4f",
+        "cbe7296e-9947-4f61-a8d0-b86131c1bcfe"
+      ],
+      "id": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+      "kind": "fulfillment",
+      "name": "整批设备销售约定",
+      "notes": "合同上下文：拥有独立的履约账本，异常走补偿履约而非回滚。",
+      "rootRefs": [
+        "149562a2-f52c-4721-92d7-c77f54cdedda"
+      ],
+      "routePrefixes": [
+        "/equipment-sales-acceptance-requests",
+        "/equipment-sales-acceptances",
+        "/equipment-sales-deliveries",
+        "/equipment-sales-delivery-requests",
+        "/equipment-sales-termses",
+        "/sales-arrears-credits",
+        "/sales-arrears-requests",
+        "/sales-payment-credits",
+        "/sales-payment-deadline-reviews",
+        "/sales-payment-requests"
+      ],
+      "routes": [
+        "route.confirm.2dcc443d-af81-4614-9489-9c92d017a9d1",
+        "route.confirm.889c44c5-b04f-4d2c-83f8-76869377a2c2",
+        "route.confirm.931e651b-6f12-4eee-bcb8-04742c60b935",
+        "route.confirm.a629a41e-66b1-4c65-87c8-0f2516408299",
+        "route.confirm.cbe7296e-9947-4f61-a8d0-b86131c1bcfe",
+        "route.ledger.a8e1300e-b6c5-4050-9731-952118aa3b4f",
+        "route.list.149562a2-f52c-4721-92d7-c77f54cdedda",
+        "route.list.cbe7296e-9947-4f61-a8d0-b86131c1bcfe",
+        "route.read-from-03ac2707-4c1d-4df9-9d5c-fad5cd1bddde.931e651b-6f12-4eee-bcb8-04742c60b935",
+        "route.read-from-149562a2-f52c-4721-92d7-c77f54cdedda.03ac2707-4c1d-4df9-9d5c-fad5cd1bddde",
+        "route.read-from-149562a2-f52c-4721-92d7-c77f54cdedda.571e4161-6c21-488e-b247-e3d8e7bdacdf",
+        "route.read-from-149562a2-f52c-4721-92d7-c77f54cdedda.5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c",
+        "route.read-from-571e4161-6c21-488e-b247-e3d8e7bdacdf.2dcc443d-af81-4614-9489-9c92d017a9d1",
+        "route.read-from-5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c.a629a41e-66b1-4c65-87c8-0f2516408299",
+        "route.read-from-a8e1300e-b6c5-4050-9731-952118aa3b4f.889c44c5-b04f-4d2c-83f8-76869377a2c2",
+        "route.read.03ac2707-4c1d-4df9-9d5c-fad5cd1bddde",
+        "route.read.149562a2-f52c-4721-92d7-c77f54cdedda",
+        "route.read.2dcc443d-af81-4614-9489-9c92d017a9d1",
+        "route.read.571e4161-6c21-488e-b247-e3d8e7bdacdf",
+        "route.read.5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c",
+        "route.read.889c44c5-b04f-4d2c-83f8-76869377a2c2",
+        "route.read.931e651b-6f12-4eee-bcb8-04742c60b935",
+        "route.read.a629a41e-66b1-4c65-87c8-0f2516408299",
+        "route.read.a8e1300e-b6c5-4050-9731-952118aa3b4f",
+        "route.read.cbe7296e-9947-4f61-a8d0-b86131c1bcfe",
+        "route.request.03ac2707-4c1d-4df9-9d5c-fad5cd1bddde",
+        "route.request.571e4161-6c21-488e-b247-e3d8e7bdacdf",
+        "route.request.5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c",
+        "route.request.a8e1300e-b6c5-4050-9731-952118aa3b4f",
+        "route.sign.149562a2-f52c-4721-92d7-c77f54cdedda"
+      ],
+      "supplies": []
+    },
+    {
+      "consumes": [],
+      "evidenceRefs": [],
+      "id": "d99fa3bb-324b-4d60-b1dd-1d96de2fdb75",
+      "kind": "domain",
+      "name": "整批设备销售约定的基础资料",
+      "notes": "领域上下文：管理持久化主体及标的物，可被多个业务上下文共享。",
+      "rootRefs": [
+        "2779b2c7-3bfa-43fc-af2d-990c13a27872",
+        "50065e3f-2c40-442a-bb76-06c49ddb2230"
+      ],
+      "routePrefixes": [
+        "/finished-equipment-sales-batches"
+      ],
+      "routes": [
+        "route.read.50065e3f-2c40-442a-bb76-06c49ddb2230"
+      ],
+      "supplies": []
+    },
+    {
+      "consumes": [],
+      "evidenceRefs": [
+        "755a5b60-4ffb-41c0-a7db-64640376e6f1",
+        "ae554522-b1aa-42aa-a5cf-57c2d44d06c8",
+        "bbe773bd-f917-4cb1-975c-c282ce71dc5e"
+      ],
+      "id": "c682fba2-f62c-4cc9-ab17-be2dabf932fb",
+      "kind": "fulfillment",
+      "name": "股东出资约定",
+      "notes": "合同上下文：拥有独立的履约账本，异常走补偿履约而非回滚。",
+      "rootRefs": [
+        "755a5b60-4ffb-41c0-a7db-64640376e6f1"
+      ],
+      "routePrefixes": [
+        "/contribution-credits",
+        "/contribution-requests",
+        "/equity-agreements"
+      ],
+      "routes": [
+        "route.confirm.bbe773bd-f917-4cb1-975c-c282ce71dc5e",
+        "route.list.755a5b60-4ffb-41c0-a7db-64640376e6f1",
+        "route.read-from-755a5b60-4ffb-41c0-a7db-64640376e6f1.ae554522-b1aa-42aa-a5cf-57c2d44d06c8",
+        "route.read-from-ae554522-b1aa-42aa-a5cf-57c2d44d06c8.bbe773bd-f917-4cb1-975c-c282ce71dc5e",
+        "route.read.755a5b60-4ffb-41c0-a7db-64640376e6f1",
+        "route.read.ae554522-b1aa-42aa-a5cf-57c2d44d06c8",
+        "route.read.bbe773bd-f917-4cb1-975c-c282ce71dc5e",
+        "route.request.ae554522-b1aa-42aa-a5cf-57c2d44d06c8",
+        "route.sign.755a5b60-4ffb-41c0-a7db-64640376e6f1"
+      ],
+      "supplies": []
+    },
+    {
+      "consumes": [],
+      "evidenceRefs": [
+        "0972f75c-1ef3-493b-9cef-975fb8916e9b",
+        "1b03c229-d8fc-45aa-8430-dee3f261cacc",
+        "58fb574a-7a13-4116-9740-e6ce79655c38",
+        "988d1dd2-c9c0-46b9-95e2-a9475410bc18",
+        "f962d915-8e86-4b54-beeb-8bcd55b2de96"
+      ],
+      "id": "f7e68279-7798-456b-9f25-13214263a672",
+      "kind": "fulfillment",
+      "name": "原料赊购约定",
+      "notes": "合同上下文：拥有独立的履约账本，异常走补偿履约而非回滚。",
+      "rootRefs": [
+        "1b03c229-d8fc-45aa-8430-dee3f261cacc"
+      ],
+      "routePrefixes": [
+        "/materials-agreements",
+        "/materials-payables",
+        "/materials-payments",
+        "/materials-purchase-requests",
+        "/materials-receipts"
+      ],
+      "routes": [
+        "route.confirm.58fb574a-7a13-4116-9740-e6ce79655c38",
+        "route.confirm.988d1dd2-c9c0-46b9-95e2-a9475410bc18",
+        "route.ledger.0972f75c-1ef3-493b-9cef-975fb8916e9b",
+        "route.ledger.f962d915-8e86-4b54-beeb-8bcd55b2de96",
+        "route.list.1b03c229-d8fc-45aa-8430-dee3f261cacc",
+        "route.read-from-0972f75c-1ef3-493b-9cef-975fb8916e9b.58fb574a-7a13-4116-9740-e6ce79655c38",
+        "route.read-from-f962d915-8e86-4b54-beeb-8bcd55b2de96.988d1dd2-c9c0-46b9-95e2-a9475410bc18",
+        "route.read.0972f75c-1ef3-493b-9cef-975fb8916e9b",
+        "route.read.1b03c229-d8fc-45aa-8430-dee3f261cacc",
+        "route.read.58fb574a-7a13-4116-9740-e6ce79655c38",
+        "route.read.988d1dd2-c9c0-46b9-95e2-a9475410bc18",
+        "route.read.f962d915-8e86-4b54-beeb-8bcd55b2de96",
+        "route.request.0972f75c-1ef3-493b-9cef-975fb8916e9b",
+        "route.request.f962d915-8e86-4b54-beeb-8bcd55b2de96",
+        "route.sign.1b03c229-d8fc-45aa-8430-dee3f261cacc"
+      ],
+      "supplies": []
+    },
+    {
+      "consumes": [],
+      "evidenceRefs": [
+        "0750238e-53af-4607-aa75-903b26a6ec76",
+        "302bf0b7-2f56-4159-a224-a1a3f4139269",
+        "5506b871-9077-4470-922c-318c08776eb0"
+      ],
+      "id": "010c7771-cda1-497d-b9ea-9b76c83fff4f",
+      "kind": "fulfillment",
+      "name": "薪酬约定",
+      "notes": "合同上下文：拥有独立的履约账本，异常走补偿履约而非回滚。",
+      "rootRefs": [
+        "5506b871-9077-4470-922c-318c08776eb0"
+      ],
+      "routePrefixes": [
+        "/payroll-termses",
+        "/payroll-wage-payables",
+        "/payroll-wage-payments"
+      ],
+      "routes": [
+        "route.confirm.0750238e-53af-4607-aa75-903b26a6ec76",
+        "route.list.5506b871-9077-4470-922c-318c08776eb0",
+        "route.read-from-302bf0b7-2f56-4159-a224-a1a3f4139269.0750238e-53af-4607-aa75-903b26a6ec76",
+        "route.read-from-5506b871-9077-4470-922c-318c08776eb0.302bf0b7-2f56-4159-a224-a1a3f4139269",
+        "route.read.0750238e-53af-4607-aa75-903b26a6ec76",
+        "route.read.302bf0b7-2f56-4159-a224-a1a3f4139269",
+        "route.read.5506b871-9077-4470-922c-318c08776eb0",
+        "route.request.302bf0b7-2f56-4159-a224-a1a3f4139269",
+        "route.sign.5506b871-9077-4470-922c-318c08776eb0"
+      ],
+      "supplies": []
+    },
+    {
+      "consumes": [],
+      "evidenceRefs": [
+        "02c4c604-107b-49a7-9e6b-0a384c470c47",
+        "108f34a7-ae90-41fe-a85e-6789f193b58b",
+        "4f60bc8b-a282-4c2d-837f-4ade3f168e31",
+        "6f3f5732-3d73-41dc-968c-4d1cade822c1",
+        "74411016-da6f-4dff-a1e4-d0b15d50fd78",
+        "a2bc1222-f4f1-4a78-b204-38b88ca2f2b1",
+        "dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9",
+        "eb8c09b1-4b01-4b77-9d60-4ff99f8bec44",
+        "f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91"
+      ],
+      "id": "199679a2-73ec-4607-8d90-3bfbdc568e43",
+      "kind": "fulfillment",
+      "name": "内部生产任务约定",
+      "notes": "合同上下文：拥有独立的履约账本，异常走补偿履约而非回滚。",
+      "rootRefs": [
+        "f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91"
+      ],
+      "routePrefixes": [
+        "/production-task-termses",
+        "/task-finish-requests",
+        "/task-finished-receipts",
+        "/task-hours-confirmations",
+        "/task-hours-requests",
+        "/task-material-issues",
+        "/task-material-requests",
+        "/task-wage-assessments",
+        "/task-wage-requests"
+      ],
+      "routes": [
+        "route.confirm.4f60bc8b-a282-4c2d-837f-4ade3f168e31",
+        "route.confirm.6f3f5732-3d73-41dc-968c-4d1cade822c1",
+        "route.confirm.74411016-da6f-4dff-a1e4-d0b15d50fd78",
+        "route.confirm.dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9",
+        "route.ledger.02c4c604-107b-49a7-9e6b-0a384c470c47",
+        "route.ledger.108f34a7-ae90-41fe-a85e-6789f193b58b",
+        "route.ledger.a2bc1222-f4f1-4a78-b204-38b88ca2f2b1",
+        "route.ledger.eb8c09b1-4b01-4b77-9d60-4ff99f8bec44",
+        "route.list.f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91",
+        "route.read-from-02c4c604-107b-49a7-9e6b-0a384c470c47.6f3f5732-3d73-41dc-968c-4d1cade822c1",
+        "route.read-from-108f34a7-ae90-41fe-a85e-6789f193b58b.dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9",
+        "route.read-from-a2bc1222-f4f1-4a78-b204-38b88ca2f2b1.74411016-da6f-4dff-a1e4-d0b15d50fd78",
+        "route.read-from-eb8c09b1-4b01-4b77-9d60-4ff99f8bec44.4f60bc8b-a282-4c2d-837f-4ade3f168e31",
+        "route.read.02c4c604-107b-49a7-9e6b-0a384c470c47",
+        "route.read.108f34a7-ae90-41fe-a85e-6789f193b58b",
+        "route.read.4f60bc8b-a282-4c2d-837f-4ade3f168e31",
+        "route.read.6f3f5732-3d73-41dc-968c-4d1cade822c1",
+        "route.read.74411016-da6f-4dff-a1e4-d0b15d50fd78",
+        "route.read.a2bc1222-f4f1-4a78-b204-38b88ca2f2b1",
+        "route.read.dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9",
+        "route.read.eb8c09b1-4b01-4b77-9d60-4ff99f8bec44",
+        "route.read.f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91",
+        "route.request.02c4c604-107b-49a7-9e6b-0a384c470c47",
+        "route.request.108f34a7-ae90-41fe-a85e-6789f193b58b",
+        "route.request.a2bc1222-f4f1-4a78-b204-38b88ca2f2b1",
+        "route.request.eb8c09b1-4b01-4b77-9d60-4ff99f8bec44",
+        "route.sign.f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91"
+      ],
+      "supplies": []
+    },
+    {
+      "consumes": [],
+      "evidenceRefs": [
+        "14b141bd-2098-47db-b575-7935c050bc32",
+        "4070d916-6d36-4457-8f4b-9ba0150ecb99",
+        "8b640f3e-172f-4437-809d-bed3142704d5",
+        "f2ed124c-7987-46f5-a9c1-95b87b1431b6",
+        "fccdc639-0bc1-47df-a772-56e5b1c6ff3d"
+      ],
+      "id": "6c3e61e2-92ed-4d3e-8707-15efb4e6ff72",
+      "kind": "fulfillment",
+      "name": "临时银行借款约定",
+      "notes": "合同上下文：拥有独立的履约账本，异常走补偿履约而非回滚。",
+      "rootRefs": [
+        "14b141bd-2098-47db-b575-7935c050bc32"
+      ],
+      "routePrefixes": [
+        "/temporary-credits",
+        "/temporary-draws",
+        "/temporary-loan-termses",
+        "/temporary-repaids",
+        "/temporary-repays"
+      ],
+      "routes": [
+        "route.confirm.8b640f3e-172f-4437-809d-bed3142704d5",
+        "route.confirm.fccdc639-0bc1-47df-a772-56e5b1c6ff3d",
+        "route.ledger.4070d916-6d36-4457-8f4b-9ba0150ecb99",
+        "route.ledger.f2ed124c-7987-46f5-a9c1-95b87b1431b6",
+        "route.list.14b141bd-2098-47db-b575-7935c050bc32",
+        "route.read-from-4070d916-6d36-4457-8f4b-9ba0150ecb99.8b640f3e-172f-4437-809d-bed3142704d5",
+        "route.read-from-f2ed124c-7987-46f5-a9c1-95b87b1431b6.fccdc639-0bc1-47df-a772-56e5b1c6ff3d",
+        "route.read.14b141bd-2098-47db-b575-7935c050bc32",
+        "route.read.4070d916-6d36-4457-8f4b-9ba0150ecb99",
+        "route.read.8b640f3e-172f-4437-809d-bed3142704d5",
+        "route.read.f2ed124c-7987-46f5-a9c1-95b87b1431b6",
+        "route.read.fccdc639-0bc1-47df-a772-56e5b1c6ff3d",
+        "route.request.4070d916-6d36-4457-8f4b-9ba0150ecb99",
+        "route.request.f2ed124c-7987-46f5-a9c1-95b87b1431b6",
+        "route.sign.14b141bd-2098-47db-b575-7935c050bc32"
+      ],
+      "supplies": []
+    }
+  ],
+  "limitations": [
+    "派生属性 dividend-decision.due_principal_fen、dividend-decision.available_cash_fen、dividend-decision.debt_gap_fen、dividend-paid.retained_profit_fen、dividend-paid.cash_after_payment_fen、equipment-payment.cash_after_payment_fen、equipment-sales-acceptance.revenue_fen、equipment-sales-acceptance.cost_fen、equipment-sales-acceptance.profit_fen、equipment-sales-delivery.remaining_finished_batches、sales-arrears-credit.cash_fen、sales-payment-deadline-review.collected_fen、sales-payment-deadline-review.outstanding_fen、sales-payment-deadline-review.cash_fen、sales-payment-deadline-review.due_fen、sales-payment-deadline-review.available_after_due_fen、sales-payment-deadline-review.funding_gap_fen、sales-payment-deadline-review.underpaid_at_deadline、sales-payment-deadline-review.can_cover_due_without_overdraft、materials-payment.bridge_cash_fen、materials-payable.expired_at、payroll-wage-payment.bridge_cash_fen、payroll-wage-payable.expired_at、task-finished-receipt.production_cost_fen、task-material-issue.remaining_material_batches、temporary-credit.cash_fen、temporary-repaid.cash_fen 需要服务端的规则运行时求值，本契约只声明其来源。"
+  ],
+  "links": [
+    {
+      "from": "199679a2-73ec-4607-8d90-3bfbdc568e43",
+      "id": "link.reads.199679a2-73ec-4607-8d90-3bfbdc568e43.8138081f-bc36-4e34-a8ce-f941a43a0acc",
+      "kind": "reads",
+      "label": "读取原材料库存批次",
+      "mode": "reference",
+      "to": "eb3060a1-5020-4617-a25c-7de45cfe1fce",
+      "viaRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc"
+    },
+    {
+      "from": "2666b151-7b5a-4455-a75e-caaa0343f321",
+      "id": "link.subject.2666b151-7b5a-4455-a75e-caaa0343f321.46db05ba-a135-43db-b777-d29fce991d48",
+      "kind": "subject",
+      "label": "关联远山制造银行账户",
+      "mode": "reference",
+      "to": "024e5bfa-ca43-4338-bc89-fca4d542177e",
+      "viaRef": "46db05ba-a135-43db-b777-d29fce991d48"
+    },
+    {
+      "from": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+      "id": "link.subject.64f7ca0a-8f97-460d-a92e-b703fad1185c.50065e3f-2c40-442a-bb76-06c49ddb2230",
+      "kind": "subject",
+      "label": "关联完工设备整批",
+      "mode": "reference",
+      "to": "d99fa3bb-324b-4d60-b1dd-1d96de2fdb75",
+      "viaRef": "50065e3f-2c40-442a-bb76-06c49ddb2230"
+    },
+    {
+      "from": "c682fba2-f62c-4cc9-ab17-be2dabf932fb",
+      "id": "link.subject.c682fba2-f62c-4cc9-ab17-be2dabf932fb.46db05ba-a135-43db-b777-d29fce991d48",
+      "kind": "subject",
+      "label": "关联远山制造银行账户",
+      "mode": "reference",
+      "to": "024e5bfa-ca43-4338-bc89-fca4d542177e",
+      "viaRef": "46db05ba-a135-43db-b777-d29fce991d48"
+    },
+    {
+      "from": "f7e68279-7798-456b-9f25-13214263a672",
+      "id": "link.subject.f7e68279-7798-456b-9f25-13214263a672.8138081f-bc36-4e34-a8ce-f941a43a0acc",
+      "kind": "subject",
+      "label": "关联原材料库存批次",
+      "mode": "reference",
+      "to": "eb3060a1-5020-4617-a25c-7de45cfe1fce",
+      "viaRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc"
+    },
+    {
+      "from": "f9c381de-997c-411c-9a15-998b0c9032ff",
+      "id": "link.subject.f9c381de-997c-411c-9a15-998b0c9032ff.29c2a598-a769-4f2d-860f-3ad54243a20d",
+      "kind": "subject",
+      "label": "关联设备固定资产",
+      "mode": "reference",
+      "to": "eb3060a1-5020-4617-a25c-7de45cfe1fce",
+      "viaRef": "29c2a598-a769-4f2d-860f-3ad54243a20d"
+    },
+    {
+      "from": "f9c381de-997c-411c-9a15-998b0c9032ff",
+      "id": "link.subject.f9c381de-997c-411c-9a15-998b0c9032ff.46db05ba-a135-43db-b777-d29fce991d48",
+      "kind": "subject",
+      "label": "关联远山制造银行账户",
+      "mode": "reference",
+      "to": "024e5bfa-ca43-4338-bc89-fca4d542177e",
+      "viaRef": "46db05ba-a135-43db-b777-d29fce991d48"
+    }
+  ],
+  "modelId": "model-my0vyop5",
+  "modelName": "远山制造 · 企业经营与业财一体化",
+  "variationPoints": []
+}

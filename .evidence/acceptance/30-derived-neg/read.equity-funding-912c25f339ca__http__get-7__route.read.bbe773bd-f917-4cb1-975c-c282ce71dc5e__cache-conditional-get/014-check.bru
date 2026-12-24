@@ -1,0 +1,31 @@
+meta {
+  name: read.equity-funding-912c25f339ca__http__get-7__route.read.bbe773bd-f917-4cb1-975c-c282ce71dc5e__cache-conditional-get#check
+  type: http
+  seq: 14
+}
+
+get {
+  url: {{host}}/contribution-credits/{{capture_120_5_1}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  If-None-Match: {{conditional_etag_120_13}}
+  Authorization: Bearer {{auth_primary_22e3b75ab0178f54}}
+  x-evidence-asof: {{asOf_6}}
+}
+
+assert {
+  res.status: eq 304
+}
+
+tests {
+  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_120_13"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

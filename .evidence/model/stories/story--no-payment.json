@@ -1,0 +1,79 @@
+{
+  "type": "story",
+  "id": "no-payment",
+  "title": "客户到期零回款的催款与对账",
+  "kind": "primary",
+  "primaryContextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+  "prerequisites": [
+    {
+      "storyId": "equipment-sales.accepted-delivery",
+      "stepId": "accept",
+      "alias": "sale"
+    },
+    {
+      "storyId": "equipment-procurement.cash-purchase",
+      "stepId": "pay",
+      "alias": "device"
+    },
+    {
+      "storyId": "materials-procurement.credit-purchase",
+      "stepId": "payable",
+      "alias": "materials"
+    },
+    {
+      "storyId": "payroll-agreement.accrue",
+      "stepId": "payable",
+      "alias": "payroll"
+    }
+  ],
+  "description": "独立模拟演练，与《客户到期仅回款四十万元》对照。两例沿用同一销售订单、交付、验收、设备付款和两笔应付记录。本例截至2026年7月8日10时无到账流水，以空到账集合核对欠款。",
+  "steps": [
+    {
+      "id": "request",
+      "sequence": 1,
+      "actorRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
+      "activity": "催款",
+      "workObjectRef": "03ac2707-4c1d-4df9-9d5c-fad5cd1bddde",
+      "targetActorRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
+      "asOf": "2026-06-20T11:00:00+08:00",
+      "basedOn": [
+        "sale#sign",
+        "sale#accept"
+      ],
+      "values": {
+        "expired_at": "2026-07-08T10:00:00+08:00"
+      },
+      "narration": "远山制造凭《客户合格验收确认》向客户催款。"
+    },
+    {
+      "id": "review",
+      "sequence": 2,
+      "actorRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
+      "activity": "核对",
+      "workObjectRef": "931e651b-6f12-4eee-bcb8-04742c60b935",
+      "targetActorRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
+      "asOf": "2026-07-08T10:00:00+08:00",
+      "basedOn": [
+        "request",
+        "device#pay",
+        "materials#payable",
+        "payroll#payable"
+      ],
+      "values": {},
+      "narration": "双方到期核对零到账、全额欠款和应付资金缺口。",
+      "expect": {
+        "$.receivable_fen": 100000000,
+        "$.collected_fen": 0,
+        "$.outstanding_fen": 100000000,
+        "$.cash_fen": 20000000,
+        "$.materials_due_fen": 60000000,
+        "$.wages_due_fen": 20000000,
+        "$.due_fen": 80000000,
+        "$.available_after_due_fen": 0,
+        "$.funding_gap_fen": 60000000,
+        "$.underpaid_at_deadline": true,
+        "$.can_cover_due_without_overdraft": false
+      }
+    }
+  ]
+}

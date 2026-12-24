@@ -1,0 +1,43 @@
+meta {
+  name: bridge-financing.materials__http__pay__route.confirm.988d1dd2-c9c0-46b9-95e2-a9475410bc18__auth-unauthenticated#check
+  type: http
+  seq: 208
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_43}}
+}
+
+body:json {
+  {
+    "bank_debit_reference": "SIM-BRIDGE-MATERIALS",
+    "paid_fen": 60000000
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_323_207", "address_323_207_1", "ev:confirm-materials-payment", null, {"materialsPayableId":"capture_323_117_1"});
+}
+
+tests {
+  evidenceChecks.response(401);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

@@ -1,0 +1,154 @@
+{
+  "type": "read_story",
+  "id": "read.equipment-sales-55896a88c339",
+  "title": "查阅从筹资到整批设备销售验收 · 整批设备销售约定",
+  "origin": "ai_derived",
+  "primaryContextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+  "prerequisites": [
+    {
+      "storyId": "capital-to-delivery"
+    }
+  ],
+  "steps": [
+    {
+      "id": "get-1",
+      "sequence": 1,
+      "actorRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
+      "targetEntityRef": "149562a2-f52c-4721-92d7-c77f54cdedda",
+      "readKind": "top_level_collection"
+    },
+    {
+      "id": "get-2",
+      "sequence": 2,
+      "actorRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
+      "targetEntityRef": "149562a2-f52c-4721-92d7-c77f54cdedda",
+      "readKind": "top_level_collection"
+    },
+    {
+      "id": "get-3",
+      "sequence": 3,
+      "actorRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
+      "targetEntityRef": "a629a41e-66b1-4c65-87c8-0f2516408299",
+      "readKind": "contextual_collection"
+    },
+    {
+      "id": "get-4",
+      "sequence": 4,
+      "actorRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
+      "targetEntityRef": "a629a41e-66b1-4c65-87c8-0f2516408299",
+      "readKind": "contextual_collection"
+    },
+    {
+      "id": "get-5",
+      "sequence": 5,
+      "actorRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
+      "targetEntityRef": "2dcc443d-af81-4614-9489-9c92d017a9d1",
+      "readKind": "contextual_collection"
+    },
+    {
+      "id": "get-6",
+      "sequence": 6,
+      "actorRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
+      "targetEntityRef": "2dcc443d-af81-4614-9489-9c92d017a9d1",
+      "readKind": "contextual_collection"
+    },
+    {
+      "id": "get-7",
+      "sequence": 7,
+      "actorRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
+      "targetEntityRef": "5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c",
+      "readKind": "contextual_collection"
+    },
+    {
+      "id": "get-8",
+      "sequence": 8,
+      "actorRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
+      "targetEntityRef": "5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c",
+      "readKind": "contextual_collection"
+    },
+    {
+      "id": "get-9",
+      "sequence": 9,
+      "actorRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
+      "targetEntityRef": "571e4161-6c21-488e-b247-e3d8e7bdacdf",
+      "readKind": "contextual_collection"
+    },
+    {
+      "id": "get-10",
+      "sequence": 10,
+      "actorRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
+      "targetEntityRef": "571e4161-6c21-488e-b247-e3d8e7bdacdf",
+      "readKind": "contextual_collection"
+    },
+    {
+      "id": "get-11",
+      "sequence": 11,
+      "actorRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
+      "targetEntityRef": "a629a41e-66b1-4c65-87c8-0f2516408299",
+      "readKind": "canonical_detail"
+    },
+    {
+      "id": "get-12",
+      "sequence": 12,
+      "actorRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
+      "targetEntityRef": "a629a41e-66b1-4c65-87c8-0f2516408299",
+      "readKind": "canonical_detail"
+    },
+    {
+      "id": "get-13",
+      "sequence": 13,
+      "actorRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
+      "targetEntityRef": "5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c",
+      "readKind": "canonical_detail"
+    },
+    {
+      "id": "get-14",
+      "sequence": 14,
+      "actorRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
+      "targetEntityRef": "5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c",
+      "readKind": "canonical_detail"
+    },
+    {
+      "id": "get-15",
+      "sequence": 15,
+      "actorRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
+      "targetEntityRef": "2dcc443d-af81-4614-9489-9c92d017a9d1",
+      "readKind": "canonical_detail"
+    },
+    {
+      "id": "get-16",
+      "sequence": 16,
+      "actorRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
+      "targetEntityRef": "2dcc443d-af81-4614-9489-9c92d017a9d1",
+      "readKind": "canonical_detail"
+    },
+    {
+      "id": "get-17",
+      "sequence": 17,
+      "actorRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
+      "targetEntityRef": "571e4161-6c21-488e-b247-e3d8e7bdacdf",
+      "readKind": "canonical_detail"
+    },
+    {
+      "id": "get-18",
+      "sequence": 18,
+      "actorRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
+      "targetEntityRef": "571e4161-6c21-488e-b247-e3d8e7bdacdf",
+      "readKind": "canonical_detail"
+    },
+    {
+      "id": "get-19",
+      "sequence": 19,
+      "actorRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
+      "targetEntityRef": "149562a2-f52c-4721-92d7-c77f54cdedda",
+      "readKind": "canonical_detail"
+    },
+    {
+      "id": "get-20",
+      "sequence": 20,
+      "actorRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
+      "targetEntityRef": "149562a2-f52c-4721-92d7-c77f54cdedda",
+      "readKind": "canonical_detail"
+    }
+  ]
+}

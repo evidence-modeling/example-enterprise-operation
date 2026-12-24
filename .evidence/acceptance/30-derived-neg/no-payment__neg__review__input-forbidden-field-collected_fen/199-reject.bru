@@ -1,0 +1,41 @@
+meta {
+  name: no-payment__neg__review__input-forbidden-field-collected_fen#reject
+  type: http
+  seq: 199
+}
+
+post {
+  url: {{host}}/equipment-sales-termses/{{capture_293_187_1}}/sales-payment-request/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
+  x-evidence-asof: {{asOf_37}}
+}
+
+body:json {
+  {
+    "collected_fen": "forged-value"
+  }
+}
+
+assert {
+  res.status: eq 422
+  res.body?.code: eq "input.forbiddenField"
+  res.body?.errors?.[0]?.code: eq "input.forbiddenField"
+  res.body?.errors?.[0]?.pointer: eq "/collected_fen"
+  res.body?.status: eq 422
+  res.body?.type: eq "https://evidence.local/problems/input.forbiddenField"
+}
+
+tests {
+  evidenceChecks.response(422);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

@@ -1,0 +1,38 @@
+meta {
+  name: production-task-agreement.batch__http__task__route.sign.f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91__auth-unauthenticated#check
+  type: http
+  seq: 29
+}
+
+post {
+  url: {{host}}/production-task-termses
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_20}}
+}
+
+body:json {
+  {
+    "task_number": "SIM-PROD-2026-06"
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+tests {
+  evidenceChecks.response(401, {"forbidden":["ev:request-task-hours-request","ev:request-task-wage-request"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

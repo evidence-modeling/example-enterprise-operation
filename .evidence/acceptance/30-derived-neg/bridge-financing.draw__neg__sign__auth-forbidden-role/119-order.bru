@@ -1,0 +1,49 @@
+meta {
+  name: payroll/production/materials#order
+  type: http
+  seq: 119
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2e055434b428483b}}
+  x-evidence-asof: {{asOf_17}}
+}
+
+body:json {
+  {
+    "expired_at": "2026-06-08T17:00:00+08:00"
+  }
+}
+
+vars:post-response {
+  capture_303_119_1: res.body?.id
+  address_303_119: req.getUrl()
+  address_303_119_1: res.headers.location
+  identity_303_119: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_303_118", "address_303_118_1", "ev:request-materials-purchase-request", null, {"contractId":"capture_303_118_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract"],"forbidden":["ev:confirm-materials-receipt"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"expired_at\"]", () => res.body?.expired_at, () => "2026-06-08T17:00:00+08:00", false);
+  evidenceChecks.value("$[\"started_at\"]", () => res.body?.started_at, () => "2026-06-04T10:00:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

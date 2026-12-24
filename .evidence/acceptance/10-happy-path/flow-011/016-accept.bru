@@ -1,0 +1,51 @@
+meta {
+  name: equipment-procurement.cash-purchase#accept
+  type: http
+  seq: 16
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_e9b9ede16399f05a}}
+  x-evidence-asof: {{asOf_14}}
+}
+
+body:json {
+  {
+    "acceptance_reference": "SIM-EQP-ACCEPT-001",
+    "asset_reference": "FA-2026-06-001"
+  }
+}
+
+vars:post-response {
+  capture_14_16_1: res.body?.id
+  address_14_16: req.getUrl()
+  address_14_16_1: res.body?._links?.["ev:request-equipment-payment-request"]
+  identity_14_16: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.acceptance_reference: eq "SIM-EQP-ACCEPT-001"
+  res.body?.asset_reference: eq "FA-2026-06-001"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_14_15", "address_14_15_1", "ev:confirm-equipment-acceptance", null, {"equipmentPurchaseRequestId":"capture_14_14_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract","ev:request","ev:request-equipment-payment-request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-06-05T10:00:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

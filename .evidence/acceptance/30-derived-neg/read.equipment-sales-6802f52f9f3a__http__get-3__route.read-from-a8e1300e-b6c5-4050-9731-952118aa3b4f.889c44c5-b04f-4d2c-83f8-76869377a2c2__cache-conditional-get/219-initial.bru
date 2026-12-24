@@ -1,0 +1,34 @@
+meta {
+  name: read.equipment-sales-6802f52f9f3a__http__get-3__route.read-from-a8e1300e-b6c5-4050-9731-952118aa3b4f.889c44c5-b04f-4d2c-83f8-76869377a2c2__cache-conditional-get#check#initial
+  type: http
+  seq: 219
+}
+
+get {
+  url: {{host}}/sales-arrears-requests/{{capture_358_213_1}}/confirmation
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
+  x-evidence-asof: {{asOf_46}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+script:post-response {
+  bru.setVar("conditional_etag_358_219", res.getHeader("etag"));
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true},"initialEtag":true});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

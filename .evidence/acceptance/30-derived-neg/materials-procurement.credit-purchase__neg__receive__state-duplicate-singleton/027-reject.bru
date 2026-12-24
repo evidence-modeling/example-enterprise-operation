@@ -1,0 +1,40 @@
+meta {
+  name: materials-procurement.credit-purchase__neg__receive__state-duplicate-singleton#reject
+  type: http
+  seq: 27
+}
+
+post {
+  url: {{host}}/materials-purchase-requests/{{capture_170_24_1}}/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_b02dbdb041994f87}}
+  x-evidence-asof: {{asOf_18}}
+}
+
+body:json {
+  {
+    "received_batches": 1,
+    "warehouse_receipt_reference": "SIM-MAT-IN-001"
+  }
+}
+
+assert {
+  res.status: eq 409
+  res.body?.code: eq "state.conflict"
+  res.body?.status: eq 409
+  res.body?.type: eq "https://evidence.local/problems/state.conflict"
+}
+
+tests {
+  evidenceChecks.response(409);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

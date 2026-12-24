@@ -1,0 +1,39 @@
+meta {
+  name: debt-and-dividend__neg__sign__auth-forbidden-role#reject
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{host}}/dividend-termses
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_8dd9c062e25c9e39}}
+  x-evidence-asof: {{asOf_7}}
+}
+
+body:json {
+  {
+    "distribution_terms": "先预留到期未偿本金。仅凭明确有效的分配决议，在可用现金和核定可分利润内付款，并凭银行扣款回执确认实付。未支付利润留存。"
+  }
+}
+
+assert {
+  res.status: eq 403
+  res.body?.code: eq "role.forbidden"
+  res.body?.status: eq 403
+  res.body?.type: eq "https://evidence.local/problems/role.forbidden"
+}
+
+tests {
+  evidenceChecks.response(403);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

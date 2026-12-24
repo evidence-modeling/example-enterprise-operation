@@ -1,0 +1,39 @@
+meta {
+  name: production-task-agreement.batch__neg__finish-request__auth-forbidden-role#reject
+  type: http
+  seq: 44
+}
+
+post {
+  url: {{host}}/production-task-termses/{{capture_220_29_1}}/task-finish-requests
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_a9673baf18856ce7}}
+  x-evidence-asof: {{asOf_27}}
+}
+
+body:json {
+  {
+    "expired_at": "2026-06-16T17:00:00+08:00"
+  }
+}
+
+assert {
+  res.status: eq 403
+  res.body?.code: eq "role.forbidden"
+  res.body?.status: eq 403
+  res.body?.type: eq "https://evidence.local/problems/role.forbidden"
+}
+
+tests {
+  evidenceChecks.response(403);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

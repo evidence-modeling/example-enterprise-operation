@@ -1,0 +1,40 @@
+meta {
+  name: no-payment__http__review__route.confirm.931e651b-6f12-4eee-bcb8-04742c60b935__auth-unauthenticated#check
+  type: http
+  seq: 199
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_37}}
+}
+
+body:json {
+  {}
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_290_198", "address_290_198_1", "ev:confirm-sales-payment-deadline-review", null, {"contractId":"capture_290_187_1"});
+}
+
+tests {
+  evidenceChecks.response(401, {"forbidden":["ev:request-sales-arrears-request"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

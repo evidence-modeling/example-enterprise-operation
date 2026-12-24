@@ -1,0 +1,40 @@
+meta {
+  name: bridge-financing.draw__neg__credit__state-duplicate-singleton#reject
+  type: http
+  seq: 206
+}
+
+post {
+  url: {{host}}/temporary-draws/{{capture_321_203_1}}/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_9284edbc6a84132f}}
+  x-evidence-asof: {{asOf_42}}
+}
+
+body:json {
+  {
+    "bank_reference": "SIM-BRIDGE-CREDIT",
+    "credited_fen": 20000000
+  }
+}
+
+assert {
+  res.status: eq 409
+  res.body?.code: eq "state.conflict"
+  res.body?.status: eq 409
+  res.body?.type: eq "https://evidence.local/problems/state.conflict"
+}
+
+tests {
+  evidenceChecks.response(409);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

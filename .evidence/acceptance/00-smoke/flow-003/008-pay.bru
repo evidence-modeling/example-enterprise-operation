@@ -1,0 +1,53 @@
+meta {
+  name: debt-and-dividend#pay
+  type: http
+  seq: 8
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_0a35856f20b0ed37}}
+  x-evidence-asof: {{asOf_11}}
+}
+
+body:json {
+  {
+    "bank_reference": "SIM-DIVIDEND-DEBIT-001",
+    "paid_fen": 5000000
+  }
+}
+
+vars:post-response {
+  identity_3_8: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.cash_after_payment_fen: eq 35000000
+  res.body?.paid_fen: eq 5000000
+  res.body?.retained_profit_fen: eq 15000000
+  res.body?.bank_reference: eq "SIM-DIVIDEND-DEBIT-001"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_3_7", "address_3_7_1", "ev:confirm-dividend-paid", null, {"dividendPaymentRequestId":"capture_3_6_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract","ev:request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"cash_after_payment_fen\"]", () => res.body?.cash_after_payment_fen, () => 35000000, false);
+  evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-07-24T11:10:00+08:00", false);
+  evidenceChecks.value("$[\"paid_fen\"]", () => res.body?.paid_fen, () => 5000000, false);
+  evidenceChecks.value("$[\"retained_profit_fen\"]", () => res.body?.retained_profit_fen, () => 15000000, false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

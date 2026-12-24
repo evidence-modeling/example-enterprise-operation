@@ -1,0 +1,50 @@
+meta {
+  name: bridge-financing.draw#credit
+  type: http
+  seq: 205
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_9284edbc6a84132f}}
+  x-evidence-asof: {{asOf_42}}
+}
+
+body:json {
+  {
+    "bank_reference": "SIM-BRIDGE-CREDIT",
+    "credited_fen": 20000000
+  }
+}
+
+vars:post-response {
+  identity_38_205: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.cash_fen: eq 80000000
+  res.body?.bank_reference: eq "SIM-BRIDGE-CREDIT"
+  res.body?.credited_fen: eq 20000000
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_38_204", "address_38_204_1", "ev:confirm-temporary-credit", null, {"temporaryDrawId":"capture_38_203_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract","ev:request","ev:request-temporary-repay"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"cash_fen\"]", () => res.body?.cash_fen, () => 80000000, false);
+  evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-07-08T10:10:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

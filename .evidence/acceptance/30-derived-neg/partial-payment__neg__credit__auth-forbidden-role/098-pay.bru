@@ -1,0 +1,52 @@
+meta {
+  name: payroll/production/materials/device#pay
+  type: http
+  seq: 98
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_71265530dcf2368c}}
+  x-evidence-asof: {{asOf_15}}
+}
+
+body:json {
+  {
+    "bank_debit_reference": "SIM-EQP-DEBIT-001",
+    "paid_fen": 60000000
+  }
+}
+
+vars:post-response {
+  identity_289_98: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.cash_after_payment_fen: eq 20000000
+  res.body?.bank_debit_reference: eq "SIM-EQP-DEBIT-001"
+  res.body?.equity_credited_fen: eq 30000000
+  res.body?.loan_credited_fen: eq 50000000
+  res.body?.paid_fen: eq 60000000
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_289_97", "address_289_97_1", "ev:confirm-equipment-payment", null, {"equipmentPaymentRequestId":"capture_289_96_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract","ev:request","ev:subject"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"cash_after_payment_fen\"]", () => res.body?.cash_after_payment_fen, () => 20000000, false);
+  evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-06-05T10:05:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

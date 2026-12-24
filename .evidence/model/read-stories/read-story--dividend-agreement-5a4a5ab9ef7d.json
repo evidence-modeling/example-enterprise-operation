@@ -1,0 +1,106 @@
+{
+  "type": "read_story",
+  "id": "read.dividend-agreement-5a4a5ab9ef7d",
+  "title": "查阅原贷款到期且资金不足，留存全部利润 · 利润分配约定",
+  "origin": "ai_derived",
+  "primaryContextRef": "9a9598d0-960a-463d-9e6d-f4d444490fa6",
+  "prerequisites": [
+    {
+      "storyId": "debt-and-dividend.debt-due"
+    }
+  ],
+  "steps": [
+    {
+      "id": "get-1",
+      "sequence": 1,
+      "actorRef": "e1f6d52e-15bb-43f7-b4ca-dd820792bc96",
+      "targetEntityRef": "46e2f6cc-352a-4bca-ad1b-4eed45a543ba",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "debt-and-dividend.debt-due#review"
+    },
+    {
+      "id": "get-2",
+      "sequence": 2,
+      "actorRef": "b9723a5c-d8fe-46d4-becf-c5100a82f189",
+      "targetEntityRef": "46e2f6cc-352a-4bca-ad1b-4eed45a543ba",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "debt-and-dividend.debt-due#review"
+    },
+    {
+      "id": "get-3",
+      "sequence": 3,
+      "actorRef": "e1f6d52e-15bb-43f7-b4ca-dd820792bc96",
+      "targetEntityRef": "e4383a54-6eb7-41e5-b798-1ff4332acaa1",
+      "readKind": "top_level_collection"
+    },
+    {
+      "id": "get-4",
+      "sequence": 4,
+      "actorRef": "b9723a5c-d8fe-46d4-becf-c5100a82f189",
+      "targetEntityRef": "e4383a54-6eb7-41e5-b798-1ff4332acaa1",
+      "readKind": "top_level_collection"
+    },
+    {
+      "id": "get-5",
+      "sequence": 5,
+      "actorRef": "e1f6d52e-15bb-43f7-b4ca-dd820792bc96",
+      "targetEntityRef": "cb5fd9c0-a006-41bf-b208-b8155669417b",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "debt-and-dividend.debt-due#decision"
+    },
+    {
+      "id": "get-6",
+      "sequence": 6,
+      "actorRef": "b9723a5c-d8fe-46d4-becf-c5100a82f189",
+      "targetEntityRef": "cb5fd9c0-a006-41bf-b208-b8155669417b",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "debt-and-dividend.debt-due#decision"
+    },
+    {
+      "id": "get-7",
+      "sequence": 7,
+      "actorRef": "e1f6d52e-15bb-43f7-b4ca-dd820792bc96",
+      "targetEntityRef": "cb5fd9c0-a006-41bf-b208-b8155669417b",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "debt-and-dividend.debt-due#decision"
+    },
+    {
+      "id": "get-8",
+      "sequence": 8,
+      "actorRef": "b9723a5c-d8fe-46d4-becf-c5100a82f189",
+      "targetEntityRef": "cb5fd9c0-a006-41bf-b208-b8155669417b",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "debt-and-dividend.debt-due#decision"
+    },
+    {
+      "id": "get-9",
+      "sequence": 9,
+      "actorRef": "e1f6d52e-15bb-43f7-b4ca-dd820792bc96",
+      "targetEntityRef": "46e2f6cc-352a-4bca-ad1b-4eed45a543ba",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "debt-and-dividend.debt-due#review"
+    },
+    {
+      "id": "get-10",
+      "sequence": 10,
+      "actorRef": "b9723a5c-d8fe-46d4-becf-c5100a82f189",
+      "targetEntityRef": "46e2f6cc-352a-4bca-ad1b-4eed45a543ba",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "debt-and-dividend.debt-due#review"
+    },
+    {
+      "id": "get-11",
+      "sequence": 11,
+      "actorRef": "e1f6d52e-15bb-43f7-b4ca-dd820792bc96",
+      "targetEntityRef": "e4383a54-6eb7-41e5-b798-1ff4332acaa1",
+      "readKind": "canonical_detail"
+    },
+    {
+      "id": "get-12",
+      "sequence": 12,
+      "actorRef": "b9723a5c-d8fe-46d4-becf-c5100a82f189",
+      "targetEntityRef": "e4383a54-6eb7-41e5-b798-1ff4332acaa1",
+      "readKind": "canonical_detail"
+    }
+  ]
+}

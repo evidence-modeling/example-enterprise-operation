@@ -1,0 +1,95 @@
+{
+  "type": "entity",
+  "id": "46e2f6cc-352a-4bca-ad1b-4eed45a543ba",
+  "key": "dividend-review-request",
+  "kind": "fulfillment_request",
+  "category": "evidence",
+  "label": "利润分配核定请求",
+  "name": "Dividend Review Request",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "opening_cash_fen",
+      "label": "核对的期初现金（分）",
+      "meaning": "独立期初快照人工核对临时本金实付确认后的现金。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "distributable_profit_fen",
+      "label": "核定可分利润（分）",
+      "meaning": "此演练按客户合格验收确认的利润核定为可分利润。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "unpaid_principal_fen",
+      "label": "原贷款未偿本金（分）",
+      "meaning": "核对原借款约定及偿还状态后的未偿本金。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "loan_due_at",
+      "label": "原贷款到期时刻",
+      "meaning": "核定采用的原贷款到期时点，各演练使用独立假设。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "snapshot_reference",
+      "label": "期初核对依据",
+      "meaning": "独立模拟期初快照人工核对的上游凭证与未偿状态。",
+      "valueType": "string",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "started_at",
+      "label": "发起时间",
+      "meaning": "该凭证的业务发起时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "start"
+    },
+    {
+      "name": "expired_at",
+      "label": "截止时间",
+      "meaning": "本次核定答复截止，故事日期仅供演练。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "deadline"
+    }
+  ],
+  "contextRef": "9a9598d0-960a-463d-9e6d-f4d444490fa6",
+  "responsibleRoleRef": "e1f6d52e-15bb-43f7-b4ca-dd820792bc96",
+  "stage": "fulfillment",
+  "fulfillmentAction": "核定分配条件"
+}

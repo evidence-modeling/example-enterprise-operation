@@ -1,0 +1,52 @@
+meta {
+  name: debt-and-dividend#request-payment
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_61690bf1dc04932f}}
+  x-evidence-asof: {{asOf_10}}
+}
+
+body:json {
+  {
+    "expired_at": "2026-07-24T17:00:00+08:00"
+  }
+}
+
+vars:post-response {
+  capture_7_6_1: res.body?.id
+  address_7_6: req.getUrl()
+  address_7_6_1: res.headers.location
+  identity_7_6: res.body?.id
+  collection_7_6: req.getUrl()
+}
+
+assert {
+  res.status: eq 201
+  res.body?.payable_fen: eq 5000000
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_7_4", "address_7_4_1", "ev:request-dividend-payment-request", null, {"contractId":"capture_7_1_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract"],"forbidden":["ev:confirm-dividend-paid"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"expired_at\"]", () => res.body?.expired_at, () => "2026-07-24T17:00:00+08:00", false);
+  evidenceChecks.value("$[\"payable_fen\"]", () => res.body?.payable_fen, () => 5000000, false);
+  evidenceChecks.value("$[\"started_at\"]", () => res.body?.started_at, () => "2026-07-24T11:05:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

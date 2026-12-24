@@ -1,0 +1,39 @@
+meta {
+  name: bank-borrowing.receipt__neg__request__state-duplicate-singleton#reject
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{host}}/loan-agreements/{{capture_83_2_1}}/drawdown-request
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_175415e6203a7131}}
+  x-evidence-asof: {{asOf_2}}
+}
+
+body:json {
+  {
+    "expired_at": "2026-06-02T17:00:00+08:00"
+  }
+}
+
+assert {
+  res.status: eq 409
+  res.body?.code: eq "state.conflict"
+  res.body?.status: eq 409
+  res.body?.type: eq "https://evidence.local/problems/state.conflict"
+}
+
+tests {
+  evidenceChecks.response(409);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

@@ -1,0 +1,48 @@
+meta {
+  name: sale/payroll/production#finish
+  type: http
+  seq: 141
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_a9673baf18856ce7}}
+  x-evidence-asof: {{asOf_28}}
+}
+
+body:json {
+  {
+    "finished_batches": 1
+  }
+}
+
+vars:post-response {
+  identity_322_141: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.production_cost_fen: eq 80000000
+  res.body?.finished_batches: eq 1
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_322_140", "address_322_140_1", "ev:confirm-task-finished-receipt", null, {"taskFinishRequestId":"capture_322_139_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract","ev:request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-06-16T10:00:00+08:00", false);
+  evidenceChecks.value("$[\"production_cost_fen\"]", () => res.body?.production_cost_fen, () => 80000000, false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

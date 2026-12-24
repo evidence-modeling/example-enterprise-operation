@@ -1,0 +1,43 @@
+meta {
+  name: bridge-financing.arrears__http__credit__route.confirm.889c44c5-b04f-4d2c-83f8-76869377a2c2__auth-unauthenticated#check
+  type: http
+  seq: 215
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_46}}
+}
+
+body:json {
+  {
+    "bank_reference": "SIM-BRIDGE-ARREARS",
+    "paid_fen": 60000000
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_345_214", "address_345_214_1", "ev:confirm-sales-arrears-credit", null, {"salesArrearsRequestId":"capture_345_213_1"});
+}
+
+tests {
+  evidenceChecks.response(401);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

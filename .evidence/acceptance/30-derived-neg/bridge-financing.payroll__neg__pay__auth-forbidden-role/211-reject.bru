@@ -1,0 +1,40 @@
+meta {
+  name: bridge-financing.payroll__neg__pay__auth-forbidden-role#reject
+  type: http
+  seq: 211
+}
+
+post {
+  url: {{host}}/payroll-termses/{{capture_331_184_1}}/payroll-wage-payable/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_ff96b8c9127b2567}}
+  x-evidence-asof: {{asOf_44}}
+}
+
+body:json {
+  {
+    "paid_fen": 20000000,
+    "payment_reference": "SIM-BRIDGE-PAYROLL"
+  }
+}
+
+assert {
+  res.status: eq 403
+  res.body?.code: eq "role.forbidden"
+  res.body?.status: eq 403
+  res.body?.type: eq "https://evidence.local/problems/role.forbidden"
+}
+
+tests {
+  evidenceChecks.response(403);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

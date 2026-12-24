@@ -1,0 +1,41 @@
+meta {
+  name: bridge-financing.arrears__neg__credit__input-missing-required-bank_reference#reject
+  type: http
+  seq: 215
+}
+
+post {
+  url: {{host}}/sales-arrears-requests/{{capture_347_213_1}}/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
+  x-evidence-asof: {{asOf_46}}
+}
+
+body:json {
+  {
+    "paid_fen": 60000000
+  }
+}
+
+assert {
+  res.status: eq 422
+  res.body?.code: eq "input.invalid"
+  res.body?.errors?.[0]?.code: eq "input.invalid"
+  res.body?.errors?.[0]?.pointer: eq "/bank_reference"
+  res.body?.status: eq 422
+  res.body?.type: eq "https://evidence.local/problems/input.invalid"
+}
+
+tests {
+  evidenceChecks.response(422);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

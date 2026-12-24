@@ -1,0 +1,39 @@
+meta {
+  name: bank-borrowing.receipt__http__sign__route.sign.205550e3-9f9b-43e5-8216-2a66fb814a61__auth-unauthenticated#check
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{host}}/loan-agreements
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf}}
+}
+
+body:json {
+  {
+    "interest_bearing": false,
+    "principal_fen": 50000000
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+tests {
+  evidenceChecks.response(401);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

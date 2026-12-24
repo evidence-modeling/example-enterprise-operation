@@ -1,0 +1,31 @@
+meta {
+  name: read.payroll-agreement-08eb930ddde6__http__get-3__route.read.0750238e-53af-4607-aa75-903b26a6ec76__cache-conditional-get#check
+  type: http
+  seq: 216
+}
+
+get {
+  url: {{host}}/payroll-wage-payments/{{capture_346_211_1}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  If-None-Match: {{conditional_etag_346_215}}
+  Authorization: Bearer {{auth_primary_ff96b8c9127b2567}}
+  x-evidence-asof: {{asOf_44}}
+}
+
+assert {
+  res.status: eq 304
+}
+
+tests {
+  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_346_215"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

@@ -1,0 +1,131 @@
+{
+  "type": "entity",
+  "id": "cb5fd9c0-a006-41bf-b208-b8155669417b",
+  "key": "dividend-decision",
+  "kind": "fulfillment_confirmation",
+  "category": "evidence",
+  "label": "利润分配决议核定",
+  "name": "Dividend Decision Record",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "resolution_reference",
+      "label": "有效分配决议编号",
+      "meaning": "股东明确作出的有效分配决议编号，无决议时留空。",
+      "valueType": "string",
+      "required": false,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "approved_fen",
+      "label": "批准分配额（分）",
+      "meaning": "本次批准额，未批准时为零。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "opening_cash_fen",
+      "label": "核对的期初现金（分）",
+      "meaning": "沿用核定请求的期初现金。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "reference",
+        "entityRef": "46e2f6cc-352a-4bca-ad1b-4eed45a543ba",
+        "attribute": "opening_cash_fen"
+      }
+    },
+    {
+      "name": "distributable_profit_fen",
+      "label": "核定可分利润（分）",
+      "meaning": "沿用核定请求的可分利润，实际支付前仍留存。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "reference",
+        "entityRef": "46e2f6cc-352a-4bca-ad1b-4eed45a543ba",
+        "attribute": "distributable_profit_fen"
+      }
+    },
+    {
+      "name": "unpaid_principal_fen",
+      "label": "原贷款未偿本金（分）",
+      "meaning": "沿用核定请求的未偿本金。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "reference",
+        "entityRef": "46e2f6cc-352a-4bca-ad1b-4eed45a543ba",
+        "attribute": "unpaid_principal_fen"
+      }
+    },
+    {
+      "name": "loan_due_at",
+      "label": "原贷款到期时刻",
+      "meaning": "沿用核定请求的原贷款到期时点。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "reference",
+        "entityRef": "46e2f6cc-352a-4bca-ad1b-4eed45a543ba",
+        "attribute": "loan_due_at"
+      }
+    },
+    {
+      "name": "due_principal_fen",
+      "label": "到期本金（分）",
+      "meaning": "核定时已经到期的未偿本金。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "derivedByRuleRef": "dividend.due-principal"
+    },
+    {
+      "name": "available_cash_fen",
+      "label": "可用分配现金（分）",
+      "meaning": "预留到期本金之后仍可动用的现金，下限为零。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "derivedByRuleRef": "dividend.available-cash"
+    },
+    {
+      "name": "debt_gap_fen",
+      "label": "到期本金缺口（分）",
+      "meaning": "到期本金超过期初现金的部分。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "derivedByRuleRef": "dividend.debt-gap"
+    },
+    {
+      "name": "confirmed_at",
+      "label": "发生时间",
+      "meaning": "该凭证的业务发生时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence"
+    }
+  ],
+  "contextRef": "9a9598d0-960a-463d-9e6d-f4d444490fa6",
+  "responsibleRoleRef": "b9723a5c-d8fe-46d4-becf-c5100a82f189",
+  "stage": "fulfillment"
+}

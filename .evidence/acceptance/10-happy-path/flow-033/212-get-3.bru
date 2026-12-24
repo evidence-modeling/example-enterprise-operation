@@ -1,0 +1,30 @@
+meta {
+  name: read.materials-procurement-061852b376e2#get-3
+  type: http
+  seq: 212
+}
+
+get {
+  url: {{host}}/materials-payments/{{capture_36_208_1}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2e055434b428483b}}
+  x-evidence-asof: {{asOf_43}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true},"required":["self"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

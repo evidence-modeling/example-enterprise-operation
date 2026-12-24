@@ -1,0 +1,42 @@
+meta {
+  name: bridge-financing.draw__http__draw__route.request.4070d916-6d36-4457-8f4b-9ba0150ecb99__auth-unauthenticated#check
+  type: http
+  seq: 203
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_41}}
+}
+
+body:json {
+  {
+    "expired_at": "2026-07-08T11:00:00+08:00"
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_309_202", "address_309_202_1", "ev:request-temporary-draw", null, {"contractId":"capture_309_202_1"});
+}
+
+tests {
+  evidenceChecks.response(401, {"forbidden":["ev:confirm-temporary-credit"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

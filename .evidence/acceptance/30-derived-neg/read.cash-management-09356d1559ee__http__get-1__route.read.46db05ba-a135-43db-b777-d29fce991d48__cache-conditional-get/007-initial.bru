@@ -1,0 +1,34 @@
+meta {
+  name: read.cash-management-09356d1559ee__http__get-1__route.read.46db05ba-a135-43db-b777-d29fce991d48__cache-conditional-get#check#initial
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{host}}/corporate-bank-accounts/{{capture_114_1_1}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_175415e6203a7131}}
+  x-evidence-asof: {{asOf_3}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+script:post-response {
+  bru.setVar("conditional_etag_114_7", res.getHeader("etag"));
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true},"initialEtag":true});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

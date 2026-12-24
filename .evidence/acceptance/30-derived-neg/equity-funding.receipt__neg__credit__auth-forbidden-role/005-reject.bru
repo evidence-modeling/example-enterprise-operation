@@ -1,0 +1,40 @@
+meta {
+  name: equity-funding.receipt__neg__credit__auth-forbidden-role#reject
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{host}}/equity-agreements/{{capture_86_2_1}}/contribution-request/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_b8ffec92cf724403}}
+  x-evidence-asof: {{asOf_6}}
+}
+
+body:json {
+  {
+    "credit_reference": "SIM-EQUITY-001",
+    "credited_fen": 30000000
+  }
+}
+
+assert {
+  res.status: eq 403
+  res.body?.code: eq "role.forbidden"
+  res.body?.status: eq 403
+  res.body?.type: eq "https://evidence.local/problems/role.forbidden"
+}
+
+tests {
+  evidenceChecks.response(403);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

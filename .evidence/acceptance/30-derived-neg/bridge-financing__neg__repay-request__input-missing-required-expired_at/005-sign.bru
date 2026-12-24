@@ -1,0 +1,45 @@
+meta {
+  name: sale/payroll/production/materials/device/equity#sign
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{host}}/equity-agreements
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_b8ffec92cf724403}}
+  x-evidence-asof: {{asOf_4}}
+}
+
+body:json {
+  {
+    "contribution_fen": 30000000
+  }
+}
+
+vars:post-response {
+  capture_353_5_1: res.body?.id
+  address_353_5: req.getUrl()
+  address_353_5_1: res.body?._links?.["ev:request-contribution-request"]
+  identity_353_5: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.contribution_fen: eq 30000000
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","collection","ev:subject","ev:request-contribution-request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"signed_at\"]", () => res.body?.signed_at, () => "2026-06-01T09:00:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

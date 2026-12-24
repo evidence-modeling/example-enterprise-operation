@@ -1,0 +1,41 @@
+meta {
+  name: bridge-financing__neg__repay__input-missing-required-bank_reference#reject
+  type: http
+  seq: 219
+}
+
+post {
+  url: {{host}}/temporary-repays/{{capture_359_217_1}}/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_dba15cff09ae9c01}}
+  x-evidence-asof: {{asOf_48}}
+}
+
+body:json {
+  {
+    "paid_fen": 20000000
+  }
+}
+
+assert {
+  res.status: eq 422
+  res.body?.code: eq "input.invalid"
+  res.body?.errors?.[0]?.code: eq "input.invalid"
+  res.body?.errors?.[0]?.pointer: eq "/bank_reference"
+  res.body?.status: eq 422
+  res.body?.type: eq "https://evidence.local/problems/input.invalid"
+}
+
+tests {
+  evidenceChecks.response(422);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

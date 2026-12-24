@@ -1,0 +1,39 @@
+meta {
+  name: sale/production#hours-request#discover
+  type: http
+  seq: 148
+}
+
+get {
+  url: {{host}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_a9673baf18856ce7}}
+  x-evidence-asof: {{asOf_23}}
+}
+
+vars:post-response {
+  address_26_148: req.getUrl()
+  address_26_148_1: res.body?._links?.["ev:request-task-hours-request"]
+}
+
+assert {
+  res.status: eq 200
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_26_143", "address_26_143_2", null);
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self","curies","collection","ev:child-task-finish-requests","ev:child-task-hours-requests","ev:child-task-material-requests","ev:child-task-wage-requests","ev:request-task-hours-request","ev:request-task-wage-request"],"forbidden":["ev:request-task-finish-request","ev:request-task-material-request"],"curieHref":"https://evidence.local/rels/{rel}"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

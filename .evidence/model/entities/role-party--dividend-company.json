@@ -1,0 +1,10 @@
+{
+  "type": "entity",
+  "id": "e1f6d52e-15bb-43f7-b4ca-dd820792bc96",
+  "key": "dividend-company",
+  "kind": "party",
+  "category": "role",
+  "label": "远山制造",
+  "name": "Distributing Company",
+  "contextRef": "9a9598d0-960a-463d-9e6d-f4d444490fa6"
+}

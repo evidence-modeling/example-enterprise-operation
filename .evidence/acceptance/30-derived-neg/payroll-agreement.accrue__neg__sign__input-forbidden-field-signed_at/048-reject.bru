@@ -1,0 +1,42 @@
+meta {
+  name: payroll-agreement.accrue__neg__sign__input-forbidden-field-signed_at#reject
+  type: http
+  seq: 48
+}
+
+post {
+  url: {{host}}/payroll-termses
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_f9a29a72ecff4517}}
+  x-evidence-asof: {{asOf_29}}
+}
+
+body:json {
+  {
+    "signed_at": "forged-value",
+    "wage_due_at": "2026-07-08T10:00:00+08:00"
+  }
+}
+
+assert {
+  res.status: eq 422
+  res.body?.code: eq "input.forbiddenField"
+  res.body?.errors?.[0]?.code: eq "input.forbiddenField"
+  res.body?.errors?.[0]?.pointer: eq "/signed_at"
+  res.body?.status: eq 422
+  res.body?.type: eq "https://evidence.local/problems/input.forbiddenField"
+}
+
+tests {
+  evidenceChecks.response(422);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

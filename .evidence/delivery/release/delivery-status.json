@@ -1,0 +1,201 @@
+{
+  "documentation": {
+    "index.html": "548019d05deee2320a804b15f5fbd9ac25dbec8f32f565b18883a315c0689c7d",
+    "reference.js": "9be3e3bdfddd8ea54673a6c81ec60d617f85e11244fcea5b9e4a53725884ef3c",
+    "scalar.LICENSE.txt": "380cd0a6ad700e1f821f2a509f0dd9ff835041cee2d43daf5dedc1adb2bcc620",
+    "scalar.js": "022dce79c4b43771ac3cc1e2e258c6c6267eab683aaa00369e9a358aa7ba1ecd"
+  },
+  "issues": [
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.request.02c4c604-107b-49a7-9e6b-0a384c470c47",
+      "message": "角色「生产部门」虽有权执行 /production-task-termses/{contractId}/task-wage-requests，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "02c4c604-107b-49a7-9e6b-0a384c470c47"
+    },
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.request.03ac2707-4c1d-4df9-9d5c-fad5cd1bddde",
+      "message": "角色「销售方」虽有权执行 /equipment-sales-termses/{contractId}/sales-payment-request，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "03ac2707-4c1d-4df9-9d5c-fad5cd1bddde"
+    },
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.request.0972f75c-1ef3-493b-9cef-975fb8916e9b",
+      "message": "角色「原料采购方」虽有权执行 /materials-agreements/{contractId}/materials-purchase-requests，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "0972f75c-1ef3-493b-9cef-975fb8916e9b"
+    },
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.request.108f34a7-ae90-41fe-a85e-6789f193b58b",
+      "message": "角色「管理层」虽有权执行 /production-task-termses/{contractId}/task-finish-requests，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "108f34a7-ae90-41fe-a85e-6789f193b58b"
+    },
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.sign.205550e3-9f9b-43e5-8216-2a66fb814a61",
+      "message": "角色「贷款人」虽有权执行 /loan-agreements，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "205550e3-9f9b-43e5-8216-2a66fb814a61"
+    },
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.request.302bf0b7-2f56-4159-a224-a1a3f4139269",
+      "message": "角色「员工」虽有权执行 /payroll-termses/{contractId}/payroll-wage-payable，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "302bf0b7-2f56-4159-a224-a1a3f4139269"
+    },
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.request.36365bb7-e974-4460-89f2-efbc1ae095f3",
+      "message": "角色「设备采购方」虽有权执行 /equipment-agreements/{contractId}/equipment-purchase-requests，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "36365bb7-e974-4460-89f2-efbc1ae095f3"
+    },
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.request.4070d916-6d36-4457-8f4b-9ba0150ecb99",
+      "message": "角色「临时借款方」虽有权执行 /temporary-loan-termses/{contractId}/temporary-draws，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "4070d916-6d36-4457-8f4b-9ba0150ecb99"
+    },
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.request.46e2f6cc-352a-4bca-ad1b-4eed45a543ba",
+      "message": "角色「远山制造」虽有权执行 /dividend-termses/{contractId}/dividend-review-requests，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "46e2f6cc-352a-4bca-ad1b-4eed45a543ba"
+    },
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.confirm.4f60bc8b-a282-4c2d-837f-4ade3f168e31",
+      "message": "角色「生产部门」虽有权执行 /task-material-requests/{taskMaterialRequestId}/confirmation，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "4f60bc8b-a282-4c2d-837f-4ade3f168e31"
+    },
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.sign.5506b871-9077-4470-922c-318c08776eb0",
+      "message": "角色「用人单位」虽有权执行 /payroll-termses，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "5506b871-9077-4470-922c-318c08776eb0"
+    },
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.request.571e4161-6c21-488e-b247-e3d8e7bdacdf",
+      "message": "角色「购买方」虽有权执行 /equipment-sales-termses/{contractId}/equipment-sales-delivery-request，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "571e4161-6c21-488e-b247-e3d8e7bdacdf"
+    },
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.request.5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c",
+      "message": "角色「销售方」虽有权执行 /equipment-sales-termses/{contractId}/equipment-sales-acceptance-request，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c"
+    },
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.request.63ba4fcf-fe7b-4398-a299-f3440eade48f",
+      "message": "角色「设备供货方」虽有权执行 /equipment-agreements/{contractId}/equipment-payment-requests，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "63ba4fcf-fe7b-4398-a299-f3440eade48f"
+    },
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.confirm.74411016-da6f-4dff-a1e4-d0b15d50fd78",
+      "message": "角色「管理层」虽有权执行 /task-hours-requests/{taskHoursRequestId}/confirmation，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "74411016-da6f-4dff-a1e4-d0b15d50fd78"
+    },
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.sign.755a5b60-4ffb-41c0-a7db-64640376e6f1",
+      "message": "角色「出资方」虽有权执行 /equity-agreements，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "755a5b60-4ffb-41c0-a7db-64640376e6f1"
+    },
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.request.77871e17-e8fe-49c0-8c15-ad1ee200bf3c",
+      "message": "角色「股东」虽有权执行 /dividend-termses/{contractId}/dividend-payment-requests，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "77871e17-e8fe-49c0-8c15-ad1ee200bf3c"
+    },
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.confirm.931e651b-6f12-4eee-bcb8-04742c60b935",
+      "message": "角色「购买方」虽有权执行 /equipment-sales-termses/{contractId}/sales-payment-request/confirmation，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "931e651b-6f12-4eee-bcb8-04742c60b935"
+    },
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.request.a2bc1222-f4f1-4a78-b204-38b88ca2f2b1",
+      "message": "角色「生产部门」虽有权执行 /production-task-termses/{contractId}/task-hours-requests，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "a2bc1222-f4f1-4a78-b204-38b88ca2f2b1"
+    },
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.confirm.a629a41e-66b1-4c65-87c8-0f2516408299",
+      "message": "角色「购买方」虽有权执行 /equipment-sales-termses/{contractId}/equipment-sales-acceptance-request/confirmation，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "a629a41e-66b1-4c65-87c8-0f2516408299"
+    },
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.request.a8e1300e-b6c5-4050-9731-952118aa3b4f",
+      "message": "角色「销售方」虽有权执行 /equipment-sales-termses/{contractId}/sales-arrears-requests，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "a8e1300e-b6c5-4050-9731-952118aa3b4f"
+    },
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.request.ae554522-b1aa-42aa-a5cf-57c2d44d06c8",
+      "message": "角色「受资方」虽有权执行 /equity-agreements/{contractId}/contribution-request，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "ae554522-b1aa-42aa-a5cf-57c2d44d06c8"
+    },
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.request.c3648bc8-9634-418c-949f-132373609470",
+      "message": "角色「借款人」虽有权执行 /loan-agreements/{contractId}/drawdown-request，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "c3648bc8-9634-418c-949f-132373609470"
+    },
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.request.eb8c09b1-4b01-4b77-9d60-4ff99f8bec44",
+      "message": "角色「管理层」虽有权执行 /production-task-termses/{contractId}/task-material-requests，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "eb8c09b1-4b01-4b77-9d60-4ff99f8bec44"
+    },
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.request.f2ed124c-7987-46f5-a9c1-95b87b1431b6",
+      "message": "角色「临时贷款银行」虽有权执行 /temporary-loan-termses/{contractId}/temporary-repays，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "f2ed124c-7987-46f5-a9c1-95b87b1431b6"
+    },
+    {
+      "code": "API_ROLE_ISOLATED_STEP",
+      "location": "route.request.f962d915-8e86-4b54-beeb-8bcd55b2de96",
+      "message": "角色「原料供货方」虽有权执行 /materials-agreements/{contractId}/materials-payables，但无法从执行结果推进任何下游动作。",
+      "severity": "warning",
+      "targetRef": "f962d915-8e86-4b54-beeb-8bcd55b2de96"
+    }
+  ],
+  "modelDigest": "sha256:36a6aede21392099b82dbffb1147fd2620ce9fbe91012280c299be78218dee8c",
+  "modelId": "model-my0vyop5",
+  "outputs": {
+    "interaction-map.json": "893a85909ab66f67db76470c3ffc93d10104fd0b3d1f4f5b3119ad30485dcfd6",
+    "openapi.json": "db142cf3b961c17c6eb99e9801e2fb03e569366e8ada1713a7b37cc9dd65b4b4",
+    "topology.json": "3715762344ffb6e65c8a558dedc1c321c89aeacd045fa5ee07bf2045c812a486"
+  },
+  "pendingAssumptions": [],
+  "status": "synced"
+}

@@ -1,0 +1,34 @@
+meta {
+  name: read.bank-borrowing-09356d1559ee__http__get-3__route.read-from-c3648bc8-9634-418c-949f-132373609470.1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc__cache-conditional-get#check#initial
+  type: http
+  seq: 9
+}
+
+get {
+  url: {{host}}/loan-agreements/{{capture_115_2_1}}/drawdown-request/confirmation
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_175415e6203a7131}}
+  x-evidence-asof: {{asOf_3}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+script:post-response {
+  bru.setVar("conditional_etag_115_9", res.getHeader("etag"));
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true},"initialEtag":true});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

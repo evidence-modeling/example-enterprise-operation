@@ -1,0 +1,39 @@
+meta {
+  name: sale/payroll#payable#discover
+  type: http
+  seq: 182
+}
+
+get {
+  url: {{host}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_ff96b8c9127b2567}}
+  x-evidence-asof: {{asOf_30}}
+}
+
+vars:post-response {
+  address_33_182: req.getUrl()
+  address_33_182_1: res.body?._links?.["ev:request-payroll-wage-payable"]
+}
+
+assert {
+  res.status: eq 200
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_33_181", "address_33_181_1", null);
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self","curies","collection","ev:request-payroll-wage-payable"],"curieHref":"https://evidence.local/rels/{rel}"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

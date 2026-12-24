@@ -1,0 +1,45 @@
+meta {
+  name: bridge-financing.draw#sign
+  type: http
+  seq: 202
+}
+
+post {
+  url: {{host}}/temporary-loan-termses
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_dba15cff09ae9c01}}
+  x-evidence-asof: {{asOf_40}}
+}
+
+body:json {
+  {
+    "principal_fen": 20000000
+  }
+}
+
+vars:post-response {
+  capture_332_202_1: res.body?.id
+  address_332_202: req.getUrl()
+  address_332_202_1: res.body?._links?.["ev:request-temporary-draw"]
+  identity_332_202: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.principal_fen: eq 20000000
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","collection","ev:child-temporary-draws","ev:child-temporary-repays","ev:request-temporary-draw"],"forbidden":["ev:request-temporary-repay"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"signed_at\"]", () => res.body?.signed_at, () => "2026-07-08T10:05:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

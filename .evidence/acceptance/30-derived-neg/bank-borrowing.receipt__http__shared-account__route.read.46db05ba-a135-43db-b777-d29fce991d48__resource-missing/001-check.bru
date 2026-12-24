@@ -1,0 +1,33 @@
+meta {
+  name: bank-borrowing.receipt__http__shared-account__route.read.46db05ba-a135-43db-b777-d29fce991d48__resource-missing#check
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{host}}/corporate-bank-accounts/__missing__
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_175415e6203a7131}}
+  x-evidence-asof: {{asOf}}
+}
+
+assert {
+  res.status: eq 404
+  res.body?.code: eq "resource.missing"
+  res.body?.status: eq 404
+  res.body?.type: eq "https://evidence.local/problems/resource.missing"
+}
+
+tests {
+  evidenceChecks.response(404);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

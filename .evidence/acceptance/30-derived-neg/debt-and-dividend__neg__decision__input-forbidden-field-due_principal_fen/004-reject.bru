@@ -1,0 +1,43 @@
+meta {
+  name: debt-and-dividend__neg__decision__input-forbidden-field-due_principal_fen#reject
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{host}}/dividend-review-requests/{{capture_82_2_1}}/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_61690bf1dc04932f}}
+  x-evidence-asof: {{asOf_9}}
+}
+
+body:json {
+  {
+    "approved_fen": 5000000,
+    "due_principal_fen": "forged-value",
+    "resolution_reference": "SIM-DIVIDEND-RESOLUTION-001"
+  }
+}
+
+assert {
+  res.status: eq 422
+  res.body?.code: eq "input.forbiddenField"
+  res.body?.errors?.[0]?.code: eq "input.forbiddenField"
+  res.body?.errors?.[0]?.pointer: eq "/due_principal_fen"
+  res.body?.status: eq 422
+  res.body?.type: eq "https://evidence.local/problems/input.forbiddenField"
+}
+
+tests {
+  evidenceChecks.response(422);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

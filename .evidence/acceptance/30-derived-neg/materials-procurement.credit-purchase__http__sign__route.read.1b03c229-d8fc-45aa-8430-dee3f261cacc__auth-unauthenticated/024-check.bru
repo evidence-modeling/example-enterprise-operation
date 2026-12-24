@@ -1,0 +1,36 @@
+meta {
+  name: materials-procurement.credit-purchase__http__sign__route.read.1b03c229-d8fc-45aa-8430-dee3f261cacc__auth-unauthenticated#check
+  type: http
+  seq: 24
+}
+
+get {
+  url: {{host}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_16}}
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_161_23", "address_161_23_1", null);
+}
+
+tests {
+  evidenceChecks.response(401, {"forbidden":["ev:request-materials-payable"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

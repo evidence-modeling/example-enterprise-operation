@@ -1,0 +1,34 @@
+meta {
+  name: read.equipment-procurement-domain-65891fc29234__http__get-1__route.read.8138081f-bc36-4e34-a8ce-f941a43a0acc__cache-conditional-get#check#initial
+  type: http
+  seq: 29
+}
+
+get {
+  url: {{host}}/purchased-materialses/{{capture_181_3_1}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_b8ffec92cf724403}}
+  x-evidence-asof: {{asOf_19}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+script:post-response {
+  bru.setVar("conditional_etag_181_29", res.getHeader("etag"));
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true},"initialEtag":true});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

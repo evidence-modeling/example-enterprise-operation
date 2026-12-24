@@ -6,19 +6,14 @@
   "primaryContextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
   "prerequisites": [
     {
-      "storyId": "equipment-procurement.cash-purchase",
-      "stepId": "pay",
-      "alias": "equipment"
+      "storyId": "payroll-agreement.accrue",
+      "stepId": "payable",
+      "alias": "payroll"
     },
     {
       "storyId": "production-task-agreement.batch",
       "stepId": "finish",
       "alias": "production"
-    },
-    {
-      "storyId": "payroll-agreement.accrue",
-      "stepId": "payable",
-      "alias": "payroll"
     }
   ],
   "description": "2026年6月模拟演练。签约锁定100万元，完工入库后交付一批，客户合格验收时确认收入、结转成本并派生利润，客户尚未付款。计划截止时间仅供演练。",

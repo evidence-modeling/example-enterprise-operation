@@ -1,0 +1,31 @@
+meta {
+  name: read.equipment-sales-4210ac487c3d__http__get-3__route.read.cbe7296e-9947-4f61-a8d0-b86131c1bcfe__cache-conditional-get#check
+  type: http
+  seq: 206
+}
+
+get {
+  url: {{host}}/sales-payment-credits/{{capture_317_199_1}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  If-None-Match: {{conditional_etag_317_205}}
+  Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
+  x-evidence-asof: {{asOf_37}}
+}
+
+assert {
+  res.status: eq 304
+}
+
+tests {
+  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_317_205"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

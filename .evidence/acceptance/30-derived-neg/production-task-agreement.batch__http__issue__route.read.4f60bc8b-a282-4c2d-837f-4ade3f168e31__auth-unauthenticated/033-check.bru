@@ -1,0 +1,36 @@
+meta {
+  name: production-task-agreement.batch__http__issue__route.read.4f60bc8b-a282-4c2d-837f-4ade3f168e31__auth-unauthenticated#check
+  type: http
+  seq: 33
+}
+
+get {
+  url: {{host}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_22}}
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_194_32", "address_194_32_1", null);
+}
+
+tests {
+  evidenceChecks.response(401, {"forbidden":["ev:request-task-finish-request"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

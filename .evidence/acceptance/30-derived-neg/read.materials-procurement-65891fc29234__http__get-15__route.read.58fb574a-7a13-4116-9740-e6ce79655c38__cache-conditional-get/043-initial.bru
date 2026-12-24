@@ -1,0 +1,34 @@
+meta {
+  name: read.materials-procurement-65891fc29234__http__get-15__route.read.58fb574a-7a13-4116-9740-e6ce79655c38__cache-conditional-get#check#initial
+  type: http
+  seq: 43
+}
+
+get {
+  url: {{host}}/materials-receipts/{{capture_218_26_1}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2e055434b428483b}}
+  x-evidence-asof: {{asOf_19}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+script:post-response {
+  bru.setVar("conditional_etag_218_43", res.getHeader("etag"));
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true},"initialEtag":true});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

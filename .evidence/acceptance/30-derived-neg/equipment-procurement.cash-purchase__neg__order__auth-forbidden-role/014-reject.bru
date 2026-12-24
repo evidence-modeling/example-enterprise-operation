@@ -1,0 +1,39 @@
+meta {
+  name: equipment-procurement.cash-purchase__neg__order__auth-forbidden-role#reject
+  type: http
+  seq: 14
+}
+
+post {
+  url: {{host}}/equipment-agreements/{{capture_123_13_1}}/equipment-purchase-requests
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_e9b9ede16399f05a}}
+  x-evidence-asof: {{asOf_13}}
+}
+
+body:json {
+  {
+    "expired_at": "2026-06-05T17:00:00+08:00"
+  }
+}
+
+assert {
+  res.status: eq 403
+  res.body?.code: eq "role.forbidden"
+  res.body?.status: eq 403
+  res.body?.type: eq "https://evidence.local/problems/role.forbidden"
+}
+
+tests {
+  evidenceChecks.response(403);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

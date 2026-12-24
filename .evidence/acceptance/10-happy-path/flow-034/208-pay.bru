@@ -1,0 +1,50 @@
+meta {
+  name: bridge-financing.materials#pay
+  type: http
+  seq: 208
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2e055434b428483b}}
+  x-evidence-asof: {{asOf_43}}
+}
+
+body:json {
+  {
+    "bank_debit_reference": "SIM-BRIDGE-MATERIALS",
+    "paid_fen": 60000000
+  }
+}
+
+vars:post-response {
+  identity_37_208: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.bridge_cash_fen: eq 20000000
+  res.body?.bank_debit_reference: eq "SIM-BRIDGE-MATERIALS"
+  res.body?.paid_fen: eq 60000000
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_37_207", "address_37_207_1", "ev:confirm-materials-payment", null, {"materialsPayableId":"capture_37_117_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"bridge_cash_fen\"]", () => res.body?.bridge_cash_fen, () => 20000000, false);
+  evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-07-08T10:20:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

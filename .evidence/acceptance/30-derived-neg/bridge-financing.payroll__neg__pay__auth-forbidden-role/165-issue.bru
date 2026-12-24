@@ -1,0 +1,53 @@
+meta {
+  name: payroll/production#issue
+  type: http
+  seq: 165
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_a9673baf18856ce7}}
+  x-evidence-asof: {{asOf_22}}
+}
+
+body:json {
+  {
+    "issued_batches": 1
+  }
+}
+
+vars:post-response {
+  identity_331_165: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.material_fen: eq 60000000
+  res.body?.remaining_material_batches: eq 0
+  res.body?.stock_batch_id: eq "materials-2026-06"
+  res.body?.issued_batches: eq 1
+  res.body?.received_batches: eq 1
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_331_164", "address_331_164_1", "ev:confirm-task-material-issue", null, {"taskMaterialRequestId":"capture_331_163_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract","ev:request"],"forbidden":["ev:request-task-finish-request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-06-09T09:00:00+08:00", false);
+  evidenceChecks.value("$[\"material_fen\"]", () => res.body?.material_fen, () => 60000000, false);
+  evidenceChecks.value("$[\"remaining_material_batches\"]", () => res.body?.remaining_material_batches, () => 0, false);
+  evidenceChecks.value("$[\"stock_batch_id\"]", () => res.body?.stock_batch_id, () => "materials-2026-06", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

@@ -1,0 +1,25 @@
+{
+  "type": "rule",
+  "id": "dividend.payment-gate",
+  "label": "实付须匹配决议并复核现金和利润",
+  "description": "按付款时点核定到期本金，实付受决议、预留后现金与核定可分利润共同约束。",
+  "bindings": {
+    "d": {
+      "ref": "cb5fd9c0-a006-41bf-b208-b8155669417b"
+    },
+    "q": {
+      "ref": "77871e17-e8fe-49c0-8c15-ad1ee200bf3c"
+    },
+    "p": {
+      "ref": "d972eea4-61dc-4365-b494-d2a4e79a349a"
+    }
+  },
+  "expression": "has(d.resolution_reference) && size(d.resolution_reference) > 0 && p.paid_fen > 0 && p.paid_fen == d.approved_fen && p.paid_fen == q.payable_fen && p.paid_fen <= d.distributable_profit_fen && p.paid_fen <= d.opening_cash_fen - (p.confirmed_at >= d.loan_due_at ? d.unpaid_principal_fen : 0) && p.confirmed_at >= q.started_at && p.confirmed_at <= q.expired_at && size(p.bank_reference) > 0",
+  "resultType": "bool",
+  "trigger": {
+    "event": "before_emit",
+    "subjectRef": "d972eea4-61dc-4365-b494-d2a4e79a349a"
+  },
+  "kind": "precondition",
+  "contextRef": "9a9598d0-960a-463d-9e6d-f4d444490fa6"
+}

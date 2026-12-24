@@ -1,0 +1,40 @@
+meta {
+  name: equipment-procurement.cash-purchase__neg__pay__state-duplicate-singleton#reject
+  type: http
+  seq: 21
+}
+
+post {
+  url: {{host}}/equipment-payment-requests/{{capture_147_18_1}}/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_71265530dcf2368c}}
+  x-evidence-asof: {{asOf_15}}
+}
+
+body:json {
+  {
+    "bank_debit_reference": "SIM-EQP-DEBIT-001",
+    "paid_fen": 60000000
+  }
+}
+
+assert {
+  res.status: eq 409
+  res.body?.code: eq "state.conflict"
+  res.body?.status: eq 409
+  res.body?.type: eq "https://evidence.local/problems/state.conflict"
+}
+
+tests {
+  evidenceChecks.response(409);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

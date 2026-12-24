@@ -1,0 +1,78 @@
+{
+  "type": "read_story",
+  "id": "read.dividend-agreement-821500c4c54b",
+  "title": "查阅原贷款未到期，按决议支付利润分配 · 利润分配约定",
+  "origin": "ai_derived",
+  "primaryContextRef": "9a9598d0-960a-463d-9e6d-f4d444490fa6",
+  "prerequisites": [
+    {
+      "storyId": "debt-and-dividend"
+    }
+  ],
+  "steps": [
+    {
+      "id": "get-1",
+      "sequence": 1,
+      "actorRef": "e1f6d52e-15bb-43f7-b4ca-dd820792bc96",
+      "targetEntityRef": "77871e17-e8fe-49c0-8c15-ad1ee200bf3c",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "debt-and-dividend#request-payment"
+    },
+    {
+      "id": "get-2",
+      "sequence": 2,
+      "actorRef": "b9723a5c-d8fe-46d4-becf-c5100a82f189",
+      "targetEntityRef": "77871e17-e8fe-49c0-8c15-ad1ee200bf3c",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "debt-and-dividend#request-payment"
+    },
+    {
+      "id": "get-3",
+      "sequence": 3,
+      "actorRef": "e1f6d52e-15bb-43f7-b4ca-dd820792bc96",
+      "targetEntityRef": "d972eea4-61dc-4365-b494-d2a4e79a349a",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "debt-and-dividend#pay"
+    },
+    {
+      "id": "get-4",
+      "sequence": 4,
+      "actorRef": "b9723a5c-d8fe-46d4-becf-c5100a82f189",
+      "targetEntityRef": "d972eea4-61dc-4365-b494-d2a4e79a349a",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "debt-and-dividend#pay"
+    },
+    {
+      "id": "get-5",
+      "sequence": 5,
+      "actorRef": "e1f6d52e-15bb-43f7-b4ca-dd820792bc96",
+      "targetEntityRef": "d972eea4-61dc-4365-b494-d2a4e79a349a",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "debt-and-dividend#pay"
+    },
+    {
+      "id": "get-6",
+      "sequence": 6,
+      "actorRef": "b9723a5c-d8fe-46d4-becf-c5100a82f189",
+      "targetEntityRef": "d972eea4-61dc-4365-b494-d2a4e79a349a",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "debt-and-dividend#pay"
+    },
+    {
+      "id": "get-7",
+      "sequence": 7,
+      "actorRef": "e1f6d52e-15bb-43f7-b4ca-dd820792bc96",
+      "targetEntityRef": "77871e17-e8fe-49c0-8c15-ad1ee200bf3c",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "debt-and-dividend#request-payment"
+    },
+    {
+      "id": "get-8",
+      "sequence": 8,
+      "actorRef": "b9723a5c-d8fe-46d4-becf-c5100a82f189",
+      "targetEntityRef": "77871e17-e8fe-49c0-8c15-ad1ee200bf3c",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "debt-and-dividend#request-payment"
+    }
+  ]
+}

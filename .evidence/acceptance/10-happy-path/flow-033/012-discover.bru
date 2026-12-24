@@ -1,0 +1,40 @@
+meta {
+  name: sale/payroll/production/materials/device/loan#credit#discover
+  type: http
+  seq: 12
+}
+
+get {
+  url: {{host}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_3d30a09e8f28fc8a}}
+  x-evidence-asof: {{asOf_3}}
+}
+
+vars:post-response {
+  address_36_12: req.getUrl()
+  address_36_12_1: res.body?._links?.["ev:confirm-loan-credit"]
+}
+
+assert {
+  res.status: eq 200
+  res.body?.requestState: eq "open"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_36_11", "address_36_11_1", null);
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self","curies","ev:contract","ev:confirm-loan-credit"],"curieHref":"https://evidence.local/rels/{rel}"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

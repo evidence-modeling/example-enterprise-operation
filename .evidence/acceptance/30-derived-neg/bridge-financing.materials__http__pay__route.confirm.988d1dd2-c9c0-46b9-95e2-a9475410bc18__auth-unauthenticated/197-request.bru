@@ -1,0 +1,50 @@
+meta {
+  name: partial-payment#request
+  type: http
+  seq: 197
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_0f6cce20e6dedbf8}}
+  x-evidence-asof: {{asOf_36}}
+}
+
+body:json {
+  {
+    "expired_at": "2026-07-08T10:00:00+08:00"
+  }
+}
+
+vars:post-response {
+  capture_323_197_1: res.body?.id
+  address_323_197: req.getUrl()
+  address_323_197_1: res.headers.location
+  identity_323_197: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.receivable_fen: eq 100000000
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_323_187", "address_323_187_3", "ev:request-sales-payment-request", null, {"contractId":"capture_323_187_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:confirmations","ev:contract"],"forbidden":["ev:confirm-sales-payment-credit","ev:confirm-sales-payment-deadline-review"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"expired_at\"]", () => res.body?.expired_at, () => "2026-07-08T10:00:00+08:00", false);
+  evidenceChecks.value("$[\"started_at\"]", () => res.body?.started_at, () => "2026-06-20T11:00:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

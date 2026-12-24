@@ -1,0 +1,49 @@
+meta {
+  name: production#finish-request
+  type: http
+  seq: 89
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_03b0c095155fa68b}}
+  x-evidence-asof: {{asOf_27}}
+}
+
+body:json {
+  {
+    "expired_at": "2026-06-16T17:00:00+08:00"
+  }
+}
+
+vars:post-response {
+  capture_29_89_1: res.body?.id
+  address_29_89: req.getUrl()
+  address_29_89_1: res.headers.location
+  identity_29_89: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_29_74", "address_29_74_3", "ev:request-task-finish-request", null, {"contractId":"capture_29_74_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract"],"forbidden":["ev:confirm-task-finished-receipt"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"expired_at\"]", () => res.body?.expired_at, () => "2026-06-16T17:00:00+08:00", false);
+  evidenceChecks.value("$[\"started_at\"]", () => res.body?.started_at, () => "2026-06-16T09:00:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

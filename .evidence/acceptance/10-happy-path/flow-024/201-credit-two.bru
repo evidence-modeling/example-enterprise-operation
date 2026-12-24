@@ -1,0 +1,48 @@
+meta {
+  name: split-payment#credit-two
+  type: http
+  seq: 201
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
+  x-evidence-asof: {{asOf_39}}
+}
+
+body:json {
+  {
+    "bank_reference": "SIM-SPLIT-002",
+    "paid_fen": 60000000
+  }
+}
+
+vars:post-response {
+  identity_27_201: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.bank_reference: eq "SIM-SPLIT-002"
+  res.body?.paid_fen: eq 60000000
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_27_200", "address_27_200_1", "ev:confirm-sales-payment-credit", null, {"contractId":"capture_27_187_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract","ev:request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-07-07T09:00:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

@@ -1,0 +1,16 @@
+{
+  "type": "relationship",
+  "id": "relation.dividend-decision-references-dividend-review-request",
+  "kind": "references",
+  "sourceRef": "cb5fd9c0-a006-41bf-b208-b8155669417b",
+  "targetRef": "46e2f6cc-352a-4bca-ad1b-4eed45a543ba",
+  "label": "确认引用所属请求",
+  "sourceCardinality": {
+    "min": 1,
+    "max": 1
+  },
+  "targetCardinality": {
+    "min": 1,
+    "max": 1
+  }
+}

@@ -1,0 +1,42 @@
+meta {
+  name: equipment-sales.accepted-delivery__http__deliver__route.confirm.2dcc443d-af81-4614-9489-9c92d017a9d1__auth-unauthenticated#check
+  type: http
+  seq: 100
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_33}}
+}
+
+body:json {
+  {
+    "delivered_batches": 1
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_265_99", "address_265_99_1", "ev:confirm-equipment-sales-delivery", null, {"contractId":"capture_265_96_1"});
+}
+
+tests {
+  evidenceChecks.response(401);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

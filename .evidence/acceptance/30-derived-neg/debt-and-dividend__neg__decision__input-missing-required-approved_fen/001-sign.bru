@@ -1,0 +1,45 @@
+meta {
+  name: debt-and-dividend#sign
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{host}}/dividend-termses
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_0a35856f20b0ed37}}
+  x-evidence-asof: {{asOf_7}}
+}
+
+body:json {
+  {
+    "distribution_terms": "先预留到期未偿本金。仅凭明确有效的分配决议，在可用现金和核定可分利润内付款，并凭银行扣款回执确认实付。未支付利润留存。"
+  }
+}
+
+vars:post-response {
+  capture_81_1_1: res.body?.id
+  address_81_1: req.getUrl()
+  address_81_1_1: res.body?._links?.["ev:request-dividend-review-request"]
+  identity_81_1: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","collection","ev:child-dividend-payment-requests","ev:child-dividend-review-requests","ev:request-dividend-review-request"],"forbidden":["ev:request-dividend-payment-request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"distribution_terms\"]", () => res.body?.distribution_terms, () => "先预留到期未偿本金。仅凭明确有效的分配决议，在可用现金和核定可分利润内付款，并凭银行扣款回执确认实付。未支付利润留存。", false);
+  evidenceChecks.value("$[\"signed_at\"]", () => res.body?.signed_at, () => "2026-07-24T09:00:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

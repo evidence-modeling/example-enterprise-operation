@@ -1,0 +1,40 @@
+meta {
+  name: rule__equipment-sales.delivery-after-production__deliver-two-of-one#reject
+  type: http
+  seq: 100
+}
+
+post {
+  url: {{host}}/equipment-sales-termses/{{capture_43_96_1}}/equipment-sales-delivery-request/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_0f6cce20e6dedbf8}}
+  x-evidence-asof: {{asOf_33}}
+}
+
+body:json {
+  {
+    "delivered_batches": 2
+  }
+}
+
+assert {
+  res.status: eq 409
+  res.body?.code: eq "guard.rejected"
+  res.body?.failedRuleRef: eq "equipment-sales.delivery-after-production"
+  res.body?.status: eq 409
+  res.body?.type: eq "https://evidence.local/problems/guard.rejected"
+}
+
+tests {
+  evidenceChecks.response(409);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

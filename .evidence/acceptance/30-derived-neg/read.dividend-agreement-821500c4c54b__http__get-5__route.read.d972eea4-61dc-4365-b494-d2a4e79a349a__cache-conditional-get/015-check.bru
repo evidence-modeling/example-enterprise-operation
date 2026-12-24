@@ -1,0 +1,31 @@
+meta {
+  name: read.dividend-agreement-821500c4c54b__http__get-5__route.read.d972eea4-61dc-4365-b494-d2a4e79a349a__cache-conditional-get#check
+  type: http
+  seq: 15
+}
+
+get {
+  url: {{host}}/dividend-paids/{{capture_126_8_1}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  If-None-Match: {{conditional_etag_126_14}}
+  Authorization: Bearer {{auth_primary_0a35856f20b0ed37}}
+  x-evidence-asof: {{asOf_11}}
+}
+
+assert {
+  res.status: eq 304
+}
+
+tests {
+  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_126_14"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

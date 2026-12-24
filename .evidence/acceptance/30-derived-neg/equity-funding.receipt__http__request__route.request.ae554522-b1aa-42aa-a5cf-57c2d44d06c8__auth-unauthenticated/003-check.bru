@@ -1,0 +1,42 @@
+meta {
+  name: equity-funding.receipt__http__request__route.request.ae554522-b1aa-42aa-a5cf-57c2d44d06c8__auth-unauthenticated#check
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_5}}
+}
+
+body:json {
+  {
+    "expired_at": "2026-06-01T17:00:00+08:00"
+  }
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_71_2", "address_71_2_1", "ev:request-contribution-request", null, {"contractId":"capture_71_2_1"});
+}
+
+tests {
+  evidenceChecks.response(401, {"forbidden":["ev:confirm-contribution-credit"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

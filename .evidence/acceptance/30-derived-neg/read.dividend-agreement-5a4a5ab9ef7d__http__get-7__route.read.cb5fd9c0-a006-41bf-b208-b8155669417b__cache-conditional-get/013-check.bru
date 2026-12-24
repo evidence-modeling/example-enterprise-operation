@@ -1,0 +1,31 @@
+meta {
+  name: read.dividend-agreement-5a4a5ab9ef7d__http__get-7__route.read.cb5fd9c0-a006-41bf-b208-b8155669417b__cache-conditional-get#check
+  type: http
+  seq: 13
+}
+
+get {
+  url: {{host}}/dividend-decisions/{{capture_153_4_1}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  If-None-Match: {{conditional_etag_153_12}}
+  Authorization: Bearer {{auth_primary_0a35856f20b0ed37}}
+  x-evidence-asof: {{asOf_9}}
+}
+
+assert {
+  res.status: eq 304
+}
+
+tests {
+  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_153_12"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

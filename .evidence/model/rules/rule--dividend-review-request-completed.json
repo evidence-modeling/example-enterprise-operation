@@ -1,0 +1,24 @@
+{
+  "type": "rule",
+  "id": "rule.dividend-review-request-completed",
+  "kind": "completion",
+  "trigger": {
+    "event": "on_emit",
+    "subjectRef": "cb5fd9c0-a006-41bf-b208-b8155669417b",
+    "requestRef": "46e2f6cc-352a-4bca-ad1b-4eed45a543ba"
+  },
+  "label": "利润分配核定请求完成判断",
+  "description": "利润分配决议核定在请求有效期内形成时，利润分配核定请求履约完成。",
+  "contextRef": "9a9598d0-960a-463d-9e6d-f4d444490fa6",
+  "bindings": {
+    "request": {
+      "ref": "46e2f6cc-352a-4bca-ad1b-4eed45a543ba"
+    },
+    "confirmations": {
+      "ref": "cb5fd9c0-a006-41bf-b208-b8155669417b",
+      "cardinality": "many"
+    }
+  },
+  "expression": "confirmations.exists(c, c.confirmed_at >= request.started_at && c.confirmed_at <= request.expired_at)",
+  "resultType": "bool"
+}

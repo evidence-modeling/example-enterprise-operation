@@ -1,0 +1,30 @@
+meta {
+  name: read.bank-borrowing-09356d1559ee#get-3
+  type: http
+  seq: 9
+}
+
+get {
+  url: {{host}}/loan-agreements/{{capture_135_2_1}}/drawdown-request/confirmation
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_175415e6203a7131}}
+  x-evidence-asof: {{asOf_3}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true},"required":["self"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

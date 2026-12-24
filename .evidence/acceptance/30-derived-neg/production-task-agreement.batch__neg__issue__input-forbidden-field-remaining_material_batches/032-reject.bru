@@ -1,0 +1,42 @@
+meta {
+  name: production-task-agreement.batch__neg__issue__input-forbidden-field-remaining_material_batches#reject
+  type: http
+  seq: 32
+}
+
+post {
+  url: {{host}}/task-material-requests/{{capture_193_30_1}}/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_a9673baf18856ce7}}
+  x-evidence-asof: {{asOf_22}}
+}
+
+body:json {
+  {
+    "issued_batches": 1,
+    "remaining_material_batches": "forged-value"
+  }
+}
+
+assert {
+  res.status: eq 422
+  res.body?.code: eq "input.forbiddenField"
+  res.body?.errors?.[0]?.code: eq "input.forbiddenField"
+  res.body?.errors?.[0]?.pointer: eq "/remaining_material_batches"
+  res.body?.status: eq 422
+  res.body?.type: eq "https://evidence.local/problems/input.forbiddenField"
+}
+
+tests {
+  evidenceChecks.response(422);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

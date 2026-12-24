@@ -1,0 +1,34 @@
+meta {
+  name: read.equipment-sales-55896a88c339__http__get-15__route.read.2dcc443d-af81-4614-9489-9c92d017a9d1__cache-conditional-get#check#initial
+  type: http
+  seq: 120
+}
+
+get {
+  url: {{host}}/equipment-sales-deliveries/{{capture_302_100_1}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
+  x-evidence-asof: {{asOf_35}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+script:post-response {
+  bru.setVar("conditional_etag_302_120", res.getHeader("etag"));
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true},"initialEtag":true});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

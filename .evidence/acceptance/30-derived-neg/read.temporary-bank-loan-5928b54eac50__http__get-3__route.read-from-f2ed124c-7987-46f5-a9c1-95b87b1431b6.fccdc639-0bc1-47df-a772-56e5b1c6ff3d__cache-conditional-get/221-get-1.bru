@@ -1,0 +1,30 @@
+meta {
+  name: read.temporary-bank-loan-5928b54eac50#get-1
+  type: http
+  seq: 221
+}
+
+get {
+  url: {{host}}/temporary-loan-termses/{{capture_364_202_1}}/temporary-repays
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_dba15cff09ae9c01}}
+  x-evidence-asof: {{asOf_48}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

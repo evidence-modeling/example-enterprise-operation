@@ -1,0 +1,22 @@
+{
+  "type": "rule",
+  "id": "dividend.approval-gate",
+  "label": "正额批准须有决议及足额现金和利润",
+  "description": "正额批准须有明确决议，且不得超过预留到期本金后的现金及核定可分利润。",
+  "bindings": {
+    "s": {
+      "ref": "46e2f6cc-352a-4bca-ad1b-4eed45a543ba"
+    },
+    "d": {
+      "ref": "cb5fd9c0-a006-41bf-b208-b8155669417b"
+    }
+  },
+  "expression": "s.opening_cash_fen >= 0 && s.distributable_profit_fen >= 0 && s.unpaid_principal_fen >= 0 && size(s.snapshot_reference) > 0 && d.approved_fen >= 0 && (d.approved_fen == 0 || (has(d.resolution_reference) && size(d.resolution_reference) > 0 && d.approved_fen <= s.distributable_profit_fen && d.approved_fen <= s.opening_cash_fen - (d.confirmed_at >= s.loan_due_at ? s.unpaid_principal_fen : 0)))",
+  "resultType": "bool",
+  "trigger": {
+    "event": "before_emit",
+    "subjectRef": "cb5fd9c0-a006-41bf-b208-b8155669417b"
+  },
+  "kind": "precondition",
+  "contextRef": "9a9598d0-960a-463d-9e6d-f4d444490fa6"
+}

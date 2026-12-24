@@ -1,0 +1,42 @@
+meta {
+  name: equipment-sales.accepted-delivery__neg__sign__input-forbidden-field-signed_at#reject
+  type: http
+  seq: 96
+}
+
+post {
+  url: {{host}}/equipment-sales-termses
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_0f6cce20e6dedbf8}}
+  x-evidence-asof: {{asOf_31}}
+}
+
+body:json {
+  {
+    "price_fen": 100000000,
+    "signed_at": "forged-value"
+  }
+}
+
+assert {
+  res.status: eq 422
+  res.body?.code: eq "input.forbiddenField"
+  res.body?.errors?.[0]?.code: eq "input.forbiddenField"
+  res.body?.errors?.[0]?.pointer: eq "/signed_at"
+  res.body?.status: eq 422
+  res.body?.type: eq "https://evidence.local/problems/input.forbiddenField"
+}
+
+tests {
+  evidenceChecks.response(422);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

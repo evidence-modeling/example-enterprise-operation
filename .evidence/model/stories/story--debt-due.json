@@ -1,0 +1,62 @@
+{
+  "type": "story",
+  "id": "debt-and-dividend.debt-due",
+  "title": "原贷款到期且资金不足，留存全部利润",
+  "kind": "primary",
+  "primaryContextRef": "9a9598d0-960a-463d-9e6d-f4d444490fa6",
+  "prerequisites": [
+    {
+      "storyId": "debt-and-dividend",
+      "stepId": "sign",
+      "alias": "agreement"
+    }
+  ],
+  "description": "独立模拟，与实际支付样本互为替代。本例假设核定时原贷款恰好到期。期初输入来自对上游凭证的人工核对。到期本金预留不足，本例在核定环节止步，全额留存可分利润。",
+  "steps": [
+    {
+      "id": "review",
+      "sequence": 1,
+      "actorRef": "e1f6d52e-15bb-43f7-b4ca-dd820792bc96",
+      "activity": "提请",
+      "workObjectRef": "46e2f6cc-352a-4bca-ad1b-4eed45a543ba",
+      "targetActorRef": "b9723a5c-d8fe-46d4-becf-c5100a82f189",
+      "asOf": "2026-07-24T10:00:00+08:00",
+      "basedOn": [
+        "agreement#sign"
+      ],
+      "values": {
+        "opening_cash_fen": 40000000,
+        "distributable_profit_fen": 20000000,
+        "unpaid_principal_fen": 50000000,
+        "loan_due_at": "2026-07-24T11:00:00+08:00",
+        "snapshot_reference": "独立模拟期初快照。人工核对 bridge-financing#repay 临时本金实付后的现金、equipment-sales.accepted-delivery#accept 验收利润及原《借款约定》的未偿本金。",
+        "expired_at": "2026-07-24T17:00:00+08:00"
+      },
+      "narration": "远山制造核对上游凭证后提请股东核定分配。"
+    },
+    {
+      "id": "decision",
+      "sequence": 2,
+      "actorRef": "b9723a5c-d8fe-46d4-becf-c5100a82f189",
+      "activity": "核定",
+      "workObjectRef": "cb5fd9c0-a006-41bf-b208-b8155669417b",
+      "targetActorRef": "e1f6d52e-15bb-43f7-b4ca-dd820792bc96",
+      "asOf": "2026-07-24T11:00:00+08:00",
+      "basedOn": [
+        "review"
+      ],
+      "values": {
+        "resolution_reference": "SIM-DIVIDEND-RETAIN-001",
+        "approved_fen": 0
+      },
+      "narration": "股东确认到期本金有资金缺口并决定留存利润。",
+      "expect": {
+        "$.approved_fen": 0,
+        "$.due_principal_fen": 50000000,
+        "$.available_cash_fen": 0,
+        "$.debt_gap_fen": 10000000,
+        "$.distributable_profit_fen": 20000000
+      }
+    }
+  ]
+}

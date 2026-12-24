@@ -1,0 +1,36 @@
+meta {
+  name: equipment-sales.accepted-delivery__http__accept__route.read.a629a41e-66b1-4c65-87c8-0f2516408299__auth-unauthenticated#check
+  type: http
+  seq: 105
+}
+
+get {
+  url: {{host}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_35}}
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_280_104", "address_280_104_1", null);
+}
+
+tests {
+  evidenceChecks.response(401, {"forbidden":["ev:request-sales-payment-request"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

@@ -1,0 +1,43 @@
+meta {
+  name: partial-payment__neg__credit__input-forbidden-field-confirmed_at#reject
+  type: http
+  seq: 199
+}
+
+post {
+  url: {{host}}/equipment-sales-termses/{{capture_294_187_1}}/sales-payment-credits
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
+  x-evidence-asof: {{asOf_38}}
+}
+
+body:json {
+  {
+    "bank_reference": "SIM-PARTIAL-001",
+    "confirmed_at": "forged-value",
+    "paid_fen": 40000000
+  }
+}
+
+assert {
+  res.status: eq 422
+  res.body?.code: eq "input.forbiddenField"
+  res.body?.errors?.[0]?.code: eq "input.forbiddenField"
+  res.body?.errors?.[0]?.pointer: eq "/confirmed_at"
+  res.body?.status: eq 422
+  res.body?.type: eq "https://evidence.local/problems/input.forbiddenField"
+}
+
+tests {
+  evidenceChecks.response(422);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

@@ -1,0 +1,40 @@
+meta {
+  name: rule__equipment-sales.acceptance-after-delivery__customer-rejects-batch#reject
+  type: http
+  seq: 104
+}
+
+post {
+  url: {{host}}/equipment-sales-termses/{{capture_44_96_1}}/equipment-sales-acceptance-request/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
+  x-evidence-asof: {{asOf_35}}
+}
+
+body:json {
+  {
+    "accepted": false
+  }
+}
+
+assert {
+  res.status: eq 409
+  res.body?.code: eq "guard.rejected"
+  res.body?.failedRuleRef: eq "equipment-sales.acceptance-after-delivery"
+  res.body?.status: eq 409
+  res.body?.type: eq "https://evidence.local/problems/guard.rejected"
+}
+
+tests {
+  evidenceChecks.response(409);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

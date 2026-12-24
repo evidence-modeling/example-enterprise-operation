@@ -1,0 +1,34 @@
+meta {
+  name: read.materials-procurement-061852b376e2__http__get-3__route.read.988d1dd2-c9c0-46b9-95e2-a9475410bc18__cache-conditional-get#check#initial
+  type: http
+  seq: 212
+}
+
+get {
+  url: {{host}}/materials-payments/{{capture_336_208_1}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2e055434b428483b}}
+  x-evidence-asof: {{asOf_43}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+script:post-response {
+  bru.setVar("conditional_etag_336_212", res.getHeader("etag"));
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true},"initialEtag":true});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

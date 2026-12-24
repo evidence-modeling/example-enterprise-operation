@@ -1,0 +1,51 @@
+meta {
+  name: bridge-financing.arrears#request
+  type: http
+  seq: 213
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_0f6cce20e6dedbf8}}
+  x-evidence-asof: {{asOf_45}}
+}
+
+body:json {
+  {
+    "expired_at": "2026-07-23T10:00:00+08:00"
+  }
+}
+
+vars:post-response {
+  capture_354_213_1: res.body?.id
+  address_354_213: req.getUrl()
+  address_354_213_1: res.headers.location
+  identity_354_213: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.due_fen: eq 60000000
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_354_187", "address_354_187_4", "ev:request-sales-arrears-request", null, {"contractId":"capture_354_187_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract"],"forbidden":["ev:confirm-sales-arrears-credit"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"due_fen\"]", () => res.body?.due_fen, () => 60000000, false);
+  evidenceChecks.value("$[\"expired_at\"]", () => res.body?.expired_at, () => "2026-07-23T10:00:00+08:00", false);
+  evidenceChecks.value("$[\"started_at\"]", () => res.body?.started_at, () => "2026-07-08T10:40:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

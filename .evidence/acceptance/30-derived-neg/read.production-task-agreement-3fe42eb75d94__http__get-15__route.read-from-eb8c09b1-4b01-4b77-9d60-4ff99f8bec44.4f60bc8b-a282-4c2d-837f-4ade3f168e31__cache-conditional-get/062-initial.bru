@@ -1,0 +1,34 @@
+meta {
+  name: read.production-task-agreement-3fe42eb75d94__http__get-15__route.read-from-eb8c09b1-4b01-4b77-9d60-4ff99f8bec44.4f60bc8b-a282-4c2d-837f-4ade3f168e31__cache-conditional-get#check#initial
+  type: http
+  seq: 62
+}
+
+get {
+  url: {{host}}/task-material-requests/{{capture_243_30_1}}/confirmation
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_a9673baf18856ce7}}
+  x-evidence-asof: {{asOf_28}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+script:post-response {
+  bru.setVar("conditional_etag_243_62", res.getHeader("etag"));
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true},"initialEtag":true});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

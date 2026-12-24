@@ -1,0 +1,40 @@
+meta {
+  name: bridge-financing.materials__neg__pay__state-duplicate-singleton#reject
+  type: http
+  seq: 209
+}
+
+post {
+  url: {{host}}/materials-payables/{{capture_327_117_1}}/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2e055434b428483b}}
+  x-evidence-asof: {{asOf_43}}
+}
+
+body:json {
+  {
+    "bank_debit_reference": "SIM-BRIDGE-MATERIALS",
+    "paid_fen": 60000000
+  }
+}
+
+assert {
+  res.status: eq 409
+  res.body?.code: eq "state.conflict"
+  res.body?.status: eq 409
+  res.body?.type: eq "https://evidence.local/problems/state.conflict"
+}
+
+tests {
+  evidenceChecks.response(409);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

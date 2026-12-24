@@ -1,0 +1,30 @@
+meta {
+  name: read.materials-procurement-65891fc29234#get-3
+  type: http
+  seq: 31
+}
+
+get {
+  url: {{host}}/materials-agreements/{{capture_218_23_1}}/materials-purchase-requests
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2e055434b428483b}}
+  x-evidence-asof: {{asOf_19}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

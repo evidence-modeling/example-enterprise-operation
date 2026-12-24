@@ -1,0 +1,41 @@
+meta {
+  name: bank-borrowing.receipt__neg__sign__input-missing-required-interest_bearing#reject
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{host}}/loan-agreements
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_175415e6203a7131}}
+  x-evidence-asof: {{asOf}}
+}
+
+body:json {
+  {
+    "principal_fen": 50000000
+  }
+}
+
+assert {
+  res.status: eq 422
+  res.body?.code: eq "input.invalid"
+  res.body?.errors?.[0]?.code: eq "input.invalid"
+  res.body?.errors?.[0]?.pointer: eq "/interest_bearing"
+  res.body?.status: eq 422
+  res.body?.type: eq "https://evidence.local/problems/input.invalid"
+}
+
+tests {
+  evidenceChecks.response(422);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

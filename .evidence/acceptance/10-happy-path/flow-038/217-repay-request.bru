@@ -1,0 +1,51 @@
+meta {
+  name: bridge-financing#repay-request
+  type: http
+  seq: 217
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_9284edbc6a84132f}}
+  x-evidence-asof: {{asOf_47}}
+}
+
+body:json {
+  {
+    "expired_at": "2026-07-23T17:00:00+08:00"
+  }
+}
+
+vars:post-response {
+  capture_41_217_1: res.body?.id
+  address_41_217: req.getUrl()
+  address_41_217_1: res.headers.location
+  identity_41_217: res.body?.id
+  collection_41_217: req.getUrl()
+}
+
+assert {
+  res.status: eq 201
+  res.body?.principal_fen: eq 20000000
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_41_205", "address_41_205_1", "ev:request-temporary-repay", null, {"contractId":"capture_41_202_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract"],"forbidden":["ev:confirm-temporary-repaid"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"expired_at\"]", () => res.body?.expired_at, () => "2026-07-23T17:00:00+08:00", false);
+  evidenceChecks.value("$[\"started_at\"]", () => res.body?.started_at, () => "2026-07-23T10:05:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

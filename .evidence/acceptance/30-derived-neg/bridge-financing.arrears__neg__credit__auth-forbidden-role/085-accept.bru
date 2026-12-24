@@ -1,0 +1,50 @@
+meta {
+  name: materials/device#accept
+  type: http
+  seq: 85
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_e9b9ede16399f05a}}
+  x-evidence-asof: {{asOf_14}}
+}
+
+body:json {
+  {
+    "acceptance_reference": "SIM-EQP-ACCEPT-001",
+    "asset_reference": "FA-2026-06-001"
+  }
+}
+
+vars:post-response {
+  address_344_85: req.getUrl()
+  address_344_85_1: res.body?._links?.["ev:request-equipment-payment-request"]
+  identity_344_85: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.acceptance_reference: eq "SIM-EQP-ACCEPT-001"
+  res.body?.asset_reference: eq "FA-2026-06-001"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_344_84", "address_344_84_1", "ev:confirm-equipment-acceptance", null, {"equipmentPurchaseRequestId":"capture_344_83_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract","ev:request","ev:request-equipment-payment-request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-06-05T10:00:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

@@ -1,0 +1,46 @@
+meta {
+  name: production#assess
+  type: http
+  seq: 87
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_03b0c095155fa68b}}
+  x-evidence-asof: {{asOf_26}}
+}
+
+body:json {
+  {
+    "wage_fen": 20000000
+  }
+}
+
+vars:post-response {
+  identity_259_87: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.wage_fen: eq 20000000
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_259_86", "address_259_86_1", "ev:confirm-task-wage-assessment", null, {"taskWageRequestId":"capture_259_85_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract","ev:request","ev:request-task-finish-request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-06-15T09:00:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

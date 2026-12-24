@@ -1,0 +1,12 @@
+{
+  "type": "relationship",
+  "id": "relation.dividend-payment-request-uses-dividend-terms",
+  "kind": "references",
+  "sourceRef": "77871e17-e8fe-49c0-8c15-ad1ee200bf3c",
+  "targetRef": "e4383a54-6eb7-41e5-b798-1ff4332acaa1",
+  "label": "请求依据根合同",
+  "targetCardinality": {
+    "min": 1,
+    "max": 1
+  }
+}

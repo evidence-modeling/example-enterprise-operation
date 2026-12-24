@@ -1,0 +1,40 @@
+meta {
+  name: debt-and-dividend__neg__decision__state-duplicate-singleton#reject
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{host}}/dividend-review-requests/{{capture_94_2_1}}/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_61690bf1dc04932f}}
+  x-evidence-asof: {{asOf_9}}
+}
+
+body:json {
+  {
+    "approved_fen": 5000000,
+    "resolution_reference": "SIM-DIVIDEND-RESOLUTION-001"
+  }
+}
+
+assert {
+  res.status: eq 409
+  res.body?.code: eq "state.conflict"
+  res.body?.status: eq 409
+  res.body?.type: eq "https://evidence.local/problems/state.conflict"
+}
+
+tests {
+  evidenceChecks.response(409);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

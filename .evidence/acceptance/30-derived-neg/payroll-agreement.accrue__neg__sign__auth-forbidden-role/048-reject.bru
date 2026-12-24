@@ -1,0 +1,39 @@
+meta {
+  name: payroll-agreement.accrue__neg__sign__auth-forbidden-role#reject
+  type: http
+  seq: 48
+}
+
+post {
+  url: {{host}}/payroll-termses
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_8dd9c062e25c9e39}}
+  x-evidence-asof: {{asOf_29}}
+}
+
+body:json {
+  {
+    "wage_due_at": "2026-07-08T10:00:00+08:00"
+  }
+}
+
+assert {
+  res.status: eq 403
+  res.body?.code: eq "role.forbidden"
+  res.body?.status: eq 403
+  res.body?.type: eq "https://evidence.local/problems/role.forbidden"
+}
+
+tests {
+  evidenceChecks.response(403);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

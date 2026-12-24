@@ -1,0 +1,55 @@
+meta {
+  name: sale#accept
+  type: http
+  seq: 195
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
+  x-evidence-asof: {{asOf_35}}
+}
+
+body:json {
+  {
+    "accepted": true
+  }
+}
+
+vars:post-response {
+  identity_283_195: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.cost_fen: eq 80000000
+  res.body?.profit_fen: eq 20000000
+  res.body?.revenue_fen: eq 100000000
+  res.body?.accepted: eq true
+  res.body?.contract_price_fen: eq 100000000
+  res.body?.finished_cost_fen: eq 80000000
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_283_194", "address_283_194_1", "ev:confirm-equipment-sales-acceptance", null, {"contractId":"capture_283_187_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract","ev:request"],"forbidden":["ev:request-sales-payment-request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$.confirmed_at", () => res.body?.confirmed_at, () => "2026-06-20T10:00:00+08:00", false);
+  evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-06-20T10:00:00+08:00", false);
+  evidenceChecks.value("$[\"cost_fen\"]", () => res.body?.cost_fen, () => 80000000, false);
+  evidenceChecks.value("$[\"profit_fen\"]", () => res.body?.profit_fen, () => 20000000, false);
+  evidenceChecks.value("$[\"revenue_fen\"]", () => res.body?.revenue_fen, () => 100000000, false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

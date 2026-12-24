@@ -1,0 +1,16 @@
+{
+  "sourceRef": "77871e17-e8fe-49c0-8c15-ad1ee200bf3c",
+  "targetRef": "cb5fd9c0-a006-41bf-b208-b8155669417b",
+  "kind": "references",
+  "label": "依据本次有效分配决议",
+  "sourceCardinality": {
+    "min": 0,
+    "max": 1
+  },
+  "targetCardinality": {
+    "min": 1,
+    "max": 1
+  },
+  "type": "relationship",
+  "id": "relation.dividend-payment-request-references-dividend-decision"
+}

@@ -1,0 +1,36 @@
+meta {
+  name: production-task-agreement.batch__http__wage-request__route.read.02c4c604-107b-49a7-9e6b-0a384c470c47__auth-unauthenticated#check
+  type: http
+  seq: 41
+}
+
+get {
+  url: {{host}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_25}}
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_212_40", "address_212_40_1", null);
+}
+
+tests {
+  evidenceChecks.response(401, {"forbidden":["ev:confirm-task-wage-assessment"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

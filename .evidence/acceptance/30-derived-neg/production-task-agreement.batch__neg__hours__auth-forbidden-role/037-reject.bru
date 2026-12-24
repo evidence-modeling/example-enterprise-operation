@@ -1,0 +1,39 @@
+meta {
+  name: production-task-agreement.batch__neg__hours__auth-forbidden-role#reject
+  type: http
+  seq: 37
+}
+
+post {
+  url: {{host}}/task-hours-requests/{{capture_202_35_1}}/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_a9673baf18856ce7}}
+  x-evidence-asof: {{asOf_24}}
+}
+
+body:json {
+  {
+    "worked_hours": 40
+  }
+}
+
+assert {
+  res.status: eq 403
+  res.body?.code: eq "role.forbidden"
+  res.body?.status: eq 403
+  res.body?.type: eq "https://evidence.local/problems/role.forbidden"
+}
+
+tests {
+  evidenceChecks.response(403);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}
