@@ -1,0 +1,16 @@
+{
+  "sourceRef": "931e651b-6f12-4eee-bcb8-04742c60b935",
+  "targetRef": "03ac2707-4c1d-4df9-9d5c-fad5cd1bddde",
+  "kind": "references",
+  "label": "业务关联",
+  "sourceCardinality": {
+    "min": 0,
+    "max": 1
+  },
+  "targetCardinality": {
+    "min": 1,
+    "max": 1
+  },
+  "type": "relationship",
+  "id": "relation.sales-payment-deadline-review-references-sales-payment-request"
+}

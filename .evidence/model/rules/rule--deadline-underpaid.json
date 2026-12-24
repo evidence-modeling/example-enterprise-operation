@@ -1,0 +1,19 @@
+{
+  "type": "rule",
+  "id": "equipment-sales.deadline-underpaid",
+  "label": "截止未足额违约",
+  "description": "截止核对仍有欠款即保留未足额违约事实。",
+  "bindings": {
+    "r": {
+      "ref": "931e651b-6f12-4eee-bcb8-04742c60b935"
+    }
+  },
+  "expression": "r.outstanding_fen > 0",
+  "kind": "derivation",
+  "resultType": "bool",
+  "target": {
+    "entityRef": "931e651b-6f12-4eee-bcb8-04742c60b935",
+    "attribute": "underpaid_at_deadline"
+  },
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c"
+}

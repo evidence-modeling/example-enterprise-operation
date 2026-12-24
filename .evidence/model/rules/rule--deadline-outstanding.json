@@ -1,0 +1,19 @@
+{
+  "type": "rule",
+  "id": "equipment-sales.deadline-outstanding",
+  "label": "到期应收余额",
+  "description": "验收价扣除累计实收，余额下限为零。",
+  "bindings": {
+    "r": {
+      "ref": "931e651b-6f12-4eee-bcb8-04742c60b935"
+    }
+  },
+  "expression": "r.receivable_fen > r.collected_fen ? r.receivable_fen - r.collected_fen : 0",
+  "kind": "derivation",
+  "resultType": "int",
+  "target": {
+    "entityRef": "931e651b-6f12-4eee-bcb8-04742c60b935",
+    "attribute": "outstanding_fen"
+  },
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c"
+}

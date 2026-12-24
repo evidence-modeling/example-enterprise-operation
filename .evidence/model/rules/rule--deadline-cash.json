@@ -1,0 +1,19 @@
+{
+  "type": "rule",
+  "id": "equipment-sales.deadline-cash",
+  "label": "截止现金",
+  "description": "设备付款后现金加截止实际回款。",
+  "bindings": {
+    "r": {
+      "ref": "931e651b-6f12-4eee-bcb8-04742c60b935"
+    }
+  },
+  "expression": "r.opening_cash_fen + r.collected_fen",
+  "kind": "derivation",
+  "resultType": "int",
+  "target": {
+    "entityRef": "931e651b-6f12-4eee-bcb8-04742c60b935",
+    "attribute": "cash_fen"
+  },
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c"
+}

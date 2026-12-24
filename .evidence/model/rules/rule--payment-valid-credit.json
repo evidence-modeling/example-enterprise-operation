@@ -1,0 +1,22 @@
+{
+  "type": "rule",
+  "id": "equipment-sales.payment-valid-credit",
+  "label": "回款金额和流水有效",
+  "description": "回款金额为正且银行流水号非空。",
+  "bindings": {
+    "credit": {
+      "ref": "cbe7296e-9947-4f61-a8d0-b86131c1bcfe"
+    },
+    "request": {
+      "ref": "03ac2707-4c1d-4df9-9d5c-fad5cd1bddde"
+    }
+  },
+  "expression": "credit.paid_fen > 0 && size(credit.bank_reference) > 0 && credit.confirmed_at >= request.started_at",
+  "resultType": "bool",
+  "trigger": {
+    "event": "before_emit",
+    "subjectRef": "cbe7296e-9947-4f61-a8d0-b86131c1bcfe"
+  },
+  "kind": "precondition",
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "equipment-sales.payment-completed",
+  "description": "仅在到期核对足额时结清原请求。",
+  "label": "到期足额完成",
+  "expression": "confirmations.exists(c, !c.underpaid_at_deadline)",
+  "type": "rule",
+  "kind": "completion",
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+  "resultType": "bool",
+  "trigger": {
+    "event": "on_emit",
+    "subjectRef": "931e651b-6f12-4eee-bcb8-04742c60b935",
+    "requestRef": "03ac2707-4c1d-4df9-9d5c-fad5cd1bddde"
+  },
+  "bindings": {
+    "request": {
+      "ref": "03ac2707-4c1d-4df9-9d5c-fad5cd1bddde"
+    },
+    "confirmations": {
+      "ref": "931e651b-6f12-4eee-bcb8-04742c60b935",
+      "cardinality": "many"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "rule",
+  "id": "equipment-sales.payment-deadline-only",
+  "label": "到期核对及流水去重",
+  "description": "截止到来才核对累计，银行流水在该请求内唯一。",
+  "bindings": {
+    "review": {
+      "ref": "931e651b-6f12-4eee-bcb8-04742c60b935"
+    },
+    "request": {
+      "ref": "03ac2707-4c1d-4df9-9d5c-fad5cd1bddde"
+    },
+    "confirmations": {
+      "ref": "cbe7296e-9947-4f61-a8d0-b86131c1bcfe",
+      "cardinality": "many"
+    }
+  },
+  "expression": "review.confirmed_at >= request.expired_at && confirmations.all(c, size(confirmations.filter(d, d.bank_reference == c.bank_reference)) == 1)",
+  "resultType": "bool",
+  "trigger": {
+    "event": "before_emit",
+    "subjectRef": "931e651b-6f12-4eee-bcb8-04742c60b935"
+  },
+  "kind": "precondition",
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c"
+}

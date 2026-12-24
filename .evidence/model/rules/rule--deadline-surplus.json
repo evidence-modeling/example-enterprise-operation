@@ -1,0 +1,19 @@
+{
+  "type": "rule",
+  "id": "equipment-sales.deadline-surplus",
+  "label": "预计结余",
+  "description": "现金超出全部到期应付的部分。",
+  "bindings": {
+    "r": {
+      "ref": "931e651b-6f12-4eee-bcb8-04742c60b935"
+    }
+  },
+  "expression": "r.cash_fen > r.due_fen ? r.cash_fen - r.due_fen : 0",
+  "kind": "derivation",
+  "resultType": "int",
+  "target": {
+    "entityRef": "931e651b-6f12-4eee-bcb8-04742c60b935",
+    "attribute": "available_after_due_fen"
+  },
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c"
+}

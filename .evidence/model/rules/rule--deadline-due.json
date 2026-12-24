@@ -1,0 +1,19 @@
+{
+  "type": "rule",
+  "id": "equipment-sales.deadline-due",
+  "label": "到期应付合计",
+  "description": "原料货款和直接工资应付合计。",
+  "bindings": {
+    "r": {
+      "ref": "931e651b-6f12-4eee-bcb8-04742c60b935"
+    }
+  },
+  "expression": "r.materials_due_fen + r.wages_due_fen",
+  "kind": "derivation",
+  "resultType": "int",
+  "target": {
+    "entityRef": "931e651b-6f12-4eee-bcb8-04742c60b935",
+    "attribute": "due_fen"
+  },
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c"
+}

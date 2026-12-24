@@ -1,0 +1,23 @@
+{
+  "type": "rule",
+  "id": "equipment-sales.deadline-collected",
+  "label": "截止实际回款汇总",
+  "description": "过滤截止后流水后，对同笔请求的全部实际入账整数分求和。",
+  "bindings": {
+    "request": {
+      "ref": "03ac2707-4c1d-4df9-9d5c-fad5cd1bddde"
+    },
+    "confirmations": {
+      "ref": "cbe7296e-9947-4f61-a8d0-b86131c1bcfe",
+      "cardinality": "many"
+    }
+  },
+  "expression": "confirmations.filter(c, c.confirmed_at <= request.expired_at).map(c, c.paid_fen).sum()",
+  "kind": "derivation",
+  "resultType": "int",
+  "target": {
+    "entityRef": "931e651b-6f12-4eee-bcb8-04742c60b935",
+    "attribute": "collected_fen"
+  },
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c"
+}

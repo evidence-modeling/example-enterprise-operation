@@ -1,0 +1,154 @@
+{
+  "type": "entity",
+  "id": "931e651b-6f12-4eee-bcb8-04742c60b935",
+  "key": "sales-payment-deadline-review",
+  "kind": "fulfillment_confirmation",
+  "category": "evidence",
+  "label": "到期回款核对确认",
+  "name": "Sales Payment Deadline Review",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "receivable_fen",
+      "label": "验收应收（分）",
+      "meaning": "取本回款请求对应的已验收价款。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "reference",
+        "entityRef": "03ac2707-4c1d-4df9-9d5c-fad5cd1bddde",
+        "attribute": "receivable_fen"
+      }
+    },
+    {
+      "name": "opening_cash_fen",
+      "label": "设备付款后现金（分）",
+      "meaning": "取原设备付款凭证核对的现金。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "reference",
+        "entityRef": "8c95bb70-b06f-45f4-915a-cfa77861daf4",
+        "attribute": "cash_after_payment_fen"
+      }
+    },
+    {
+      "name": "materials_due_fen",
+      "label": "原料应付（分）",
+      "meaning": "取同日到期的原料款。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "reference",
+        "entityRef": "f962d915-8e86-4b54-beeb-8bcd55b2de96",
+        "attribute": "payable_fen"
+      }
+    },
+    {
+      "name": "wages_due_fen",
+      "label": "工资应付（分）",
+      "meaning": "取同日到期的工资。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "reference",
+        "entityRef": "302bf0b7-2f56-4159-a224-a1a3f4139269",
+        "attribute": "payable_fen"
+      }
+    },
+    {
+      "name": "collected_fen",
+      "label": "截止实收（分）",
+      "meaning": "截至约定时刻的银行回款汇总。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "derivedByRuleRef": "equipment-sales.deadline-collected"
+    },
+    {
+      "name": "outstanding_fen",
+      "label": "未收应收（分）",
+      "meaning": "截止仍未收到的价款。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "derivedByRuleRef": "equipment-sales.deadline-outstanding"
+    },
+    {
+      "name": "cash_fen",
+      "label": "截止现金（分）",
+      "meaning": "设备付款后现金加截止实际到账。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "derivedByRuleRef": "equipment-sales.deadline-cash"
+    },
+    {
+      "name": "due_fen",
+      "label": "到期应付合计（分）",
+      "meaning": "原料和工资全额到期应付。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "derivedByRuleRef": "equipment-sales.deadline-due"
+    },
+    {
+      "name": "available_after_due_fen",
+      "label": "预计结余（分）",
+      "meaning": "清偿全部到期应付后的正余额。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "derivedByRuleRef": "equipment-sales.deadline-surplus"
+    },
+    {
+      "name": "funding_gap_fen",
+      "label": "到期资金缺口（分）",
+      "meaning": "现金不足部分，禁止透支且全部应付义务保留。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "derivedByRuleRef": "equipment-sales.deadline-gap"
+    },
+    {
+      "name": "underpaid_at_deadline",
+      "label": "截止未足额违约",
+      "meaning": "截至约定时点仍存在欠款，未收应收继续保留。",
+      "valueType": "bool",
+      "required": true,
+      "keyData": true,
+      "derivedByRuleRef": "equipment-sales.deadline-underpaid"
+    },
+    {
+      "name": "confirmed_at",
+      "label": "发生时间",
+      "meaning": "该凭证的业务发生时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence"
+    },
+    {
+      "name": "can_cover_due_without_overdraft",
+      "label": "现金可覆盖全部到期应付",
+      "meaning": "资金核对结论。现金不足时不可按全额透支支付，原料款和工资仍按原约定全额应付。实际划付和并发扣款由独立账本服务控制。",
+      "valueType": "bool",
+      "required": true,
+      "keyData": true,
+      "derivedByRuleRef": "equipment-sales.can-cover-due"
+    }
+  ],
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+  "responsibleRoleRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
+  "stage": "fulfillment"
+}

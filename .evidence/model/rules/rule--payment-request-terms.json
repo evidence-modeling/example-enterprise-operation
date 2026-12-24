@@ -1,0 +1,22 @@
+{
+  "type": "rule",
+  "id": "equipment-sales.payment-request-terms",
+  "label": "按验收价和约定截止请款",
+  "description": "销售方凭合格验收发出回款请求，截止时点按本约定。",
+  "bindings": {
+    "request": {
+      "ref": "03ac2707-4c1d-4df9-9d5c-fad5cd1bddde"
+    },
+    "acceptance": {
+      "ref": "a629a41e-66b1-4c65-87c8-0f2516408299"
+    }
+  },
+  "expression": "acceptance.accepted && request.started_at >= acceptance.confirmed_at && request.expired_at == timestamp('2026-07-08T10:00:00+08:00')",
+  "resultType": "bool",
+  "trigger": {
+    "event": "before_emit",
+    "subjectRef": "03ac2707-4c1d-4df9-9d5c-fad5cd1bddde"
+  },
+  "kind": "precondition",
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c"
+}

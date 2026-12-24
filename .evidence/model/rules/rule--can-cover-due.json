@@ -1,0 +1,19 @@
+{
+  "id": "equipment-sales.can-cover-due",
+  "label": "到期应付现金覆盖检查",
+  "description": "当期现金足以覆盖全部应付时，才可按全额付款测算。",
+  "expression": "review.cash_fen >= review.due_fen",
+  "bindings": {
+    "review": {
+      "ref": "931e651b-6f12-4eee-bcb8-04742c60b935"
+    }
+  },
+  "resultType": "bool",
+  "type": "rule",
+  "kind": "derivation",
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+  "target": {
+    "entityRef": "931e651b-6f12-4eee-bcb8-04742c60b935",
+    "attribute": "can_cover_due_without_overdraft"
+  }
+}
