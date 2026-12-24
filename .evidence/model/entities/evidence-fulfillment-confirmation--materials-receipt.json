@@ -1,0 +1,55 @@
+{
+  "type": "entity",
+  "id": "58fb574a-7a13-4116-9740-e6ce79655c38",
+  "key": "materials-receipt",
+  "kind": "fulfillment_confirmation",
+  "category": "evidence",
+  "label": "原料验收入库确认",
+  "name": "Materials Warehouse Receipt",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "label": "实际验收入库时刻",
+      "meaning": "采购方实际完成一批原材料验收并入库的时刻，以采购方签发的入库单为准。",
+      "name": "confirmed_at",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence",
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "warehouse_receipt_reference",
+      "label": "采购方验收入库单号",
+      "meaning": "完成验收并实际入库后由采购方签发的本批入库单标识。",
+      "valueType": "string",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "received_batches",
+      "label": "实际入库批数",
+      "meaning": "实际验收合格并入库的完整批数。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    }
+  ],
+  "contextRef": "f7e68279-7798-456b-9f25-13214263a672",
+  "responsibleRoleRef": "051ebf10-a0dc-4b8d-91a5-b184699ed8a3",
+  "stage": "fulfillment"
+}

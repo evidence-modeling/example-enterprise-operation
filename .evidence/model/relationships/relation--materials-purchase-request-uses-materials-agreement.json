@@ -1,0 +1,8 @@
+{
+  "type": "relationship",
+  "id": "relation.materials-purchase-request-uses-materials-agreement",
+  "kind": "references",
+  "sourceRef": "0972f75c-1ef3-493b-9cef-975fb8916e9b",
+  "targetRef": "1b03c229-d8fc-45aa-8430-dee3f261cacc",
+  "label": "请求依据根合同"
+}

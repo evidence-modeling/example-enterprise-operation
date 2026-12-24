@@ -1,0 +1,55 @@
+{
+  "type": "entity",
+  "id": "1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc",
+  "key": "loan-credit",
+  "kind": "fulfillment_confirmation",
+  "category": "evidence",
+  "label": "放款到账确认",
+  "name": "Loan Credit Confirmation",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "label": "贷款实际到账时刻",
+      "meaning": "同一企业银行账户实际收到本笔贷款的时刻。",
+      "name": "confirmed_at",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence",
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "credited_fen",
+      "label": "贷款实收（分）",
+      "meaning": "企业银行账户本笔贷款实际入账的人民币整数分金额。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "credit_reference",
+      "label": "入账流水号",
+      "meaning": "证明原贷款足额进入远山制造同一银行账户的银行入账回执流水号。",
+      "valueType": "string",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    }
+  ],
+  "contextRef": "2666b151-7b5a-4455-a75e-caaa0343f321",
+  "responsibleRoleRef": "7f5c8762-d57c-48fe-9520-f3edb59f025c",
+  "stage": "fulfillment"
+}

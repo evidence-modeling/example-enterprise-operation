@@ -1,0 +1,53 @@
+{
+  "type": "entity",
+  "id": "cd9251b9-102d-4842-adea-3f254c01d0a0",
+  "key": "principal-repayment-request",
+  "kind": "fulfillment_request",
+  "category": "evidence",
+  "label": "本金偿还请求",
+  "name": "Principal Repayment Request",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "principal_fen",
+      "label": "原贷款本金（分）",
+      "meaning": "追溯到原贷款实际到账的人民币整数分本金。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "reference",
+        "entityRef": "1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc",
+        "attribute": "credited_fen"
+      }
+    },
+    {
+      "name": "started_at",
+      "label": "发起时间",
+      "meaning": "该凭证的业务发起时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "start"
+    },
+    {
+      "name": "expired_at",
+      "label": "截止时间",
+      "meaning": "原贷款尚未到期。实际到期日待核实，核实后才发出偿还请求。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "deadline"
+    }
+  ],
+  "contextRef": "2666b151-7b5a-4455-a75e-caaa0343f321",
+  "responsibleRoleRef": "7f5c8762-d57c-48fe-9520-f3edb59f025c",
+  "stage": "fulfillment",
+  "fulfillmentAction": "偿还本金"
+}

@@ -1,0 +1,21 @@
+{
+  "type": "read_story",
+  "id": "read.cash-management-09356d1559ee",
+  "title": "查阅银行放款到账 · 资金管理",
+  "origin": "ai_derived",
+  "primaryContextRef": "024e5bfa-ca43-4338-bc89-fca4d542177e",
+  "prerequisites": [
+    {
+      "storyId": "bank-borrowing.receipt"
+    }
+  ],
+  "steps": [
+    {
+      "id": "get-1",
+      "sequence": 1,
+      "actorRef": "79ffceca-8e90-4a24-9062-883dd3c90a89",
+      "targetEntityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+      "readKind": "canonical_detail"
+    }
+  ]
+}

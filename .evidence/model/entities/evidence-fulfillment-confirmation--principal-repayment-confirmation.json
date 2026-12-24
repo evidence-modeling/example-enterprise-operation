@@ -1,0 +1,52 @@
+{
+  "type": "entity",
+  "id": "ab43e801-7ff5-4d5a-9e6f-bad1d91a16e3",
+  "key": "principal-repayment-confirmation",
+  "kind": "fulfillment_confirmation",
+  "category": "evidence",
+  "label": "本金偿还确认",
+  "name": "Principal Repayment Confirmation",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "repaid_fen",
+      "label": "实际偿还本金（分）",
+      "meaning": "经核实已支付的人民币整数分本金。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "payment_reference",
+      "label": "偿还凭证号",
+      "meaning": "可核对原贷款本次本金偿还的付款流水。",
+      "valueType": "string",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "confirmed_at",
+      "label": "发生时间",
+      "meaning": "该凭证的业务发生时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence"
+    }
+  ],
+  "contextRef": "2666b151-7b5a-4455-a75e-caaa0343f321",
+  "responsibleRoleRef": "79ffceca-8e90-4a24-9062-883dd3c90a89",
+  "stage": "fulfillment"
+}

@@ -1,0 +1,142 @@
+{
+  "type": "read_story",
+  "id": "read.materials-procurement-65891fc29234",
+  "title": "查阅原料验收入库并确认应付 · 原料赊购约定",
+  "origin": "ai_derived",
+  "primaryContextRef": "f7e68279-7798-456b-9f25-13214263a672",
+  "prerequisites": [
+    {
+      "storyId": "materials-procurement.credit-purchase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "get-1",
+      "sequence": 1,
+      "actorRef": "ba6dec36-43a2-4703-975e-d4e276e0395c",
+      "targetEntityRef": "f962d915-8e86-4b54-beeb-8bcd55b2de96",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "materials-procurement.credit-purchase#payable"
+    },
+    {
+      "id": "get-2",
+      "sequence": 2,
+      "actorRef": "051ebf10-a0dc-4b8d-91a5-b184699ed8a3",
+      "targetEntityRef": "f962d915-8e86-4b54-beeb-8bcd55b2de96",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "materials-procurement.credit-purchase#payable"
+    },
+    {
+      "id": "get-3",
+      "sequence": 3,
+      "actorRef": "ba6dec36-43a2-4703-975e-d4e276e0395c",
+      "targetEntityRef": "0972f75c-1ef3-493b-9cef-975fb8916e9b",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "materials-procurement.credit-purchase#order"
+    },
+    {
+      "id": "get-4",
+      "sequence": 4,
+      "actorRef": "051ebf10-a0dc-4b8d-91a5-b184699ed8a3",
+      "targetEntityRef": "0972f75c-1ef3-493b-9cef-975fb8916e9b",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "materials-procurement.credit-purchase#order"
+    },
+    {
+      "id": "get-5",
+      "sequence": 5,
+      "actorRef": "ba6dec36-43a2-4703-975e-d4e276e0395c",
+      "targetEntityRef": "1b03c229-d8fc-45aa-8430-dee3f261cacc",
+      "readKind": "top_level_collection",
+      "sourceStepRef": "materials-procurement.credit-purchase#sign"
+    },
+    {
+      "id": "get-6",
+      "sequence": 6,
+      "actorRef": "051ebf10-a0dc-4b8d-91a5-b184699ed8a3",
+      "targetEntityRef": "1b03c229-d8fc-45aa-8430-dee3f261cacc",
+      "readKind": "top_level_collection",
+      "sourceStepRef": "materials-procurement.credit-purchase#sign"
+    },
+    {
+      "id": "get-7",
+      "sequence": 7,
+      "actorRef": "ba6dec36-43a2-4703-975e-d4e276e0395c",
+      "targetEntityRef": "58fb574a-7a13-4116-9740-e6ce79655c38",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "materials-procurement.credit-purchase#receive"
+    },
+    {
+      "id": "get-8",
+      "sequence": 8,
+      "actorRef": "051ebf10-a0dc-4b8d-91a5-b184699ed8a3",
+      "targetEntityRef": "58fb574a-7a13-4116-9740-e6ce79655c38",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "materials-procurement.credit-purchase#receive"
+    },
+    {
+      "id": "get-9",
+      "sequence": 9,
+      "actorRef": "ba6dec36-43a2-4703-975e-d4e276e0395c",
+      "targetEntityRef": "1b03c229-d8fc-45aa-8430-dee3f261cacc",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "materials-procurement.credit-purchase#sign"
+    },
+    {
+      "id": "get-10",
+      "sequence": 10,
+      "actorRef": "051ebf10-a0dc-4b8d-91a5-b184699ed8a3",
+      "targetEntityRef": "1b03c229-d8fc-45aa-8430-dee3f261cacc",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "materials-procurement.credit-purchase#sign"
+    },
+    {
+      "id": "get-11",
+      "sequence": 11,
+      "actorRef": "ba6dec36-43a2-4703-975e-d4e276e0395c",
+      "targetEntityRef": "f962d915-8e86-4b54-beeb-8bcd55b2de96",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "materials-procurement.credit-purchase#payable"
+    },
+    {
+      "id": "get-12",
+      "sequence": 12,
+      "actorRef": "051ebf10-a0dc-4b8d-91a5-b184699ed8a3",
+      "targetEntityRef": "f962d915-8e86-4b54-beeb-8bcd55b2de96",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "materials-procurement.credit-purchase#payable"
+    },
+    {
+      "id": "get-13",
+      "sequence": 13,
+      "actorRef": "ba6dec36-43a2-4703-975e-d4e276e0395c",
+      "targetEntityRef": "0972f75c-1ef3-493b-9cef-975fb8916e9b",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "materials-procurement.credit-purchase#order"
+    },
+    {
+      "id": "get-14",
+      "sequence": 14,
+      "actorRef": "051ebf10-a0dc-4b8d-91a5-b184699ed8a3",
+      "targetEntityRef": "0972f75c-1ef3-493b-9cef-975fb8916e9b",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "materials-procurement.credit-purchase#order"
+    },
+    {
+      "id": "get-15",
+      "sequence": 15,
+      "actorRef": "ba6dec36-43a2-4703-975e-d4e276e0395c",
+      "targetEntityRef": "58fb574a-7a13-4116-9740-e6ce79655c38",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "materials-procurement.credit-purchase#receive"
+    },
+    {
+      "id": "get-16",
+      "sequence": 16,
+      "actorRef": "051ebf10-a0dc-4b8d-91a5-b184699ed8a3",
+      "targetEntityRef": "58fb574a-7a13-4116-9740-e6ce79655c38",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "materials-procurement.credit-purchase#receive"
+    }
+  ]
+}

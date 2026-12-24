@@ -1,0 +1,55 @@
+{
+  "type": "entity",
+  "id": "8c95bb70-b06f-45f4-915a-cfa77861daf4",
+  "key": "equipment-payment",
+  "kind": "fulfillment_confirmation",
+  "category": "evidence",
+  "label": "设备付款凭证",
+  "name": "Equipment Payment Confirmation",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "label": "实际付款时刻",
+      "meaning": "远山制造的原银行账户实际支付设备款的时刻。",
+      "name": "confirmed_at",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence",
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "paid_fen",
+      "label": "实付设备款（分）",
+      "meaning": "银行扣账回执所载本笔设备实付整数分金额。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "bank_debit_reference",
+      "label": "银行付款回执号",
+      "meaning": "同一远山制造银行账户本笔扣账回执标识。",
+      "valueType": "string",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    }
+  ],
+  "contextRef": "f9c381de-997c-411c-9a15-998b0c9032ff",
+  "responsibleRoleRef": "94a1e292-d17d-4c02-a53e-fb94a3652ac2",
+  "stage": "fulfillment"
+}

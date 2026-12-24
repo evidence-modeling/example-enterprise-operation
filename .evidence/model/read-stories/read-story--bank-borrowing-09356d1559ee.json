@@ -1,0 +1,110 @@
+{
+  "type": "read_story",
+  "id": "read.bank-borrowing-09356d1559ee",
+  "title": "查阅银行放款到账 · 银行借款约定",
+  "origin": "ai_derived",
+  "primaryContextRef": "2666b151-7b5a-4455-a75e-caaa0343f321",
+  "prerequisites": [
+    {
+      "storyId": "bank-borrowing.receipt"
+    }
+  ],
+  "steps": [
+    {
+      "id": "get-1",
+      "sequence": 1,
+      "actorRef": "79ffceca-8e90-4a24-9062-883dd3c90a89",
+      "targetEntityRef": "205550e3-9f9b-43e5-8216-2a66fb814a61",
+      "readKind": "top_level_collection",
+      "sourceStepRef": "bank-borrowing.receipt#sign"
+    },
+    {
+      "id": "get-2",
+      "sequence": 2,
+      "actorRef": "7f5c8762-d57c-48fe-9520-f3edb59f025c",
+      "targetEntityRef": "205550e3-9f9b-43e5-8216-2a66fb814a61",
+      "readKind": "top_level_collection",
+      "sourceStepRef": "bank-borrowing.receipt#sign"
+    },
+    {
+      "id": "get-3",
+      "sequence": 3,
+      "actorRef": "79ffceca-8e90-4a24-9062-883dd3c90a89",
+      "targetEntityRef": "1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "bank-borrowing.receipt#credit"
+    },
+    {
+      "id": "get-4",
+      "sequence": 4,
+      "actorRef": "7f5c8762-d57c-48fe-9520-f3edb59f025c",
+      "targetEntityRef": "1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "bank-borrowing.receipt#credit"
+    },
+    {
+      "id": "get-5",
+      "sequence": 5,
+      "actorRef": "79ffceca-8e90-4a24-9062-883dd3c90a89",
+      "targetEntityRef": "c3648bc8-9634-418c-949f-132373609470",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "bank-borrowing.receipt#request"
+    },
+    {
+      "id": "get-6",
+      "sequence": 6,
+      "actorRef": "7f5c8762-d57c-48fe-9520-f3edb59f025c",
+      "targetEntityRef": "c3648bc8-9634-418c-949f-132373609470",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "bank-borrowing.receipt#request"
+    },
+    {
+      "id": "get-7",
+      "sequence": 7,
+      "actorRef": "79ffceca-8e90-4a24-9062-883dd3c90a89",
+      "targetEntityRef": "c3648bc8-9634-418c-949f-132373609470",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "bank-borrowing.receipt#request"
+    },
+    {
+      "id": "get-8",
+      "sequence": 8,
+      "actorRef": "7f5c8762-d57c-48fe-9520-f3edb59f025c",
+      "targetEntityRef": "c3648bc8-9634-418c-949f-132373609470",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "bank-borrowing.receipt#request"
+    },
+    {
+      "id": "get-9",
+      "sequence": 9,
+      "actorRef": "79ffceca-8e90-4a24-9062-883dd3c90a89",
+      "targetEntityRef": "205550e3-9f9b-43e5-8216-2a66fb814a61",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "bank-borrowing.receipt#sign"
+    },
+    {
+      "id": "get-10",
+      "sequence": 10,
+      "actorRef": "7f5c8762-d57c-48fe-9520-f3edb59f025c",
+      "targetEntityRef": "205550e3-9f9b-43e5-8216-2a66fb814a61",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "bank-borrowing.receipt#sign"
+    },
+    {
+      "id": "get-11",
+      "sequence": 11,
+      "actorRef": "79ffceca-8e90-4a24-9062-883dd3c90a89",
+      "targetEntityRef": "1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "bank-borrowing.receipt#credit"
+    },
+    {
+      "id": "get-12",
+      "sequence": 12,
+      "actorRef": "7f5c8762-d57c-48fe-9520-f3edb59f025c",
+      "targetEntityRef": "1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "bank-borrowing.receipt#credit"
+    }
+  ]
+}

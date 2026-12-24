@@ -1,0 +1,19 @@
+{
+  "type": "entity",
+  "id": "16a83d81-771c-4293-9ce9-5a5fd5379b62",
+  "key": "yuanshan-manufacturing",
+  "kind": "party",
+  "category": "participant",
+  "label": "远山制造",
+  "name": "Yuanshan Manufacturing",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    }
+  ],
+  "contextRef": "024e5bfa-ca43-4338-bc89-fca4d542177e"
+}

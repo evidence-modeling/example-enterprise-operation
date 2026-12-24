@@ -1,0 +1,16 @@
+{
+  "type": "relationship",
+  "id": "relation.contribution-request-uses-equity-agreement",
+  "kind": "references",
+  "sourceRef": "ae554522-b1aa-42aa-a5cf-57c2d44d06c8",
+  "targetRef": "755a5b60-4ffb-41c0-a7db-64640376e6f1",
+  "label": "请求依据根合同",
+  "sourceCardinality": {
+    "min": 0,
+    "max": 1
+  },
+  "targetCardinality": {
+    "min": 1,
+    "max": 1
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "type": "story",
+  "id": "bank-borrowing.receipt",
+  "title": "银行放款到账",
+  "kind": "primary",
+  "primaryContextRef": "2666b151-7b5a-4455-a75e-caaa0343f321",
+  "description": "模拟演练。银行向远山制造的同一账户放款50万元。期初现金为两笔筹资前口径，放款截止仅为演练占位。原本金50万元尚未到期，不计利息。",
+  "fixtures": [
+    {
+      "id": "shared-account",
+      "workObjectRef": "46db05ba-a135-43db-b777-d29fce991d48",
+      "values": {
+        "id": "yuanshan-main-account",
+        "opening_balance_fen": 0,
+        "overdraft_allowed": false
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "sign",
+      "sequence": 1,
+      "actorRef": "79ffceca-8e90-4a24-9062-883dd3c90a89",
+      "activity": "签署",
+      "workObjectRef": "205550e3-9f9b-43e5-8216-2a66fb814a61",
+      "targetActorRef": "7f5c8762-d57c-48fe-9520-f3edb59f025c",
+      "asOf": "2026-06-02T09:00:00+08:00",
+      "basedOn": [
+        "shared-account"
+      ],
+      "values": {
+        "principal_fen": 50000000,
+        "interest_bearing": false
+      },
+      "narration": "远山制造与银行签署《借款约定》。"
+    },
+    {
+      "id": "request",
+      "sequence": 2,
+      "actorRef": "79ffceca-8e90-4a24-9062-883dd3c90a89",
+      "activity": "发出",
+      "workObjectRef": "c3648bc8-9634-418c-949f-132373609470",
+      "targetActorRef": "7f5c8762-d57c-48fe-9520-f3edb59f025c",
+      "asOf": "2026-06-02T09:30:00+08:00",
+      "basedOn": [
+        "sign"
+      ],
+      "values": {
+        "expired_at": "2026-06-02T17:00:00+08:00"
+      },
+      "narration": "远山制造向银行发出《银行放款请求》。"
+    },
+    {
+      "id": "credit",
+      "sequence": 3,
+      "actorRef": "7f5c8762-d57c-48fe-9520-f3edb59f025c",
+      "activity": "确认",
+      "workObjectRef": "1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc",
+      "targetActorRef": "79ffceca-8e90-4a24-9062-883dd3c90a89",
+      "asOf": "2026-06-02T10:00:00+08:00",
+      "basedOn": [
+        "request"
+      ],
+      "values": {
+        "credited_fen": 50000000,
+        "credit_reference": "SIM-LOAN-001"
+      },
+      "narration": "银行凭账户入账流水确认放款到账。"
+    }
+  ]
+}

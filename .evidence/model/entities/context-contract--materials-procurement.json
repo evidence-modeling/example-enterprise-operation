@@ -1,0 +1,12 @@
+{
+  "type": "entity",
+  "id": "f7e68279-7798-456b-9f25-13214263a672",
+  "key": "materials-procurement",
+  "kind": "contract",
+  "category": "context",
+  "label": "原料赊购约定",
+  "name": "Materials Credit Procurement",
+  "rootRefs": [
+    "1b03c229-d8fc-45aa-8430-dee3f261cacc"
+  ]
+}

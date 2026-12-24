@@ -1,0 +1,110 @@
+{
+  "type": "read_story",
+  "id": "read.equity-funding-912c25f339ca",
+  "title": "查阅股东出资到账 · 股东出资约定",
+  "origin": "ai_derived",
+  "primaryContextRef": "c682fba2-f62c-4cc9-ab17-be2dabf932fb",
+  "prerequisites": [
+    {
+      "storyId": "equity-funding.receipt"
+    }
+  ],
+  "steps": [
+    {
+      "id": "get-1",
+      "sequence": 1,
+      "actorRef": "25d90c68-f337-4886-a247-269b8e696125",
+      "targetEntityRef": "755a5b60-4ffb-41c0-a7db-64640376e6f1",
+      "readKind": "top_level_collection",
+      "sourceStepRef": "equity-funding.receipt#sign"
+    },
+    {
+      "id": "get-2",
+      "sequence": 2,
+      "actorRef": "12027a38-2680-4e94-8b4c-c145e5338ff9",
+      "targetEntityRef": "755a5b60-4ffb-41c0-a7db-64640376e6f1",
+      "readKind": "top_level_collection",
+      "sourceStepRef": "equity-funding.receipt#sign"
+    },
+    {
+      "id": "get-3",
+      "sequence": 3,
+      "actorRef": "25d90c68-f337-4886-a247-269b8e696125",
+      "targetEntityRef": "bbe773bd-f917-4cb1-975c-c282ce71dc5e",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "equity-funding.receipt#credit"
+    },
+    {
+      "id": "get-4",
+      "sequence": 4,
+      "actorRef": "12027a38-2680-4e94-8b4c-c145e5338ff9",
+      "targetEntityRef": "bbe773bd-f917-4cb1-975c-c282ce71dc5e",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "equity-funding.receipt#credit"
+    },
+    {
+      "id": "get-5",
+      "sequence": 5,
+      "actorRef": "25d90c68-f337-4886-a247-269b8e696125",
+      "targetEntityRef": "ae554522-b1aa-42aa-a5cf-57c2d44d06c8",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "equity-funding.receipt#request"
+    },
+    {
+      "id": "get-6",
+      "sequence": 6,
+      "actorRef": "12027a38-2680-4e94-8b4c-c145e5338ff9",
+      "targetEntityRef": "ae554522-b1aa-42aa-a5cf-57c2d44d06c8",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "equity-funding.receipt#request"
+    },
+    {
+      "id": "get-7",
+      "sequence": 7,
+      "actorRef": "25d90c68-f337-4886-a247-269b8e696125",
+      "targetEntityRef": "bbe773bd-f917-4cb1-975c-c282ce71dc5e",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "equity-funding.receipt#credit"
+    },
+    {
+      "id": "get-8",
+      "sequence": 8,
+      "actorRef": "12027a38-2680-4e94-8b4c-c145e5338ff9",
+      "targetEntityRef": "bbe773bd-f917-4cb1-975c-c282ce71dc5e",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "equity-funding.receipt#credit"
+    },
+    {
+      "id": "get-9",
+      "sequence": 9,
+      "actorRef": "25d90c68-f337-4886-a247-269b8e696125",
+      "targetEntityRef": "ae554522-b1aa-42aa-a5cf-57c2d44d06c8",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "equity-funding.receipt#request"
+    },
+    {
+      "id": "get-10",
+      "sequence": 10,
+      "actorRef": "12027a38-2680-4e94-8b4c-c145e5338ff9",
+      "targetEntityRef": "ae554522-b1aa-42aa-a5cf-57c2d44d06c8",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "equity-funding.receipt#request"
+    },
+    {
+      "id": "get-11",
+      "sequence": 11,
+      "actorRef": "25d90c68-f337-4886-a247-269b8e696125",
+      "targetEntityRef": "755a5b60-4ffb-41c0-a7db-64640376e6f1",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "equity-funding.receipt#sign"
+    },
+    {
+      "id": "get-12",
+      "sequence": 12,
+      "actorRef": "12027a38-2680-4e94-8b4c-c145e5338ff9",
+      "targetEntityRef": "755a5b60-4ffb-41c0-a7db-64640376e6f1",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "equity-funding.receipt#sign"
+    }
+  ]
+}

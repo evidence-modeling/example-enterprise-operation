@@ -1,0 +1,10 @@
+{
+  "type": "entity",
+  "id": "8f129bb0-ed58-45c1-8bd3-c864f5603322",
+  "key": "equipment-supplier",
+  "kind": "party",
+  "category": "role",
+  "label": "设备供货方",
+  "name": "Equipment Supplier",
+  "contextRef": "f9c381de-997c-411c-9a15-998b0c9032ff"
+}

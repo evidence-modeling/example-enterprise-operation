@@ -1,0 +1,13 @@
+{
+  "type": "entity",
+  "id": "bf47b5aa-e4c6-4137-a77c-761be6382903",
+  "key": "equity-funding.domain",
+  "kind": "domain",
+  "category": "context",
+  "label": "股东出资约定的基础资料",
+  "name": "equity-funding.domain",
+  "rootRefs": [
+    "79dccc89-2d78-4c75-bd25-6f383913a519",
+    "c4c4b2a5-81c3-40f7-8021-c0d3bf8eaf9d"
+  ]
+}

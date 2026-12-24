@@ -1,0 +1,8 @@
+{
+  "type": "relationship",
+  "id": "relation.equipment-payment-request-uses-equipment-agreement",
+  "kind": "references",
+  "sourceRef": "63ba4fcf-fe7b-4398-a299-f3440eade48f",
+  "targetRef": "20269861-66ce-472b-a8c9-84980aa7ff9a",
+  "label": "请求依据根合同"
+}

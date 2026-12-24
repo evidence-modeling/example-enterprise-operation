@@ -1,0 +1,24 @@
+{
+  "id": "materials-procurement.paid",
+  "description": "有本笔全额扣款回执才结清原料应付。",
+  "label": "原料实付结清",
+  "expression": "size(confirmations) == 1 && confirmations.all(c, c.paid_fen == request.payable_fen && size(c.bank_debit_reference) > 0 && c.confirmed_at >= request.started_at)",
+  "type": "rule",
+  "kind": "completion",
+  "contextRef": "f7e68279-7798-456b-9f25-13214263a672",
+  "resultType": "bool",
+  "trigger": {
+    "event": "on_emit",
+    "subjectRef": "988d1dd2-c9c0-46b9-95e2-a9475410bc18",
+    "requestRef": "f962d915-8e86-4b54-beeb-8bcd55b2de96"
+  },
+  "bindings": {
+    "request": {
+      "ref": "f962d915-8e86-4b54-beeb-8bcd55b2de96"
+    },
+    "confirmations": {
+      "ref": "988d1dd2-c9c0-46b9-95e2-a9475410bc18",
+      "cardinality": "many"
+    }
+  }
+}

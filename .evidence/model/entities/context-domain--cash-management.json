@@ -1,0 +1,12 @@
+{
+  "type": "entity",
+  "id": "024e5bfa-ca43-4338-bc89-fca4d542177e",
+  "key": "cash-management",
+  "kind": "domain",
+  "category": "context",
+  "label": "资金管理",
+  "name": "Cash Management",
+  "rootRefs": [
+    "46db05ba-a135-43db-b777-d29fce991d48"
+  ]
+}

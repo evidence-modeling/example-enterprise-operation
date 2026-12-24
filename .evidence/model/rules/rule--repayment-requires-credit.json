@@ -1,0 +1,22 @@
+{
+  "type": "rule",
+  "id": "bank-borrowing.repayment-requires-credit",
+  "label": "偿还请求须有原放款到账依据",
+  "description": "以本笔以往实际到账确认作为偿还请求前置依据，并核对该笔到账金额与原本金。",
+  "bindings": {
+    "credit": {
+      "ref": "1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc"
+    },
+    "agreement": {
+      "ref": "205550e3-9f9b-43e5-8216-2a66fb814a61"
+    }
+  },
+  "expression": "credit.credited_fen == agreement.principal_fen && credit.credited_fen > 0 && size(credit.credit_reference) > 0",
+  "resultType": "bool",
+  "trigger": {
+    "event": "before_emit",
+    "subjectRef": "cd9251b9-102d-4842-adea-3f254c01d0a0"
+  },
+  "kind": "precondition",
+  "contextRef": "2666b151-7b5a-4455-a75e-caaa0343f321"
+}

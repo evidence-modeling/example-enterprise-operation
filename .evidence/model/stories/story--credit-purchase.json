@@ -1,0 +1,95 @@
+{
+  "type": "story",
+  "id": "materials-procurement.credit-purchase",
+  "title": "原料验收入库并确认应付",
+  "kind": "primary",
+  "primaryContextRef": "f7e68279-7798-456b-9f25-13214263a672",
+  "prerequisites": [
+    {
+      "storyId": "equity-funding.receipt",
+      "stepId": "credit",
+      "alias": "equity"
+    },
+    {
+      "storyId": "bank-borrowing.receipt",
+      "stepId": "credit",
+      "alias": "loan"
+    }
+  ],
+  "description": "模拟演练，会计期为2026年6月。两笔筹资到账后，远山制造赊购一批原材料，实际验收入库确认应付60000000分，30天到期，本期样本未付款、现金不减少。交货计划截止为演练占位。",
+  "fixtures": [
+    {
+      "id": "materials",
+      "workObjectRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+      "values": {
+        "id": "materials-2026-06"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "sign",
+      "sequence": 1,
+      "actorRef": "ba6dec36-43a2-4703-975e-d4e276e0395c",
+      "activity": "签署",
+      "workObjectRef": "1b03c229-d8fc-45aa-8430-dee3f261cacc",
+      "targetActorRef": "051ebf10-a0dc-4b8d-91a5-b184699ed8a3",
+      "asOf": "2026-06-04T09:00:00+08:00",
+      "basedOn": [
+        "materials"
+      ],
+      "values": {
+        "price_fen": 60000000
+      },
+      "narration": "远山制造与供应商签署《原料赊购协议》。"
+    },
+    {
+      "id": "order",
+      "sequence": 2,
+      "actorRef": "ba6dec36-43a2-4703-975e-d4e276e0395c",
+      "activity": "发出",
+      "workObjectRef": "0972f75c-1ef3-493b-9cef-975fb8916e9b",
+      "targetActorRef": "051ebf10-a0dc-4b8d-91a5-b184699ed8a3",
+      "asOf": "2026-06-04T10:00:00+08:00",
+      "basedOn": [
+        "sign"
+      ],
+      "values": {
+        "expired_at": "2026-06-08T17:00:00+08:00"
+      },
+      "narration": "远山制造向供应商发出《原料采购请求》。"
+    },
+    {
+      "id": "receive",
+      "sequence": 3,
+      "actorRef": "051ebf10-a0dc-4b8d-91a5-b184699ed8a3",
+      "activity": "确认",
+      "workObjectRef": "58fb574a-7a13-4116-9740-e6ce79655c38",
+      "targetActorRef": "ba6dec36-43a2-4703-975e-d4e276e0395c",
+      "asOf": "2026-06-08T10:00:00+08:00",
+      "basedOn": [
+        "order"
+      ],
+      "values": {
+        "warehouse_receipt_reference": "SIM-MAT-IN-001",
+        "received_batches": 1
+      },
+      "narration": "供应商凭采购方入库单确认本批原料已入库。"
+    },
+    {
+      "id": "payable",
+      "sequence": 4,
+      "actorRef": "051ebf10-a0dc-4b8d-91a5-b184699ed8a3",
+      "activity": "请款",
+      "workObjectRef": "f962d915-8e86-4b54-beeb-8bcd55b2de96",
+      "targetActorRef": "ba6dec36-43a2-4703-975e-d4e276e0395c",
+      "asOf": "2026-06-08T10:05:00+08:00",
+      "basedOn": [
+        "sign",
+        "receive"
+      ],
+      "values": {},
+      "narration": "供应商凭《原料验收入库确认》向远山制造请款。"
+    }
+  ]
+}

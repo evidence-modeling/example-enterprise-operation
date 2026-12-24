@@ -1,0 +1,41 @@
+{
+  "type": "entity",
+  "id": "46db05ba-a135-43db-b777-d29fce991d48",
+  "key": "corporate-bank-account",
+  "kind": "thing",
+  "category": "participant",
+  "label": "远山制造银行账户",
+  "name": "Corporate Bank Account",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "opening_balance_fen",
+      "label": "期初现金（分）",
+      "meaning": "远山制造本轮筹资前在该账户的人民币现金余额，单位为整数分。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "overdraft_allowed",
+      "label": "允许透支",
+      "meaning": "该账户是否允许透支，远山制造的账户约定为不允许。",
+      "valueType": "bool",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    }
+  ],
+  "contextRef": "024e5bfa-ca43-4338-bc89-fca4d542177e"
+}

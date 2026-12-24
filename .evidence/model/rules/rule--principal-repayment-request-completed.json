@@ -1,0 +1,24 @@
+{
+  "type": "rule",
+  "id": "rule.principal-repayment-request-completed",
+  "kind": "completion",
+  "trigger": {
+    "event": "on_emit",
+    "subjectRef": "ab43e801-7ff5-4d5a-9e6f-bad1d91a16e3",
+    "requestRef": "cd9251b9-102d-4842-adea-3f254c01d0a0"
+  },
+  "label": "核齐原贷款本金偿还",
+  "description": "核对本金足额偿还及其付款凭证后，才结清本金偿还请求。",
+  "contextRef": "2666b151-7b5a-4455-a75e-caaa0343f321",
+  "bindings": {
+    "request": {
+      "ref": "cd9251b9-102d-4842-adea-3f254c01d0a0"
+    },
+    "confirmations": {
+      "ref": "ab43e801-7ff5-4d5a-9e6f-bad1d91a16e3",
+      "cardinality": "many"
+    }
+  },
+  "expression": "size(confirmations) == 1 && confirmations.all(c, c.repaid_fen == request.principal_fen && c.repaid_fen > 0 && size(c.payment_reference) > 0)",
+  "resultType": "bool"
+}

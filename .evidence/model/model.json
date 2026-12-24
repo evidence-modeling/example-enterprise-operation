@@ -1,0 +1,11 @@
+{
+  "type": "fm_model",
+  "id": "model-my0vyop5",
+  "name": "远山制造 · 企业经营与业财一体化",
+  "ruleLanguage": "CEL",
+  "entryContextRefs": [
+    "c682fba2-f62c-4cc9-ab17-be2dabf932fb",
+    "2666b151-7b5a-4455-a75e-caaa0343f321"
+  ],
+  "description": "工业设备制造企业的经营模型。本轮记录股东出资与银行借款筹资，统一用人民币整数分记账。"
+}

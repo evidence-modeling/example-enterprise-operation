@@ -1,0 +1,16 @@
+{
+  "type": "relationship",
+  "id": "relation.materials-payment-references-materials-payable",
+  "kind": "references",
+  "sourceRef": "988d1dd2-c9c0-46b9-95e2-a9475410bc18",
+  "targetRef": "f962d915-8e86-4b54-beeb-8bcd55b2de96",
+  "label": "确认引用所属请求",
+  "sourceCardinality": {
+    "min": 1,
+    "max": 1
+  },
+  "targetCardinality": {
+    "min": 1,
+    "max": 1
+  }
+}

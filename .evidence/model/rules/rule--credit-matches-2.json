@@ -1,0 +1,24 @@
+{
+  "id": "equity-funding.credit-matches",
+  "description": "以一笔可核对的实际入账足额结清本次出资请求。",
+  "label": "核齐出资到账",
+  "expression": "size(confirmations) == 1 && confirmations.all(c, c.credited_fen == request.requested_fen && c.credited_fen > 0 && size(c.credit_reference) > 0)",
+  "type": "rule",
+  "kind": "completion",
+  "contextRef": "c682fba2-f62c-4cc9-ab17-be2dabf932fb",
+  "resultType": "bool",
+  "trigger": {
+    "event": "on_emit",
+    "subjectRef": "bbe773bd-f917-4cb1-975c-c282ce71dc5e",
+    "requestRef": "ae554522-b1aa-42aa-a5cf-57c2d44d06c8"
+  },
+  "bindings": {
+    "request": {
+      "ref": "ae554522-b1aa-42aa-a5cf-57c2d44d06c8"
+    },
+    "confirmations": {
+      "ref": "bbe773bd-f917-4cb1-975c-c282ce71dc5e",
+      "cardinality": "many"
+    }
+  }
+}

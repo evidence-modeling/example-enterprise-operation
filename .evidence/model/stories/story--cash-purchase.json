@@ -1,0 +1,124 @@
+{
+  "type": "story",
+  "id": "equipment-procurement.cash-purchase",
+  "title": "设备验收后现付",
+  "kind": "primary",
+  "primaryContextRef": "f9c381de-997c-411c-9a15-998b0c9032ff",
+  "prerequisites": [
+    {
+      "storyId": "equity-funding.receipt",
+      "stepId": "credit",
+      "alias": "equity"
+    },
+    {
+      "storyId": "bank-borrowing.receipt",
+      "stepId": "credit",
+      "alias": "loan"
+    }
+  ],
+  "description": "模拟演练，会计期为2026年6月。两笔筹资足额到账后，远山制造采购设备，验收后单列固定资产，并从同一银行账户现付60000000分。交货计划截止为演练占位。",
+  "fixtures": [
+    {
+      "id": "equipment",
+      "workObjectRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+      "values": {
+        "id": "equipment-2026-06"
+      }
+    },
+    {
+      "id": "payment-account",
+      "workObjectRef": "46db05ba-a135-43db-b777-d29fce991d48",
+      "values": {
+        "id": "yuanshan-main-account",
+        "opening_balance_fen": 0,
+        "overdraft_allowed": false
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "sign",
+      "sequence": 1,
+      "actorRef": "94a1e292-d17d-4c02-a53e-fb94a3652ac2",
+      "activity": "签署",
+      "workObjectRef": "20269861-66ce-472b-a8c9-84980aa7ff9a",
+      "targetActorRef": "8f129bb0-ed58-45c1-8bd3-c864f5603322",
+      "asOf": "2026-06-03T09:00:00+08:00",
+      "basedOn": [
+        "equipment"
+      ],
+      "values": {
+        "price_fen": 60000000
+      },
+      "narration": "远山制造与供应商签署《设备采购协议》。"
+    },
+    {
+      "id": "order",
+      "sequence": 2,
+      "actorRef": "94a1e292-d17d-4c02-a53e-fb94a3652ac2",
+      "activity": "发出",
+      "workObjectRef": "36365bb7-e974-4460-89f2-efbc1ae095f3",
+      "targetActorRef": "8f129bb0-ed58-45c1-8bd3-c864f5603322",
+      "asOf": "2026-06-03T10:00:00+08:00",
+      "basedOn": [
+        "sign"
+      ],
+      "values": {
+        "expired_at": "2026-06-05T17:00:00+08:00"
+      },
+      "narration": "远山制造向供应商发出《设备采购请求》。"
+    },
+    {
+      "id": "accept",
+      "sequence": 3,
+      "actorRef": "8f129bb0-ed58-45c1-8bd3-c864f5603322",
+      "activity": "确认",
+      "workObjectRef": "3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6",
+      "targetActorRef": "94a1e292-d17d-4c02-a53e-fb94a3652ac2",
+      "asOf": "2026-06-05T10:00:00+08:00",
+      "basedOn": [
+        "order"
+      ],
+      "values": {
+        "acceptance_reference": "SIM-EQP-ACCEPT-001",
+        "asset_reference": "FA-2026-06-001"
+      },
+      "narration": "供应商凭采购方验收单确认交付，设备单列固定资产。"
+    },
+    {
+      "id": "request-payment",
+      "sequence": 4,
+      "actorRef": "8f129bb0-ed58-45c1-8bd3-c864f5603322",
+      "activity": "请款",
+      "workObjectRef": "63ba4fcf-fe7b-4398-a299-f3440eade48f",
+      "targetActorRef": "94a1e292-d17d-4c02-a53e-fb94a3652ac2",
+      "asOf": "2026-06-05T10:05:00+08:00",
+      "basedOn": [
+        "sign",
+        "accept"
+      ],
+      "values": {
+        "expired_at": "2026-06-05T10:05:00+08:00"
+      },
+      "narration": "供应商凭《设备验收确认》向远山制造请款。"
+    },
+    {
+      "id": "pay",
+      "sequence": 5,
+      "actorRef": "94a1e292-d17d-4c02-a53e-fb94a3652ac2",
+      "activity": "付款",
+      "workObjectRef": "8c95bb70-b06f-45f4-915a-cfa77861daf4",
+      "targetActorRef": "8f129bb0-ed58-45c1-8bd3-c864f5603322",
+      "asOf": "2026-06-05T10:05:00+08:00",
+      "basedOn": [
+        "request-payment",
+        "payment-account"
+      ],
+      "values": {
+        "paid_fen": 60000000,
+        "bank_debit_reference": "SIM-EQP-DEBIT-001"
+      },
+      "narration": "远山制造现付设备款并留存银行扣账回执。"
+    }
+  ]
+}

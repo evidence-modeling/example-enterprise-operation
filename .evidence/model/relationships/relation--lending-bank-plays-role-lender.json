@@ -1,0 +1,8 @@
+{
+  "sourceRef": "c4c4b2a5-81c3-40f7-8021-c0d3bf8eaf9d",
+  "targetRef": "7f5c8762-d57c-48fe-9520-f3edb59f025c",
+  "kind": "plays_role",
+  "label": "扮演贷款人",
+  "type": "relationship",
+  "id": "relation.lending-bank-plays-role-lender"
+}

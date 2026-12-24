@@ -1,0 +1,16 @@
+{
+  "type": "relationship",
+  "id": "relation.drawdown-request-uses-loan-agreement",
+  "kind": "references",
+  "sourceRef": "c3648bc8-9634-418c-949f-132373609470",
+  "targetRef": "205550e3-9f9b-43e5-8216-2a66fb814a61",
+  "label": "请求依据根合同",
+  "sourceCardinality": {
+    "min": 0,
+    "max": 1
+  },
+  "targetCardinality": {
+    "min": 1,
+    "max": 1
+  }
+}

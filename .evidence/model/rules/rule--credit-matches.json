@@ -1,0 +1,24 @@
+{
+  "id": "bank-borrowing.credit-matches",
+  "description": "以一笔可核对的实际入账足额结清本次放款请求。",
+  "label": "核齐放款到账",
+  "expression": "size(confirmations) == 1 && confirmations.all(c, c.credited_fen == request.requested_fen && c.credited_fen > 0 && size(c.credit_reference) > 0)",
+  "type": "rule",
+  "kind": "completion",
+  "contextRef": "2666b151-7b5a-4455-a75e-caaa0343f321",
+  "resultType": "bool",
+  "trigger": {
+    "event": "on_emit",
+    "subjectRef": "1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc",
+    "requestRef": "c3648bc8-9634-418c-949f-132373609470"
+  },
+  "bindings": {
+    "request": {
+      "ref": "c3648bc8-9634-418c-949f-132373609470"
+    },
+    "confirmations": {
+      "ref": "1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc",
+      "cardinality": "many"
+    }
+  }
+}

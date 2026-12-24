@@ -1,0 +1,24 @@
+{
+  "id": "equipment-procurement.accepted",
+  "description": "凭采购方签署的设备合格验收单和固定资产编号确认设备交付完成。",
+  "label": "设备实际验收",
+  "expression": "size(confirmations) == 1 && confirmations.all(c, c.confirmed_at >= request.started_at && size(c.acceptance_reference) > 0 && size(c.asset_reference) > 0)",
+  "type": "rule",
+  "kind": "completion",
+  "contextRef": "f9c381de-997c-411c-9a15-998b0c9032ff",
+  "resultType": "bool",
+  "trigger": {
+    "event": "on_emit",
+    "subjectRef": "3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6",
+    "requestRef": "36365bb7-e974-4460-89f2-efbc1ae095f3"
+  },
+  "bindings": {
+    "request": {
+      "ref": "36365bb7-e974-4460-89f2-efbc1ae095f3"
+    },
+    "confirmations": {
+      "ref": "3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6",
+      "cardinality": "many"
+    }
+  }
+}

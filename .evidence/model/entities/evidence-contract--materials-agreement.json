@@ -1,0 +1,46 @@
+{
+  "type": "entity",
+  "id": "1b03c229-d8fc-45aa-8430-dee3f261cacc",
+  "key": "materials-agreement",
+  "kind": "contract",
+  "category": "evidence",
+  "label": "原料赊购协议",
+  "name": "Materials Credit Purchase Agreement",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "price_fen",
+      "label": "一批原材料价款（分）",
+      "meaning": "原材料一批合计60000000分，验收入库后30天到期，实际付款前原料赊购不扣现金。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "signed_at",
+      "label": "发生时间",
+      "meaning": "该凭证的业务发生时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence",
+      "source": {
+        "kind": "fact"
+      }
+    }
+  ],
+  "contextRef": "f7e68279-7798-456b-9f25-13214263a672",
+  "roleRefs": [
+    "ba6dec36-43a2-4703-975e-d4e276e0395c",
+    "051ebf10-a0dc-4b8d-91a5-b184699ed8a3"
+  ]
+}

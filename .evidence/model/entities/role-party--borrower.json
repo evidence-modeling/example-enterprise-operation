@@ -1,0 +1,10 @@
+{
+  "type": "entity",
+  "id": "79ffceca-8e90-4a24-9062-883dd3c90a89",
+  "key": "borrower",
+  "kind": "party",
+  "category": "role",
+  "label": "借款人",
+  "name": "Borrower",
+  "contextRef": "2666b151-7b5a-4455-a75e-caaa0343f321"
+}

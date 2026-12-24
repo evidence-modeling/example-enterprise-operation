@@ -1,0 +1,19 @@
+{
+  "type": "rule",
+  "id": "cash-management.no-overdraft",
+  "label": "账户期初资金与透支约束",
+  "description": "账户登记的期初现金不得为负，且该账户禁止透支。",
+  "bindings": {
+    "next": {
+      "ref": "46db05ba-a135-43db-b777-d29fce991d48"
+    }
+  },
+  "expression": "next.opening_balance_fen >= 0 && !next.overdraft_allowed",
+  "resultType": "bool",
+  "trigger": {
+    "event": "on_write",
+    "subjectRef": "46db05ba-a135-43db-b777-d29fce991d48"
+  },
+  "kind": "invariant",
+  "contextRef": "024e5bfa-ca43-4338-bc89-fca4d542177e"
+}

@@ -1,0 +1,10 @@
+{
+  "type": "entity",
+  "id": "12027a38-2680-4e94-8b4c-c145e5338ff9",
+  "key": "capital-recipient",
+  "kind": "party",
+  "category": "role",
+  "label": "受资方",
+  "name": "Capital Recipient",
+  "contextRef": "c682fba2-f62c-4cc9-ab17-be2dabf932fb"
+}

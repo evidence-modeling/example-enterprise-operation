@@ -1,0 +1,12 @@
+{
+  "type": "entity",
+  "id": "2666b151-7b5a-4455-a75e-caaa0343f321",
+  "key": "bank-borrowing",
+  "kind": "contract",
+  "category": "context",
+  "label": "银行借款约定",
+  "name": "Bank Borrowing",
+  "rootRefs": [
+    "205550e3-9f9b-43e5-8216-2a66fb814a61"
+  ]
+}

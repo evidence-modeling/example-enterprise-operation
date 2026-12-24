@@ -1,0 +1,12 @@
+{
+  "type": "entity",
+  "id": "f9c381de-997c-411c-9a15-998b0c9032ff",
+  "key": "equipment-procurement",
+  "kind": "contract",
+  "category": "context",
+  "label": "设备采购约定",
+  "name": "Equipment Procurement",
+  "rootRefs": [
+    "20269861-66ce-472b-a8c9-84980aa7ff9a"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "entity",
+  "id": "c682fba2-f62c-4cc9-ab17-be2dabf932fb",
+  "key": "equity-funding",
+  "kind": "contract",
+  "category": "context",
+  "label": "股东出资约定",
+  "name": "Equity Funding",
+  "rootRefs": [
+    "755a5b60-4ffb-41c0-a7db-64640376e6f1"
+  ]
+}

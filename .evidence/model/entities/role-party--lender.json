@@ -1,0 +1,10 @@
+{
+  "type": "entity",
+  "id": "7f5c8762-d57c-48fe-9520-f3edb59f025c",
+  "key": "lender",
+  "kind": "party",
+  "category": "role",
+  "label": "贷款人",
+  "name": "Lender",
+  "contextRef": "2666b151-7b5a-4455-a75e-caaa0343f321"
+}

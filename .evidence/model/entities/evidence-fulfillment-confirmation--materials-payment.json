@@ -1,0 +1,55 @@
+{
+  "type": "entity",
+  "id": "988d1dd2-c9c0-46b9-95e2-a9475410bc18",
+  "key": "materials-payment",
+  "kind": "fulfillment_confirmation",
+  "category": "evidence",
+  "label": "原料实际付款确认",
+  "name": "Materials Payment Confirmation",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "label": "实际付款时刻",
+      "meaning": "银行实际扣款形成原料现金支出的时刻。",
+      "name": "confirmed_at",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence",
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "paid_fen",
+      "label": "实际支付原料款（分）",
+      "meaning": "对应本笔原料应付的实际扣款金额。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "bank_debit_reference",
+      "label": "银行付款回执号",
+      "meaning": "本笔实付的银行扣款回执。",
+      "valueType": "string",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    }
+  ],
+  "contextRef": "f7e68279-7798-456b-9f25-13214263a672",
+  "responsibleRoleRef": "ba6dec36-43a2-4703-975e-d4e276e0395c",
+  "stage": "fulfillment"
+}

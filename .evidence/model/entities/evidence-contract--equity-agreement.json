@@ -1,0 +1,46 @@
+{
+  "type": "entity",
+  "id": "755a5b60-4ffb-41c0-a7db-64640376e6f1",
+  "key": "equity-agreement",
+  "kind": "contract",
+  "category": "evidence",
+  "label": "出资约定",
+  "name": "Capital Contribution Agreement",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "contribution_fen",
+      "label": "约定出资额（分）",
+      "meaning": "本笔约定出资为30万元人民币，按整数分记载。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "signed_at",
+      "label": "发生时间",
+      "meaning": "该凭证的业务发生时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence",
+      "source": {
+        "kind": "fact"
+      }
+    }
+  ],
+  "contextRef": "c682fba2-f62c-4cc9-ab17-be2dabf932fb",
+  "roleRefs": [
+    "12027a38-2680-4e94-8b4c-c145e5338ff9",
+    "25d90c68-f337-4886-a247-269b8e696125"
+  ]
+}

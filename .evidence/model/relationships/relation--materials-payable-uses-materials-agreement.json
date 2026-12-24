@@ -1,0 +1,8 @@
+{
+  "type": "relationship",
+  "id": "relation.materials-payable-uses-materials-agreement",
+  "kind": "references",
+  "sourceRef": "f962d915-8e86-4b54-beeb-8bcd55b2de96",
+  "targetRef": "1b03c229-d8fc-45aa-8430-dee3f261cacc",
+  "label": "请求依据根合同"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "relationship",
+  "id": "relation.principal-repayment-request-uses-loan-agreement",
+  "kind": "references",
+  "sourceRef": "cd9251b9-102d-4842-adea-3f254c01d0a0",
+  "targetRef": "205550e3-9f9b-43e5-8216-2a66fb814a61",
+  "label": "请求依据根合同",
+  "targetCardinality": {
+    "min": 1,
+    "max": 1
+  }
+}

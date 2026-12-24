@@ -1,0 +1,24 @@
+{
+  "id": "equipment-procurement.paid",
+  "description": "凭本笔银行扣账回执核对实际付款金额与应付金额。",
+  "label": "设备款足额实付",
+  "expression": "size(confirmations) == 1 && confirmations.all(c, c.paid_fen == request.payable_fen && size(c.bank_debit_reference) > 0 && c.confirmed_at >= request.started_at)",
+  "type": "rule",
+  "kind": "completion",
+  "contextRef": "f9c381de-997c-411c-9a15-998b0c9032ff",
+  "resultType": "bool",
+  "trigger": {
+    "event": "on_emit",
+    "subjectRef": "8c95bb70-b06f-45f4-915a-cfa77861daf4",
+    "requestRef": "63ba4fcf-fe7b-4398-a299-f3440eade48f"
+  },
+  "bindings": {
+    "request": {
+      "ref": "63ba4fcf-fe7b-4398-a299-f3440eade48f"
+    },
+    "confirmations": {
+      "ref": "8c95bb70-b06f-45f4-915a-cfa77861daf4",
+      "cardinality": "many"
+    }
+  }
+}

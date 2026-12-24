@@ -1,0 +1,8 @@
+{
+  "sourceRef": "16a83d81-771c-4293-9ce9-5a5fd5379b62",
+  "targetRef": "ba6dec36-43a2-4703-975e-d4e276e0395c",
+  "kind": "plays_role",
+  "label": "扮演原料采购方",
+  "type": "relationship",
+  "id": "relation.yuanshan-manufacturing-plays-role-materials-buyer"
+}

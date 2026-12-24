@@ -1,0 +1,70 @@
+{
+  "type": "story",
+  "id": "equity-funding.receipt",
+  "title": "股东出资到账",
+  "kind": "primary",
+  "primaryContextRef": "c682fba2-f62c-4cc9-ab17-be2dabf932fb",
+  "description": "模拟演练。股东向远山制造出资30万元，账户在两笔筹资前的期初现金为0万元，禁止透支。出资截止仅为演练占位。",
+  "fixtures": [
+    {
+      "id": "shared-account",
+      "workObjectRef": "46db05ba-a135-43db-b777-d29fce991d48",
+      "values": {
+        "id": "yuanshan-main-account",
+        "opening_balance_fen": 0,
+        "overdraft_allowed": false
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "sign",
+      "sequence": 1,
+      "actorRef": "12027a38-2680-4e94-8b4c-c145e5338ff9",
+      "activity": "签署",
+      "workObjectRef": "755a5b60-4ffb-41c0-a7db-64640376e6f1",
+      "targetActorRef": "25d90c68-f337-4886-a247-269b8e696125",
+      "asOf": "2026-06-01T09:00:00+08:00",
+      "basedOn": [
+        "shared-account"
+      ],
+      "values": {
+        "contribution_fen": 30000000
+      },
+      "narration": "远山制造与股东签署《出资约定》。"
+    },
+    {
+      "id": "request",
+      "sequence": 2,
+      "actorRef": "12027a38-2680-4e94-8b4c-c145e5338ff9",
+      "activity": "发出",
+      "workObjectRef": "ae554522-b1aa-42aa-a5cf-57c2d44d06c8",
+      "targetActorRef": "25d90c68-f337-4886-a247-269b8e696125",
+      "asOf": "2026-06-01T09:30:00+08:00",
+      "basedOn": [
+        "sign"
+      ],
+      "values": {
+        "expired_at": "2026-06-01T17:00:00+08:00"
+      },
+      "narration": "远山制造向股东发出《出资缴付请求》。"
+    },
+    {
+      "id": "credit",
+      "sequence": 3,
+      "actorRef": "25d90c68-f337-4886-a247-269b8e696125",
+      "activity": "确认",
+      "workObjectRef": "bbe773bd-f917-4cb1-975c-c282ce71dc5e",
+      "targetActorRef": "12027a38-2680-4e94-8b4c-c145e5338ff9",
+      "asOf": "2026-06-01T10:00:00+08:00",
+      "basedOn": [
+        "request"
+      ],
+      "values": {
+        "credited_fen": 30000000,
+        "credit_reference": "SIM-EQUITY-001"
+      },
+      "narration": "股东凭账户入账流水确认出资到账。"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "relationship",
+  "id": "relation.contribution-credit-references-contribution-request",
+  "kind": "references",
+  "sourceRef": "bbe773bd-f917-4cb1-975c-c282ce71dc5e",
+  "targetRef": "ae554522-b1aa-42aa-a5cf-57c2d44d06c8",
+  "label": "确认引用所属请求",
+  "sourceCardinality": {
+    "min": 1,
+    "max": 1
+  },
+  "targetCardinality": {
+    "min": 1,
+    "max": 1
+  }
+}

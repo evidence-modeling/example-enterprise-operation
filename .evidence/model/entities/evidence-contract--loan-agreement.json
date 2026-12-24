@@ -1,0 +1,57 @@
+{
+  "type": "entity",
+  "id": "205550e3-9f9b-43e5-8216-2a66fb814a61",
+  "key": "loan-agreement",
+  "kind": "contract",
+  "category": "evidence",
+  "label": "借款约定",
+  "name": "Bank Loan Agreement",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "principal_fen",
+      "label": "约定本金（分）",
+      "meaning": "本笔借款本金为50万元人民币，按整数分记载，尚未到期。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "interest_bearing",
+      "label": "计息",
+      "meaning": "本笔原贷款不计利息。",
+      "valueType": "bool",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "signed_at",
+      "label": "发生时间",
+      "meaning": "该凭证的业务发生时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence",
+      "source": {
+        "kind": "fact"
+      }
+    }
+  ],
+  "contextRef": "2666b151-7b5a-4455-a75e-caaa0343f321",
+  "roleRefs": [
+    "79ffceca-8e90-4a24-9062-883dd3c90a89",
+    "7f5c8762-d57c-48fe-9520-f3edb59f025c"
+  ]
+}

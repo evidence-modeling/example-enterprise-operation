@@ -1,0 +1,40 @@
+{
+  "type": "entity",
+  "id": "36365bb7-e974-4460-89f2-efbc1ae095f3",
+  "key": "equipment-purchase-request",
+  "kind": "fulfillment_request",
+  "category": "evidence",
+  "label": "设备采购请求",
+  "name": "Equipment Purchase Request",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "started_at",
+      "label": "发起时间",
+      "meaning": "该凭证的业务发起时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "start"
+    },
+    {
+      "name": "expired_at",
+      "label": "截止时间",
+      "meaning": "交货计划截止仅用于演练排程。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "deadline"
+    }
+  ],
+  "contextRef": "f9c381de-997c-411c-9a15-998b0c9032ff",
+  "responsibleRoleRef": "94a1e292-d17d-4c02-a53e-fb94a3652ac2",
+  "stage": "fulfillment",
+  "fulfillmentAction": "交付设备并取得验收"
+}

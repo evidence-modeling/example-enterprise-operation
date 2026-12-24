@@ -1,0 +1,32 @@
+{
+  "type": "assumption",
+  "id": "financing.inbound-deadlines",
+  "category": "deadline_and_breach",
+  "status": "user_confirmed",
+  "impact": "high",
+  "summary": "出资缴付与银行放款的正式截止",
+  "rationale": "两笔已到账，材料未给出正式缴付或放款时限。",
+  "currentChoice": "两张请求各用模拟当日17时作演练占位，正式截止待核实，以现有材料无法判断是否迟延。",
+  "alternatives": [
+    {
+      "id": "agreement-deadlines",
+      "label": "采用各自约定的正式截止",
+      "businessEffect": "按各约定的独立截止核对付款与放款是否按时。"
+    },
+    {
+      "id": "no-agreed-deadline",
+      "label": "确认未约定截止",
+      "businessEffect": "两笔演练占位不产生合同上的超时结论。"
+    }
+  ],
+  "targetRefs": [
+    {
+      "storyId": "equity-funding.receipt",
+      "stepId": "request"
+    },
+    {
+      "storyId": "bank-borrowing.receipt",
+      "stepId": "request"
+    }
+  ]
+}

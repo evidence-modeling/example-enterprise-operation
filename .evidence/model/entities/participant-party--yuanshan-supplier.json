@@ -1,0 +1,19 @@
+{
+  "type": "entity",
+  "id": "954c7328-6fee-4248-aa1a-60f1f9b4e89e",
+  "key": "yuanshan-supplier",
+  "kind": "party",
+  "category": "participant",
+  "label": "供应商",
+  "name": "Supplier",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    }
+  ],
+  "contextRef": "eb3060a1-5020-4617-a25c-7de45cfe1fce"
+}

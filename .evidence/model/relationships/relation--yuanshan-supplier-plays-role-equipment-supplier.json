@@ -1,0 +1,8 @@
+{
+  "sourceRef": "954c7328-6fee-4248-aa1a-60f1f9b4e89e",
+  "targetRef": "8f129bb0-ed58-45c1-8bd3-c864f5603322",
+  "kind": "plays_role",
+  "label": "扮演设备供货方",
+  "type": "relationship",
+  "id": "relation.yuanshan-supplier-plays-role-equipment-supplier"
+}

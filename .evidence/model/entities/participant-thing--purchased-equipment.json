@@ -1,0 +1,19 @@
+{
+  "type": "entity",
+  "id": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+  "key": "purchased-equipment",
+  "kind": "thing",
+  "category": "participant",
+  "label": "设备固定资产",
+  "name": "Purchased Equipment",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    }
+  ],
+  "contextRef": "eb3060a1-5020-4617-a25c-7de45cfe1fce"
+}

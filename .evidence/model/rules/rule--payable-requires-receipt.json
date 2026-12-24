@@ -1,0 +1,22 @@
+{
+  "type": "rule",
+  "id": "materials-procurement.payable-requires-receipt",
+  "label": "实际验收入库后确认应付",
+  "description": "以本笔原料的实际验收入库为依据确认赊购应付义务。",
+  "bindings": {
+    "receipt": {
+      "ref": "58fb574a-7a13-4116-9740-e6ce79655c38"
+    },
+    "asOf": {
+      "type": "timestamp"
+    }
+  },
+  "expression": "receipt.confirmed_at <= asOf && receipt.received_batches == 1 && size(receipt.warehouse_receipt_reference) > 0",
+  "resultType": "bool",
+  "trigger": {
+    "event": "before_emit",
+    "subjectRef": "f962d915-8e86-4b54-beeb-8bcd55b2de96"
+  },
+  "kind": "precondition",
+  "contextRef": "f7e68279-7798-456b-9f25-13214263a672"
+}

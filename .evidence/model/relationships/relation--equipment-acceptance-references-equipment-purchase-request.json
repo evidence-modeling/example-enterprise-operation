@@ -1,0 +1,16 @@
+{
+  "type": "relationship",
+  "id": "relation.equipment-acceptance-references-equipment-purchase-request",
+  "kind": "references",
+  "sourceRef": "3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6",
+  "targetRef": "36365bb7-e974-4460-89f2-efbc1ae095f3",
+  "label": "确认引用所属请求",
+  "sourceCardinality": {
+    "min": 1,
+    "max": 1
+  },
+  "targetCardinality": {
+    "min": 1,
+    "max": 1
+  }
+}

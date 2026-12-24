@@ -1,0 +1,46 @@
+{
+  "type": "entity",
+  "id": "20269861-66ce-472b-a8c9-84980aa7ff9a",
+  "key": "equipment-agreement",
+  "kind": "contract",
+  "category": "evidence",
+  "label": "设备采购协议",
+  "name": "Equipment Purchase Agreement",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "price_fen",
+      "label": "设备价款（分）",
+      "meaning": "约定价款60000000分，验收合格后现付，验收设备单列固定资产。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "signed_at",
+      "label": "发生时间",
+      "meaning": "该凭证的业务发生时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence",
+      "source": {
+        "kind": "fact"
+      }
+    }
+  ],
+  "contextRef": "f9c381de-997c-411c-9a15-998b0c9032ff",
+  "roleRefs": [
+    "94a1e292-d17d-4c02-a53e-fb94a3652ac2",
+    "8f129bb0-ed58-45c1-8bd3-c864f5603322"
+  ]
+}

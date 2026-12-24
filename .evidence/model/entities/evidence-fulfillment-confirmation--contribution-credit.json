@@ -1,0 +1,55 @@
+{
+  "type": "entity",
+  "id": "bbe773bd-f917-4cb1-975c-c282ce71dc5e",
+  "key": "contribution-credit",
+  "kind": "fulfillment_confirmation",
+  "category": "evidence",
+  "label": "出资到账确认",
+  "name": "Capital Contribution Credit Confirmation",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "label": "出资实际到账时刻",
+      "meaning": "同一企业银行账户实际入账的时刻。",
+      "name": "confirmed_at",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence",
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "credited_fen",
+      "label": "出资实收（分）",
+      "meaning": "企业银行账户本笔出资实际入账的人民币整数分金额。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "credit_reference",
+      "label": "入账流水号",
+      "meaning": "证明本笔出资足额进入远山制造同一银行账户的银行入账回执流水号。",
+      "valueType": "string",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    }
+  ],
+  "contextRef": "c682fba2-f62c-4cc9-ab17-be2dabf932fb",
+  "responsibleRoleRef": "25d90c68-f337-4886-a247-269b8e696125",
+  "stage": "fulfillment"
+}

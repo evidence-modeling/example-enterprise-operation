@@ -1,0 +1,55 @@
+{
+  "type": "entity",
+  "id": "3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6",
+  "key": "equipment-acceptance",
+  "kind": "fulfillment_confirmation",
+  "category": "evidence",
+  "label": "设备验收确认",
+  "name": "Equipment Acceptance",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "label": "设备实际验收时刻",
+      "meaning": "采购方实际验收合格的时刻，按签收的验收单填列。",
+      "name": "confirmed_at",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence",
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "acceptance_reference",
+      "label": "采购方验收单号",
+      "meaning": "采购方签署的本笔设备合格验收单号。",
+      "valueType": "string",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "asset_reference",
+      "label": "固定资产编号",
+      "meaning": "本次验收设备单独登记的固定资产编号。",
+      "valueType": "string",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    }
+  ],
+  "contextRef": "f9c381de-997c-411c-9a15-998b0c9032ff",
+  "responsibleRoleRef": "8f129bb0-ed58-45c1-8bd3-c864f5603322",
+  "stage": "fulfillment"
+}

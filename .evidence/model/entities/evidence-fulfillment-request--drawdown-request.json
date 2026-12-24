@@ -1,0 +1,53 @@
+{
+  "type": "entity",
+  "id": "c3648bc8-9634-418c-949f-132373609470",
+  "key": "drawdown-request",
+  "kind": "fulfillment_request",
+  "category": "evidence",
+  "label": "银行放款请求",
+  "name": "Loan Drawdown Request",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "requested_fen",
+      "label": "应放本金（分）",
+      "meaning": "按本笔借款约定锁定的放款本金。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "reference",
+        "entityRef": "205550e3-9f9b-43e5-8216-2a66fb814a61",
+        "attribute": "principal_fen"
+      }
+    },
+    {
+      "name": "started_at",
+      "label": "发起时间",
+      "meaning": "该凭证的业务发起时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "start"
+    },
+    {
+      "name": "expired_at",
+      "label": "截止时间",
+      "meaning": "放款截止由双方另行确定，演练时点仅供占位。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "deadline"
+    }
+  ],
+  "contextRef": "2666b151-7b5a-4455-a75e-caaa0343f321",
+  "responsibleRoleRef": "79ffceca-8e90-4a24-9062-883dd3c90a89",
+  "stage": "fulfillment",
+  "fulfillmentAction": "发放贷款"
+}

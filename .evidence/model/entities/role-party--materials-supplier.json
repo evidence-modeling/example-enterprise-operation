@@ -1,0 +1,10 @@
+{
+  "type": "entity",
+  "id": "051ebf10-a0dc-4b8d-91a5-b184699ed8a3",
+  "key": "materials-supplier",
+  "kind": "party",
+  "category": "role",
+  "label": "原料供货方",
+  "name": "Materials Supplier",
+  "contextRef": "f7e68279-7798-456b-9f25-13214263a672"
+}

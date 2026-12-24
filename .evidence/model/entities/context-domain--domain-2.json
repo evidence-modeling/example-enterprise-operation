@@ -1,0 +1,14 @@
+{
+  "type": "entity",
+  "id": "eb3060a1-5020-4617-a25c-7de45cfe1fce",
+  "key": "equipment-procurement.domain",
+  "kind": "domain",
+  "category": "context",
+  "label": "设备采购约定的基础资料",
+  "name": "equipment-procurement.domain",
+  "rootRefs": [
+    "954c7328-6fee-4248-aa1a-60f1f9b4e89e",
+    "29c2a598-a769-4f2d-860f-3ad54243a20d",
+    "8138081f-bc36-4e34-a8ce-f941a43a0acc"
+  ]
+}

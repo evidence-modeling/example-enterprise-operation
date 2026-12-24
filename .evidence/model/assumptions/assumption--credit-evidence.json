@@ -1,0 +1,27 @@
+{
+  "type": "assumption",
+  "id": "financing.credit-evidence",
+  "category": "evidence_sufficiency",
+  "status": "user_confirmed",
+  "impact": "high",
+  "summary": "两笔到账确认的签发方和认定依据",
+  "rationale": "材料确认款项已到账，实际由谁签发结清凭证尚未说明。",
+  "currentChoice": "演练暂由股东和贷款银行分别凭远山制造账户的本笔入账流水签发到账确认，远山制造收存。",
+  "alternatives": [
+    {
+      "id": "recipient-verifies",
+      "label": "由远山制造独立核对并签发",
+      "businessEffect": "改用远山制造核对账户入账后的认定作为履约完成依据，相应调整确认的责任与凭证流程。"
+    }
+  ],
+  "targetRefs": [
+    {
+      "storyId": "equity-funding.receipt",
+      "stepId": "credit"
+    },
+    {
+      "storyId": "bank-borrowing.receipt",
+      "stepId": "credit"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "entity",
+  "id": "ba6dec36-43a2-4703-975e-d4e276e0395c",
+  "key": "materials-buyer",
+  "kind": "party",
+  "category": "role",
+  "label": "原料采购方",
+  "name": "Materials Buyer",
+  "contextRef": "f7e68279-7798-456b-9f25-13214263a672"
+}

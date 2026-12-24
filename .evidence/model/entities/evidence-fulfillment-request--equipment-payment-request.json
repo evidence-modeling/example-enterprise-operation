@@ -1,0 +1,53 @@
+{
+  "type": "entity",
+  "id": "63ba4fcf-fe7b-4398-a299-f3440eade48f",
+  "key": "equipment-payment-request",
+  "kind": "fulfillment_request",
+  "category": "evidence",
+  "label": "设备现付请求",
+  "name": "Equipment Payment Request",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "payable_fen",
+      "label": "设备应付（分）",
+      "meaning": "本笔协议约定的设备全额价款。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "reference",
+        "entityRef": "20269861-66ce-472b-a8c9-84980aa7ff9a",
+        "attribute": "price_fen"
+      }
+    },
+    {
+      "name": "started_at",
+      "label": "发起时间",
+      "meaning": "该凭证的业务发起时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "start"
+    },
+    {
+      "name": "expired_at",
+      "label": "截止时间",
+      "meaning": "设备验收后现付，演练截止与本笔请款时刻一致。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "deadline"
+    }
+  ],
+  "contextRef": "f9c381de-997c-411c-9a15-998b0c9032ff",
+  "responsibleRoleRef": "8f129bb0-ed58-45c1-8bd3-c864f5603322",
+  "stage": "fulfillment",
+  "fulfillmentAction": "现付设备价款"
+}

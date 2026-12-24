@@ -1,0 +1,12 @@
+{
+  "sourceRef": "205550e3-9f9b-43e5-8216-2a66fb814a61",
+  "targetRef": "46db05ba-a135-43db-b777-d29fce991d48",
+  "kind": "references",
+  "label": "合同标的",
+  "targetCardinality": {
+    "min": 1,
+    "max": 1
+  },
+  "type": "relationship",
+  "id": "relation.loan-agreement-references-corporate-bank-account"
+}

@@ -1,0 +1,10 @@
+{
+  "type": "entity",
+  "id": "25d90c68-f337-4886-a247-269b8e696125",
+  "key": "capital-contributor",
+  "kind": "party",
+  "category": "role",
+  "label": "出资方",
+  "name": "Capital Contributor",
+  "contextRef": "c682fba2-f62c-4cc9-ab17-be2dabf932fb"
+}

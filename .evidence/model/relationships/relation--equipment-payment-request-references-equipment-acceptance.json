@@ -1,0 +1,8 @@
+{
+  "sourceRef": "63ba4fcf-fe7b-4398-a299-f3440eade48f",
+  "targetRef": "3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6",
+  "kind": "references",
+  "label": "业务关联",
+  "type": "relationship",
+  "id": "relation.equipment-payment-request-references-equipment-acceptance"
+}

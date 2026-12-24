@@ -1,0 +1,24 @@
+{
+  "id": "materials-procurement.received",
+  "description": "仅凭采购方实际验收入库单确认一批原材料交付，预定或延迟交货本身不形成入库。",
+  "label": "一批原料实际验收入库",
+  "expression": "size(confirmations) == 1 && confirmations.all(c, c.confirmed_at >= request.started_at && c.received_batches == 1 && size(c.warehouse_receipt_reference) > 0)",
+  "type": "rule",
+  "kind": "completion",
+  "contextRef": "f7e68279-7798-456b-9f25-13214263a672",
+  "resultType": "bool",
+  "trigger": {
+    "event": "on_emit",
+    "subjectRef": "58fb574a-7a13-4116-9740-e6ce79655c38",
+    "requestRef": "0972f75c-1ef3-493b-9cef-975fb8916e9b"
+  },
+  "bindings": {
+    "request": {
+      "ref": "0972f75c-1ef3-493b-9cef-975fb8916e9b"
+    },
+    "confirmations": {
+      "ref": "58fb574a-7a13-4116-9740-e6ce79655c38",
+      "cardinality": "many"
+    }
+  }
+}

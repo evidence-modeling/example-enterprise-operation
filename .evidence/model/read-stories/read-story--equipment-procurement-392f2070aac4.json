@@ -1,0 +1,174 @@
+{
+  "type": "read_story",
+  "id": "read.equipment-procurement-392f2070aac4",
+  "title": "查阅设备验收后现付 · 设备采购约定",
+  "origin": "ai_derived",
+  "primaryContextRef": "f9c381de-997c-411c-9a15-998b0c9032ff",
+  "prerequisites": [
+    {
+      "storyId": "equipment-procurement.cash-purchase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "get-1",
+      "sequence": 1,
+      "actorRef": "94a1e292-d17d-4c02-a53e-fb94a3652ac2",
+      "targetEntityRef": "63ba4fcf-fe7b-4398-a299-f3440eade48f",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "equipment-procurement.cash-purchase#request-payment"
+    },
+    {
+      "id": "get-2",
+      "sequence": 2,
+      "actorRef": "8f129bb0-ed58-45c1-8bd3-c864f5603322",
+      "targetEntityRef": "63ba4fcf-fe7b-4398-a299-f3440eade48f",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "equipment-procurement.cash-purchase#request-payment"
+    },
+    {
+      "id": "get-3",
+      "sequence": 3,
+      "actorRef": "94a1e292-d17d-4c02-a53e-fb94a3652ac2",
+      "targetEntityRef": "36365bb7-e974-4460-89f2-efbc1ae095f3",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "equipment-procurement.cash-purchase#order"
+    },
+    {
+      "id": "get-4",
+      "sequence": 4,
+      "actorRef": "8f129bb0-ed58-45c1-8bd3-c864f5603322",
+      "targetEntityRef": "36365bb7-e974-4460-89f2-efbc1ae095f3",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "equipment-procurement.cash-purchase#order"
+    },
+    {
+      "id": "get-5",
+      "sequence": 5,
+      "actorRef": "94a1e292-d17d-4c02-a53e-fb94a3652ac2",
+      "targetEntityRef": "20269861-66ce-472b-a8c9-84980aa7ff9a",
+      "readKind": "top_level_collection",
+      "sourceStepRef": "equipment-procurement.cash-purchase#sign"
+    },
+    {
+      "id": "get-6",
+      "sequence": 6,
+      "actorRef": "8f129bb0-ed58-45c1-8bd3-c864f5603322",
+      "targetEntityRef": "20269861-66ce-472b-a8c9-84980aa7ff9a",
+      "readKind": "top_level_collection",
+      "sourceStepRef": "equipment-procurement.cash-purchase#sign"
+    },
+    {
+      "id": "get-7",
+      "sequence": 7,
+      "actorRef": "94a1e292-d17d-4c02-a53e-fb94a3652ac2",
+      "targetEntityRef": "8c95bb70-b06f-45f4-915a-cfa77861daf4",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "equipment-procurement.cash-purchase#pay"
+    },
+    {
+      "id": "get-8",
+      "sequence": 8,
+      "actorRef": "8f129bb0-ed58-45c1-8bd3-c864f5603322",
+      "targetEntityRef": "8c95bb70-b06f-45f4-915a-cfa77861daf4",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "equipment-procurement.cash-purchase#pay"
+    },
+    {
+      "id": "get-9",
+      "sequence": 9,
+      "actorRef": "94a1e292-d17d-4c02-a53e-fb94a3652ac2",
+      "targetEntityRef": "3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "equipment-procurement.cash-purchase#accept"
+    },
+    {
+      "id": "get-10",
+      "sequence": 10,
+      "actorRef": "8f129bb0-ed58-45c1-8bd3-c864f5603322",
+      "targetEntityRef": "3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "equipment-procurement.cash-purchase#accept"
+    },
+    {
+      "id": "get-11",
+      "sequence": 11,
+      "actorRef": "94a1e292-d17d-4c02-a53e-fb94a3652ac2",
+      "targetEntityRef": "3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "equipment-procurement.cash-purchase#accept"
+    },
+    {
+      "id": "get-12",
+      "sequence": 12,
+      "actorRef": "8f129bb0-ed58-45c1-8bd3-c864f5603322",
+      "targetEntityRef": "3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "equipment-procurement.cash-purchase#accept"
+    },
+    {
+      "id": "get-13",
+      "sequence": 13,
+      "actorRef": "94a1e292-d17d-4c02-a53e-fb94a3652ac2",
+      "targetEntityRef": "20269861-66ce-472b-a8c9-84980aa7ff9a",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "equipment-procurement.cash-purchase#sign"
+    },
+    {
+      "id": "get-14",
+      "sequence": 14,
+      "actorRef": "8f129bb0-ed58-45c1-8bd3-c864f5603322",
+      "targetEntityRef": "20269861-66ce-472b-a8c9-84980aa7ff9a",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "equipment-procurement.cash-purchase#sign"
+    },
+    {
+      "id": "get-15",
+      "sequence": 15,
+      "actorRef": "94a1e292-d17d-4c02-a53e-fb94a3652ac2",
+      "targetEntityRef": "8c95bb70-b06f-45f4-915a-cfa77861daf4",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "equipment-procurement.cash-purchase#pay"
+    },
+    {
+      "id": "get-16",
+      "sequence": 16,
+      "actorRef": "8f129bb0-ed58-45c1-8bd3-c864f5603322",
+      "targetEntityRef": "8c95bb70-b06f-45f4-915a-cfa77861daf4",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "equipment-procurement.cash-purchase#pay"
+    },
+    {
+      "id": "get-17",
+      "sequence": 17,
+      "actorRef": "94a1e292-d17d-4c02-a53e-fb94a3652ac2",
+      "targetEntityRef": "63ba4fcf-fe7b-4398-a299-f3440eade48f",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "equipment-procurement.cash-purchase#request-payment"
+    },
+    {
+      "id": "get-18",
+      "sequence": 18,
+      "actorRef": "8f129bb0-ed58-45c1-8bd3-c864f5603322",
+      "targetEntityRef": "63ba4fcf-fe7b-4398-a299-f3440eade48f",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "equipment-procurement.cash-purchase#request-payment"
+    },
+    {
+      "id": "get-19",
+      "sequence": 19,
+      "actorRef": "94a1e292-d17d-4c02-a53e-fb94a3652ac2",
+      "targetEntityRef": "36365bb7-e974-4460-89f2-efbc1ae095f3",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "equipment-procurement.cash-purchase#order"
+    },
+    {
+      "id": "get-20",
+      "sequence": 20,
+      "actorRef": "8f129bb0-ed58-45c1-8bd3-c864f5603322",
+      "targetEntityRef": "36365bb7-e974-4460-89f2-efbc1ae095f3",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "equipment-procurement.cash-purchase#order"
+    }
+  ]
+}

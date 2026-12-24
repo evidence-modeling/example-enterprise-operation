@@ -1,0 +1,10 @@
+{
+  "type": "entity",
+  "id": "94a1e292-d17d-4c02-a53e-fb94a3652ac2",
+  "key": "equipment-buyer",
+  "kind": "party",
+  "category": "role",
+  "label": "设备采购方",
+  "name": "Equipment Buyer",
+  "contextRef": "f9c381de-997c-411c-9a15-998b0c9032ff"
+}

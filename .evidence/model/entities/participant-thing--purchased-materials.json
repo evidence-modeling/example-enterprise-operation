@@ -1,0 +1,19 @@
+{
+  "type": "entity",
+  "id": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+  "key": "purchased-materials",
+  "kind": "thing",
+  "category": "participant",
+  "label": "原材料库存批次",
+  "name": "Purchased Materials",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    }
+  ],
+  "contextRef": "eb3060a1-5020-4617-a25c-7de45cfe1fce"
+}

@@ -1,0 +1,21 @@
+{
+  "type": "read_story",
+  "id": "read.equipment-procurement-domain-65891fc29234",
+  "title": "查阅原料验收入库并确认应付 · 设备采购约定的基础资料",
+  "origin": "ai_derived",
+  "primaryContextRef": "eb3060a1-5020-4617-a25c-7de45cfe1fce",
+  "prerequisites": [
+    {
+      "storyId": "materials-procurement.credit-purchase"
+    }
+  ],
+  "steps": [
+    {
+      "id": "get-1",
+      "sequence": 1,
+      "actorRef": "12027a38-2680-4e94-8b4c-c145e5338ff9",
+      "targetEntityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+      "readKind": "canonical_detail"
+    }
+  ]
+}

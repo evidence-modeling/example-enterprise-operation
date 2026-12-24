@@ -1,0 +1,40 @@
+{
+  "type": "entity",
+  "id": "0972f75c-1ef3-493b-9cef-975fb8916e9b",
+  "key": "materials-purchase-request",
+  "kind": "fulfillment_request",
+  "category": "evidence",
+  "label": "原料采购请求",
+  "name": "Materials Purchase Request",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "started_at",
+      "label": "发起时间",
+      "meaning": "该凭证的业务发起时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "start"
+    },
+    {
+      "name": "expired_at",
+      "label": "截止时间",
+      "meaning": "交货计划截止仅用于演练排程，账期以实际验收入库起算。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "deadline"
+    }
+  ],
+  "contextRef": "f7e68279-7798-456b-9f25-13214263a672",
+  "responsibleRoleRef": "ba6dec36-43a2-4703-975e-d4e276e0395c",
+  "stage": "fulfillment",
+  "fulfillmentAction": "交付一批原材料并办理验收入库"
+}

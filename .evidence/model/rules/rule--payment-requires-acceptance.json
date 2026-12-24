@@ -1,0 +1,22 @@
+{
+  "type": "rule",
+  "id": "equipment-procurement.payment-requires-acceptance",
+  "label": "验收后方可现付",
+  "description": "设备现付请求须依据本笔设备的实际合格验收。",
+  "bindings": {
+    "acceptance": {
+      "ref": "3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6"
+    },
+    "asOf": {
+      "type": "timestamp"
+    }
+  },
+  "expression": "acceptance.confirmed_at <= asOf && size(acceptance.acceptance_reference) > 0 && size(acceptance.asset_reference) > 0",
+  "resultType": "bool",
+  "trigger": {
+    "event": "before_emit",
+    "subjectRef": "63ba4fcf-fe7b-4398-a299-f3440eade48f"
+  },
+  "kind": "precondition",
+  "contextRef": "f9c381de-997c-411c-9a15-998b0c9032ff"
+}
