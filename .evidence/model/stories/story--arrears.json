@@ -1,0 +1,55 @@
+{
+  "type": "story",
+  "id": "bridge-financing.arrears",
+  "title": "客户清偿销售欠款",
+  "kind": "primary",
+  "primaryContextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+  "prerequisites": [
+    {
+      "storyId": "bridge-financing.payroll",
+      "stepId": "pay"
+    }
+  ],
+  "steps": [
+    {
+      "id": "request",
+      "sequence": 1,
+      "actorRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
+      "activity": "催收",
+      "workObjectRef": "a8e1300e-b6c5-4050-9731-952118aa3b4f",
+      "asOf": "2026-07-08T10:40:00+08:00",
+      "basedOn": [
+        "sale#sign",
+        "partial-payment#review",
+        "bridge-financing.payroll#pay"
+      ],
+      "values": {
+        "expired_at": "2026-07-23T10:00:00+08:00"
+      },
+      "narration": "远山制造凭到期欠款另发清偿请求。",
+      "expect": {
+        "$.due_fen": 60000000
+      }
+    },
+    {
+      "id": "credit",
+      "sequence": 2,
+      "actorRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
+      "activity": "确认到账",
+      "workObjectRef": "889c44c5-b04f-4d2c-83f8-76869377a2c2",
+      "asOf": "2026-07-23T10:00:00+08:00",
+      "basedOn": [
+        "request",
+        "bridge-financing.payroll#pay"
+      ],
+      "values": {
+        "paid_fen": 60000000,
+        "bank_reference": "SIM-BRIDGE-ARREARS"
+      },
+      "narration": "客户凭银行流水确认欠款已全额到账。",
+      "expect": {
+        "$.cash_fen": 60000000
+      }
+    }
+  ]
+}

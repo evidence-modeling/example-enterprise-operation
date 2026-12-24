@@ -1,0 +1,35 @@
+{
+  "type": "story",
+  "id": "bridge-financing.materials",
+  "title": "以临时放款清偿原料款",
+  "kind": "primary",
+  "primaryContextRef": "f7e68279-7798-456b-9f25-13214263a672",
+  "prerequisites": [
+    {
+      "storyId": "bridge-financing.draw",
+      "stepId": "credit"
+    }
+  ],
+  "steps": [
+    {
+      "id": "pay",
+      "sequence": 1,
+      "actorRef": "ba6dec36-43a2-4703-975e-d4e276e0395c",
+      "activity": "清偿",
+      "workObjectRef": "988d1dd2-c9c0-46b9-95e2-a9475410bc18",
+      "asOf": "2026-07-08T10:20:00+08:00",
+      "basedOn": [
+        "materials#payable",
+        "bridge-financing.draw#credit"
+      ],
+      "values": {
+        "paid_fen": 60000000,
+        "bank_debit_reference": "SIM-BRIDGE-MATERIALS"
+      },
+      "narration": "远山制造凭临时放款到账确认支付原料款。",
+      "expect": {
+        "$.bridge_cash_fen": 20000000
+      }
+    }
+  ]
+}

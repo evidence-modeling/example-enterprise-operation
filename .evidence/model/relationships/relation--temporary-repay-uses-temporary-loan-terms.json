@@ -1,0 +1,8 @@
+{
+  "type": "relationship",
+  "id": "relation.temporary-repay-uses-temporary-loan-terms",
+  "kind": "references",
+  "sourceRef": "f2ed124c-7987-46f5-a9c1-95b87b1431b6",
+  "targetRef": "14b141bd-2098-47db-b575-7935c050bc32",
+  "label": "请求依据根合同"
+}

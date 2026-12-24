@@ -1,0 +1,8 @@
+{
+  "type": "relationship",
+  "id": "relation.sales-arrears-request-uses-equipment-sales-terms",
+  "kind": "references",
+  "sourceRef": "a8e1300e-b6c5-4050-9731-952118aa3b4f",
+  "targetRef": "149562a2-f52c-4721-92d7-c77f54cdedda",
+  "label": "请求依据根合同"
+}

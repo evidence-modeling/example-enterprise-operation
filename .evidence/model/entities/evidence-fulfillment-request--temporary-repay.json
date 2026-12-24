@@ -1,0 +1,52 @@
+{
+  "type": "entity",
+  "id": "f2ed124c-7987-46f5-a9c1-95b87b1431b6",
+  "key": "temporary-repay",
+  "kind": "fulfillment_request",
+  "category": "evidence",
+  "label": "临时本金偿还请求",
+  "name": "temporary-repay",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "principal_fen",
+      "label": "待还本金（分）",
+      "meaning": "本笔临时借款本金。",
+      "valueType": "int",
+      "required": true,
+      "keyData": false,
+      "source": {
+        "kind": "reference",
+        "entityRef": "14b141bd-2098-47db-b575-7935c050bc32",
+        "attribute": "principal_fen"
+      }
+    },
+    {
+      "name": "started_at",
+      "label": "发起时间",
+      "meaning": "该凭证的业务发起时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "start"
+    },
+    {
+      "name": "expired_at",
+      "label": "截止时间",
+      "meaning": "样本在客户补款当日偿还。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "deadline"
+    }
+  ],
+  "contextRef": "6c3e61e2-92ed-4d3e-8707-15efb4e6ff72",
+  "responsibleRoleRef": "b7d613d9-ac4b-424c-8d79-06ea5a3d8504",
+  "stage": "fulfillment"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "relationship",
+  "id": "relation.sales-arrears-credit-references-sales-arrears-request",
+  "kind": "references",
+  "sourceRef": "889c44c5-b04f-4d2c-83f8-76869377a2c2",
+  "targetRef": "a8e1300e-b6c5-4050-9731-952118aa3b4f",
+  "label": "确认引用所属请求",
+  "sourceCardinality": {
+    "min": 1,
+    "max": 1
+  },
+  "targetCardinality": {
+    "min": 1,
+    "max": 1
+  }
+}

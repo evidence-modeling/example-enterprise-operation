@@ -1,0 +1,110 @@
+{
+  "type": "read_story",
+  "id": "read.temporary-bank-loan-281bcb6c73fd",
+  "title": "查阅同一银行临时放款 · 临时银行借款约定",
+  "origin": "ai_derived",
+  "primaryContextRef": "6c3e61e2-92ed-4d3e-8707-15efb4e6ff72",
+  "prerequisites": [
+    {
+      "storyId": "bridge-financing.draw"
+    }
+  ],
+  "steps": [
+    {
+      "id": "get-1",
+      "sequence": 1,
+      "actorRef": "b555ae4f-eea2-4513-8dbd-580a1052dcb3",
+      "targetEntityRef": "4070d916-6d36-4457-8f4b-9ba0150ecb99",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "bridge-financing.draw#draw"
+    },
+    {
+      "id": "get-2",
+      "sequence": 2,
+      "actorRef": "b7d613d9-ac4b-424c-8d79-06ea5a3d8504",
+      "targetEntityRef": "4070d916-6d36-4457-8f4b-9ba0150ecb99",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "bridge-financing.draw#draw"
+    },
+    {
+      "id": "get-3",
+      "sequence": 3,
+      "actorRef": "b555ae4f-eea2-4513-8dbd-580a1052dcb3",
+      "targetEntityRef": "14b141bd-2098-47db-b575-7935c050bc32",
+      "readKind": "top_level_collection",
+      "sourceStepRef": "bridge-financing.draw#sign"
+    },
+    {
+      "id": "get-4",
+      "sequence": 4,
+      "actorRef": "b7d613d9-ac4b-424c-8d79-06ea5a3d8504",
+      "targetEntityRef": "14b141bd-2098-47db-b575-7935c050bc32",
+      "readKind": "top_level_collection",
+      "sourceStepRef": "bridge-financing.draw#sign"
+    },
+    {
+      "id": "get-5",
+      "sequence": 5,
+      "actorRef": "b555ae4f-eea2-4513-8dbd-580a1052dcb3",
+      "targetEntityRef": "8b640f3e-172f-4437-809d-bed3142704d5",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "bridge-financing.draw#credit"
+    },
+    {
+      "id": "get-6",
+      "sequence": 6,
+      "actorRef": "b7d613d9-ac4b-424c-8d79-06ea5a3d8504",
+      "targetEntityRef": "8b640f3e-172f-4437-809d-bed3142704d5",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "bridge-financing.draw#credit"
+    },
+    {
+      "id": "get-7",
+      "sequence": 7,
+      "actorRef": "b555ae4f-eea2-4513-8dbd-580a1052dcb3",
+      "targetEntityRef": "8b640f3e-172f-4437-809d-bed3142704d5",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "bridge-financing.draw#credit"
+    },
+    {
+      "id": "get-8",
+      "sequence": 8,
+      "actorRef": "b7d613d9-ac4b-424c-8d79-06ea5a3d8504",
+      "targetEntityRef": "8b640f3e-172f-4437-809d-bed3142704d5",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "bridge-financing.draw#credit"
+    },
+    {
+      "id": "get-9",
+      "sequence": 9,
+      "actorRef": "b555ae4f-eea2-4513-8dbd-580a1052dcb3",
+      "targetEntityRef": "4070d916-6d36-4457-8f4b-9ba0150ecb99",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "bridge-financing.draw#draw"
+    },
+    {
+      "id": "get-10",
+      "sequence": 10,
+      "actorRef": "b7d613d9-ac4b-424c-8d79-06ea5a3d8504",
+      "targetEntityRef": "4070d916-6d36-4457-8f4b-9ba0150ecb99",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "bridge-financing.draw#draw"
+    },
+    {
+      "id": "get-11",
+      "sequence": 11,
+      "actorRef": "b555ae4f-eea2-4513-8dbd-580a1052dcb3",
+      "targetEntityRef": "14b141bd-2098-47db-b575-7935c050bc32",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "bridge-financing.draw#sign"
+    },
+    {
+      "id": "get-12",
+      "sequence": 12,
+      "actorRef": "b7d613d9-ac4b-424c-8d79-06ea5a3d8504",
+      "targetEntityRef": "14b141bd-2098-47db-b575-7935c050bc32",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "bridge-financing.draw#sign"
+    }
+  ]
+}

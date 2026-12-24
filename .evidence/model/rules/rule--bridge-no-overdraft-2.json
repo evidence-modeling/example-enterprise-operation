@@ -1,0 +1,19 @@
+{
+  "type": "rule",
+  "id": "payroll-agreement.bridge-no-overdraft",
+  "label": "工资支付不得透支",
+  "description": "临时融资清偿中的工资支付必须有足额现金。",
+  "contextRef": "010c7771-cda1-497d-b9ea-9b76c83fff4f",
+  "bindings": {
+    "p": {
+      "ref": "0750238e-53af-4607-aa75-903b26a6ec76"
+    }
+  },
+  "expression": "!has(p.bridge_cash_fen) || p.bridge_cash_fen >= 0",
+  "resultType": "bool",
+  "trigger": {
+    "event": "on_emit",
+    "subjectRef": "0750238e-53af-4607-aa75-903b26a6ec76"
+  },
+  "kind": "invariant"
+}

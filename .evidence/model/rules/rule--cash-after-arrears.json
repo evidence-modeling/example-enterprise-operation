@@ -1,0 +1,22 @@
+{
+  "id": "equipment-sales.cash-after-arrears",
+  "label": "补款到账后现金",
+  "description": "工资实付后现金加客户欠款实际到账。",
+  "expression": "w.bridge_cash_fen + c.paid_fen",
+  "bindings": {
+    "w": {
+      "ref": "0750238e-53af-4607-aa75-903b26a6ec76"
+    },
+    "c": {
+      "ref": "889c44c5-b04f-4d2c-83f8-76869377a2c2"
+    }
+  },
+  "resultType": "int",
+  "type": "rule",
+  "kind": "derivation",
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+  "target": {
+    "entityRef": "889c44c5-b04f-4d2c-83f8-76869377a2c2",
+    "attribute": "cash_fen"
+  }
+}

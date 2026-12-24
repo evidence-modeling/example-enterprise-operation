@@ -1,0 +1,46 @@
+{
+  "type": "entity",
+  "id": "14b141bd-2098-47db-b575-7935c050bc32",
+  "key": "temporary-loan-terms",
+  "kind": "contract",
+  "category": "evidence",
+  "label": "临时借款协议",
+  "name": "Temporary Loan Terms",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "principal_fen",
+      "label": "临时借款本金（分）",
+      "meaning": "另立本金20000000分，本演练不计利息。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "signed_at",
+      "label": "发生时间",
+      "meaning": "该凭证的业务发生时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence",
+      "source": {
+        "kind": "fact"
+      }
+    }
+  ],
+  "contextRef": "6c3e61e2-92ed-4d3e-8707-15efb4e6ff72",
+  "roleRefs": [
+    "b555ae4f-eea2-4513-8dbd-580a1052dcb3",
+    "b7d613d9-ac4b-424c-8d79-06ea5a3d8504"
+  ]
+}

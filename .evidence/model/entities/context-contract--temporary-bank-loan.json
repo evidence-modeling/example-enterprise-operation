@@ -1,0 +1,12 @@
+{
+  "type": "entity",
+  "id": "6c3e61e2-92ed-4d3e-8707-15efb4e6ff72",
+  "key": "temporary-bank-loan",
+  "kind": "contract",
+  "category": "context",
+  "label": "临时银行借款约定",
+  "name": "Temporary Bank Loan",
+  "rootRefs": [
+    "14b141bd-2098-47db-b575-7935c050bc32"
+  ]
+}

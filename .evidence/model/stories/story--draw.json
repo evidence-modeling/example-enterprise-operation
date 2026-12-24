@@ -1,0 +1,65 @@
+{
+  "type": "story",
+  "id": "bridge-financing.draw",
+  "title": "同一银行临时放款",
+  "kind": "primary",
+  "primaryContextRef": "6c3e61e2-92ed-4d3e-8707-15efb4e6ff72",
+  "prerequisites": [
+    {
+      "storyId": "partial-payment",
+      "stepId": "review"
+    }
+  ],
+  "steps": [
+    {
+      "id": "sign",
+      "sequence": 1,
+      "actorRef": "b555ae4f-eea2-4513-8dbd-580a1052dcb3",
+      "activity": "签署",
+      "workObjectRef": "14b141bd-2098-47db-b575-7935c050bc32",
+      "asOf": "2026-07-08T10:05:00+08:00",
+      "basedOn": [
+        "partial-payment#review"
+      ],
+      "values": {
+        "principal_fen": 20000000
+      },
+      "narration": "远山制造凭到期资金缺口与原贷款银行另签临时借款。"
+    },
+    {
+      "id": "draw",
+      "sequence": 2,
+      "actorRef": "b555ae4f-eea2-4513-8dbd-580a1052dcb3",
+      "activity": "申请",
+      "workObjectRef": "4070d916-6d36-4457-8f4b-9ba0150ecb99",
+      "asOf": "2026-07-08T10:06:00+08:00",
+      "basedOn": [
+        "sign"
+      ],
+      "values": {
+        "expired_at": "2026-07-08T11:00:00+08:00"
+      },
+      "narration": "远山制造凭《临时借款协议》申请放款。"
+    },
+    {
+      "id": "credit",
+      "sequence": 3,
+      "actorRef": "b7d613d9-ac4b-424c-8d79-06ea5a3d8504",
+      "activity": "确认到账",
+      "workObjectRef": "8b640f3e-172f-4437-809d-bed3142704d5",
+      "asOf": "2026-07-08T10:10:00+08:00",
+      "basedOn": [
+        "draw",
+        "partial-payment#review"
+      ],
+      "values": {
+        "credited_fen": 20000000,
+        "bank_reference": "SIM-BRIDGE-CREDIT"
+      },
+      "narration": "贷款银行确认临时本金已经到账。",
+      "expect": {
+        "$.cash_fen": 80000000
+      }
+    }
+  ]
+}

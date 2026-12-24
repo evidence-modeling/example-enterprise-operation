@@ -1,0 +1,22 @@
+{
+  "id": "payroll-agreement.bridge-cash",
+  "label": "工资实付后现金",
+  "description": "原料实付后现金减本次工资实付。",
+  "expression": "m.bridge_cash_fen - p.paid_fen",
+  "bindings": {
+    "m": {
+      "ref": "988d1dd2-c9c0-46b9-95e2-a9475410bc18"
+    },
+    "p": {
+      "ref": "0750238e-53af-4607-aa75-903b26a6ec76"
+    }
+  },
+  "resultType": "int",
+  "type": "rule",
+  "kind": "derivation",
+  "contextRef": "010c7771-cda1-497d-b9ea-9b76c83fff4f",
+  "target": {
+    "entityRef": "0750238e-53af-4607-aa75-903b26a6ec76",
+    "attribute": "bridge_cash_fen"
+  }
+}

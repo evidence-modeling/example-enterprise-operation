@@ -1,0 +1,22 @@
+{
+  "type": "rule",
+  "id": "temporary-loan.cash-after-draw",
+  "label": "临时放款后现金",
+  "description": "按到期核对现金和实收借款求和。",
+  "bindings": {
+    "r": {
+      "ref": "931e651b-6f12-4eee-bcb8-04742c60b935"
+    },
+    "c": {
+      "ref": "8b640f3e-172f-4437-809d-bed3142704d5"
+    }
+  },
+  "expression": "r.cash_fen + c.credited_fen",
+  "kind": "derivation",
+  "resultType": "int",
+  "target": {
+    "entityRef": "8b640f3e-172f-4437-809d-bed3142704d5",
+    "attribute": "cash_fen"
+  },
+  "contextRef": "6c3e61e2-92ed-4d3e-8707-15efb4e6ff72"
+}

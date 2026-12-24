@@ -1,0 +1,24 @@
+{
+  "id": "temporary-loan.repaid",
+  "description": "仅结清本临时借款。",
+  "label": "临时本金足额清偿",
+  "expression": "confirmations.exists(c, c.paid_fen == request.principal_fen && size(c.bank_reference) > 0)",
+  "type": "rule",
+  "kind": "completion",
+  "contextRef": "6c3e61e2-92ed-4d3e-8707-15efb4e6ff72",
+  "resultType": "bool",
+  "trigger": {
+    "event": "on_emit",
+    "subjectRef": "fccdc639-0bc1-47df-a772-56e5b1c6ff3d",
+    "requestRef": "f2ed124c-7987-46f5-a9c1-95b87b1431b6"
+  },
+  "bindings": {
+    "request": {
+      "ref": "f2ed124c-7987-46f5-a9c1-95b87b1431b6"
+    },
+    "confirmations": {
+      "ref": "fccdc639-0bc1-47df-a772-56e5b1c6ff3d",
+      "cardinality": "many"
+    }
+  }
+}

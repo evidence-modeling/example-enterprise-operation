@@ -1,0 +1,61 @@
+{
+  "type": "entity",
+  "id": "889c44c5-b04f-4d2c-83f8-76869377a2c2",
+  "key": "sales-arrears-credit",
+  "kind": "fulfillment_confirmation",
+  "category": "evidence",
+  "label": "逾期欠款到账确认",
+  "name": "sales-arrears-credit",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "paid_fen",
+      "label": "实收（分）",
+      "meaning": "客户欠款清偿实际入账，沿用原验收收入。",
+      "valueType": "int",
+      "required": true,
+      "keyData": false,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "bank_reference",
+      "label": "入账流水号",
+      "meaning": "本笔清偿的银行入账流水。",
+      "valueType": "string",
+      "required": true,
+      "keyData": false,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "cash_fen",
+      "label": "收回欠款后现金（分）",
+      "meaning": "发放工资后现金加本笔实际清偿。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "derivedByRuleRef": "equipment-sales.cash-after-arrears"
+    },
+    {
+      "name": "confirmed_at",
+      "label": "发生时间",
+      "meaning": "该凭证的业务发生时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence"
+    }
+  ],
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+  "responsibleRoleRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
+  "stage": "fulfillment"
+}

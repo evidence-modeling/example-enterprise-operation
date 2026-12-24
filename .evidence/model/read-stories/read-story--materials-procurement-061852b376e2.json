@@ -1,0 +1,46 @@
+{
+  "type": "read_story",
+  "id": "read.materials-procurement-061852b376e2",
+  "title": "查阅以临时放款清偿原料款 · 原料赊购约定",
+  "origin": "ai_derived",
+  "primaryContextRef": "f7e68279-7798-456b-9f25-13214263a672",
+  "prerequisites": [
+    {
+      "storyId": "bridge-financing.materials"
+    }
+  ],
+  "steps": [
+    {
+      "id": "get-1",
+      "sequence": 1,
+      "actorRef": "ba6dec36-43a2-4703-975e-d4e276e0395c",
+      "targetEntityRef": "988d1dd2-c9c0-46b9-95e2-a9475410bc18",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "bridge-financing.materials#pay"
+    },
+    {
+      "id": "get-2",
+      "sequence": 2,
+      "actorRef": "051ebf10-a0dc-4b8d-91a5-b184699ed8a3",
+      "targetEntityRef": "988d1dd2-c9c0-46b9-95e2-a9475410bc18",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "bridge-financing.materials#pay"
+    },
+    {
+      "id": "get-3",
+      "sequence": 3,
+      "actorRef": "ba6dec36-43a2-4703-975e-d4e276e0395c",
+      "targetEntityRef": "988d1dd2-c9c0-46b9-95e2-a9475410bc18",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "bridge-financing.materials#pay"
+    },
+    {
+      "id": "get-4",
+      "sequence": 4,
+      "actorRef": "051ebf10-a0dc-4b8d-91a5-b184699ed8a3",
+      "targetEntityRef": "988d1dd2-c9c0-46b9-95e2-a9475410bc18",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "bridge-financing.materials#pay"
+    }
+  ]
+}

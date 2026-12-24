@@ -1,0 +1,52 @@
+{
+  "type": "entity",
+  "id": "a8e1300e-b6c5-4050-9731-952118aa3b4f",
+  "key": "sales-arrears-request",
+  "kind": "fulfillment_request",
+  "category": "evidence",
+  "label": "逾期欠款清偿请求",
+  "name": "sales-arrears-request",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "due_fen",
+      "label": "原欠款（分）",
+      "meaning": "取原到期核对的未收应收。",
+      "valueType": "int",
+      "required": true,
+      "keyData": false,
+      "source": {
+        "kind": "reference",
+        "entityRef": "931e651b-6f12-4eee-bcb8-04742c60b935",
+        "attribute": "outstanding_fen"
+      }
+    },
+    {
+      "name": "started_at",
+      "label": "发起时间",
+      "meaning": "该凭证的业务发起时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "start"
+    },
+    {
+      "name": "expired_at",
+      "label": "截止时间",
+      "meaning": "本次补收在原截止后十五天演练。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "deadline"
+    }
+  ],
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+  "responsibleRoleRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
+  "stage": "fulfillment"
+}

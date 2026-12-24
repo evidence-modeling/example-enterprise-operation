@@ -1,0 +1,22 @@
+{
+  "id": "temporary-loan.cash-after-repay",
+  "label": "偿还后现金",
+  "description": "客户补款后现金减临时本金实际扣款。",
+  "expression": "c.cash_fen - p.paid_fen",
+  "bindings": {
+    "c": {
+      "ref": "889c44c5-b04f-4d2c-83f8-76869377a2c2"
+    },
+    "p": {
+      "ref": "fccdc639-0bc1-47df-a772-56e5b1c6ff3d"
+    }
+  },
+  "resultType": "int",
+  "type": "rule",
+  "kind": "derivation",
+  "contextRef": "6c3e61e2-92ed-4d3e-8707-15efb4e6ff72",
+  "target": {
+    "entityRef": "fccdc639-0bc1-47df-a772-56e5b1c6ff3d",
+    "attribute": "cash_fen"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "sourceRef": "f2ed124c-7987-46f5-a9c1-95b87b1431b6",
+  "targetRef": "8b640f3e-172f-4437-809d-bed3142704d5",
+  "kind": "references",
+  "label": "业务关联",
+  "type": "relationship",
+  "id": "relation.temporary-repay-references-temporary-credit"
+}

@@ -1,0 +1,61 @@
+{
+  "type": "entity",
+  "id": "fccdc639-0bc1-47df-a772-56e5b1c6ff3d",
+  "key": "temporary-repaid",
+  "kind": "fulfillment_confirmation",
+  "category": "evidence",
+  "label": "临时本金实付确认",
+  "name": "temporary-repaid",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "paid_fen",
+      "label": "实还本金（分）",
+      "meaning": "本笔实际还款本金，不计利息。",
+      "valueType": "int",
+      "required": true,
+      "keyData": false,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "bank_reference",
+      "label": "扣账流水号",
+      "meaning": "偿还临时借款的银行扣账流水。",
+      "valueType": "string",
+      "required": true,
+      "keyData": false,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "cash_fen",
+      "label": "还本后现金（分）",
+      "meaning": "补款后现金减临时本金实付。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "derivedByRuleRef": "temporary-loan.cash-after-repay"
+    },
+    {
+      "name": "confirmed_at",
+      "label": "发生时间",
+      "meaning": "该凭证的业务发生时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence"
+    }
+  ],
+  "contextRef": "6c3e61e2-92ed-4d3e-8707-15efb4e6ff72",
+  "responsibleRoleRef": "b555ae4f-eea2-4513-8dbd-580a1052dcb3",
+  "stage": "fulfillment"
+}

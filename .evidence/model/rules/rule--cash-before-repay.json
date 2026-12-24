@@ -1,0 +1,25 @@
+{
+  "type": "rule",
+  "id": "temporary-loan.cash-before-repay",
+  "label": "足额现金才偿还临时本金",
+  "description": "核对客户补款后的现金足够覆盖临时本金实付。",
+  "contextRef": "6c3e61e2-92ed-4d3e-8707-15efb4e6ff72",
+  "bindings": {
+    "c": {
+      "ref": "889c44c5-b04f-4d2c-83f8-76869377a2c2"
+    },
+    "p": {
+      "ref": "fccdc639-0bc1-47df-a772-56e5b1c6ff3d"
+    },
+    "q": {
+      "ref": "f2ed124c-7987-46f5-a9c1-95b87b1431b6"
+    }
+  },
+  "expression": "p.paid_fen == q.principal_fen && p.paid_fen <= c.cash_fen && p.confirmed_at >= c.confirmed_at && size(p.bank_reference) > 0",
+  "resultType": "bool",
+  "trigger": {
+    "event": "before_emit",
+    "subjectRef": "fccdc639-0bc1-47df-a772-56e5b1c6ff3d"
+  },
+  "kind": "precondition"
+}

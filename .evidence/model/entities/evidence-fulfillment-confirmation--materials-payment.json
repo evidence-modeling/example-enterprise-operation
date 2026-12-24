@@ -47,6 +47,15 @@
       "source": {
         "kind": "fact"
       }
+    },
+    {
+      "name": "bridge_cash_fen",
+      "label": "原料实付后现金（分）",
+      "meaning": "临时放款后现金扣除原料实际付款。",
+      "valueType": "int",
+      "required": false,
+      "keyData": true,
+      "derivedByRuleRef": "materials-procurement.bridge-cash"
     }
   ],
   "contextRef": "f7e68279-7798-456b-9f25-13214263a672",

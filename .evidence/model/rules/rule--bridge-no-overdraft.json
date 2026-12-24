@@ -1,0 +1,19 @@
+{
+  "type": "rule",
+  "id": "materials-procurement.bridge-no-overdraft",
+  "label": "原料付款不得透支",
+  "description": "临时融资清偿中的原料付款必须有足额现金。",
+  "contextRef": "f7e68279-7798-456b-9f25-13214263a672",
+  "bindings": {
+    "p": {
+      "ref": "988d1dd2-c9c0-46b9-95e2-a9475410bc18"
+    }
+  },
+  "expression": "!has(p.bridge_cash_fen) || p.bridge_cash_fen >= 0",
+  "resultType": "bool",
+  "trigger": {
+    "event": "on_emit",
+    "subjectRef": "988d1dd2-c9c0-46b9-95e2-a9475410bc18"
+  },
+  "kind": "invariant"
+}

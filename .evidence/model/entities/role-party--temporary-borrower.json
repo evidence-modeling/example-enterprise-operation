@@ -1,0 +1,10 @@
+{
+  "type": "entity",
+  "id": "b555ae4f-eea2-4513-8dbd-580a1052dcb3",
+  "key": "temporary-borrower",
+  "kind": "party",
+  "category": "role",
+  "label": "临时借款方",
+  "name": "Temporary Borrower",
+  "contextRef": "6c3e61e2-92ed-4d3e-8707-15efb4e6ff72"
+}

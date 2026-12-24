@@ -1,0 +1,53 @@
+{
+  "type": "story",
+  "id": "bridge-financing",
+  "title": "销售逾期后的临时融资与清偿",
+  "kind": "primary",
+  "primaryContextRef": "6c3e61e2-92ed-4d3e-8707-15efb4e6ff72",
+  "prerequisites": [
+    {
+      "storyId": "bridge-financing.arrears",
+      "stepId": "credit"
+    }
+  ],
+  "description": "模拟演练从一次销售到期不足接续，复用其项下原料和工资应付，偿还临时本金时不计利息。",
+  "steps": [
+    {
+      "id": "repay-request",
+      "sequence": 1,
+      "actorRef": "b7d613d9-ac4b-424c-8d79-06ea5a3d8504",
+      "activity": "请款",
+      "workObjectRef": "f2ed124c-7987-46f5-a9c1-95b87b1431b6",
+      "asOf": "2026-07-23T10:05:00+08:00",
+      "basedOn": [
+        "bridge-financing.draw#sign",
+        "bridge-financing.draw#credit",
+        "bridge-financing.arrears#credit"
+      ],
+      "values": {
+        "expired_at": "2026-07-23T17:00:00+08:00"
+      },
+      "narration": "贷款银行凭临时借款到账确认请求归还本金。"
+    },
+    {
+      "id": "repay",
+      "sequence": 2,
+      "actorRef": "b555ae4f-eea2-4513-8dbd-580a1052dcb3",
+      "activity": "归还",
+      "workObjectRef": "fccdc639-0bc1-47df-a772-56e5b1c6ff3d",
+      "asOf": "2026-07-23T10:10:00+08:00",
+      "basedOn": [
+        "repay-request",
+        "bridge-financing.arrears#credit"
+      ],
+      "values": {
+        "paid_fen": 20000000,
+        "bank_reference": "SIM-BRIDGE-REPAY"
+      },
+      "narration": "远山制造用客户补款归还临时借款本金。",
+      "expect": {
+        "$.cash_fen": 40000000
+      }
+    }
+  ]
+}

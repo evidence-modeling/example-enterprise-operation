@@ -44,6 +44,15 @@
       "required": true,
       "keyData": true,
       "timeRole": "occurrence"
+    },
+    {
+      "name": "bridge_cash_fen",
+      "label": "工资实付后现金（分）",
+      "meaning": "原料付款后现金扣除工资实际付款。",
+      "valueType": "int",
+      "required": false,
+      "keyData": true,
+      "derivedByRuleRef": "payroll-agreement.bridge-cash"
     }
   ],
   "contextRef": "010c7771-cda1-497d-b9ea-9b76c83fff4f",

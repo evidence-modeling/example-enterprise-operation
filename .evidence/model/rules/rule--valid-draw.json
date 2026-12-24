@@ -1,0 +1,25 @@
+{
+  "type": "rule",
+  "id": "temporary-loan.valid-draw",
+  "label": "以到期缺口核对放款",
+  "description": "临时借款足额入账，金额对应到期缺口。",
+  "bindings": {
+    "r": {
+      "ref": "931e651b-6f12-4eee-bcb8-04742c60b935"
+    },
+    "q": {
+      "ref": "4070d916-6d36-4457-8f4b-9ba0150ecb99"
+    },
+    "c": {
+      "ref": "8b640f3e-172f-4437-809d-bed3142704d5"
+    }
+  },
+  "expression": "r.underpaid_at_deadline && c.credited_fen == r.funding_gap_fen && c.credited_fen == q.principal_fen && c.credited_fen > 0 && size(c.bank_reference) > 0",
+  "resultType": "bool",
+  "trigger": {
+    "event": "before_emit",
+    "subjectRef": "8b640f3e-172f-4437-809d-bed3142704d5"
+  },
+  "kind": "precondition",
+  "contextRef": "6c3e61e2-92ed-4d3e-8707-15efb4e6ff72"
+}

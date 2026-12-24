@@ -1,0 +1,16 @@
+{
+  "type": "relationship",
+  "id": "relation.temporary-repaid-references-temporary-repay",
+  "kind": "references",
+  "sourceRef": "fccdc639-0bc1-47df-a772-56e5b1c6ff3d",
+  "targetRef": "f2ed124c-7987-46f5-a9c1-95b87b1431b6",
+  "label": "确认引用所属请求",
+  "sourceCardinality": {
+    "min": 1,
+    "max": 1
+  },
+  "targetCardinality": {
+    "min": 1,
+    "max": 1
+  }
+}

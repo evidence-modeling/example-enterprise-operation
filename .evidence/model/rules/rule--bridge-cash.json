@@ -1,0 +1,22 @@
+{
+  "id": "materials-procurement.bridge-cash",
+  "label": "原料支付后现金",
+  "description": "临时放款后现金减原料实付。",
+  "expression": "b.cash_fen - p.paid_fen",
+  "bindings": {
+    "b": {
+      "ref": "8b640f3e-172f-4437-809d-bed3142704d5"
+    },
+    "p": {
+      "ref": "988d1dd2-c9c0-46b9-95e2-a9475410bc18"
+    }
+  },
+  "resultType": "int",
+  "type": "rule",
+  "kind": "derivation",
+  "contextRef": "f7e68279-7798-456b-9f25-13214263a672",
+  "target": {
+    "entityRef": "988d1dd2-c9c0-46b9-95e2-a9475410bc18",
+    "attribute": "bridge_cash_fen"
+  }
+}

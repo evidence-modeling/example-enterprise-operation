@@ -1,0 +1,22 @@
+{
+  "type": "rule",
+  "id": "equipment-sales.arrears-valid-credit",
+  "label": "核验欠款实收",
+  "description": "新请求按原欠款全额核对银行入账。",
+  "bindings": {
+    "q": {
+      "ref": "a8e1300e-b6c5-4050-9731-952118aa3b4f"
+    },
+    "c": {
+      "ref": "889c44c5-b04f-4d2c-83f8-76869377a2c2"
+    }
+  },
+  "expression": "c.paid_fen == q.due_fen && c.paid_fen > 0 && size(c.bank_reference) > 0 && c.confirmed_at >= q.started_at",
+  "resultType": "bool",
+  "trigger": {
+    "event": "before_emit",
+    "subjectRef": "889c44c5-b04f-4d2c-83f8-76869377a2c2"
+  },
+  "kind": "precondition",
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c"
+}

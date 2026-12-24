@@ -1,0 +1,35 @@
+{
+  "type": "story",
+  "id": "bridge-financing.payroll",
+  "title": "原料结清后支付工资",
+  "kind": "primary",
+  "primaryContextRef": "010c7771-cda1-497d-b9ea-9b76c83fff4f",
+  "prerequisites": [
+    {
+      "storyId": "bridge-financing.materials",
+      "stepId": "pay"
+    }
+  ],
+  "steps": [
+    {
+      "id": "pay",
+      "sequence": 1,
+      "actorRef": "85404c11-56ad-45ce-a119-dd1476045262",
+      "activity": "清偿",
+      "workObjectRef": "0750238e-53af-4607-aa75-903b26a6ec76",
+      "asOf": "2026-07-08T10:30:00+08:00",
+      "basedOn": [
+        "payroll#payable",
+        "bridge-financing.materials#pay"
+      ],
+      "values": {
+        "paid_fen": 20000000,
+        "payment_reference": "SIM-BRIDGE-PAYROLL"
+      },
+      "narration": "远山制造凭原料实付后的可用现金发放工资。",
+      "expect": {
+        "$.bridge_cash_fen": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "equipment-sales.arrears-cleared",
+  "description": "只核销新请求对应的欠款。",
+  "label": "欠款足额收回",
+  "expression": "confirmations.exists(c, c.paid_fen == request.due_fen && size(c.bank_reference) > 0)",
+  "type": "rule",
+  "kind": "completion",
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+  "resultType": "bool",
+  "trigger": {
+    "event": "on_emit",
+    "subjectRef": "889c44c5-b04f-4d2c-83f8-76869377a2c2",
+    "requestRef": "a8e1300e-b6c5-4050-9731-952118aa3b4f"
+  },
+  "bindings": {
+    "request": {
+      "ref": "a8e1300e-b6c5-4050-9731-952118aa3b4f"
+    },
+    "confirmations": {
+      "ref": "889c44c5-b04f-4d2c-83f8-76869377a2c2",
+      "cardinality": "many"
+    }
+  }
+}

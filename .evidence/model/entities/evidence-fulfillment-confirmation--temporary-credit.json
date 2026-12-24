@@ -1,0 +1,61 @@
+{
+  "type": "entity",
+  "id": "8b640f3e-172f-4437-809d-bed3142704d5",
+  "key": "temporary-credit",
+  "kind": "fulfillment_confirmation",
+  "category": "evidence",
+  "label": "临时放款到账确认",
+  "name": "temporary-credit",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "credited_fen",
+      "label": "实收本金（分）",
+      "meaning": "原账户本笔临时放款实收。",
+      "valueType": "int",
+      "required": true,
+      "keyData": false,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "bank_reference",
+      "label": "入账流水号",
+      "meaning": "本笔临时放款入账流水。",
+      "valueType": "string",
+      "required": true,
+      "keyData": false,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "cash_fen",
+      "label": "放款后现金（分）",
+      "meaning": "到期现金加临时放款实收。",
+      "valueType": "int",
+      "required": true,
+      "keyData": false,
+      "derivedByRuleRef": "temporary-loan.cash-after-draw"
+    },
+    {
+      "name": "confirmed_at",
+      "label": "发生时间",
+      "meaning": "该凭证的业务发生时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence"
+    }
+  ],
+  "contextRef": "6c3e61e2-92ed-4d3e-8707-15efb4e6ff72",
+  "responsibleRoleRef": "b7d613d9-ac4b-424c-8d79-06ea5a3d8504",
+  "stage": "fulfillment"
+}

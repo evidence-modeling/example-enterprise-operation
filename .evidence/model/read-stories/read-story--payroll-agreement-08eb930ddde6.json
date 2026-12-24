@@ -1,0 +1,46 @@
+{
+  "type": "read_story",
+  "id": "read.payroll-agreement-08eb930ddde6",
+  "title": "查阅原料结清后支付工资 · 薪酬约定",
+  "origin": "ai_derived",
+  "primaryContextRef": "010c7771-cda1-497d-b9ea-9b76c83fff4f",
+  "prerequisites": [
+    {
+      "storyId": "bridge-financing.payroll"
+    }
+  ],
+  "steps": [
+    {
+      "id": "get-1",
+      "sequence": 1,
+      "actorRef": "52e74955-c091-4203-b4d2-815b4c643c67",
+      "targetEntityRef": "0750238e-53af-4607-aa75-903b26a6ec76",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "bridge-financing.payroll#pay"
+    },
+    {
+      "id": "get-2",
+      "sequence": 2,
+      "actorRef": "85404c11-56ad-45ce-a119-dd1476045262",
+      "targetEntityRef": "0750238e-53af-4607-aa75-903b26a6ec76",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "bridge-financing.payroll#pay"
+    },
+    {
+      "id": "get-3",
+      "sequence": 3,
+      "actorRef": "52e74955-c091-4203-b4d2-815b4c643c67",
+      "targetEntityRef": "0750238e-53af-4607-aa75-903b26a6ec76",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "bridge-financing.payroll#pay"
+    },
+    {
+      "id": "get-4",
+      "sequence": 4,
+      "actorRef": "85404c11-56ad-45ce-a119-dd1476045262",
+      "targetEntityRef": "0750238e-53af-4607-aa75-903b26a6ec76",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "bridge-financing.payroll#pay"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "entity",
+  "id": "b7d613d9-ac4b-424c-8d79-06ea5a3d8504",
+  "key": "temporary-lender",
+  "kind": "party",
+  "category": "role",
+  "label": "临时贷款银行",
+  "name": "Temporary Lender",
+  "contextRef": "6c3e61e2-92ed-4d3e-8707-15efb4e6ff72"
+}

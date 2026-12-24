@@ -1,0 +1,22 @@
+{
+  "type": "rule",
+  "id": "equipment-sales.arrears-after-default",
+  "label": "凭到期欠款发起清偿",
+  "description": "原到期核对显示未足额后方可发出单独清偿请求。",
+  "bindings": {
+    "r": {
+      "ref": "931e651b-6f12-4eee-bcb8-04742c60b935"
+    },
+    "q": {
+      "ref": "a8e1300e-b6c5-4050-9731-952118aa3b4f"
+    }
+  },
+  "expression": "r.underpaid_at_deadline && r.outstanding_fen > 0 && q.started_at > r.confirmed_at",
+  "resultType": "bool",
+  "trigger": {
+    "event": "before_emit",
+    "subjectRef": "a8e1300e-b6c5-4050-9731-952118aa3b4f"
+  },
+  "kind": "precondition",
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c"
+}
