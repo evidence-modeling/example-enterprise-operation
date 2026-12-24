@@ -93,34 +93,71 @@ test('收入与成本只在合格验收确认，利润来源为系统派生字�
   assert.equal(accepted.profit_fen, revenue - cost);
 });
 
-for (const full of [true, false]) {
-  test(full ? '全额收款与到期义务' : '部分回款、临时融资与关联清偿', t => {
+for (const flow of ['full-payment', 'split-payment', 'partial-payment']) {
+  test(flow, t => {
     const { book, cash } = delivery(t);
+    const full = flow !== 'partial-payment';
     const due = supplier.payable_fen + wages;
+    const request = card(flow, 'request');
+    const review = card(flow, 'review');
+    assert.equal(request.receivable_fen, revenue);
+    assert.equal(Date.parse(request.expired_at), deadline);
+    assert.equal(Date.parse(review.confirmed_at), deadline);
     const claim = collections({ request: 'sale', amount: revenue, deadline, book, account });
-    claim.receive({ forRequest: 'sale', receipt: '客户到账', occurred: deadline - 1, amount: full ? revenue : 40 * wan });
+    const steps = flow === 'split-payment' ? ['credit-one', 'credit-two'] : ['credit'];
+    for (const step of steps) {
+      const c = card(flow, step);
+      const posted = claim.receive({ forRequest: 'sale', receipt: c.bank_reference,
+        occurred: Date.parse(c.confirmed_at), amount: c.paid_fen });
+      if (step === 'credit-one') assert.equal(posted.status, 'open');
+    }
     const debt = claim.close(deadline);
     assert.equal(debt.status, full ? 'fulfilled' : 'breached');
     assert.equal(debt.outstanding, full ? 0 : 60 * wan);
-    const { opening, closing } = book.statement(account, deadline - 1, deadline + 1);
+    assert.equal(review.underpaid_at_deadline, !full);
+    assert.equal(review.outstanding_fen, debt.outstanding);
+    assert.equal(review.collected_fen, debt.received);
+    const { opening, closing } = book.statement(account, Date.parse(request.started_at), deadline + 1);
     assert.equal(opening.amount, 20 * wan);
-    assert.deepEqual(liquidity(closing.amount, supplier.payable_fen, wages), {
+    const actual = liquidity(closing.amount, supplier.payable_fen, wages);
+    assert.equal(review.cash_fen, actual.cash);
+    assert.equal(review.due_fen, actual.due);
+    assert.equal(review.funding_gap_fen, actual.shortfall);
+    assert.equal(review.can_cover_due_without_overdraft, full);
+    assert.deepEqual(actual, {
       cash: (full ? 120 : 60) * wan, due: 80 * wan,
       forecast: (full ? 40 : -20) * wan, shortfall: full ? 0 : 20 * wan,
     });
-    if (!full) {
+    if (full) {
+      assert.equal(cash('全额到账后的到期支付', deadline, -due), 40 * wan);
+    } else {
       assert.throws(() => cash('试付全部', deadline, -due), /Insufficient/);
-      assert.equal(cash('临时借款', deadline, 20 * wan), due);
-    }
-    cash('付货款', deadline, -supplier.payable_fen);
-    assert.equal(cash('付工资', deadline, -wages), full ? 40 * wan : 0);
-    if (!full) {
-      const occurred = deadline + 15 * day;
-      const credit = { forRequest: debt.settlement, receipt: '补款', occurred, amount: debt.outstanding };
-      assert.equal(claim.receive(credit).outstanding, 0);
+      const draw = card('bridge-financing.draw', 'credit');
+      const material = card('bridge-financing.materials', 'pay');
+      const salary = card('bridge-financing.payroll', 'pay');
+      const late = card('bridge-financing.arrears', 'credit');
+      const repayment = card('bridge-financing', 'repay');
+      assert.equal(draw.credited_fen, actual.shortfall);
+      assert.equal(cash(draw.bank_reference, Date.parse(draw.confirmed_at), draw.credited_fen), draw.cash_fen);
+      assert.equal(draw.cash_fen, due);
+      assert.equal(material.paid_fen, supplier.payable_fen);
+      assert.equal(salary.paid_fen, wages);
+      assert.equal(cash(material.bank_debit_reference, Date.parse(material.confirmed_at), -material.paid_fen), material.bridge_cash_fen);
+      assert.equal(cash(salary.payment_reference, Date.parse(salary.confirmed_at), -salary.paid_fen), salary.bridge_cash_fen);
+      assert.equal(salary.bridge_cash_fen, 0);
+      const occurred = Date.parse(late.confirmed_at);
+      assert.equal(occurred, deadline + 15 * day);
+      assert.equal(late.paid_fen, debt.outstanding);
+      const credit = { forRequest: debt.settlement, receipt: late.bank_reference, occurred, amount: late.paid_fen };
+      const settled = claim.receive(credit);
+      assert.equal(settled.outstanding, 0);
+      assert.equal(settled.status, 'breached');
       assert.throws(() => claim.receive(credit), /Already settled/);
-      assert.equal(cash('归还临时本金', occurred, -20 * wan), 40 * wan);
-      assert.throws(() => cash('归还临时本金', occurred, -20 * wan), /UNIQUE/);
+      assert.equal(repayment.paid_fen, draw.credited_fen);
+      const repay = () => cash(repayment.bank_reference, Date.parse(repayment.confirmed_at), -repayment.paid_fen);
+      assert.equal(repay(), repayment.cash_fen);
+      assert.equal(repayment.cash_fen, 40 * wan);
+      assert.throws(repay, /UNIQUE/);
     }
     assert.equal(revenue - cost, 20 * wan);
     assert.throws(() => cash('原借款到期试付', deadline + 16 * day, -loan.credited_fen), /Insufficient/);
