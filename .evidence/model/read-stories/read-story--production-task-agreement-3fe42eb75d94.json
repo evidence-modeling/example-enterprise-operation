@@ -1,0 +1,78 @@
+{
+  "type": "read_story",
+  "id": "read.production-task-agreement-3fe42eb75d94",
+  "title": "查阅整批领料、工时核薪与完工入库 · 内部生产任务约定",
+  "origin": "ai_derived",
+  "primaryContextRef": "199679a2-73ec-4607-8d90-3bfbdc568e43",
+  "prerequisites": [
+    {
+      "storyId": "production-task-agreement.batch"
+    }
+  ],
+  "steps": [
+    {
+      "id": "get-1",
+      "sequence": 1,
+      "actorRef": "6220e4e1-2a61-45be-8935-aa889a6fed1b",
+      "targetEntityRef": "108f34a7-ae90-41fe-a85e-6789f193b58b",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "production-task-agreement.batch#finish-request"
+    },
+    {
+      "id": "get-2",
+      "sequence": 2,
+      "actorRef": "555d3226-cad0-423c-99fd-5cdb44e7e3fb",
+      "targetEntityRef": "108f34a7-ae90-41fe-a85e-6789f193b58b",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "production-task-agreement.batch#finish-request"
+    },
+    {
+      "id": "get-3",
+      "sequence": 3,
+      "actorRef": "6220e4e1-2a61-45be-8935-aa889a6fed1b",
+      "targetEntityRef": "dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "production-task-agreement.batch#finish"
+    },
+    {
+      "id": "get-4",
+      "sequence": 4,
+      "actorRef": "555d3226-cad0-423c-99fd-5cdb44e7e3fb",
+      "targetEntityRef": "dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "production-task-agreement.batch#finish"
+    },
+    {
+      "id": "get-5",
+      "sequence": 5,
+      "actorRef": "6220e4e1-2a61-45be-8935-aa889a6fed1b",
+      "targetEntityRef": "108f34a7-ae90-41fe-a85e-6789f193b58b",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "production-task-agreement.batch#finish-request"
+    },
+    {
+      "id": "get-6",
+      "sequence": 6,
+      "actorRef": "555d3226-cad0-423c-99fd-5cdb44e7e3fb",
+      "targetEntityRef": "108f34a7-ae90-41fe-a85e-6789f193b58b",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "production-task-agreement.batch#finish-request"
+    },
+    {
+      "id": "get-7",
+      "sequence": 7,
+      "actorRef": "6220e4e1-2a61-45be-8935-aa889a6fed1b",
+      "targetEntityRef": "dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "production-task-agreement.batch#finish"
+    },
+    {
+      "id": "get-8",
+      "sequence": 8,
+      "actorRef": "555d3226-cad0-423c-99fd-5cdb44e7e3fb",
+      "targetEntityRef": "dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "production-task-agreement.batch#finish"
+    }
+  ]
+}

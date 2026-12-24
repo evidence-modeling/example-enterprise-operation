@@ -1,0 +1,67 @@
+{
+  "type": "entity",
+  "id": "4f60bc8b-a282-4c2d-837f-4ade3f168e31",
+  "key": "task-material-issue",
+  "kind": "fulfillment_confirmation",
+  "category": "evidence",
+  "label": "整批领料确认",
+  "name": "Material Issue Confirmation",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "stock_batch_id",
+      "label": "库存批次编号",
+      "meaning": "复用本笔验收入库的库存批次。",
+      "valueType": "id",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "reference",
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "attribute": "id"
+      }
+    },
+    {
+      "name": "issued_batches",
+      "label": "领料批数",
+      "meaning": "实际领用的整批数量。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "material_fen",
+      "label": "领料成本（分）",
+      "meaning": "沿用本批采购锁定签约价。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "reference",
+        "entityRef": "1b03c229-d8fc-45aa-8430-dee3f261cacc",
+        "attribute": "price_fen"
+      }
+    },
+    {
+      "name": "confirmed_at",
+      "label": "发生时间",
+      "meaning": "该凭证的业务发生时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence"
+    }
+  ],
+  "contextRef": "199679a2-73ec-4607-8d90-3bfbdc568e43",
+  "responsibleRoleRef": "6220e4e1-2a61-45be-8935-aa889a6fed1b",
+  "stage": "fulfillment"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "payroll-agreement.paid",
+  "description": "凭本笔全额实付凭证结清。",
+  "label": "工资实付结清",
+  "expression": "size(confirmations) == 1 && confirmations.all(c, c.paid_fen == request.payable_fen && size(c.payment_reference) > 0 && c.confirmed_at >= request.started_at)",
+  "type": "rule",
+  "kind": "completion",
+  "contextRef": "010c7771-cda1-497d-b9ea-9b76c83fff4f",
+  "resultType": "bool",
+  "trigger": {
+    "event": "on_emit",
+    "subjectRef": "0750238e-53af-4607-aa75-903b26a6ec76",
+    "requestRef": "302bf0b7-2f56-4159-a224-a1a3f4139269"
+  },
+  "bindings": {
+    "request": {
+      "ref": "302bf0b7-2f56-4159-a224-a1a3f4139269"
+    },
+    "confirmations": {
+      "ref": "0750238e-53af-4607-aa75-903b26a6ec76",
+      "cardinality": "many"
+    }
+  }
+}

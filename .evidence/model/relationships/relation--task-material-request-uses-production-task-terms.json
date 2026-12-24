@@ -1,0 +1,8 @@
+{
+  "type": "relationship",
+  "id": "relation.task-material-request-uses-production-task-terms",
+  "kind": "references",
+  "sourceRef": "eb8c09b1-4b01-4b77-9d60-4ff99f8bec44",
+  "targetRef": "f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91",
+  "label": "请求依据根合同"
+}

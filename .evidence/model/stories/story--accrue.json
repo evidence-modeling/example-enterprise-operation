@@ -1,0 +1,50 @@
+{
+  "type": "story",
+  "id": "payroll-agreement.accrue",
+  "title": "凭工时核定直接工资应付",
+  "kind": "primary",
+  "primaryContextRef": "010c7771-cda1-497d-b9ea-9b76c83fff4f",
+  "prerequisites": [
+    {
+      "storyId": "production-task-agreement.batch",
+      "stepId": "assess",
+      "alias": "production"
+    }
+  ],
+  "description": "模拟演练。员工凭同一内部生产任务的工时确认和直接工资核定请款。工资仍未付，与原料款同于2026年7月8日北京时间10时到期。",
+  "steps": [
+    {
+      "id": "sign",
+      "sequence": 1,
+      "actorRef": "85404c11-56ad-45ce-a119-dd1476045262",
+      "activity": "签署",
+      "workObjectRef": "5506b871-9077-4470-922c-318c08776eb0",
+      "targetActorRef": "52e74955-c091-4203-b4d2-815b4c643c67",
+      "asOf": "2026-06-09T08:00:00+08:00",
+      "basedOn": [],
+      "values": {
+        "wage_due_at": "2026-07-08T10:00:00+08:00"
+      },
+      "narration": "远山制造与员工签署《薪酬协议》。"
+    },
+    {
+      "id": "payable",
+      "sequence": 2,
+      "actorRef": "52e74955-c091-4203-b4d2-815b4c643c67",
+      "activity": "请款",
+      "workObjectRef": "302bf0b7-2f56-4159-a224-a1a3f4139269",
+      "targetActorRef": "85404c11-56ad-45ce-a119-dd1476045262",
+      "asOf": "2026-06-17T10:00:00+08:00",
+      "basedOn": [
+        "sign",
+        "production#hours",
+        "production#assess"
+      ],
+      "values": {},
+      "narration": "员工凭《工时确认》和《直接工资核定》请款。",
+      "expect": {
+        "$.payable_fen": 20000000
+      }
+    }
+  ]
+}

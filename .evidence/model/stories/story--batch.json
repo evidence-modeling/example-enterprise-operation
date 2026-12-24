@@ -1,0 +1,177 @@
+{
+  "type": "story",
+  "id": "production-task-agreement.batch",
+  "title": "整批领料、工时核薪与完工入库",
+  "kind": "primary",
+  "primaryContextRef": "199679a2-73ec-4607-8d90-3bfbdc568e43",
+  "prerequisites": [
+    {
+      "storyId": "materials-procurement.credit-purchase",
+      "stepId": "receive",
+      "alias": "materials"
+    }
+  ],
+  "description": "模拟演练。管理层和生产部门履行同一内部任务，采购签约价随实际验收入库批次流转，直接工资只核定一次。",
+  "steps": [
+    {
+      "id": "task",
+      "sequence": 1,
+      "actorRef": "555d3226-cad0-423c-99fd-5cdb44e7e3fb",
+      "activity": "签署",
+      "workObjectRef": "f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91",
+      "targetActorRef": "6220e4e1-2a61-45be-8935-aa889a6fed1b",
+      "asOf": "2026-06-09T08:30:00+08:00",
+      "basedOn": [],
+      "values": {
+        "task_number": "SIM-PROD-2026-06"
+      },
+      "narration": "管理层与生产部门签署《内部生产任务单》。"
+    },
+    {
+      "id": "issue-request",
+      "sequence": 2,
+      "actorRef": "555d3226-cad0-423c-99fd-5cdb44e7e3fb",
+      "activity": "下达",
+      "workObjectRef": "eb8c09b1-4b01-4b77-9d60-4ff99f8bec44",
+      "targetActorRef": "6220e4e1-2a61-45be-8935-aa889a6fed1b",
+      "asOf": "2026-06-09T08:45:00+08:00",
+      "basedOn": [
+        "task",
+        "materials#receive"
+      ],
+      "values": {
+        "expired_at": "2026-06-09T17:00:00+08:00"
+      },
+      "narration": "管理层凭《原料验收入库确认》下达领料请求。"
+    },
+    {
+      "id": "issue",
+      "sequence": 3,
+      "actorRef": "6220e4e1-2a61-45be-8935-aa889a6fed1b",
+      "activity": "领用",
+      "workObjectRef": "4f60bc8b-a282-4c2d-837f-4ade3f168e31",
+      "targetActorRef": "555d3226-cad0-423c-99fd-5cdb44e7e3fb",
+      "asOf": "2026-06-09T09:00:00+08:00",
+      "basedOn": [
+        "issue-request",
+        "materials#receive",
+        "materials#sign",
+        "materials#materials"
+      ],
+      "values": {
+        "issued_batches": 1
+      },
+      "narration": "生产部门凭《原料验收入库确认》领用整批原料。",
+      "expect": {
+        "$.material_fen": 60000000,
+        "$.stock_batch_id": "materials-2026-06"
+      }
+    },
+    {
+      "id": "hours-request",
+      "sequence": 4,
+      "actorRef": "6220e4e1-2a61-45be-8935-aa889a6fed1b",
+      "activity": "报工",
+      "workObjectRef": "a2bc1222-f4f1-4a78-b204-38b88ca2f2b1",
+      "targetActorRef": "555d3226-cad0-423c-99fd-5cdb44e7e3fb",
+      "asOf": "2026-06-14T15:00:00+08:00",
+      "basedOn": [
+        "task",
+        "issue"
+      ],
+      "values": {
+        "expired_at": "2026-06-14T17:00:00+08:00"
+      },
+      "narration": "生产部门提交《报工核实请求》。"
+    },
+    {
+      "id": "hours",
+      "sequence": 5,
+      "actorRef": "555d3226-cad0-423c-99fd-5cdb44e7e3fb",
+      "activity": "确认",
+      "workObjectRef": "74411016-da6f-4dff-a1e4-d0b15d50fd78",
+      "targetActorRef": "6220e4e1-2a61-45be-8935-aa889a6fed1b",
+      "asOf": "2026-06-14T16:00:00+08:00",
+      "basedOn": [
+        "hours-request"
+      ],
+      "values": {
+        "worked_hours": 40
+      },
+      "narration": "管理层签发《工时确认》。"
+    },
+    {
+      "id": "wage-request",
+      "sequence": 6,
+      "actorRef": "6220e4e1-2a61-45be-8935-aa889a6fed1b",
+      "activity": "申请",
+      "workObjectRef": "02c4c604-107b-49a7-9e6b-0a384c470c47",
+      "targetActorRef": "555d3226-cad0-423c-99fd-5cdb44e7e3fb",
+      "asOf": "2026-06-15T08:30:00+08:00",
+      "basedOn": [
+        "task",
+        "hours"
+      ],
+      "values": {
+        "expired_at": "2026-06-15T17:00:00+08:00"
+      },
+      "narration": "生产部门凭《工时确认》申请核薪。"
+    },
+    {
+      "id": "assess",
+      "sequence": 7,
+      "actorRef": "555d3226-cad0-423c-99fd-5cdb44e7e3fb",
+      "activity": "核定",
+      "workObjectRef": "6f3f5732-3d73-41dc-968c-4d1cade822c1",
+      "targetActorRef": "6220e4e1-2a61-45be-8935-aa889a6fed1b",
+      "asOf": "2026-06-15T09:00:00+08:00",
+      "basedOn": [
+        "wage-request",
+        "hours"
+      ],
+      "values": {
+        "wage_fen": 20000000
+      },
+      "narration": "管理层凭《工时确认》核定直接工资。"
+    },
+    {
+      "id": "finish-request",
+      "sequence": 8,
+      "actorRef": "555d3226-cad0-423c-99fd-5cdb44e7e3fb",
+      "activity": "发出",
+      "workObjectRef": "108f34a7-ae90-41fe-a85e-6789f193b58b",
+      "targetActorRef": "6220e4e1-2a61-45be-8935-aa889a6fed1b",
+      "asOf": "2026-06-16T09:00:00+08:00",
+      "basedOn": [
+        "task",
+        "issue",
+        "assess"
+      ],
+      "values": {
+        "expired_at": "2026-06-16T17:00:00+08:00"
+      },
+      "narration": "管理层发出《完工入库请求》。"
+    },
+    {
+      "id": "finish",
+      "sequence": 9,
+      "actorRef": "6220e4e1-2a61-45be-8935-aa889a6fed1b",
+      "activity": "确认",
+      "workObjectRef": "dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9",
+      "targetActorRef": "555d3226-cad0-423c-99fd-5cdb44e7e3fb",
+      "asOf": "2026-06-16T10:00:00+08:00",
+      "basedOn": [
+        "finish-request",
+        "issue",
+        "assess"
+      ],
+      "values": {
+        "finished_batches": 1
+      },
+      "narration": "生产部门凭《整批领料确认》和《直接工资核定》确认完工入库。",
+      "expect": {
+        "$.production_cost_fen": 80000000
+      }
+    }
+  ]
+}

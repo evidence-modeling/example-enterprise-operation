@@ -1,0 +1,41 @@
+{
+  "type": "entity",
+  "id": "6f3f5732-3d73-41dc-968c-4d1cade822c1",
+  "key": "task-wage-assessment",
+  "kind": "fulfillment_confirmation",
+  "category": "evidence",
+  "label": "直接工资核定",
+  "name": "Direct Wage Assessment",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "wage_fen",
+      "label": "核定直接工资（分）",
+      "meaning": "工时确认所对应的唯一直接工资。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "confirmed_at",
+      "label": "发生时间",
+      "meaning": "该凭证的业务发生时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence"
+    }
+  ],
+  "contextRef": "199679a2-73ec-4607-8d90-3bfbdc568e43",
+  "responsibleRoleRef": "555d3226-cad0-423c-99fd-5cdb44e7e3fb",
+  "stage": "fulfillment"
+}

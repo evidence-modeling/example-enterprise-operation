@@ -2,8 +2,8 @@
   "type": "dispute_playback",
   "id": "bank-borrowing.receipt-amount",
   "title": "放款50万元是否足额到账",
-  "challengerRole": "借款人",
-  "claim": "银行约定放款50万元，我方需要核对本单账户是否实收足额。",
+  "challengerRole": "远山制造",
+  "claim": "核对放款本金50000000分是否已足额记入原账户。",
   "fieldTarget": {
     "targetStepRef": {
       "storyId": "bank-borrowing.receipt",
@@ -20,17 +20,7 @@
       "evidenceLabel": "借款约定",
       "proofField": "principal_fen",
       "proofValue": 50000000,
-      "explanation": "建立本笔应放本金50万元的核对基准。"
-    },
-    {
-      "stepRef": {
-        "storyId": "bank-borrowing.receipt",
-        "stepId": "credit"
-      },
-      "evidenceLabel": "放款到账确认",
-      "proofField": "credit_reference",
-      "proofValue": "SIM-LOAN-001",
-      "explanation": "以本笔企业账户的模拟入账流水定位实收。"
+      "explanation": "该笔借款约定本金为50000000分。"
     },
     {
       "stepRef": {
@@ -40,9 +30,9 @@
       "evidenceLabel": "放款到账确认",
       "proofField": "credited_fen",
       "proofValue": 50000000,
-      "explanation": "本笔实收50万元，与原借款约定核齐。"
+      "explanation": "原账户同笔银行入账回执所对应的实收金额为50000000分，与借款本金一致。"
     }
   ],
-  "verdict": "演练中足额到账50万元，放款义务完成，原贷款本金仍待偿还。",
+  "verdict": "业务方已确认原贷款50万元按原账户银行入账回执足额到账。",
   "status": "pending_review"
 }

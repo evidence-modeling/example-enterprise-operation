@@ -1,0 +1,8 @@
+{
+  "type": "relationship",
+  "id": "relation.task-wage-request-uses-production-task-terms",
+  "kind": "references",
+  "sourceRef": "02c4c604-107b-49a7-9e6b-0a384c470c47",
+  "targetRef": "f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91",
+  "label": "请求依据根合同"
+}

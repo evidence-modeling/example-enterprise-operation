@@ -1,0 +1,12 @@
+{
+  "type": "entity",
+  "id": "199679a2-73ec-4607-8d90-3bfbdc568e43",
+  "key": "production-task-agreement",
+  "kind": "contract",
+  "category": "context",
+  "label": "内部生产任务约定",
+  "name": "Internal Production Task Agreement",
+  "rootRefs": [
+    "f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91"
+  ]
+}

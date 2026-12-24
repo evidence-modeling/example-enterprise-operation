@@ -1,0 +1,16 @@
+{
+  "type": "relationship",
+  "id": "relation.task-wage-assessment-references-task-wage-request",
+  "kind": "references",
+  "sourceRef": "6f3f5732-3d73-41dc-968c-4d1cade822c1",
+  "targetRef": "02c4c604-107b-49a7-9e6b-0a384c470c47",
+  "label": "确认引用所属请求",
+  "sourceCardinality": {
+    "min": 1,
+    "max": 1
+  },
+  "targetCardinality": {
+    "min": 1,
+    "max": 1
+  }
+}

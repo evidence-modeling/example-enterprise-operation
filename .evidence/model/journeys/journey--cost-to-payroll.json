@@ -1,0 +1,18 @@
+{
+  "type": "journey",
+  "id": "production-management.cost-to-payroll",
+  "title": "原料入库、生产成本与工资应付",
+  "rootStoryId": "payroll-agreement.accrue",
+  "prerequisiteBindings": [
+    {
+      "targetRef": "production",
+      "stepId": "finish"
+    },
+    {
+      "targetRef": "production-task-agreement.batch#materials",
+      "stepId": "payable"
+    }
+  ],
+  "roleBindings": [],
+  "description": "同一原料采购实例提供采购签约价、实际入库和原料应付。工资应付与完工成本共用同一生产任务的核薪结果。"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "entity",
+  "id": "010c7771-cda1-497d-b9ea-9b76c83fff4f",
+  "key": "payroll-agreement",
+  "kind": "contract",
+  "category": "context",
+  "label": "薪酬约定",
+  "name": "Payroll Agreement",
+  "rootRefs": [
+    "5506b871-9077-4470-922c-318c08776eb0"
+  ]
+}

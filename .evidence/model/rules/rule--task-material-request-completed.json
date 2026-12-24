@@ -1,0 +1,24 @@
+{
+  "type": "rule",
+  "id": "rule.task-material-request-completed",
+  "kind": "completion",
+  "trigger": {
+    "event": "on_emit",
+    "subjectRef": "4f60bc8b-a282-4c2d-837f-4ade3f168e31",
+    "requestRef": "eb8c09b1-4b01-4b77-9d60-4ff99f8bec44"
+  },
+  "label": "整批领料请求完成判断",
+  "description": "整批领料确认在请求有效期内形成时，整批领料请求履约完成。",
+  "contextRef": "199679a2-73ec-4607-8d90-3bfbdc568e43",
+  "bindings": {
+    "request": {
+      "ref": "eb8c09b1-4b01-4b77-9d60-4ff99f8bec44"
+    },
+    "confirmations": {
+      "ref": "4f60bc8b-a282-4c2d-837f-4ade3f168e31",
+      "cardinality": "many"
+    }
+  },
+  "expression": "confirmations.exists(c, c.confirmed_at >= request.started_at && c.confirmed_at <= request.expired_at)",
+  "resultType": "bool"
+}

@@ -1,0 +1,50 @@
+{
+  "type": "entity",
+  "id": "dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9",
+  "key": "task-finished-receipt",
+  "kind": "fulfillment_confirmation",
+  "category": "evidence",
+  "label": "完工入库确认",
+  "name": "Finished Goods Receipt",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "finished_batches",
+      "label": "完工入库批数",
+      "meaning": "实际完工入库的整批数量。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "production_cost_fen",
+      "label": "完工成本（分）",
+      "meaning": "同任务领料成本和唯一核定工资各计一次。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "derivedByRuleRef": "production-task.finished-cost"
+    },
+    {
+      "name": "confirmed_at",
+      "label": "发生时间",
+      "meaning": "该凭证的业务发生时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence"
+    }
+  ],
+  "contextRef": "199679a2-73ec-4607-8d90-3bfbdc568e43",
+  "responsibleRoleRef": "6220e4e1-2a61-45be-8935-aa889a6fed1b",
+  "stage": "fulfillment"
+}

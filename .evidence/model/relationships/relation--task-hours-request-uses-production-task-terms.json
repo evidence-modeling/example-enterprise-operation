@@ -1,0 +1,8 @@
+{
+  "type": "relationship",
+  "id": "relation.task-hours-request-uses-production-task-terms",
+  "kind": "references",
+  "sourceRef": "a2bc1222-f4f1-4a78-b204-38b88ca2f2b1",
+  "targetRef": "f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91",
+  "label": "请求依据根合同"
+}

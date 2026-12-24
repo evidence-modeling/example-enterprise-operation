@@ -1,0 +1,19 @@
+{
+  "type": "entity",
+  "id": "3fa4ff5f-8341-4f96-b05a-50647f96c185",
+  "key": "production-employee",
+  "kind": "party",
+  "category": "participant",
+  "label": "员工",
+  "name": "Production Employee",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    }
+  ],
+  "contextRef": "2b77342f-b08d-471e-8266-3b21ef21a80d"
+}

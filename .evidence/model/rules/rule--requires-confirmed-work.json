@@ -1,0 +1,22 @@
+{
+  "type": "rule",
+  "id": "payroll-agreement.requires-confirmed-work",
+  "label": "报工并核薪后确认应付",
+  "description": "依据已确认工时和唯一直接工资核定。",
+  "bindings": {
+    "hours": {
+      "ref": "74411016-da6f-4dff-a1e4-d0b15d50fd78"
+    },
+    "wage": {
+      "ref": "6f3f5732-3d73-41dc-968c-4d1cade822c1"
+    }
+  },
+  "expression": "hours.worked_hours > 0 && wage.wage_fen > 0",
+  "resultType": "bool",
+  "trigger": {
+    "event": "before_emit",
+    "subjectRef": "302bf0b7-2f56-4159-a224-a1a3f4139269"
+  },
+  "kind": "precondition",
+  "contextRef": "010c7771-cda1-497d-b9ea-9b76c83fff4f"
+}

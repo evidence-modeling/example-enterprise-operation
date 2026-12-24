@@ -1,0 +1,52 @@
+{
+  "type": "entity",
+  "id": "0750238e-53af-4607-aa75-903b26a6ec76",
+  "key": "payroll-wage-payment",
+  "kind": "fulfillment_confirmation",
+  "category": "evidence",
+  "label": "直接工资实付确认",
+  "name": "Wage Payment Confirmation",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "paid_fen",
+      "label": "工资实付（分）",
+      "meaning": "实际支付的整数分金额。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "payment_reference",
+      "label": "实付凭证编号",
+      "meaning": "本笔实际支付回执编号。",
+      "valueType": "string",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "confirmed_at",
+      "label": "发生时间",
+      "meaning": "该凭证的业务发生时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence"
+    }
+  ],
+  "contextRef": "010c7771-cda1-497d-b9ea-9b76c83fff4f",
+  "responsibleRoleRef": "85404c11-56ad-45ce-a119-dd1476045262",
+  "stage": "fulfillment"
+}

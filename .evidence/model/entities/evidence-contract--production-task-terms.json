@@ -1,0 +1,43 @@
+{
+  "type": "entity",
+  "id": "f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91",
+  "key": "production-task-terms",
+  "kind": "contract",
+  "category": "evidence",
+  "label": "内部生产任务单",
+  "name": "Production Task Terms",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "task_number",
+      "label": "任务单号",
+      "meaning": "远山制造内部生产任务编号。",
+      "valueType": "string",
+      "required": true,
+      "keyData": false
+    },
+    {
+      "name": "signed_at",
+      "label": "发生时间",
+      "meaning": "该凭证的业务发生时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence",
+      "source": {
+        "kind": "fact"
+      }
+    }
+  ],
+  "contextRef": "199679a2-73ec-4607-8d90-3bfbdc568e43",
+  "roleRefs": [
+    "555d3226-cad0-423c-99fd-5cdb44e7e3fb",
+    "6220e4e1-2a61-45be-8935-aa889a6fed1b"
+  ]
+}

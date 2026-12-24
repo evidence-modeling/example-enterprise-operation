@@ -1,0 +1,22 @@
+{
+  "type": "rule",
+  "id": "production-task.wage-after-hours",
+  "label": "工时确认后核薪",
+  "description": "依据已确认的正数工时核定直接工资。",
+  "bindings": {
+    "hours": {
+      "ref": "74411016-da6f-4dff-a1e4-d0b15d50fd78"
+    },
+    "wage": {
+      "ref": "6f3f5732-3d73-41dc-968c-4d1cade822c1"
+    }
+  },
+  "expression": "hours.confirmed_at <= wage.confirmed_at && hours.worked_hours > 0 && wage.wage_fen > 0",
+  "resultType": "bool",
+  "trigger": {
+    "event": "before_emit",
+    "subjectRef": "6f3f5732-3d73-41dc-968c-4d1cade822c1"
+  },
+  "kind": "precondition",
+  "contextRef": "199679a2-73ec-4607-8d90-3bfbdc568e43"
+}

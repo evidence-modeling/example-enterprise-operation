@@ -1,0 +1,10 @@
+{
+  "type": "entity",
+  "id": "52e74955-c091-4203-b4d2-815b4c643c67",
+  "key": "payroll-employee",
+  "kind": "party",
+  "category": "role",
+  "label": "员工",
+  "name": "Employee",
+  "contextRef": "010c7771-cda1-497d-b9ea-9b76c83fff4f"
+}

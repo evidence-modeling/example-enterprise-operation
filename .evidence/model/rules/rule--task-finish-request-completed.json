@@ -1,0 +1,24 @@
+{
+  "type": "rule",
+  "id": "rule.task-finish-request-completed",
+  "kind": "completion",
+  "trigger": {
+    "event": "on_emit",
+    "subjectRef": "dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9",
+    "requestRef": "108f34a7-ae90-41fe-a85e-6789f193b58b"
+  },
+  "label": "完工入库请求完成判断",
+  "description": "完工入库确认在请求有效期内形成时，完工入库请求履约完成。",
+  "contextRef": "199679a2-73ec-4607-8d90-3bfbdc568e43",
+  "bindings": {
+    "request": {
+      "ref": "108f34a7-ae90-41fe-a85e-6789f193b58b"
+    },
+    "confirmations": {
+      "ref": "dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9",
+      "cardinality": "many"
+    }
+  },
+  "expression": "confirmations.exists(c, c.confirmed_at >= request.started_at && c.confirmed_at <= request.expired_at)",
+  "resultType": "bool"
+}

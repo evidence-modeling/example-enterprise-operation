@@ -1,0 +1,8 @@
+{
+  "sourceRef": "3fa4ff5f-8341-4f96-b05a-50647f96c185",
+  "targetRef": "52e74955-c091-4203-b4d2-815b4c643c67",
+  "kind": "plays_role",
+  "label": "扮演员工",
+  "type": "relationship",
+  "id": "relation.production-employee-plays-role-payroll-employee"
+}

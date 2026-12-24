@@ -1,0 +1,10 @@
+{
+  "type": "entity",
+  "id": "555d3226-cad0-423c-99fd-5cdb44e7e3fb",
+  "key": "production-management-role",
+  "kind": "party",
+  "category": "role",
+  "label": "管理层",
+  "name": "Production Management Role",
+  "contextRef": "199679a2-73ec-4607-8d90-3bfbdc568e43"
+}

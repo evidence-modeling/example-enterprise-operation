@@ -1,0 +1,46 @@
+{
+  "type": "entity",
+  "id": "5506b871-9077-4470-922c-318c08776eb0",
+  "key": "payroll-terms",
+  "kind": "contract",
+  "category": "evidence",
+  "label": "薪酬协议",
+  "name": "Payroll Terms",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "wage_due_at",
+      "label": "工资应付到期时刻",
+      "meaning": "本笔直接工资于2026年7月8日北京时间10时到期。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "signed_at",
+      "label": "发生时间",
+      "meaning": "该凭证的业务发生时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence",
+      "source": {
+        "kind": "fact"
+      }
+    }
+  ],
+  "contextRef": "010c7771-cda1-497d-b9ea-9b76c83fff4f",
+  "roleRefs": [
+    "85404c11-56ad-45ce-a119-dd1476045262",
+    "52e74955-c091-4203-b4d2-815b4c643c67"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "relationship",
+  "id": "relation.task-finished-receipt-references-task-finish-request",
+  "kind": "references",
+  "sourceRef": "dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9",
+  "targetRef": "108f34a7-ae90-41fe-a85e-6789f193b58b",
+  "label": "确认引用所属请求",
+  "sourceCardinality": {
+    "min": 1,
+    "max": 1
+  },
+  "targetCardinality": {
+    "min": 1,
+    "max": 1
+  }
+}

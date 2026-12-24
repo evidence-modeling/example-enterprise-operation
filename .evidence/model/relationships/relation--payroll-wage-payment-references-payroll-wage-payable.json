@@ -1,0 +1,16 @@
+{
+  "type": "relationship",
+  "id": "relation.payroll-wage-payment-references-payroll-wage-payable",
+  "kind": "references",
+  "sourceRef": "0750238e-53af-4607-aa75-903b26a6ec76",
+  "targetRef": "302bf0b7-2f56-4159-a224-a1a3f4139269",
+  "label": "确认引用所属请求",
+  "sourceCardinality": {
+    "min": 1,
+    "max": 1
+  },
+  "targetCardinality": {
+    "min": 1,
+    "max": 1
+  }
+}

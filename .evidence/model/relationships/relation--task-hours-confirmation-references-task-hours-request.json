@@ -1,0 +1,16 @@
+{
+  "type": "relationship",
+  "id": "relation.task-hours-confirmation-references-task-hours-request",
+  "kind": "references",
+  "sourceRef": "74411016-da6f-4dff-a1e4-d0b15d50fd78",
+  "targetRef": "a2bc1222-f4f1-4a78-b204-38b88ca2f2b1",
+  "label": "确认引用所属请求",
+  "sourceCardinality": {
+    "min": 1,
+    "max": 1
+  },
+  "targetCardinality": {
+    "min": 1,
+    "max": 1
+  }
+}

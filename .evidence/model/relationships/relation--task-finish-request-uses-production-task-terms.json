@@ -1,0 +1,8 @@
+{
+  "type": "relationship",
+  "id": "relation.task-finish-request-uses-production-task-terms",
+  "kind": "references",
+  "sourceRef": "108f34a7-ae90-41fe-a85e-6789f193b58b",
+  "targetRef": "f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91",
+  "label": "请求依据根合同"
+}

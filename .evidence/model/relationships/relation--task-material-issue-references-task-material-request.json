@@ -1,0 +1,16 @@
+{
+  "type": "relationship",
+  "id": "relation.task-material-issue-references-task-material-request",
+  "kind": "references",
+  "sourceRef": "4f60bc8b-a282-4c2d-837f-4ade3f168e31",
+  "targetRef": "eb8c09b1-4b01-4b77-9d60-4ff99f8bec44",
+  "label": "确认引用所属请求",
+  "sourceCardinality": {
+    "min": 1,
+    "max": 1
+  },
+  "targetCardinality": {
+    "min": 1,
+    "max": 1
+  }
+}

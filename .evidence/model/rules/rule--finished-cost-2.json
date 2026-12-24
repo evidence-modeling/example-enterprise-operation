@@ -1,0 +1,22 @@
+{
+  "type": "rule",
+  "id": "production-task.finished-cost",
+  "label": "完工成本汇总",
+  "description": "同任务领料成本和唯一核定工资各计一次。",
+  "bindings": {
+    "issue": {
+      "ref": "4f60bc8b-a282-4c2d-837f-4ade3f168e31"
+    },
+    "wage": {
+      "ref": "6f3f5732-3d73-41dc-968c-4d1cade822c1"
+    }
+  },
+  "expression": "issue.material_fen + wage.wage_fen",
+  "kind": "derivation",
+  "resultType": "int",
+  "target": {
+    "entityRef": "dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9",
+    "attribute": "production_cost_fen"
+  },
+  "contextRef": "199679a2-73ec-4607-8d90-3bfbdc568e43"
+}

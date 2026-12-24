@@ -1,0 +1,22 @@
+{
+  "type": "rule",
+  "id": "production-task.issue-after-receipt",
+  "label": "验收入库后整批领料",
+  "description": "已有实际验收入库确认且整批数量一致才确认领料。",
+  "bindings": {
+    "issue": {
+      "ref": "4f60bc8b-a282-4c2d-837f-4ade3f168e31"
+    },
+    "receipt": {
+      "ref": "58fb574a-7a13-4116-9740-e6ce79655c38"
+    }
+  },
+  "expression": "receipt.confirmed_at <= issue.confirmed_at && size(receipt.warehouse_receipt_reference) > 0 && receipt.received_batches == 1 && issue.issued_batches == receipt.received_batches",
+  "resultType": "bool",
+  "trigger": {
+    "event": "before_emit",
+    "subjectRef": "4f60bc8b-a282-4c2d-837f-4ade3f168e31"
+  },
+  "kind": "precondition",
+  "contextRef": "199679a2-73ec-4607-8d90-3bfbdc568e43"
+}

@@ -1,0 +1,24 @@
+{
+  "type": "rule",
+  "id": "rule.task-wage-request-completed",
+  "kind": "completion",
+  "trigger": {
+    "event": "on_emit",
+    "subjectRef": "6f3f5732-3d73-41dc-968c-4d1cade822c1",
+    "requestRef": "02c4c604-107b-49a7-9e6b-0a384c470c47"
+  },
+  "label": "直接工资核定请求完成判断",
+  "description": "直接工资核定在请求有效期内形成时，直接工资核定请求履约完成。",
+  "contextRef": "199679a2-73ec-4607-8d90-3bfbdc568e43",
+  "bindings": {
+    "request": {
+      "ref": "02c4c604-107b-49a7-9e6b-0a384c470c47"
+    },
+    "confirmations": {
+      "ref": "6f3f5732-3d73-41dc-968c-4d1cade822c1",
+      "cardinality": "many"
+    }
+  },
+  "expression": "confirmations.exists(c, c.confirmed_at >= request.started_at && c.confirmed_at <= request.expired_at)",
+  "resultType": "bool"
+}

@@ -1,0 +1,78 @@
+{
+  "type": "read_story",
+  "id": "read.payroll-agreement-68f097c3d75f",
+  "title": "查阅凭工时核定直接工资应付 · 薪酬约定",
+  "origin": "ai_derived",
+  "primaryContextRef": "010c7771-cda1-497d-b9ea-9b76c83fff4f",
+  "prerequisites": [
+    {
+      "storyId": "payroll-agreement.accrue"
+    }
+  ],
+  "steps": [
+    {
+      "id": "get-1",
+      "sequence": 1,
+      "actorRef": "52e74955-c091-4203-b4d2-815b4c643c67",
+      "targetEntityRef": "5506b871-9077-4470-922c-318c08776eb0",
+      "readKind": "top_level_collection",
+      "sourceStepRef": "payroll-agreement.accrue#sign"
+    },
+    {
+      "id": "get-2",
+      "sequence": 2,
+      "actorRef": "85404c11-56ad-45ce-a119-dd1476045262",
+      "targetEntityRef": "5506b871-9077-4470-922c-318c08776eb0",
+      "readKind": "top_level_collection",
+      "sourceStepRef": "payroll-agreement.accrue#sign"
+    },
+    {
+      "id": "get-3",
+      "sequence": 3,
+      "actorRef": "52e74955-c091-4203-b4d2-815b4c643c67",
+      "targetEntityRef": "302bf0b7-2f56-4159-a224-a1a3f4139269",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "payroll-agreement.accrue#payable"
+    },
+    {
+      "id": "get-4",
+      "sequence": 4,
+      "actorRef": "85404c11-56ad-45ce-a119-dd1476045262",
+      "targetEntityRef": "302bf0b7-2f56-4159-a224-a1a3f4139269",
+      "readKind": "contextual_collection",
+      "sourceStepRef": "payroll-agreement.accrue#payable"
+    },
+    {
+      "id": "get-5",
+      "sequence": 5,
+      "actorRef": "52e74955-c091-4203-b4d2-815b4c643c67",
+      "targetEntityRef": "5506b871-9077-4470-922c-318c08776eb0",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "payroll-agreement.accrue#sign"
+    },
+    {
+      "id": "get-6",
+      "sequence": 6,
+      "actorRef": "85404c11-56ad-45ce-a119-dd1476045262",
+      "targetEntityRef": "5506b871-9077-4470-922c-318c08776eb0",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "payroll-agreement.accrue#sign"
+    },
+    {
+      "id": "get-7",
+      "sequence": 7,
+      "actorRef": "52e74955-c091-4203-b4d2-815b4c643c67",
+      "targetEntityRef": "302bf0b7-2f56-4159-a224-a1a3f4139269",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "payroll-agreement.accrue#payable"
+    },
+    {
+      "id": "get-8",
+      "sequence": 8,
+      "actorRef": "85404c11-56ad-45ce-a119-dd1476045262",
+      "targetEntityRef": "302bf0b7-2f56-4159-a224-a1a3f4139269",
+      "readKind": "canonical_detail",
+      "sourceStepRef": "payroll-agreement.accrue#payable"
+    }
+  ]
+}

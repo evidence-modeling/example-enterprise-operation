@@ -1,0 +1,8 @@
+{
+  "sourceRef": "108f34a7-ae90-41fe-a85e-6789f193b58b",
+  "targetRef": "4f60bc8b-a282-4c2d-837f-4ade3f168e31",
+  "kind": "references",
+  "label": "依据本任务整批领料",
+  "type": "relationship",
+  "id": "relation.task-finish-request-references-task-material-issue"
+}

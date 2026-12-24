@@ -1,0 +1,40 @@
+{
+  "type": "entity",
+  "id": "108f34a7-ae90-41fe-a85e-6789f193b58b",
+  "key": "task-finish-request",
+  "kind": "fulfillment_request",
+  "category": "evidence",
+  "label": "完工入库请求",
+  "name": "Finished Goods Receipt Request",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "started_at",
+      "label": "发起时间",
+      "meaning": "该凭证的业务发起时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "start"
+    },
+    {
+      "name": "expired_at",
+      "label": "截止时间",
+      "meaning": "本任务计划完工入库截止，演练取值。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "deadline"
+    }
+  ],
+  "contextRef": "199679a2-73ec-4607-8d90-3bfbdc568e43",
+  "responsibleRoleRef": "555d3226-cad0-423c-99fd-5cdb44e7e3fb",
+  "stage": "fulfillment",
+  "fulfillmentAction": "确认完工产品和入库成本"
+}

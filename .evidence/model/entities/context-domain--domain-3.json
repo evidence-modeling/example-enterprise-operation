@@ -1,0 +1,12 @@
+{
+  "type": "entity",
+  "id": "2b77342f-b08d-471e-8266-3b21ef21a80d",
+  "key": "payroll-agreement.domain",
+  "kind": "domain",
+  "category": "context",
+  "label": "薪酬约定的基础资料",
+  "name": "payroll-agreement.domain",
+  "rootRefs": [
+    "3fa4ff5f-8341-4f96-b05a-50647f96c185"
+  ]
+}

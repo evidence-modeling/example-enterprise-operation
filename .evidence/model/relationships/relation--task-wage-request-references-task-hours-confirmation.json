@@ -1,0 +1,8 @@
+{
+  "sourceRef": "02c4c604-107b-49a7-9e6b-0a384c470c47",
+  "targetRef": "74411016-da6f-4dff-a1e4-d0b15d50fd78",
+  "kind": "references",
+  "label": "依据本任务已确认工时",
+  "type": "relationship",
+  "id": "relation.task-wage-request-references-task-hours-confirmation"
+}

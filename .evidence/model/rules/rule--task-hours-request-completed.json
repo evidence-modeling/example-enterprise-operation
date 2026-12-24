@@ -1,0 +1,24 @@
+{
+  "type": "rule",
+  "id": "rule.task-hours-request-completed",
+  "kind": "completion",
+  "trigger": {
+    "event": "on_emit",
+    "subjectRef": "74411016-da6f-4dff-a1e4-d0b15d50fd78",
+    "requestRef": "a2bc1222-f4f1-4a78-b204-38b88ca2f2b1"
+  },
+  "label": "报工核实请求完成判断",
+  "description": "工时确认在请求有效期内形成时，报工核实请求履约完成。",
+  "contextRef": "199679a2-73ec-4607-8d90-3bfbdc568e43",
+  "bindings": {
+    "request": {
+      "ref": "a2bc1222-f4f1-4a78-b204-38b88ca2f2b1"
+    },
+    "confirmations": {
+      "ref": "74411016-da6f-4dff-a1e4-d0b15d50fd78",
+      "cardinality": "many"
+    }
+  },
+  "expression": "confirmations.exists(c, c.confirmed_at >= request.started_at && c.confirmed_at <= request.expired_at)",
+  "resultType": "bool"
+}

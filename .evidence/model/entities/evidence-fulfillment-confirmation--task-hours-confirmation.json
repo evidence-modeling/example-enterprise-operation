@@ -1,0 +1,41 @@
+{
+  "type": "entity",
+  "id": "74411016-da6f-4dff-a1e4-d0b15d50fd78",
+  "key": "task-hours-confirmation",
+  "kind": "fulfillment_confirmation",
+  "category": "evidence",
+  "label": "工时确认",
+  "name": "Work Hours Confirmation",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "worked_hours",
+      "label": "确认工时",
+      "meaning": "确认的实际报工整数小时。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "confirmed_at",
+      "label": "发生时间",
+      "meaning": "该凭证的业务发生时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence"
+    }
+  ],
+  "contextRef": "199679a2-73ec-4607-8d90-3bfbdc568e43",
+  "responsibleRoleRef": "555d3226-cad0-423c-99fd-5cdb44e7e3fb",
+  "stage": "fulfillment"
+}

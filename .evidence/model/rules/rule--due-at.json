@@ -1,0 +1,19 @@
+{
+  "type": "rule",
+  "id": "payroll-agreement.due-at",
+  "label": "沿用薪酬协议到期时刻",
+  "description": "本笔应付期限取对应薪酬协议。",
+  "bindings": {
+    "terms": {
+      "ref": "5506b871-9077-4470-922c-318c08776eb0"
+    }
+  },
+  "expression": "terms.wage_due_at",
+  "kind": "derivation",
+  "resultType": "timestamp",
+  "target": {
+    "entityRef": "302bf0b7-2f56-4159-a224-a1a3f4139269",
+    "attribute": "expired_at"
+  },
+  "contextRef": "010c7771-cda1-497d-b9ea-9b76c83fff4f"
+}
