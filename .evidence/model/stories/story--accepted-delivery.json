@@ -1,0 +1,127 @@
+{
+  "type": "story",
+  "id": "equipment-sales.accepted-delivery",
+  "title": "整批设备交付与客户验收",
+  "kind": "primary",
+  "primaryContextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+  "prerequisites": [
+    {
+      "storyId": "equipment-procurement.cash-purchase",
+      "stepId": "pay",
+      "alias": "equipment"
+    },
+    {
+      "storyId": "production-task-agreement.batch",
+      "stepId": "finish",
+      "alias": "production"
+    },
+    {
+      "storyId": "payroll-agreement.accrue",
+      "stepId": "payable",
+      "alias": "payroll"
+    }
+  ],
+  "description": "2026年6月模拟演练。签约锁定100万元，完工入库后交付一批，客户合格验收时确认收入、结转成本并派生利润，客户尚未付款。计划截止时间仅供演练。",
+  "fixtures": [
+    {
+      "id": "sales-batch",
+      "workObjectRef": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+      "values": {
+        "id": "finished-equipment-2026-06"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "sign",
+      "sequence": 1,
+      "actorRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
+      "activity": "签署",
+      "workObjectRef": "149562a2-f52c-4721-92d7-c77f54cdedda",
+      "targetActorRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
+      "asOf": "2026-06-18T09:00:00+08:00",
+      "basedOn": [
+        "sales-batch"
+      ],
+      "values": {
+        "price_fen": 100000000
+      },
+      "narration": "远山制造与客户签署《整批设备销售协议》。"
+    },
+    {
+      "id": "request-delivery",
+      "sequence": 2,
+      "actorRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
+      "activity": "请求",
+      "workObjectRef": "571e4161-6c21-488e-b247-e3d8e7bdacdf",
+      "targetActorRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
+      "asOf": "2026-06-20T08:30:00+08:00",
+      "basedOn": [
+        "sign"
+      ],
+      "values": {
+        "expired_at": "2026-06-20T17:00:00+08:00"
+      },
+      "narration": "客户按销售协议请求交付整批设备。"
+    },
+    {
+      "id": "deliver",
+      "sequence": 3,
+      "actorRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
+      "activity": "交付",
+      "workObjectRef": "2dcc443d-af81-4614-9489-9c92d017a9d1",
+      "targetActorRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
+      "asOf": "2026-06-20T09:00:00+08:00",
+      "basedOn": [
+        "request-delivery",
+        "production#finish"
+      ],
+      "values": {
+        "delivered_batches": 1
+      },
+      "narration": "远山制造凭《完工入库确认》向客户交付一批设备。"
+    },
+    {
+      "id": "request-acceptance",
+      "sequence": 4,
+      "actorRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
+      "activity": "提请验收",
+      "workObjectRef": "5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c",
+      "targetActorRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
+      "asOf": "2026-06-20T09:15:00+08:00",
+      "basedOn": [
+        "sign",
+        "deliver"
+      ],
+      "values": {
+        "expired_at": "2026-06-20T17:00:00+08:00"
+      },
+      "narration": "远山制造凭《整批设备交付确认》请客户验收。"
+    },
+    {
+      "id": "accept",
+      "sequence": 5,
+      "actorRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
+      "activity": "验收",
+      "workObjectRef": "a629a41e-66b1-4c65-87c8-0f2516408299",
+      "targetActorRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
+      "asOf": "2026-06-20T10:00:00+08:00",
+      "basedOn": [
+        "request-acceptance",
+        "deliver",
+        "sign",
+        "production#finish"
+      ],
+      "values": {
+        "accepted": true
+      },
+      "narration": "客户签发《客户合格验收确认》，完成整批设备验收。",
+      "expect": {
+        "$.confirmed_at": "2026-06-20T10:00:00+08:00",
+        "$.revenue_fen": 100000000,
+        "$.cost_fen": 80000000,
+        "$.profit_fen": 20000000
+      }
+    }
+  ]
+}

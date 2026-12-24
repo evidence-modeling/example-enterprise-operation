@@ -1,0 +1,16 @@
+{
+  "sourceRef": "5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c",
+  "targetRef": "2dcc443d-af81-4614-9489-9c92d017a9d1",
+  "kind": "references",
+  "label": "业务关联",
+  "sourceCardinality": {
+    "min": 0,
+    "max": 1
+  },
+  "targetCardinality": {
+    "min": 1,
+    "max": 1
+  },
+  "type": "relationship",
+  "id": "relation.equipment-sales-acceptance-request-references-equipment-sales-delivery"
+}

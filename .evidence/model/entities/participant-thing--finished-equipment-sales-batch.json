@@ -1,0 +1,19 @@
+{
+  "type": "entity",
+  "id": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+  "key": "finished-equipment-sales-batch",
+  "kind": "thing",
+  "category": "participant",
+  "label": "完工设备整批",
+  "name": "Finished Equipment Batch",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    }
+  ],
+  "contextRef": "d99fa3bb-324b-4d60-b1dd-1d96de2fdb75"
+}

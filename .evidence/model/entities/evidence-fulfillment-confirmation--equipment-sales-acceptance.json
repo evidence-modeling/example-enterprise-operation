@@ -1,0 +1,94 @@
+{
+  "type": "entity",
+  "id": "a629a41e-66b1-4c65-87c8-0f2516408299",
+  "key": "equipment-sales-acceptance",
+  "kind": "fulfillment_confirmation",
+  "category": "evidence",
+  "label": "客户合格验收确认",
+  "name": "Customer Equipment Acceptance",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "accepted",
+      "label": "客户验收合格",
+      "meaning": "客户签发的本批合格验收结论，拒收时不得形成合格验收。",
+      "valueType": "bool",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "contract_price_fen",
+      "label": "本笔合同价（分）",
+      "meaning": "本销售协议的锁定整批价。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "reference",
+        "entityRef": "149562a2-f52c-4721-92d7-c77f54cdedda",
+        "attribute": "price_fen"
+      }
+    },
+    {
+      "name": "finished_cost_fen",
+      "label": "本批完工成本（分）",
+      "meaning": "沿用交付对应的完工入库成本。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "reference",
+        "entityRef": "dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9",
+        "attribute": "production_cost_fen"
+      }
+    },
+    {
+      "name": "revenue_fen",
+      "label": "确认收入（分）",
+      "meaning": "客户合格验收时按合同总价确认的收入。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "derivedByRuleRef": "equipment-sales.revenue"
+    },
+    {
+      "name": "cost_fen",
+      "label": "结转成本（分）",
+      "meaning": "客户合格验收时按本批完工成本结转的成本。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "derivedByRuleRef": "equipment-sales.cost"
+    },
+    {
+      "name": "profit_fen",
+      "label": "销售利润（分）",
+      "meaning": "验收确认收入减结转成本，口径不含税费、折旧、利息。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "derivedByRuleRef": "equipment-sales.profit"
+    },
+    {
+      "name": "confirmed_at",
+      "label": "发生时间",
+      "meaning": "该凭证的业务发生时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence"
+    }
+  ],
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+  "responsibleRoleRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
+  "stage": "fulfillment"
+}

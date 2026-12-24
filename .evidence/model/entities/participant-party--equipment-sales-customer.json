@@ -1,0 +1,19 @@
+{
+  "type": "entity",
+  "id": "2779b2c7-3bfa-43fc-af2d-990c13a27872",
+  "key": "equipment-sales-customer",
+  "kind": "party",
+  "category": "participant",
+  "label": "客户",
+  "name": "Customer",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    }
+  ],
+  "contextRef": "d99fa3bb-324b-4d60-b1dd-1d96de2fdb75"
+}

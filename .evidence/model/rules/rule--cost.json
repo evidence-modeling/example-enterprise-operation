@@ -1,0 +1,19 @@
+{
+  "type": "rule",
+  "id": "equipment-sales.cost",
+  "label": "验收结转成本",
+  "description": "按验收凭证引用的本批完工成本结转。",
+  "bindings": {
+    "acceptance": {
+      "ref": "a629a41e-66b1-4c65-87c8-0f2516408299"
+    }
+  },
+  "expression": "acceptance.finished_cost_fen",
+  "kind": "derivation",
+  "resultType": "int",
+  "target": {
+    "entityRef": "a629a41e-66b1-4c65-87c8-0f2516408299",
+    "attribute": "cost_fen"
+  },
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "relationship",
+  "id": "relation.equipment-sales-acceptance-request-uses-equipment-sales-terms",
+  "kind": "references",
+  "sourceRef": "5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c",
+  "targetRef": "149562a2-f52c-4721-92d7-c77f54cdedda",
+  "label": "请求依据根合同",
+  "sourceCardinality": {
+    "min": 0,
+    "max": 1
+  },
+  "targetCardinality": {
+    "min": 1,
+    "max": 1
+  }
+}

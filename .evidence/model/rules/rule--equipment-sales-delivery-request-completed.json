@@ -1,0 +1,24 @@
+{
+  "type": "rule",
+  "id": "rule.equipment-sales-delivery-request-completed",
+  "kind": "completion",
+  "trigger": {
+    "event": "on_emit",
+    "subjectRef": "2dcc443d-af81-4614-9489-9c92d017a9d1",
+    "requestRef": "571e4161-6c21-488e-b247-e3d8e7bdacdf"
+  },
+  "label": "整批设备交付请求完成判断",
+  "description": "整批设备交付确认在请求有效期内形成时，整批设备交付请求履约完成。",
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+  "bindings": {
+    "request": {
+      "ref": "571e4161-6c21-488e-b247-e3d8e7bdacdf"
+    },
+    "confirmations": {
+      "ref": "2dcc443d-af81-4614-9489-9c92d017a9d1",
+      "cardinality": "many"
+    }
+  },
+  "expression": "confirmations.exists(c, c.confirmed_at >= request.started_at && c.confirmed_at <= request.expired_at)",
+  "resultType": "bool"
+}

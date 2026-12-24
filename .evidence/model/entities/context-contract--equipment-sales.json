@@ -1,0 +1,12 @@
+{
+  "type": "entity",
+  "id": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+  "key": "equipment-sales",
+  "kind": "contract",
+  "category": "context",
+  "label": "整批设备销售约定",
+  "name": "Finished Equipment Sale",
+  "rootRefs": [
+    "149562a2-f52c-4721-92d7-c77f54cdedda"
+  ]
+}

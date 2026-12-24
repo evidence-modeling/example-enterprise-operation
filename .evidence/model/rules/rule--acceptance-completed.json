@@ -1,0 +1,24 @@
+{
+  "id": "equipment-sales.acceptance-completed",
+  "description": "仅合格验收能够完成客户验收请求。",
+  "label": "客户完成合格验收",
+  "expression": "confirmations.exists(c, c.accepted && c.confirmed_at >= request.started_at)",
+  "type": "rule",
+  "kind": "completion",
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+  "resultType": "bool",
+  "trigger": {
+    "event": "on_emit",
+    "subjectRef": "a629a41e-66b1-4c65-87c8-0f2516408299",
+    "requestRef": "5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c"
+  },
+  "bindings": {
+    "request": {
+      "ref": "5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c"
+    },
+    "confirmations": {
+      "ref": "a629a41e-66b1-4c65-87c8-0f2516408299",
+      "cardinality": "many"
+    }
+  }
+}

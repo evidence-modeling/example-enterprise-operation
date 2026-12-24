@@ -1,0 +1,22 @@
+{
+  "type": "rule",
+  "id": "equipment-sales.delivery-after-production",
+  "label": "完工入库后方可整批交付",
+  "description": "实际完工入库后，才可交付对应的一整批。",
+  "bindings": {
+    "delivery": {
+      "ref": "2dcc443d-af81-4614-9489-9c92d017a9d1"
+    },
+    "finished": {
+      "ref": "dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9"
+    }
+  },
+  "expression": "finished.confirmed_at <= delivery.confirmed_at && finished.finished_batches == 1 && delivery.delivered_batches == finished.finished_batches",
+  "resultType": "bool",
+  "trigger": {
+    "event": "before_emit",
+    "subjectRef": "2dcc443d-af81-4614-9489-9c92d017a9d1"
+  },
+  "kind": "precondition",
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c"
+}

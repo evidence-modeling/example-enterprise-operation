@@ -1,0 +1,8 @@
+{
+  "sourceRef": "2779b2c7-3bfa-43fc-af2d-990c13a27872",
+  "targetRef": "5100af53-f0fd-4854-8d43-2374fc8b6906",
+  "kind": "plays_role",
+  "label": "扮演购买方",
+  "type": "relationship",
+  "id": "relation.equipment-sales-customer-plays-role-equipment-sales-buyer"
+}

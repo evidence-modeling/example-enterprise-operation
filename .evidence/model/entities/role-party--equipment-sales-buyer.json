@@ -1,0 +1,10 @@
+{
+  "type": "entity",
+  "id": "5100af53-f0fd-4854-8d43-2374fc8b6906",
+  "key": "equipment-sales-buyer",
+  "kind": "party",
+  "category": "role",
+  "label": "购买方",
+  "name": "Buyer",
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c"
+}

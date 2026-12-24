@@ -1,0 +1,13 @@
+{
+  "type": "entity",
+  "id": "d99fa3bb-324b-4d60-b1dd-1d96de2fdb75",
+  "key": "equipment-sales.domain",
+  "kind": "domain",
+  "category": "context",
+  "label": "整批设备销售约定的基础资料",
+  "name": "equipment-sales.domain",
+  "rootRefs": [
+    "2779b2c7-3bfa-43fc-af2d-990c13a27872",
+    "50065e3f-2c40-442a-bb76-06c49ddb2230"
+  ]
+}

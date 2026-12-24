@@ -1,0 +1,16 @@
+{
+  "type": "relationship",
+  "id": "relation.equipment-sales-delivery-references-equipment-sales-delivery-request",
+  "kind": "references",
+  "sourceRef": "2dcc443d-af81-4614-9489-9c92d017a9d1",
+  "targetRef": "571e4161-6c21-488e-b247-e3d8e7bdacdf",
+  "label": "确认引用所属请求",
+  "sourceCardinality": {
+    "min": 1,
+    "max": 1
+  },
+  "targetCardinality": {
+    "min": 1,
+    "max": 1
+  }
+}

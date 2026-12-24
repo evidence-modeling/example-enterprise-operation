@@ -1,0 +1,36 @@
+{
+  "type": "rule",
+  "id": "equipment-sales.acceptance-after-delivery",
+  "label": "整批交付后方可合格验收",
+  "description": "客户仅可对本笔已交付并与完工入库凭证一致的一批设备确认合格；拒收不得产生验收凭证。",
+  "bindings": {
+    "delivery": {
+      "ref": "2dcc443d-af81-4614-9489-9c92d017a9d1"
+    },
+    "acceptance": {
+      "ref": "a629a41e-66b1-4c65-87c8-0f2516408299"
+    },
+    "finished": {
+      "ref": "dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9"
+    }
+  },
+  "expression": "acceptance.accepted && delivery.confirmed_at <= acceptance.confirmed_at && delivery.delivered_batches == 1 && delivery.production_receipt_id == finished.id",
+  "resultType": "bool",
+  "trigger": {
+    "event": "before_emit",
+    "subjectRef": "a629a41e-66b1-4c65-87c8-0f2516408299"
+  },
+  "kind": "precondition",
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+  "counterexamples": [
+    {
+      "id": "customer-rejects-batch",
+      "title": "客户拒收整批设备",
+      "storyId": "equipment-sales.accepted-delivery",
+      "atStepId": "accept",
+      "inputs": {
+        "accepted": false
+      }
+    }
+  ]
+}

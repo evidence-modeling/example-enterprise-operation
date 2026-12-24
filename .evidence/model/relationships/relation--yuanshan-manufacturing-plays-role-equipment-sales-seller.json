@@ -1,0 +1,8 @@
+{
+  "sourceRef": "16a83d81-771c-4293-9ce9-5a5fd5379b62",
+  "targetRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
+  "kind": "plays_role",
+  "label": "扮演销售方",
+  "type": "relationship",
+  "id": "relation.yuanshan-manufacturing-plays-role-equipment-sales-seller"
+}

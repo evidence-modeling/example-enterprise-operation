@@ -1,0 +1,19 @@
+{
+  "type": "rule",
+  "id": "equipment-sales.fixed-price",
+  "label": "整批销售锁定价",
+  "description": "本约定整批一批价款人民币100万元。",
+  "bindings": {
+    "terms": {
+      "ref": "149562a2-f52c-4721-92d7-c77f54cdedda"
+    }
+  },
+  "expression": "terms.price_fen == 100000000",
+  "resultType": "bool",
+  "trigger": {
+    "event": "on_emit",
+    "subjectRef": "149562a2-f52c-4721-92d7-c77f54cdedda"
+  },
+  "kind": "invariant",
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c"
+}

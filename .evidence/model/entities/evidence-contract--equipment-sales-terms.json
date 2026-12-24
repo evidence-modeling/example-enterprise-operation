@@ -1,0 +1,46 @@
+{
+  "type": "entity",
+  "id": "149562a2-f52c-4721-92d7-c77f54cdedda",
+  "key": "equipment-sales-terms",
+  "kind": "contract",
+  "category": "evidence",
+  "label": "整批设备销售协议",
+  "name": "Finished Equipment Sale Terms",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "price_fen",
+      "label": "合同总价（分）",
+      "meaning": "整批一批设备的锁定总价为人民币100万元，签约仅形成合同条款，客户合格验收确认收入。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "signed_at",
+      "label": "发生时间",
+      "meaning": "该凭证的业务发生时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence",
+      "source": {
+        "kind": "fact"
+      }
+    }
+  ],
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+  "roleRefs": [
+    "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
+    "5100af53-f0fd-4854-8d43-2374fc8b6906"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "entity",
+  "id": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
+  "key": "equipment-sales-seller",
+  "kind": "party",
+  "category": "role",
+  "label": "销售方",
+  "name": "Seller",
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c"
+}

@@ -1,0 +1,40 @@
+{
+  "type": "entity",
+  "id": "5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c",
+  "key": "equipment-sales-acceptance-request",
+  "kind": "fulfillment_request",
+  "category": "evidence",
+  "label": "客户验收请求",
+  "name": "Customer Acceptance Request",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "started_at",
+      "label": "发起时间",
+      "meaning": "该凭证的业务发起时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "start"
+    },
+    {
+      "name": "expired_at",
+      "label": "截止时间",
+      "meaning": "本次客户验收的计划截止时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "deadline"
+    }
+  ],
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c",
+  "responsibleRoleRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616",
+  "stage": "fulfillment",
+  "fulfillmentAction": "请客户验收本合同已交付的一批设备"
+}

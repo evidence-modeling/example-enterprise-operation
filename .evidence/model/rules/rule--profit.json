@@ -1,0 +1,19 @@
+{
+  "type": "rule",
+  "id": "equipment-sales.profit",
+  "label": "验收确认销售利润",
+  "description": "以同一验收记录的合同价减本批完工成本。",
+  "bindings": {
+    "acceptance": {
+      "ref": "a629a41e-66b1-4c65-87c8-0f2516408299"
+    }
+  },
+  "expression": "acceptance.contract_price_fen - acceptance.finished_cost_fen",
+  "kind": "derivation",
+  "resultType": "int",
+  "target": {
+    "entityRef": "a629a41e-66b1-4c65-87c8-0f2516408299",
+    "attribute": "profit_fen"
+  },
+  "contextRef": "64f7ca0a-8f97-460d-a92e-b703fad1185c"
+}
