@@ -1,0 +1,40 @@
+meta {
+  name: financial-accounting.acceptance-to-receipt__domain__post-revenue__request-preconditionFailed#reject
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{host}}/yuanshan-cny-ledgers/{{capture_99_2_1}}/accounting-vouchers/{{capture_99_4_1}}/accounting-posting
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  If-Match: "stale"
+  Authorization: Bearer {{auth_primary_3257c2687fa6d628}}
+  x-evidence-asof: {{asOf_14}}
+}
+
+body:json {
+  {
+    "reviewed_at": "2026-06-20T10:02:00+08:00"
+  }
+}
+
+assert {
+  res.status: eq 412
+  res.body?.code: eq "request.preconditionFailed"
+  res.body?.status: eq 412
+  res.body?.type: eq "https://evidence.local/problems/request.preconditionFailed"
+}
+
+tests {
+  evidenceChecks.response(412, {"previousEtag":"etag_99_4","stale":true});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

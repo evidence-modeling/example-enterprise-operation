@@ -1,5 +1,5 @@
 meta {
-  name: production/materials#payable
+  name: materials#payable
   type: http
   seq: 28
 }
@@ -13,7 +13,7 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_b02dbdb041994f87}}
-  x-evidence-asof: {{asOf_19}}
+  x-evidence-asof: {{asOf_26}}
 }
 
 body:json {
@@ -21,8 +21,8 @@ body:json {
 }
 
 vars:post-response {
-  identity_20_28: res.body?.id
-  collection_20_28: req.getUrl()
+  identity_21_28: res.body?.id
+  collection_21_28: req.getUrl()
 }
 
 assert {
@@ -32,7 +32,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_20_26", "address_20_26_1", "ev:request-materials-payable", null, {"contractId":"capture_20_23_1"});
+  globalThis.followEvidenceLink("address_21_26", "address_21_26_1", "ev:request-materials-payable", null, {"contractId":"capture_21_23_1"});
 }
 
 tests {

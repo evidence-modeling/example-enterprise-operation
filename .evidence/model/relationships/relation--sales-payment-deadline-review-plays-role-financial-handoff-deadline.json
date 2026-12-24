@@ -1,0 +1,8 @@
+{
+  "sourceRef": "931e651b-6f12-4eee-bcb8-04742c60b935",
+  "targetRef": "02a48754-5983-47da-b25b-70f66b2b9b8e",
+  "kind": "plays_role",
+  "label": "扮演到期回款核对依据",
+  "type": "relationship",
+  "id": "relation.sales-payment-deadline-review-plays-role-financial-handoff-deadline"
+}

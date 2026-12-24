@@ -1,5 +1,5 @@
 meta {
-  name: sale/payroll/production#task
+  name: payment/sale/payroll/production#task
   type: http
   seq: 124
 }
@@ -13,7 +13,7 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_03b0c095155fa68b}}
-  x-evidence-asof: {{asOf_20}}
+  x-evidence-asof: {{asOf_27}}
 }
 
 body:json {
@@ -23,13 +23,13 @@ body:json {
 }
 
 vars:post-response {
-  capture_37_124_1: res.body?.id
-  address_37_124: req.getUrl()
-  address_37_124_1: res.body?._links?.["ev:request-task-material-request"]
-  address_37_124_2: res.headers.location
-  address_37_124_3: res.body?._links?.["ev:request-task-finish-request"]
-  identity_37_124: res.body?.id
-  collection_37_124: req.getUrl()
+  capture_38_124_1: res.body?.id
+  address_38_124: req.getUrl()
+  address_38_124_1: res.body?._links?.["ev:request-task-material-request"]
+  address_38_124_2: res.headers.location
+  address_38_124_3: res.body?._links?.["ev:request-task-finish-request"]
+  identity_38_124: res.body?.id
+  collection_38_124: req.getUrl()
 }
 
 assert {

@@ -1,5 +1,5 @@
 meta {
-  name: payroll#sign
+  name: payment/payroll#sign
   type: http
   seq: 184
 }
@@ -13,7 +13,7 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_f9a29a72ecff4517}}
-  x-evidence-asof: {{asOf_29}}
+  x-evidence-asof: {{asOf_36}}
 }
 
 body:json {
@@ -23,10 +23,10 @@ body:json {
 }
 
 vars:post-response {
-  capture_35_184_1: res.body?.id
-  address_35_184: req.getUrl()
-  address_35_184_1: res.headers.location
-  identity_35_184: res.body?.id
+  capture_36_184_1: res.body?.id
+  address_36_184: req.getUrl()
+  address_36_184_1: res.headers.location
+  identity_36_184: res.body?.id
 }
 
 assert {

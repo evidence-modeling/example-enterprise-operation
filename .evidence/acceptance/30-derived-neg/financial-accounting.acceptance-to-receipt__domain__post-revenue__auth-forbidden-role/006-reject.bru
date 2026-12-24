@@ -1,0 +1,40 @@
+meta {
+  name: financial-accounting.acceptance-to-receipt__domain__post-revenue__auth-forbidden-role#reject
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{host}}/yuanshan-cny-ledgers/{{capture_114_2_1}}/accounting-vouchers/{{capture_114_4_1}}/accounting-posting
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  If-Match: {{etag_114_5}}
+  Authorization: Bearer {{auth_primary_20ace33fd453d6db}}
+  x-evidence-asof: {{asOf_14}}
+}
+
+body:json {
+  {
+    "reviewed_at": "2026-06-20T10:02:00+08:00"
+  }
+}
+
+assert {
+  res.status: eq 403
+  res.body?.code: eq "role.forbidden"
+  res.body?.status: eq 403
+  res.body?.type: eq "https://evidence.local/problems/role.forbidden"
+}
+
+tests {
+  evidenceChecks.response(403, {"previousEtag":"etag_114_5"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

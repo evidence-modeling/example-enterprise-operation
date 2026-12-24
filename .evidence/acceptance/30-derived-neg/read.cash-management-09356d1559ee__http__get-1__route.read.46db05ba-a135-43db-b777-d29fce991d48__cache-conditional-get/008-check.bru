@@ -5,14 +5,14 @@ meta {
 }
 
 get {
-  url: {{host}}/corporate-bank-accounts/{{capture_114_1_1}}
+  url: {{host}}/corporate-bank-accounts/{{capture_135_1_1}}
   body: none
   auth: none
 }
 
 headers {
   Content-Type: application/json
-  If-None-Match: {{conditional_etag_114_7}}
+  If-None-Match: {{conditional_etag_135_7}}
   Authorization: Bearer {{auth_primary_175415e6203a7131}}
   x-evidence-asof: {{asOf_3}}
 }
@@ -22,7 +22,7 @@ assert {
 }
 
 tests {
-  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_114_7"});
+  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_135_7"});
 }
 
 settings {

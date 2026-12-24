@@ -1,0 +1,40 @@
+meta {
+  name: payment#credit#discover
+  type: http
+  seq: 198
+}
+
+get {
+  url: {{host}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
+  x-evidence-asof: {{asOf_45}}
+}
+
+vars:post-response {
+  address_356_198: req.getUrl()
+  address_356_198_1: res.body?._links?.["ev:confirm-sales-payment-credit"]
+}
+
+assert {
+  res.status: eq 200
+  res.body?.requestState: eq "open"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_356_197", "address_356_197_1", null);
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self","curies","ev:confirmations","ev:contract","ev:confirm-sales-payment-credit","ev:confirm-sales-payment-deadline-review"],"curieHref":"https://evidence.local/rels/{rel}"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

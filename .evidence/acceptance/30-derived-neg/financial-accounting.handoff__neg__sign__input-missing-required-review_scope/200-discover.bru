@@ -1,0 +1,40 @@
+meta {
+  name: payment#review#discover
+  type: http
+  seq: 200
+}
+
+get {
+  url: {{host}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
+  x-evidence-asof: {{asOf_44}}
+}
+
+vars:post-response {
+  address_333_200: req.getUrl()
+  address_333_200_1: res.body?._links?.["ev:confirm-sales-payment-deadline-review"]
+}
+
+assert {
+  res.status: eq 200
+  res.body?.requestState: eq "open"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_333_197", "address_333_197_1", null);
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self","curies","ev:confirmations","ev:contract","ev:result","ev:confirm-sales-payment-credit","ev:confirm-sales-payment-deadline-review"],"curieHref":"https://evidence.local/rels/{rel}"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

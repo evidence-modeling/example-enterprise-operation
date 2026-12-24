@@ -1,0 +1,10 @@
+{
+  "type": "entity",
+  "id": "88c64d9b-6323-4fa3-befc-7bcdda574070",
+  "key": "financial-handoff-reviewer",
+  "kind": "party",
+  "category": "role",
+  "label": "财务负责人",
+  "name": "Accounting Reviewer",
+  "contextRef": "7beb1e78-3ab4-4636-aaa6-999fabaa0a1c"
+}

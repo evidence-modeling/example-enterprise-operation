@@ -1,0 +1,35 @@
+meta {
+  name: payment/sale/production/materials/device/equity#credit#completed-payment/sale/production/materials/device/equity#request
+  type: http
+  seq: 19
+}
+
+get {
+  url: {{host}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_22e3b75ab0178f54}}
+  x-evidence-asof: {{asOf_6}}
+}
+
+assert {
+  res.status: eq 200
+  res.body?.requestState: eq "completed"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_356_16", "address_356_16_1", null);
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self","curies","ev:confirmations","ev:contract","ev:result"],"forbidden":["ev:confirm-contribution-credit"],"curieHref":"https://evidence.local/rels/{rel}"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

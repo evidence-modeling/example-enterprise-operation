@@ -1,5 +1,5 @@
 meta {
-  name: device/loan#credit#completed-device/loan#request
+  name: payment/device/loan#credit#completed-payment/device/loan#request
   type: http
   seq: 34
 }
@@ -22,7 +22,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_35_31", "address_35_31_1", null);
+  globalThis.followEvidenceLink("address_36_31", "address_36_31_1", null);
 }
 
 tests {

@@ -1,5 +1,5 @@
 meta {
-  name: production/materials/device#sign
+  name: materials/device#sign
   type: http
   seq: 14
 }
@@ -13,7 +13,7 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_71265530dcf2368c}}
-  x-evidence-asof: {{asOf_12}}
+  x-evidence-asof: {{asOf_19}}
 }
 
 body:json {
@@ -23,11 +23,11 @@ body:json {
 }
 
 vars:post-response {
-  capture_20_14_1: res.body?.id
-  address_20_14: req.getUrl()
-  address_20_14_1: res.body?._links?.["ev:request-equipment-purchase-request"]
-  identity_20_14: res.body?.id
-  collection_20_14: req.getUrl()
+  capture_21_14_1: res.body?.id
+  address_21_14: req.getUrl()
+  address_21_14_1: res.body?._links?.["ev:request-equipment-purchase-request"]
+  identity_21_14: res.body?.id
+  collection_21_14: req.getUrl()
 }
 
 assert {

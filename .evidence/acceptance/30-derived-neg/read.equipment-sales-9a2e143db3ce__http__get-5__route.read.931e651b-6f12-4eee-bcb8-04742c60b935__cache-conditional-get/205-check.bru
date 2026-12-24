@@ -5,16 +5,16 @@ meta {
 }
 
 get {
-  url: {{host}}/sales-payment-deadline-reviews/{{capture_314_199_1}}
+  url: {{host}}/sales-payment-deadline-reviews/{{capture_348_199_1}}
   body: none
   auth: none
 }
 
 headers {
   Content-Type: application/json
-  If-None-Match: {{conditional_etag_314_204}}
+  If-None-Match: {{conditional_etag_348_204}}
   Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
-  x-evidence-asof: {{asOf_37}}
+  x-evidence-asof: {{asOf_44}}
 }
 
 assert {
@@ -22,7 +22,7 @@ assert {
 }
 
 tests {
-  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_314_204"});
+  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_348_204"});
 }
 
 settings {

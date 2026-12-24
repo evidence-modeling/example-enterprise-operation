@@ -5,16 +5,16 @@ meta {
 }
 
 get {
-  url: {{host}}/equipment-payments/{{capture_178_20_1}}
+  url: {{host}}/equipment-payments/{{capture_202_20_1}}
   body: none
   auth: none
 }
 
 headers {
   Content-Type: application/json
-  If-None-Match: {{conditional_etag_178_36}}
+  If-None-Match: {{conditional_etag_202_36}}
   Authorization: Bearer {{auth_primary_71265530dcf2368c}}
-  x-evidence-asof: {{asOf_15}}
+  x-evidence-asof: {{asOf_22}}
 }
 
 assert {
@@ -22,7 +22,7 @@ assert {
 }
 
 tests {
-  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_178_36"});
+  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_202_36"});
 }
 
 settings {

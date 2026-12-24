@@ -1,0 +1,36 @@
+{
+  "type": "entity",
+  "id": "bb108ae2-89c9-420e-9e99-c10cbe6b1034",
+  "key": "financial-handoff-bank-credit",
+  "kind": "evidence",
+  "category": "role",
+  "label": "银行到账依据",
+  "name": "Bank Credit Evidence",
+  "contextRef": "7beb1e78-3ab4-4636-aaa6-999fabaa0a1c",
+  "attributes": [
+    {
+      "name": "confirmed_at",
+      "label": "到账时刻",
+      "meaning": "原银行到账时刻。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": false
+    },
+    {
+      "name": "paid_fen",
+      "label": "实收（分）",
+      "meaning": "原银行回单金额。",
+      "valueType": "int",
+      "required": true,
+      "keyData": false
+    },
+    {
+      "name": "bank_reference",
+      "label": "银行流水号",
+      "meaning": "原银行回单流水号。",
+      "valueType": "string",
+      "required": true,
+      "keyData": false
+    }
+  ]
+}

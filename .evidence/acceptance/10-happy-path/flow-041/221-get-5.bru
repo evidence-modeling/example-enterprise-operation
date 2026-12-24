@@ -1,0 +1,30 @@
+meta {
+  name: read.equipment-sales-6802f52f9f3a#get-5
+  type: http
+  seq: 221
+}
+
+get {
+  url: {{host}}/sales-arrears-credits/{{capture_45_215_1}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
+  x-evidence-asof: {{asOf_54}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true},"required":["self"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

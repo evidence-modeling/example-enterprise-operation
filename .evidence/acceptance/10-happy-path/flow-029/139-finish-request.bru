@@ -1,5 +1,5 @@
 meta {
-  name: sale/payroll/production#finish-request
+  name: payment/sale/payroll/production#finish-request
   type: http
   seq: 139
 }
@@ -13,7 +13,7 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_03b0c095155fa68b}}
-  x-evidence-asof: {{asOf_27}}
+  x-evidence-asof: {{asOf_34}}
 }
 
 body:json {
@@ -23,11 +23,11 @@ body:json {
 }
 
 vars:post-response {
-  capture_32_139_1: res.body?.id
-  address_32_139: req.getUrl()
-  address_32_139_1: res.headers.location
-  identity_32_139: res.body?.id
-  collection_32_139: req.getUrl()
+  capture_33_139_1: res.body?.id
+  address_33_139: req.getUrl()
+  address_33_139_1: res.headers.location
+  identity_33_139: res.body?.id
+  collection_33_139: req.getUrl()
 }
 
 assert {
@@ -35,7 +35,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_32_124", "address_32_124_3", "ev:request-task-finish-request", null, {"contractId":"capture_32_124_1"});
+  globalThis.followEvidenceLink("address_33_124", "address_33_124_3", "ev:request-task-finish-request", null, {"contractId":"capture_33_124_1"});
 }
 
 tests {

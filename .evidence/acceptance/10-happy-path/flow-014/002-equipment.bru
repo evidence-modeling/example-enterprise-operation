@@ -1,5 +1,5 @@
 meta {
-  name: materials/device#equipment
+  name: device#equipment
   type: http
   seq: 2
 }
@@ -13,11 +13,11 @@ get {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_b8ffec92cf724403}}
-  x-evidence-asof: {{asOf_12}}
+  x-evidence-asof: {{asOf_19}}
 }
 
 vars:post-response {
-  capture_17_2_1: res.body?.id
+  capture_18_2_1: res.body?.id
 }
 
 assert {

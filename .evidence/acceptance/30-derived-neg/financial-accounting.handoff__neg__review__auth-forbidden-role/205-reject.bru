@@ -1,0 +1,37 @@
+meta {
+  name: financial-accounting.handoff__neg__review__auth-forbidden-role#reject
+  type: http
+  seq: 205
+}
+
+post {
+  url: {{host}}/financial-handoff-requests/{{capture_350_203_1}}/confirmation
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_e6903e124622ea95}}
+  x-evidence-asof: {{asOf_47}}
+}
+
+body:json {
+  {}
+}
+
+assert {
+  res.status: eq 403
+  res.body?.code: eq "role.forbidden"
+  res.body?.status: eq 403
+  res.body?.type: eq "https://evidence.local/problems/role.forbidden"
+}
+
+tests {
+  evidenceChecks.response(403);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

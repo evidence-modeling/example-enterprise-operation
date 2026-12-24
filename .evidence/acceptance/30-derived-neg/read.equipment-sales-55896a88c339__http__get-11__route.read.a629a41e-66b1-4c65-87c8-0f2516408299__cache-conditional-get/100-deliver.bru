@@ -13,7 +13,7 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_0f6cce20e6dedbf8}}
-  x-evidence-asof: {{asOf_33}}
+  x-evidence-asof: {{asOf_40}}
 }
 
 body:json {
@@ -23,8 +23,8 @@ body:json {
 }
 
 vars:post-response {
-  capture_301_100_1: res.body?.id
-  identity_301_100: res.body?.id
+  capture_325_100_1: res.body?.id
+  identity_325_100: res.body?.id
 }
 
 assert {
@@ -35,13 +35,13 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_301_99", "address_301_99_1", "ev:confirm-equipment-sales-delivery", null, {"contractId":"capture_301_96_1"});
+  globalThis.followEvidenceLink("address_325_99", "address_325_99_1", "ev:confirm-equipment-sales-delivery", null, {"contractId":"capture_325_96_1"});
 }
 
 tests {
   evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract","ev:request","ev:request-equipment-sales-acceptance-request"],"curieHref":"https://evidence.local/rels/{rel}"});
   evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-06-20T09:00:00+08:00", false);
-  evidenceChecks.value("$[\"production_receipt_id\"]", () => res.body?.production_receipt_id, () => bru.getVar("identity_301_91"), true);
+  evidenceChecks.value("$[\"production_receipt_id\"]", () => res.body?.production_receipt_id, () => bru.getVar("identity_325_91"), true);
   evidenceChecks.value("$[\"remaining_finished_batches\"]", () => res.body?.remaining_finished_batches, () => 0, false);
 }
 

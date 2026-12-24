@@ -1,0 +1,47 @@
+meta {
+  name: financial-accounting.acceptance-to-receipt__domain__draft-revenue__auth-forbidden-role#reject
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{host}}/yuanshan-cny-ledgers/{{capture_89_2_1}}/accounting-vouchers
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  If-Match: {{etag_89_3}}
+  Authorization: Bearer {{auth_primary_3257c2687fa6d628}}
+  x-evidence-asof: {{asOf_13}}
+}
+
+body:json {
+  {
+    "basis_ref": "equipment-sales.accepted-delivery#accept",
+    "business_at": "2026-06-20T10:00:00+08:00",
+    "credit_account": "主营业务收入",
+    "credit_fen": 100000000,
+    "debit_account": "应收账款",
+    "debit_fen": 100000000,
+    "posting_kind": "sales-revenue",
+    "source_ref": "equipment-sales.accepted-delivery#accept"
+  }
+}
+
+assert {
+  res.status: eq 403
+  res.body?.code: eq "role.forbidden"
+  res.body?.status: eq 403
+  res.body?.type: eq "https://evidence.local/problems/role.forbidden"
+}
+
+tests {
+  evidenceChecks.response(403, {"previousEtag":"etag_89_3"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

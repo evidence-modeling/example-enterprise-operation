@@ -1,0 +1,12 @@
+{
+  "type": "entity",
+  "id": "7beb1e78-3ab4-4636-aaa6-999fabaa0a1c",
+  "key": "financial-accounting-handoff",
+  "kind": "contract",
+  "category": "context",
+  "label": "财务核算",
+  "name": "Financial Accounting",
+  "rootRefs": [
+    "492fbc60-6cc6-4229-a222-d12e4d559791"
+  ]
+}

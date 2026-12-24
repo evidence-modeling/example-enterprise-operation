@@ -13,7 +13,7 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_0f6cce20e6dedbf8}}
-  x-evidence-asof: {{asOf_45}}
+  x-evidence-asof: {{asOf_53}}
 }
 
 body:json {
@@ -23,11 +23,11 @@ body:json {
 }
 
 vars:post-response {
-  capture_41_213_1: res.body?.id
-  address_41_213: req.getUrl()
-  address_41_213_1: res.headers.location
-  identity_41_213: res.body?.id
-  collection_41_213: req.getUrl()
+  capture_42_213_1: res.body?.id
+  address_42_213: req.getUrl()
+  address_42_213_1: res.headers.location
+  identity_42_213: res.body?.id
+  collection_42_213: req.getUrl()
 }
 
 assert {
@@ -36,7 +36,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_41_187", "address_41_187_4", "ev:request-sales-arrears-request", null, {"contractId":"capture_41_187_1"});
+  globalThis.followEvidenceLink("address_42_187", "address_42_187_4", "ev:request-sales-arrears-request", null, {"contractId":"capture_42_187_1"});
 }
 
 tests {

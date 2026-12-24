@@ -5,7 +5,7 @@ meta {
 }
 
 get {
-  url: {{host}}/contribution-credits/{{capture_120_5_1}}
+  url: {{host}}/contribution-credits/{{capture_141_5_1}}
   body: none
   auth: none
 }
@@ -21,7 +21,7 @@ assert {
 }
 
 script:post-response {
-  bru.setVar("conditional_etag_120_13", res.getHeader("etag"));
+  bru.setVar("conditional_etag_141_13", res.getHeader("etag"));
 }
 
 tests {

@@ -1,5 +1,5 @@
 meta {
-  name: production/materials/device#request-payment
+  name: materials/device#request-payment
   type: http
   seq: 19
 }
@@ -13,7 +13,7 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_e9b9ede16399f05a}}
-  x-evidence-asof: {{asOf_15}}
+  x-evidence-asof: {{asOf_22}}
 }
 
 body:json {
@@ -23,11 +23,11 @@ body:json {
 }
 
 vars:post-response {
-  capture_18_19_1: res.body?.id
-  address_18_19: req.getUrl()
-  address_18_19_1: res.headers.location
-  identity_18_19: res.body?.id
-  collection_18_19: req.getUrl()
+  capture_19_19_1: res.body?.id
+  address_19_19: req.getUrl()
+  address_19_19_1: res.headers.location
+  identity_19_19: res.body?.id
+  collection_19_19: req.getUrl()
 }
 
 assert {
@@ -36,7 +36,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_18_17", "address_18_17_1", "ev:request-equipment-payment-request", null, {"contractId":"capture_18_14_1"});
+  globalThis.followEvidenceLink("address_19_17", "address_19_17_1", "ev:request-equipment-payment-request", null, {"contractId":"capture_19_14_1"});
 }
 
 tests {

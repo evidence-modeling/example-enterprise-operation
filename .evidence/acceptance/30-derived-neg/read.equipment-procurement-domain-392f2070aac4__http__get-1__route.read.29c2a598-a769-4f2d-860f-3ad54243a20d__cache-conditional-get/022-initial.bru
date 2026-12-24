@@ -5,7 +5,7 @@ meta {
 }
 
 get {
-  url: {{host}}/purchased-equipments/{{capture_154_2_1}}
+  url: {{host}}/purchased-equipments/{{capture_178_2_1}}
   body: none
   auth: none
 }
@@ -13,7 +13,7 @@ get {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_b8ffec92cf724403}}
-  x-evidence-asof: {{asOf_15}}
+  x-evidence-asof: {{asOf_22}}
 }
 
 assert {
@@ -21,7 +21,7 @@ assert {
 }
 
 script:post-response {
-  bru.setVar("conditional_etag_154_22", res.getHeader("etag"));
+  bru.setVar("conditional_etag_178_22", res.getHeader("etag"));
 }
 
 tests {

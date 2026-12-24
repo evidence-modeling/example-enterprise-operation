@@ -1,5 +1,5 @@
 meta {
-  name: sale/payroll/production/materials#receive#discover
+  name: payment/sale/payroll/production/materials#receive#discover
   type: http
   seq: 102
 }
@@ -13,12 +13,12 @@ get {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_b02dbdb041994f87}}
-  x-evidence-asof: {{asOf_18}}
+  x-evidence-asof: {{asOf_25}}
 }
 
 vars:post-response {
-  address_37_102: req.getUrl()
-  address_37_102_1: res.body?._links?.["ev:confirm-materials-receipt"]
+  address_38_102: req.getUrl()
+  address_38_102_1: res.body?._links?.["ev:confirm-materials-receipt"]
 }
 
 assert {
@@ -27,7 +27,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_37_101", "address_37_101_1", null);
+  globalThis.followEvidenceLink("address_38_101", "address_38_101_1", null);
 }
 
 tests {

@@ -1,0 +1,39 @@
+{
+  "type": "entity",
+  "id": "a258153d-79ba-4010-9598-ef5090dfd98d",
+  "key": "financial-handoff-request",
+  "kind": "fulfillment_request",
+  "category": "evidence",
+  "label": "财务明细交接单",
+  "name": "Accounting Review Request",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "started_at",
+      "label": "发起时间",
+      "meaning": "该凭证的业务发起时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "start"
+    },
+    {
+      "name": "expired_at",
+      "label": "截止时间",
+      "meaning": "本次复核办理截止。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "deadline"
+    }
+  ],
+  "contextRef": "7beb1e78-3ab4-4636-aaa6-999fabaa0a1c",
+  "responsibleRoleRef": "778ab266-6df6-456c-b41c-b64b4eae5aae",
+  "stage": "fulfillment"
+}

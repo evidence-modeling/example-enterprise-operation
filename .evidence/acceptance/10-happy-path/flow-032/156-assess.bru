@@ -1,5 +1,5 @@
 meta {
-  name: sale/production#assess
+  name: payment/sale/production#assess
   type: http
   seq: 156
 }
@@ -13,7 +13,7 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_03b0c095155fa68b}}
-  x-evidence-asof: {{asOf_26}}
+  x-evidence-asof: {{asOf_33}}
 }
 
 body:json {
@@ -23,7 +23,7 @@ body:json {
 }
 
 vars:post-response {
-  identity_35_156: res.body?.id
+  identity_36_156: res.body?.id
 }
 
 assert {
@@ -32,7 +32,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_35_155", "address_35_155_1", "ev:confirm-task-wage-assessment", null, {"taskWageRequestId":"capture_35_154_1"});
+  globalThis.followEvidenceLink("address_36_155", "address_36_155_1", "ev:confirm-task-wage-assessment", null, {"taskWageRequestId":"capture_36_154_1"});
 }
 
 tests {

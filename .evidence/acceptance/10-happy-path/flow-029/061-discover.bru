@@ -1,5 +1,5 @@
 meta {
-  name: sale/payroll/production/materials/device#pay#discover
+  name: payment/sale/payroll/production/materials/device#pay#discover
   type: http
   seq: 61
 }
@@ -13,12 +13,12 @@ get {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_71265530dcf2368c}}
-  x-evidence-asof: {{asOf_15}}
+  x-evidence-asof: {{asOf_22}}
 }
 
 vars:post-response {
-  address_32_61: req.getUrl()
-  address_32_61_1: res.body?._links?.["ev:confirm-equipment-payment"]
+  address_33_61: req.getUrl()
+  address_33_61_1: res.body?._links?.["ev:confirm-equipment-payment"]
 }
 
 assert {
@@ -27,7 +27,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_32_60", "address_32_60_1", null);
+  globalThis.followEvidenceLink("address_33_60", "address_33_60_1", null);
 }
 
 tests {

@@ -1,5 +1,5 @@
 meta {
-  name: materials/device/loan#sign
+  name: device/loan#sign
   type: http
   seq: 9
 }
@@ -24,11 +24,11 @@ body:json {
 }
 
 vars:post-response {
-  capture_17_9_1: res.body?.id
-  address_17_9: req.getUrl()
-  address_17_9_1: res.body?._links?.["ev:request-drawdown-request"]
-  identity_17_9: res.body?.id
-  collection_17_9: req.getUrl()
+  capture_18_9_1: res.body?.id
+  address_18_9: req.getUrl()
+  address_18_9_1: res.body?._links?.["ev:request-drawdown-request"]
+  identity_18_9: res.body?.id
+  collection_18_9: req.getUrl()
 }
 
 assert {

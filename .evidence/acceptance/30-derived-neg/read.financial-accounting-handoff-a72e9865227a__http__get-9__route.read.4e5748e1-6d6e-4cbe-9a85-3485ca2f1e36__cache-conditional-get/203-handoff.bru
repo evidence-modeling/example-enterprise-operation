@@ -1,0 +1,49 @@
+meta {
+  name: financial-accounting.handoff#handoff
+  type: http
+  seq: 203
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_e6903e124622ea95}}
+  x-evidence-asof: {{asOf_44}}
+}
+
+body:json {
+  {
+    "expired_at": "2026-07-08T17:00:00+08:00"
+  }
+}
+
+vars:post-response {
+  capture_370_203_1: res.body?.id
+  address_370_203: req.getUrl()
+  address_370_203_1: res.headers.location
+  identity_370_203: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_370_202", "address_370_202_1", "ev:request-financial-handoff-request", null, {"contractId":"capture_370_202_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract"],"forbidden":["ev:confirm-financial-handoff-result"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"expired_at\"]", () => res.body?.expired_at, () => "2026-07-08T17:00:00+08:00", false);
+  evidenceChecks.value("$[\"started_at\"]", () => res.body?.started_at, () => "2026-07-08T10:00:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

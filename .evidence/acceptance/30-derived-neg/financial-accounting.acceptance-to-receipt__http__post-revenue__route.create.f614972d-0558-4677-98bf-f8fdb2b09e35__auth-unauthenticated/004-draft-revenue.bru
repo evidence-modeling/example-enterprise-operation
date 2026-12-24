@@ -1,0 +1,65 @@
+meta {
+  name: financial-accounting.acceptance-to-receipt#draft-revenue
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  If-Match: {{etag_106_3}}
+  Authorization: Bearer {{auth_primary_20ace33fd453d6db}}
+  x-evidence-asof: {{asOf_13}}
+}
+
+body:json {
+  {
+    "basis_ref": "equipment-sales.accepted-delivery#accept",
+    "business_at": "2026-06-20T10:00:00+08:00",
+    "credit_account": "主营业务收入",
+    "credit_fen": 100000000,
+    "debit_account": "应收账款",
+    "debit_fen": 100000000,
+    "posting_kind": "sales-revenue",
+    "source_ref": "equipment-sales.accepted-delivery#accept"
+  }
+}
+
+vars:post-response {
+  capture_106_4_1: res.body?.id
+  identity_106_4: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.credit_fen: eq 100000000
+  res.body?.debit_fen: eq 100000000
+  res.body?.posting_kind: eq "sales-revenue"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_106_3", "address_106_3_1", "ev:create-accounting-voucher", null, {"ledgerId":"capture_106_2_1"});
+}
+
+script:post-response {
+  bru.setVar("etag_106_4", res.getHeader("etag"));
+}
+
+tests {
+  evidenceChecks.response(201, {"strongVersion":true,"location":true,"previousEtag":"etag_106_3","singleton":false,"required":["self"]});
+  evidenceChecks.value("$[\"basis_ref\"]", () => res.body?.basis_ref, () => "equipment-sales.accepted-delivery#accept", false);
+  evidenceChecks.value("$[\"business_at\"]", () => res.body?.business_at, () => "2026-06-20T10:00:00+08:00", false);
+  evidenceChecks.value("$[\"credit_account\"]", () => res.body?.credit_account, () => "主营业务收入", false);
+  evidenceChecks.value("$[\"debit_account\"]", () => res.body?.debit_account, () => "应收账款", false);
+  evidenceChecks.value("$[\"source_ref\"]", () => res.body?.source_ref, () => "equipment-sales.accepted-delivery#accept", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

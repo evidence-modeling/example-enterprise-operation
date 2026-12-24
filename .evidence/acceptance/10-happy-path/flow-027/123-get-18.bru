@@ -1,0 +1,30 @@
+meta {
+  name: read.equipment-sales-55896a88c339#get-18
+  type: http
+  seq: 123
+}
+
+get {
+  url: {{host}}/equipment-sales-delivery-requests/{{capture_31_98_1}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_0f6cce20e6dedbf8}}
+  x-evidence-asof: {{asOf_42}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

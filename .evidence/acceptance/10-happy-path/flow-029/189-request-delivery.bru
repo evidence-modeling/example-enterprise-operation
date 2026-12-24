@@ -1,5 +1,5 @@
 meta {
-  name: sale#request-delivery
+  name: payment/sale#request-delivery
   type: http
   seq: 189
 }
@@ -13,7 +13,7 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
-  x-evidence-asof: {{asOf_32}}
+  x-evidence-asof: {{asOf_39}}
 }
 
 body:json {
@@ -23,10 +23,10 @@ body:json {
 }
 
 vars:post-response {
-  capture_32_189_1: res.body?.id
-  address_32_189: req.getUrl()
-  address_32_189_1: res.headers.location
-  identity_32_189: res.body?.id
+  capture_33_189_1: res.body?.id
+  address_33_189: req.getUrl()
+  address_33_189_1: res.headers.location
+  identity_33_189: res.body?.id
 }
 
 assert {
@@ -34,7 +34,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_32_188", "address_32_188_1", "ev:request-equipment-sales-delivery-request", null, {"contractId":"capture_32_187_1"});
+  globalThis.followEvidenceLink("address_33_188", "address_33_188_1", "ev:request-equipment-sales-delivery-request", null, {"contractId":"capture_33_187_1"});
 }
 
 tests {

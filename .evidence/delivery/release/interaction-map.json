@@ -2154,6 +2154,360 @@
       ]
     },
     {
+      "entityKey": "accounting-posting",
+      "entityRef": "f614972d-0558-4677-98bf-f8fdb2b09e35",
+      "initialState": "recorded",
+      "label": "记账复核入账记录",
+      "mermaid": "stateDiagram-v2\n  [*] --> recorded",
+      "states": [
+        {
+          "links": [],
+          "state": "recorded",
+          "terminal": false
+        }
+      ],
+      "transitions": []
+    },
+    {
+      "entityKey": "accounting-voucher",
+      "entityRef": "567aae8c-ab8c-48a5-a6f1-5f945bbec11a",
+      "initialState": "recorded",
+      "label": "记账凭证",
+      "mermaid": "stateDiagram-v2\n  [*] --> recorded\n  recorded : ev:create-accounting-posting / createAccountingPosting",
+      "states": [
+        {
+          "links": [
+            {
+              "halRel": "ev:create-accounting-posting",
+              "method": "POST",
+              "operationId": "createAccountingPosting",
+              "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}/accounting-posting",
+              "targetResource": "accounting-posting",
+              "targetState": "recorded",
+              "title": "创建记账复核入账记录"
+            },
+            {
+              "halRel": "ev:child-accounting-posting",
+              "method": "GET",
+              "operationId": "readAccountingPosting",
+              "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}/accounting-posting",
+              "targetResource": "accounting-posting",
+              "title": "读取资源详情"
+            }
+          ],
+          "state": "recorded",
+          "terminal": false
+        }
+      ],
+      "transitions": []
+    },
+    {
+      "entityKey": "yuanshan-cny-ledger",
+      "entityRef": "0622662a-5375-4782-b291-7a709e194b86",
+      "initialState": "recorded",
+      "label": "远山制造人民币总账",
+      "mermaid": "stateDiagram-v2\n  [*] --> recorded\n  recorded : ev:create-accounting-voucher / createAccountingVoucher\n  recorded : ev:create-yuanshan-cny-ledger / createYuanshanCnyLedger",
+      "states": [
+        {
+          "links": [
+            {
+              "halRel": "ev:create-accounting-voucher",
+              "method": "POST",
+              "operationId": "createAccountingVoucher",
+              "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers",
+              "targetResource": "accounting-voucher",
+              "targetState": "recorded",
+              "title": "创建记账凭证"
+            },
+            {
+              "halRel": "ev:create-yuanshan-cny-ledger",
+              "method": "POST",
+              "operationId": "createYuanshanCnyLedger",
+              "path": "/yuanshan-cny-ledgers",
+              "targetResource": "yuanshan-cny-ledger",
+              "targetState": "recorded",
+              "title": "创建远山制造人民币总账"
+            },
+            {
+              "halRel": "ev:child-accounting-vouchers",
+              "method": "GET",
+              "operationId": "listAccountingVoucher",
+              "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers",
+              "targetResource": "accounting-voucher",
+              "title": "读取资源集合"
+            }
+          ],
+          "state": "recorded",
+          "terminal": false
+        }
+      ],
+      "transitions": []
+    },
+    {
+      "entityKey": "financial-handoff-result",
+      "entityRef": "4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36",
+      "initialState": "recorded",
+      "label": "财务核对结果",
+      "mermaid": "stateDiagram-v2\n  [*] --> recorded",
+      "states": [
+        {
+          "links": [
+            {
+              "halRel": "ev:contract",
+              "method": "GET",
+              "operationId": "readFinancialHandoffTerms",
+              "path": "/financial-handoff-termses/{contractId}",
+              "targetResource": "financial-handoff-terms",
+              "title": "读取资源详情"
+            },
+            {
+              "halRel": "ev:request",
+              "method": "GET",
+              "operationId": "readFinancialHandoffRequest",
+              "path": "/financial-handoff-requests/{financialHandoffRequestId}",
+              "targetResource": "financial-handoff-request",
+              "title": "读取资源详情"
+            }
+          ],
+          "state": "recorded",
+          "terminal": false
+        }
+      ],
+      "transitions": []
+    },
+    {
+      "entityKey": "financial-handoff-request",
+      "entityRef": "a258153d-79ba-4010-9598-ef5090dfd98d",
+      "initialState": "open",
+      "label": "财务明细交接单",
+      "mermaid": "stateDiagram-v2\n  [*] --> open\n  open --> completed : confirmFinancialHandoffResult\n  completed --> [*]\n  breached --> [*]",
+      "stateField": "requestState",
+      "states": [
+        {
+          "links": [
+            {
+              "halRel": "ev:confirm-financial-handoff-result",
+              "method": "POST",
+              "operationId": "confirmFinancialHandoffResult",
+              "path": "/financial-handoff-requests/{financialHandoffRequestId}/confirmation",
+              "targetResource": "financial-handoff-result",
+              "targetState": "recorded",
+              "title": "登记财务核对结果",
+              "transitions": [
+                {
+                  "ruleRef": "rule.financial-handoff-request-completed",
+                  "to": "completed"
+                }
+              ]
+            },
+            {
+              "halRel": "ev:confirmations",
+              "method": "GET",
+              "operationId": "read-from-financial-handoff-requestFinancialHandoffResult",
+              "path": "/financial-handoff-requests/{financialHandoffRequestId}/confirmation",
+              "targetResource": "financial-handoff-result",
+              "title": "读取资源详情"
+            },
+            {
+              "halRel": "ev:contract",
+              "method": "GET",
+              "operationId": "readFinancialHandoffTerms",
+              "path": "/financial-handoff-termses/{contractId}",
+              "targetResource": "financial-handoff-terms",
+              "title": "读取资源详情"
+            },
+            {
+              "halRel": "ev:result",
+              "method": "GET",
+              "operationId": "readEquipmentSalesAcceptance",
+              "path": "/equipment-sales-acceptances/{equipmentSalesAcceptanceId}",
+              "targetResource": "equipment-sales-acceptance",
+              "title": "读取资源详情"
+            },
+            {
+              "halRel": "ev:result",
+              "method": "GET",
+              "operationId": "readFinancialHandoffResult",
+              "path": "/financial-handoff-results/{financialHandoffResultId}",
+              "targetResource": "financial-handoff-result",
+              "title": "读取资源详情"
+            },
+            {
+              "halRel": "ev:result",
+              "method": "GET",
+              "operationId": "readSalesPaymentCredit",
+              "path": "/sales-payment-credits/{salesPaymentCreditId}",
+              "targetResource": "sales-payment-credit",
+              "title": "读取资源详情"
+            },
+            {
+              "halRel": "ev:result",
+              "method": "GET",
+              "operationId": "readSalesPaymentDeadlineReview",
+              "path": "/sales-payment-deadline-reviews/{salesPaymentDeadlineReviewId}",
+              "targetResource": "sales-payment-deadline-review",
+              "title": "读取资源详情"
+            }
+          ],
+          "state": "open",
+          "terminal": false
+        },
+        {
+          "links": [
+            {
+              "halRel": "ev:confirmations",
+              "method": "GET",
+              "operationId": "read-from-financial-handoff-requestFinancialHandoffResult",
+              "path": "/financial-handoff-requests/{financialHandoffRequestId}/confirmation",
+              "targetResource": "financial-handoff-result",
+              "title": "读取资源详情"
+            },
+            {
+              "halRel": "ev:contract",
+              "method": "GET",
+              "operationId": "readFinancialHandoffTerms",
+              "path": "/financial-handoff-termses/{contractId}",
+              "targetResource": "financial-handoff-terms",
+              "title": "读取资源详情"
+            },
+            {
+              "halRel": "ev:result",
+              "method": "GET",
+              "operationId": "readEquipmentSalesAcceptance",
+              "path": "/equipment-sales-acceptances/{equipmentSalesAcceptanceId}",
+              "targetResource": "equipment-sales-acceptance",
+              "title": "读取资源详情"
+            },
+            {
+              "halRel": "ev:result",
+              "method": "GET",
+              "operationId": "readFinancialHandoffResult",
+              "path": "/financial-handoff-results/{financialHandoffResultId}",
+              "targetResource": "financial-handoff-result",
+              "title": "读取资源详情"
+            },
+            {
+              "halRel": "ev:result",
+              "method": "GET",
+              "operationId": "readSalesPaymentCredit",
+              "path": "/sales-payment-credits/{salesPaymentCreditId}",
+              "targetResource": "sales-payment-credit",
+              "title": "读取资源详情"
+            },
+            {
+              "halRel": "ev:result",
+              "method": "GET",
+              "operationId": "readSalesPaymentDeadlineReview",
+              "path": "/sales-payment-deadline-reviews/{salesPaymentDeadlineReviewId}",
+              "targetResource": "sales-payment-deadline-review",
+              "title": "读取资源详情"
+            }
+          ],
+          "state": "completed",
+          "terminal": true
+        },
+        {
+          "links": [
+            {
+              "halRel": "ev:confirmations",
+              "method": "GET",
+              "operationId": "read-from-financial-handoff-requestFinancialHandoffResult",
+              "path": "/financial-handoff-requests/{financialHandoffRequestId}/confirmation",
+              "targetResource": "financial-handoff-result",
+              "title": "读取资源详情"
+            },
+            {
+              "halRel": "ev:contract",
+              "method": "GET",
+              "operationId": "readFinancialHandoffTerms",
+              "path": "/financial-handoff-termses/{contractId}",
+              "targetResource": "financial-handoff-terms",
+              "title": "读取资源详情"
+            },
+            {
+              "halRel": "ev:result",
+              "method": "GET",
+              "operationId": "readEquipmentSalesAcceptance",
+              "path": "/equipment-sales-acceptances/{equipmentSalesAcceptanceId}",
+              "targetResource": "equipment-sales-acceptance",
+              "title": "读取资源详情"
+            },
+            {
+              "halRel": "ev:result",
+              "method": "GET",
+              "operationId": "readFinancialHandoffResult",
+              "path": "/financial-handoff-results/{financialHandoffResultId}",
+              "targetResource": "financial-handoff-result",
+              "title": "读取资源详情"
+            },
+            {
+              "halRel": "ev:result",
+              "method": "GET",
+              "operationId": "readSalesPaymentCredit",
+              "path": "/sales-payment-credits/{salesPaymentCreditId}",
+              "targetResource": "sales-payment-credit",
+              "title": "读取资源详情"
+            },
+            {
+              "halRel": "ev:result",
+              "method": "GET",
+              "operationId": "readSalesPaymentDeadlineReview",
+              "path": "/sales-payment-deadline-reviews/{salesPaymentDeadlineReviewId}",
+              "targetResource": "sales-payment-deadline-review",
+              "title": "读取资源详情"
+            }
+          ],
+          "state": "breached",
+          "terminal": true
+        }
+      ],
+      "transitions": [
+        {
+          "event": "on_emit",
+          "from": "open",
+          "operationIds": [
+            "confirmFinancialHandoffResult"
+          ],
+          "requestRef": "a258153d-79ba-4010-9598-ef5090dfd98d",
+          "ruleRef": "rule.financial-handoff-request-completed",
+          "to": "completed"
+        }
+      ]
+    },
+    {
+      "entityKey": "financial-handoff-terms",
+      "entityRef": "492fbc60-6cc6-4229-a222-d12e4d559791",
+      "initialState": "recorded",
+      "label": "财务核算交接约定",
+      "mermaid": "stateDiagram-v2\n  [*] --> recorded\n  recorded : ev:request-financial-handoff-request / requestFinancialHandoffRequest",
+      "states": [
+        {
+          "links": [
+            {
+              "halRel": "ev:request-financial-handoff-request",
+              "method": "POST",
+              "operationId": "requestFinancialHandoffRequest",
+              "path": "/financial-handoff-termses/{contractId}/financial-handoff-requests",
+              "targetResource": "financial-handoff-request",
+              "targetState": "open",
+              "title": "发起财务明细交接单，开启一个有截止时间的履约窗口"
+            },
+            {
+              "halRel": "ev:child-financial-handoff-requests",
+              "method": "GET",
+              "operationId": "ledgerFinancialHandoffRequest",
+              "path": "/financial-handoff-termses/{contractId}/financial-handoff-requests",
+              "targetResource": "financial-handoff-request",
+              "title": "读取资源集合"
+            }
+          ],
+          "state": "recorded",
+          "terminal": false
+        }
+      ],
+      "transitions": []
+    },
+    {
       "entityKey": "materials-payment",
       "entityRef": "988d1dd2-c9c0-46b9-95e2-a9475410bc18",
       "initialState": "recorded",
@@ -3864,6 +4218,20 @@
       "label": "原料供货方",
       "operations": [
         {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readAccountingVoucher",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}",
+          "resource": "accounting-voucher"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readYuanshanCnyLedger",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}",
+          "resource": "yuanshan-cny-ledger"
+        },
+        {
           "halRel": "ev:confirm-materials-receipt",
           "method": "POST",
           "operationId": "confirmMaterialsReceipt",
@@ -3956,11 +4324,13 @@
         }
       ],
       "resources": [
+        "accounting-voucher",
         "materials-agreement",
         "materials-payable",
         "materials-payment",
         "materials-purchase-request",
-        "materials-receipt"
+        "materials-receipt",
+        "yuanshan-cny-ledger"
       ],
       "roleRef": "051ebf10-a0dc-4b8d-91a5-b184699ed8a3"
     },
@@ -4047,15 +4417,31 @@
           "operationId": "signEquityAgreement",
           "path": "/equity-agreements",
           "resource": "equity-agreement"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readAccountingVoucher",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}",
+          "resource": "accounting-voucher"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readYuanshanCnyLedger",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}",
+          "resource": "yuanshan-cny-ledger"
         }
       ],
       "resources": [
+        "accounting-voucher",
         "contribution-credit",
         "contribution-request",
         "equity-agreement",
         "finished-equipment-sales-batch",
         "purchased-equipment",
-        "purchased-materials"
+        "purchased-materials",
+        "yuanshan-cny-ledger"
       ],
       "roleRef": "12027a38-2680-4e94-8b4c-c145e5338ff9"
     },
@@ -4121,12 +4507,28 @@
           "operationId": "signEquityAgreement",
           "path": "/equity-agreements",
           "resource": "equity-agreement"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readAccountingVoucher",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}",
+          "resource": "accounting-voucher"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readYuanshanCnyLedger",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}",
+          "resource": "yuanshan-cny-ledger"
         }
       ],
       "resources": [
+        "accounting-voucher",
         "contribution-credit",
         "contribution-request",
-        "equity-agreement"
+        "equity-agreement",
+        "yuanshan-cny-ledger"
       ],
       "roleRef": "25d90c68-f337-4886-a247-269b8e696125"
     },
@@ -4318,9 +4720,24 @@
           "operationId": "signEquipmentSalesTerms",
           "path": "/equipment-sales-termses",
           "resource": "equipment-sales-terms"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readAccountingVoucher",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}",
+          "resource": "accounting-voucher"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readYuanshanCnyLedger",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}",
+          "resource": "yuanshan-cny-ledger"
         }
       ],
       "resources": [
+        "accounting-voucher",
         "equipment-sales-acceptance",
         "equipment-sales-acceptance-request",
         "equipment-sales-delivery",
@@ -4330,7 +4747,8 @@
         "sales-arrears-request",
         "sales-payment-credit",
         "sales-payment-deadline-review",
-        "sales-payment-request"
+        "sales-payment-request",
+        "yuanshan-cny-ledger"
       ],
       "roleRef": "5100af53-f0fd-4854-8d43-2374fc8b6906"
     },
@@ -4341,6 +4759,20 @@
       ],
       "label": "员工",
       "operations": [
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readAccountingVoucher",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}",
+          "resource": "accounting-voucher"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readYuanshanCnyLedger",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}",
+          "resource": "yuanshan-cny-ledger"
+        },
         {
           "halRel": "ev:payroll-termses",
           "method": "GET",
@@ -4399,9 +4831,11 @@
         }
       ],
       "resources": [
+        "accounting-voucher",
         "payroll-terms",
         "payroll-wage-payable",
-        "payroll-wage-payment"
+        "payroll-wage-payment",
+        "yuanshan-cny-ledger"
       ],
       "roleRef": "52e74955-c091-4203-b4d2-815b4c643c67"
     },
@@ -4412,6 +4846,20 @@
       ],
       "label": "管理层",
       "operations": [
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readAccountingVoucher",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}",
+          "resource": "accounting-voucher"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readYuanshanCnyLedger",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}",
+          "resource": "yuanshan-cny-ledger"
+        },
         {
           "halRel": "ev:confirm-task-hours-confirmation",
           "method": "POST",
@@ -4575,6 +5023,7 @@
         }
       ],
       "resources": [
+        "accounting-voucher",
         "production-task-terms",
         "task-finish-request",
         "task-finished-receipt",
@@ -4583,7 +5032,8 @@
         "task-material-issue",
         "task-material-request",
         "task-wage-assessment",
-        "task-wage-request"
+        "task-wage-request",
+        "yuanshan-cny-ledger"
       ],
       "roleRef": "555d3226-cad0-423c-99fd-5cdb44e7e3fb"
     },
@@ -4594,6 +5044,20 @@
       ],
       "label": "生产部门",
       "operations": [
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readAccountingVoucher",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}",
+          "resource": "accounting-voucher"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readYuanshanCnyLedger",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}",
+          "resource": "yuanshan-cny-ledger"
+        },
         {
           "halRel": "ev:confirm-task-finished-receipt",
           "method": "POST",
@@ -4757,6 +5221,7 @@
         }
       ],
       "resources": [
+        "accounting-voucher",
         "production-task-terms",
         "task-finish-request",
         "task-finished-receipt",
@@ -4765,9 +5230,177 @@
         "task-material-issue",
         "task-material-request",
         "task-wage-assessment",
-        "task-wage-request"
+        "task-wage-request",
+        "yuanshan-cny-ledger"
       ],
       "roleRef": "6220e4e1-2a61-45be-8935-aa889a6fed1b"
+    },
+    {
+      "entryRels": [
+        "ev:create-yuanshan-cny-ledger",
+        "ev:yuanshan-cny-ledgers"
+      ],
+      "label": "公司财务人员",
+      "operations": [
+        {
+          "domainWrite": {
+            "ownerRoleRefs": [
+              "6e29fe9b-bb3e-4df6-902c-6423c768ede3",
+              "c2afa6cd-9daf-4204-9d96-31538163d630"
+            ],
+            "requiresIfMatch": true,
+            "rootRef": "0622662a-5375-4782-b291-7a709e194b86"
+          },
+          "halRel": "ev:create-accounting-voucher",
+          "method": "POST",
+          "operationId": "createAccountingVoucher",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers",
+          "resource": "accounting-voucher"
+        },
+        {
+          "domainWrite": {
+            "ownerRoleRefs": [
+              "6e29fe9b-bb3e-4df6-902c-6423c768ede3",
+              "c2afa6cd-9daf-4204-9d96-31538163d630"
+            ],
+            "requiresIfMatch": false,
+            "rootRef": "0622662a-5375-4782-b291-7a709e194b86"
+          },
+          "halRel": "ev:create-yuanshan-cny-ledger",
+          "method": "POST",
+          "operationId": "createYuanshanCnyLedger",
+          "path": "/yuanshan-cny-ledgers",
+          "resource": "yuanshan-cny-ledger"
+        },
+        {
+          "halRel": "ev:child-accounting-vouchers",
+          "method": "GET",
+          "operationId": "listAccountingVoucher",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers",
+          "resource": "accounting-voucher"
+        },
+        {
+          "halRel": "ev:yuanshan-cny-ledgers",
+          "method": "GET",
+          "operationId": "listYuanshanCnyLedger",
+          "path": "/yuanshan-cny-ledgers",
+          "resource": "yuanshan-cny-ledger"
+        },
+        {
+          "halRel": "ev:child-accounting-posting",
+          "method": "GET",
+          "operationId": "readAccountingPosting",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}/accounting-posting",
+          "resource": "accounting-posting"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readAccountingVoucher",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}",
+          "resource": "accounting-voucher"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readYuanshanCnyLedger",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}",
+          "resource": "yuanshan-cny-ledger"
+        }
+      ],
+      "resources": [
+        "accounting-posting",
+        "accounting-voucher",
+        "yuanshan-cny-ledger"
+      ],
+      "roleRef": "6e29fe9b-bb3e-4df6-902c-6423c768ede3"
+    },
+    {
+      "entryRels": [
+        "ev:financial-handoff-termses",
+        "ev:sign-financial-handoff-terms"
+      ],
+      "label": "财务人员",
+      "operations": [
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readAccountingVoucher",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}",
+          "resource": "accounting-voucher"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readYuanshanCnyLedger",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}",
+          "resource": "yuanshan-cny-ledger"
+        },
+        {
+          "halRel": "ev:child-financial-handoff-requests",
+          "method": "GET",
+          "operationId": "ledgerFinancialHandoffRequest",
+          "path": "/financial-handoff-termses/{contractId}/financial-handoff-requests",
+          "resource": "financial-handoff-request"
+        },
+        {
+          "halRel": "ev:financial-handoff-termses",
+          "method": "GET",
+          "operationId": "listFinancialHandoffTerms",
+          "path": "/financial-handoff-termses",
+          "resource": "financial-handoff-terms"
+        },
+        {
+          "halRel": "ev:confirmations",
+          "method": "GET",
+          "operationId": "read-from-financial-handoff-requestFinancialHandoffResult",
+          "path": "/financial-handoff-requests/{financialHandoffRequestId}/confirmation",
+          "resource": "financial-handoff-result"
+        },
+        {
+          "halRel": "ev:request",
+          "method": "GET",
+          "operationId": "readFinancialHandoffRequest",
+          "path": "/financial-handoff-requests/{financialHandoffRequestId}",
+          "resource": "financial-handoff-request"
+        },
+        {
+          "halRel": "ev:result",
+          "method": "GET",
+          "operationId": "readFinancialHandoffResult",
+          "path": "/financial-handoff-results/{financialHandoffResultId}",
+          "resource": "financial-handoff-result"
+        },
+        {
+          "halRel": "ev:contract",
+          "method": "GET",
+          "operationId": "readFinancialHandoffTerms",
+          "path": "/financial-handoff-termses/{contractId}",
+          "resource": "financial-handoff-terms"
+        },
+        {
+          "halRel": "ev:request-financial-handoff-request",
+          "method": "POST",
+          "operationId": "requestFinancialHandoffRequest",
+          "path": "/financial-handoff-termses/{contractId}/financial-handoff-requests",
+          "resource": "financial-handoff-request"
+        },
+        {
+          "halRel": "ev:sign-financial-handoff-terms",
+          "method": "POST",
+          "operationId": "signFinancialHandoffTerms",
+          "path": "/financial-handoff-termses",
+          "resource": "financial-handoff-terms"
+        }
+      ],
+      "resources": [
+        "accounting-voucher",
+        "financial-handoff-request",
+        "financial-handoff-result",
+        "financial-handoff-terms",
+        "yuanshan-cny-ledger"
+      ],
+      "roleRef": "778ab266-6df6-456c-b41c-b64b4eae5aae"
     },
     {
       "entryRels": [
@@ -4838,13 +5471,29 @@
           "operationId": "readCorporateBankAccount",
           "path": "/corporate-bank-accounts/{accountId}",
           "resource": "corporate-bank-account"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readAccountingVoucher",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}",
+          "resource": "accounting-voucher"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readYuanshanCnyLedger",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}",
+          "resource": "yuanshan-cny-ledger"
         }
       ],
       "resources": [
+        "accounting-voucher",
         "corporate-bank-account",
         "drawdown-request",
         "loan-agreement",
-        "loan-credit"
+        "loan-credit",
+        "yuanshan-cny-ledger"
       ],
       "roleRef": "79ffceca-8e90-4a24-9062-883dd3c90a89"
     },
@@ -4910,12 +5559,28 @@
           "operationId": "signLoanAgreement",
           "path": "/loan-agreements",
           "resource": "loan-agreement"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readAccountingVoucher",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}",
+          "resource": "accounting-voucher"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readYuanshanCnyLedger",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}",
+          "resource": "yuanshan-cny-ledger"
         }
       ],
       "resources": [
+        "accounting-voucher",
         "drawdown-request",
         "loan-agreement",
-        "loan-credit"
+        "loan-credit",
+        "yuanshan-cny-ledger"
       ],
       "roleRef": "7f5c8762-d57c-48fe-9520-f3edb59f025c"
     },
@@ -4926,6 +5591,20 @@
       ],
       "label": "用人单位",
       "operations": [
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readAccountingVoucher",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}",
+          "resource": "accounting-voucher"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readYuanshanCnyLedger",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}",
+          "resource": "yuanshan-cny-ledger"
+        },
         {
           "halRel": "ev:confirm-payroll-wage-payment",
           "method": "POST",
@@ -4984,11 +5663,100 @@
         }
       ],
       "resources": [
+        "accounting-voucher",
         "payroll-terms",
         "payroll-wage-payable",
-        "payroll-wage-payment"
+        "payroll-wage-payment",
+        "yuanshan-cny-ledger"
       ],
       "roleRef": "85404c11-56ad-45ce-a119-dd1476045262"
+    },
+    {
+      "entryRels": [
+        "ev:financial-handoff-termses",
+        "ev:sign-financial-handoff-terms"
+      ],
+      "label": "财务负责人",
+      "operations": [
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readAccountingVoucher",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}",
+          "resource": "accounting-voucher"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readYuanshanCnyLedger",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}",
+          "resource": "yuanshan-cny-ledger"
+        },
+        {
+          "halRel": "ev:confirm-financial-handoff-result",
+          "method": "POST",
+          "operationId": "confirmFinancialHandoffResult",
+          "path": "/financial-handoff-requests/{financialHandoffRequestId}/confirmation",
+          "resource": "financial-handoff-result"
+        },
+        {
+          "halRel": "ev:child-financial-handoff-requests",
+          "method": "GET",
+          "operationId": "ledgerFinancialHandoffRequest",
+          "path": "/financial-handoff-termses/{contractId}/financial-handoff-requests",
+          "resource": "financial-handoff-request"
+        },
+        {
+          "halRel": "ev:financial-handoff-termses",
+          "method": "GET",
+          "operationId": "listFinancialHandoffTerms",
+          "path": "/financial-handoff-termses",
+          "resource": "financial-handoff-terms"
+        },
+        {
+          "halRel": "ev:confirmations",
+          "method": "GET",
+          "operationId": "read-from-financial-handoff-requestFinancialHandoffResult",
+          "path": "/financial-handoff-requests/{financialHandoffRequestId}/confirmation",
+          "resource": "financial-handoff-result"
+        },
+        {
+          "halRel": "ev:request",
+          "method": "GET",
+          "operationId": "readFinancialHandoffRequest",
+          "path": "/financial-handoff-requests/{financialHandoffRequestId}",
+          "resource": "financial-handoff-request"
+        },
+        {
+          "halRel": "ev:result",
+          "method": "GET",
+          "operationId": "readFinancialHandoffResult",
+          "path": "/financial-handoff-results/{financialHandoffResultId}",
+          "resource": "financial-handoff-result"
+        },
+        {
+          "halRel": "ev:contract",
+          "method": "GET",
+          "operationId": "readFinancialHandoffTerms",
+          "path": "/financial-handoff-termses/{contractId}",
+          "resource": "financial-handoff-terms"
+        },
+        {
+          "halRel": "ev:sign-financial-handoff-terms",
+          "method": "POST",
+          "operationId": "signFinancialHandoffTerms",
+          "path": "/financial-handoff-termses",
+          "resource": "financial-handoff-terms"
+        }
+      ],
+      "resources": [
+        "accounting-voucher",
+        "financial-handoff-request",
+        "financial-handoff-result",
+        "financial-handoff-terms",
+        "yuanshan-cny-ledger"
+      ],
+      "roleRef": "88c64d9b-6323-4fa3-befc-7bcdda574070"
     },
     {
       "entryRels": [
@@ -5087,14 +5855,30 @@
           "operationId": "signEquipmentAgreement",
           "path": "/equipment-agreements",
           "resource": "equipment-agreement"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readAccountingVoucher",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}",
+          "resource": "accounting-voucher"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readYuanshanCnyLedger",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}",
+          "resource": "yuanshan-cny-ledger"
         }
       ],
       "resources": [
+        "accounting-voucher",
         "equipment-acceptance",
         "equipment-agreement",
         "equipment-payment",
         "equipment-payment-request",
-        "equipment-purchase-request"
+        "equipment-purchase-request",
+        "yuanshan-cny-ledger"
       ],
       "roleRef": "8f129bb0-ed58-45c1-8bd3-c864f5603322"
     },
@@ -5195,14 +5979,30 @@
           "operationId": "signEquipmentAgreement",
           "path": "/equipment-agreements",
           "resource": "equipment-agreement"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readAccountingVoucher",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}",
+          "resource": "accounting-voucher"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readYuanshanCnyLedger",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}",
+          "resource": "yuanshan-cny-ledger"
         }
       ],
       "resources": [
+        "accounting-voucher",
         "equipment-acceptance",
         "equipment-agreement",
         "equipment-payment",
         "equipment-payment-request",
-        "equipment-purchase-request"
+        "equipment-purchase-request",
+        "yuanshan-cny-ledger"
       ],
       "roleRef": "94a1e292-d17d-4c02-a53e-fb94a3652ac2"
     },
@@ -5387,9 +6187,24 @@
           "operationId": "signEquipmentSalesTerms",
           "path": "/equipment-sales-termses",
           "resource": "equipment-sales-terms"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readAccountingVoucher",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}",
+          "resource": "accounting-voucher"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readYuanshanCnyLedger",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}",
+          "resource": "yuanshan-cny-ledger"
         }
       ],
       "resources": [
+        "accounting-voucher",
         "equipment-sales-acceptance",
         "equipment-sales-acceptance-request",
         "equipment-sales-delivery",
@@ -5399,7 +6214,8 @@
         "sales-arrears-request",
         "sales-payment-credit",
         "sales-payment-deadline-review",
-        "sales-payment-request"
+        "sales-payment-request",
+        "yuanshan-cny-ledger"
       ],
       "roleRef": "a1fc65c5-d95b-464f-8bd8-8d9d51a6b616"
     },
@@ -5410,6 +6226,20 @@
       ],
       "label": "临时借款方",
       "operations": [
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readAccountingVoucher",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}",
+          "resource": "accounting-voucher"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readYuanshanCnyLedger",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}",
+          "resource": "yuanshan-cny-ledger"
+        },
         {
           "halRel": "ev:confirm-temporary-repaid",
           "method": "POST",
@@ -5503,11 +6333,13 @@
         }
       ],
       "resources": [
+        "accounting-voucher",
         "temporary-credit",
         "temporary-draw",
         "temporary-loan-terms",
         "temporary-repaid",
-        "temporary-repay"
+        "temporary-repay",
+        "yuanshan-cny-ledger"
       ],
       "roleRef": "b555ae4f-eea2-4513-8dbd-580a1052dcb3"
     },
@@ -5518,6 +6350,20 @@
       ],
       "label": "临时贷款银行",
       "operations": [
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readAccountingVoucher",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}",
+          "resource": "accounting-voucher"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readYuanshanCnyLedger",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}",
+          "resource": "yuanshan-cny-ledger"
+        },
         {
           "halRel": "ev:confirm-temporary-credit",
           "method": "POST",
@@ -5611,11 +6457,13 @@
         }
       ],
       "resources": [
+        "accounting-voucher",
         "temporary-credit",
         "temporary-draw",
         "temporary-loan-terms",
         "temporary-repaid",
-        "temporary-repay"
+        "temporary-repay",
+        "yuanshan-cny-ledger"
       ],
       "roleRef": "b7d613d9-ac4b-424c-8d79-06ea5a3d8504"
     },
@@ -5716,14 +6564,30 @@
           "operationId": "signDividendTerms",
           "path": "/dividend-termses",
           "resource": "dividend-terms"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readAccountingVoucher",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}",
+          "resource": "accounting-voucher"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readYuanshanCnyLedger",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}",
+          "resource": "yuanshan-cny-ledger"
         }
       ],
       "resources": [
+        "accounting-voucher",
         "dividend-decision",
         "dividend-paid",
         "dividend-payment-request",
         "dividend-review-request",
-        "dividend-terms"
+        "dividend-terms",
+        "yuanshan-cny-ledger"
       ],
       "roleRef": "b9723a5c-d8fe-46d4-becf-c5100a82f189"
     },
@@ -5734,6 +6598,20 @@
       ],
       "label": "原料采购方",
       "operations": [
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readAccountingVoucher",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}",
+          "resource": "accounting-voucher"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readYuanshanCnyLedger",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}",
+          "resource": "yuanshan-cny-ledger"
+        },
         {
           "halRel": "ev:confirm-materials-payment",
           "method": "POST",
@@ -5827,13 +6705,80 @@
         }
       ],
       "resources": [
+        "accounting-voucher",
         "materials-agreement",
         "materials-payable",
         "materials-payment",
         "materials-purchase-request",
-        "materials-receipt"
+        "materials-receipt",
+        "yuanshan-cny-ledger"
       ],
       "roleRef": "ba6dec36-43a2-4703-975e-d4e276e0395c"
+    },
+    {
+      "entryRels": [
+        "ev:create-yuanshan-cny-ledger"
+      ],
+      "label": "财务负责人",
+      "operations": [
+        {
+          "domainWrite": {
+            "ownerRoleRefs": [
+              "6e29fe9b-bb3e-4df6-902c-6423c768ede3",
+              "c2afa6cd-9daf-4204-9d96-31538163d630"
+            ],
+            "requiresIfMatch": true,
+            "rootRef": "0622662a-5375-4782-b291-7a709e194b86"
+          },
+          "halRel": "ev:create-accounting-posting",
+          "method": "POST",
+          "operationId": "createAccountingPosting",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}/accounting-posting",
+          "resource": "accounting-posting"
+        },
+        {
+          "domainWrite": {
+            "ownerRoleRefs": [
+              "6e29fe9b-bb3e-4df6-902c-6423c768ede3",
+              "c2afa6cd-9daf-4204-9d96-31538163d630"
+            ],
+            "requiresIfMatch": false,
+            "rootRef": "0622662a-5375-4782-b291-7a709e194b86"
+          },
+          "halRel": "ev:create-yuanshan-cny-ledger",
+          "method": "POST",
+          "operationId": "createYuanshanCnyLedger",
+          "path": "/yuanshan-cny-ledgers",
+          "resource": "yuanshan-cny-ledger"
+        },
+        {
+          "halRel": "ev:child-accounting-posting",
+          "method": "GET",
+          "operationId": "readAccountingPosting",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}/accounting-posting",
+          "resource": "accounting-posting"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readAccountingVoucher",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}",
+          "resource": "accounting-voucher"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readYuanshanCnyLedger",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}",
+          "resource": "yuanshan-cny-ledger"
+        }
+      ],
+      "resources": [
+        "accounting-posting",
+        "accounting-voucher",
+        "yuanshan-cny-ledger"
+      ],
+      "roleRef": "c2afa6cd-9daf-4204-9d96-31538163d630"
     },
     {
       "entryRels": [
@@ -5932,14 +6877,30 @@
           "operationId": "signDividendTerms",
           "path": "/dividend-termses",
           "resource": "dividend-terms"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readAccountingVoucher",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}",
+          "resource": "accounting-voucher"
+        },
+        {
+          "halRel": null,
+          "method": "GET",
+          "operationId": "readYuanshanCnyLedger",
+          "path": "/yuanshan-cny-ledgers/{ledgerId}",
+          "resource": "yuanshan-cny-ledger"
         }
       ],
       "resources": [
+        "accounting-voucher",
         "dividend-decision",
         "dividend-paid",
         "dividend-payment-request",
         "dividend-review-request",
-        "dividend-terms"
+        "dividend-terms",
+        "yuanshan-cny-ledger"
       ],
       "roleRef": "e1f6d52e-15bb-43f7-b4ca-dd820792bc96"
     }

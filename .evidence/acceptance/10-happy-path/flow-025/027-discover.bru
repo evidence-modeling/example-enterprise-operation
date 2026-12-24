@@ -1,5 +1,5 @@
 meta {
-  name: payroll/production/materials/device#accept#discover
+  name: device/equity#credit#discover
   type: http
   seq: 27
 }
@@ -12,13 +12,13 @@ get {
 
 headers {
   Content-Type: application/json
-  Authorization: Bearer {{auth_primary_e9b9ede16399f05a}}
-  x-evidence-asof: {{asOf_14}}
+  Authorization: Bearer {{auth_primary_22e3b75ab0178f54}}
+  x-evidence-asof: {{asOf_6}}
 }
 
 vars:post-response {
-  address_28_27: req.getUrl()
-  address_28_27_1: res.body?._links?.["ev:confirm-equipment-acceptance"]
+  address_29_27: req.getUrl()
+  address_29_27_1: res.body?._links?.["ev:confirm-contribution-credit"]
 }
 
 assert {
@@ -27,11 +27,11 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_28_26", "address_28_26_1", null);
+  globalThis.followEvidenceLink("address_29_26", "address_29_26_1", null);
 }
 
 tests {
-  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self","curies","ev:contract","ev:confirm-equipment-acceptance"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self","curies","ev:contract","ev:confirm-contribution-credit"],"curieHref":"https://evidence.local/rels/{rel}"});
 }
 
 settings {

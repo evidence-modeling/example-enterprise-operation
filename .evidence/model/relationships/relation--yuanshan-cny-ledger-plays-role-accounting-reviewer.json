@@ -1,0 +1,8 @@
+{
+  "sourceRef": "0622662a-5375-4782-b291-7a709e194b86",
+  "targetRef": "c2afa6cd-9daf-4204-9d96-31538163d630",
+  "kind": "plays_role",
+  "label": "扮演财务负责人",
+  "type": "relationship",
+  "id": "relation.yuanshan-cny-ledger-plays-role-accounting-reviewer"
+}

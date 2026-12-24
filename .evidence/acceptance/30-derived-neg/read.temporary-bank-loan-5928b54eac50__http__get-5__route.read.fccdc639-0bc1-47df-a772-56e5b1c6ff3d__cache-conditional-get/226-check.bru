@@ -5,16 +5,16 @@ meta {
 }
 
 get {
-  url: {{host}}/temporary-repaids/{{capture_365_219_1}}
+  url: {{host}}/temporary-repaids/{{capture_406_219_1}}
   body: none
   auth: none
 }
 
 headers {
   Content-Type: application/json
-  If-None-Match: {{conditional_etag_365_225}}
+  If-None-Match: {{conditional_etag_406_225}}
   Authorization: Bearer {{auth_primary_dba15cff09ae9c01}}
-  x-evidence-asof: {{asOf_48}}
+  x-evidence-asof: {{asOf_56}}
 }
 
 assert {
@@ -22,7 +22,7 @@ assert {
 }
 
 tests {
-  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_365_225"});
+  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_406_225"});
 }
 
 settings {

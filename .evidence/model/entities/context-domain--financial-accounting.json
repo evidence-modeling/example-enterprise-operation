@@ -1,0 +1,12 @@
+{
+  "type": "entity",
+  "id": "d804fc29-cb10-4f3e-bdaa-bdb0266b6aa0",
+  "key": "financial-accounting",
+  "kind": "domain",
+  "category": "context",
+  "label": "财务核算",
+  "name": "Financial Accounting",
+  "rootRefs": [
+    "0622662a-5375-4782-b291-7a709e194b86"
+  ]
+}

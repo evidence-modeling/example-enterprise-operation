@@ -1,0 +1,19 @@
+{
+  "type": "rule",
+  "id": "financial-accounting.ledger-currency",
+  "label": "开立或变更总账时校验人民币",
+  "description": "开立或变更远山制造总账时，核对账簿本位币为人民币。",
+  "contextRef": "d804fc29-cb10-4f3e-bdaa-bdb0266b6aa0",
+  "bindings": {
+    "next": {
+      "ref": "0622662a-5375-4782-b291-7a709e194b86"
+    }
+  },
+  "expression": "next.currency == 'CNY'",
+  "resultType": "bool",
+  "trigger": {
+    "event": "before_write",
+    "subjectRef": "0622662a-5375-4782-b291-7a709e194b86"
+  },
+  "kind": "precondition"
+}

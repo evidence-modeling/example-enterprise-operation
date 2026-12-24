@@ -1,0 +1,51 @@
+meta {
+  name: financial-accounting.acceptance-to-receipt#post-cost
+  type: http
+  seq: 10
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  If-Match: {{etag_154_9}}
+  Authorization: Bearer {{auth_primary_3257c2687fa6d628}}
+  x-evidence-asof: {{asOf_16}}
+}
+
+body:json {
+  {
+    "reviewed_at": "2026-06-20T10:04:00+08:00"
+  }
+}
+
+vars:post-response {
+  capture_154_10_1: res.body?.id
+  identity_154_10: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_154_9", "address_154_9_1", "ev:create-accounting-posting", null, {"ledgerId":"capture_154_2_1","voucherId":"capture_154_8_1"});
+}
+
+script:post-response {
+  bru.setVar("etag_154_10", res.getHeader("etag"));
+}
+
+tests {
+  evidenceChecks.response(201, {"strongVersion":true,"location":true,"previousEtag":"etag_154_9","singleton":true,"required":["self"]});
+  evidenceChecks.value("$[\"reviewed_at\"]", () => res.body?.reviewed_at, () => "2026-06-20T10:04:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

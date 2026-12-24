@@ -1,5 +1,5 @@
 meta {
-  name: bridge-financing.draw#credit#discover
+  name: financial-accounting.handoff#review#discover
   type: http
   seq: 204
 }
@@ -12,13 +12,13 @@ get {
 
 headers {
   Content-Type: application/json
-  Authorization: Bearer {{auth_primary_9284edbc6a84132f}}
-  x-evidence-asof: {{asOf_42}}
+  Authorization: Bearer {{auth_primary_ea929ae26fbde331}}
+  x-evidence-asof: {{asOf_47}}
 }
 
 vars:post-response {
-  address_35_204: req.getUrl()
-  address_35_204_1: res.body?._links?.["ev:confirm-temporary-credit"]
+  address_36_204: req.getUrl()
+  address_36_204_1: res.body?._links?.["ev:confirm-financial-handoff-result"]
 }
 
 assert {
@@ -27,11 +27,11 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_35_203", "address_35_203_1", null);
+  globalThis.followEvidenceLink("address_36_203", "address_36_203_1", null);
 }
 
 tests {
-  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self","curies","ev:contract","ev:confirm-temporary-credit"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self","curies","ev:contract","ev:confirm-financial-handoff-result"],"curieHref":"https://evidence.local/rels/{rel}"});
 }
 
 settings {

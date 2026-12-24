@@ -1,0 +1,45 @@
+meta {
+  name: payment/sale/payroll#sign
+  type: http
+  seq: 181
+}
+
+post {
+  url: {{host}}/payroll-termses
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_f9a29a72ecff4517}}
+  x-evidence-asof: {{asOf_36}}
+}
+
+body:json {
+  {
+    "wage_due_at": "2026-07-08T10:00:00+08:00"
+  }
+}
+
+vars:post-response {
+  capture_341_181_1: res.body?.id
+  address_341_181: req.getUrl()
+  address_341_181_1: res.headers.location
+  identity_341_181: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","collection"],"forbidden":["ev:request-payroll-wage-payable"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"signed_at\"]", () => res.body?.signed_at, () => "2026-06-09T08:00:00+08:00", false);
+  evidenceChecks.value("$[\"wage_due_at\"]", () => res.body?.wage_due_at, () => "2026-07-08T10:00:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

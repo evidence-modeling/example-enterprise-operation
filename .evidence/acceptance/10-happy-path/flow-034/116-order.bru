@@ -1,5 +1,5 @@
 meta {
-  name: materials#receive#completed-materials#order
+  name: payment/materials#receive#completed-payment/materials#order
   type: http
   seq: 116
 }
@@ -13,7 +13,7 @@ get {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_b02dbdb041994f87}}
-  x-evidence-asof: {{asOf_18}}
+  x-evidence-asof: {{asOf_25}}
 }
 
 assert {
@@ -22,7 +22,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_37_113", "address_37_113_1", null);
+  globalThis.followEvidenceLink("address_38_113", "address_38_113_1", null);
 }
 
 tests {

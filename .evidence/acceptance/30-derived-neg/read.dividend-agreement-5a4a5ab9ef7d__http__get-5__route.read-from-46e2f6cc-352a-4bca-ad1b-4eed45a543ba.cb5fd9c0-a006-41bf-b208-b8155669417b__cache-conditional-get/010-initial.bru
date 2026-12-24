@@ -5,7 +5,7 @@ meta {
 }
 
 get {
-  url: {{host}}/dividend-review-requests/{{capture_152_2_1}}/confirmation
+  url: {{host}}/dividend-review-requests/{{capture_176_2_1}}/confirmation
   body: none
   auth: none
 }
@@ -21,7 +21,7 @@ assert {
 }
 
 script:post-response {
-  bru.setVar("conditional_etag_152_10", res.getHeader("etag"));
+  bru.setVar("conditional_etag_176_10", res.getHeader("etag"));
 }
 
 tests {

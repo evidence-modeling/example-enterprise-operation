@@ -1,0 +1,28 @@
+{
+  "type": "rule",
+  "id": "financial-handoff.match-source",
+  "label": "交接资料须核对一致",
+  "description": "提交时须已有验收、回单及到期核对，并核对相应金额。",
+  "bindings": {
+    "handoff": {
+      "ref": "a258153d-79ba-4010-9598-ef5090dfd98d"
+    },
+    "acceptance": {
+      "ref": "6a111e23-7d1e-4427-b5ae-745cd48b184d"
+    },
+    "credit": {
+      "ref": "bb108ae2-89c9-420e-9e99-c10cbe6b1034"
+    },
+    "review": {
+      "ref": "02a48754-5983-47da-b25b-70f66b2b9b8e"
+    }
+  },
+  "expression": "acceptance.confirmed_at <= credit.confirmed_at && credit.confirmed_at <= review.confirmed_at && review.confirmed_at <= handoff.started_at && credit.paid_fen > 0 && size(credit.bank_reference) > 0 && acceptance.revenue_fen == review.receivable_fen && credit.paid_fen == review.collected_fen && review.outstanding_fen == review.receivable_fen - review.collected_fen",
+  "resultType": "bool",
+  "trigger": {
+    "event": "before_emit",
+    "subjectRef": "a258153d-79ba-4010-9598-ef5090dfd98d"
+  },
+  "kind": "precondition",
+  "contextRef": "7beb1e78-3ab4-4636-aaa6-999fabaa0a1c"
+}

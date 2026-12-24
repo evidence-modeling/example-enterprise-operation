@@ -5,7 +5,7 @@ meta {
 }
 
 get {
-  url: {{host}}/loan-credits/{{capture_135_5_1}}
+  url: {{host}}/loan-credits/{{capture_158_5_1}}
   body: none
   auth: none
 }
@@ -21,7 +21,7 @@ assert {
 }
 
 script:post-response {
-  bru.setVar("conditional_etag_135_17", res.getHeader("etag"));
+  bru.setVar("conditional_etag_158_17", res.getHeader("etag"));
 }
 
 tests {

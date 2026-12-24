@@ -1,0 +1,36 @@
+meta {
+  name: financial-accounting.handoff__http__sign__route.read.492fbc60-6cc6-4229-a222-d12e4d559791__auth-unauthenticated#check
+  type: http
+  seq: 203
+}
+
+get {
+  url: {{host}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_50}}
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_341_202", "address_341_202_1", null);
+}
+
+tests {
+  evidenceChecks.response(401);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

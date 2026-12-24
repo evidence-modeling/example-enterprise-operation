@@ -1,0 +1,30 @@
+meta {
+  name: read.financial-accounting-handoff-a72e9865227a#get-2
+  type: http
+  seq: 208
+}
+
+get {
+  url: {{host}}/financial-handoff-termses/{{capture_370_202_1}}/financial-handoff-requests
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_ea929ae26fbde331}}
+  x-evidence-asof: {{asOf_47}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

@@ -1,0 +1,34 @@
+{
+  "type": "entity",
+  "id": "0622662a-5375-4782-b291-7a709e194b86",
+  "key": "yuanshan-cny-ledger",
+  "kind": "party",
+  "category": "participant",
+  "label": "远山制造人民币总账",
+  "name": "Yuanshan CNY General Ledger",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "currency",
+      "label": "记账币种",
+      "meaning": "远山制造人民币总账的记账本位币。",
+      "valueType": "string",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    }
+  ],
+  "contextRef": "d804fc29-cb10-4f3e-bdaa-bdb0266b6aa0",
+  "roleRefs": [
+    "6e29fe9b-bb3e-4df6-902c-6423c768ede3",
+    "c2afa6cd-9daf-4204-9d96-31538163d630"
+  ]
+}

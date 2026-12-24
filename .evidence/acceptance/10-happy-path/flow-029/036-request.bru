@@ -1,5 +1,5 @@
 meta {
-  name: materials/device/equity#request
+  name: payment/materials/device/equity#request
   type: http
   seq: 36
 }
@@ -23,10 +23,10 @@ body:json {
 }
 
 vars:post-response {
-  capture_32_36_1: res.body?.id
-  address_32_36: req.getUrl()
-  address_32_36_1: res.headers.location
-  identity_32_36: res.body?.id
+  capture_33_36_1: res.body?.id
+  address_33_36: req.getUrl()
+  address_33_36_1: res.headers.location
+  identity_33_36: res.body?.id
 }
 
 assert {
@@ -35,7 +35,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_32_35", "address_32_35_1", "ev:request-contribution-request", null, {"contractId":"capture_32_35_1"});
+  globalThis.followEvidenceLink("address_33_35", "address_33_35_1", "ev:request-contribution-request", null, {"contractId":"capture_33_35_1"});
 }
 
 tests {

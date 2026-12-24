@@ -1,0 +1,108 @@
+{
+  "type": "domain_story",
+  "id": "financial-accounting.acceptance-to-receipt",
+  "title": "财务核算",
+  "contextRef": "d804fc29-cb10-4f3e-bdaa-bdb0266b6aa0",
+  "rootEntityRef": "0622662a-5375-4782-b291-7a709e194b86",
+  "steps": [
+    {
+      "id": "ledger",
+      "actingRoleRef": "6e29fe9b-bb3e-4df6-902c-6423c768ede3",
+      "entityRef": "0622662a-5375-4782-b291-7a709e194b86",
+      "operation": "create",
+      "asOf": "2026-06-20T09:55:00+08:00",
+      "values": {
+        "currency": "CNY"
+      }
+    },
+    {
+      "id": "draft-revenue",
+      "actingRoleRef": "6e29fe9b-bb3e-4df6-902c-6423c768ede3",
+      "entityRef": "567aae8c-ab8c-48a5-a6f1-5f945bbec11a",
+      "operation": "create",
+      "parentStepRef": "ledger",
+      "asOf": "2026-06-20T10:01:00+08:00",
+      "values": {
+        "posting_kind": "sales-revenue",
+        "source_ref": "equipment-sales.accepted-delivery#accept",
+        "basis_ref": "equipment-sales.accepted-delivery#accept",
+        "business_at": "2026-06-20T10:00:00+08:00",
+        "debit_account": "应收账款",
+        "credit_account": "主营业务收入",
+        "debit_fen": 100000000,
+        "credit_fen": 100000000
+      }
+    },
+    {
+      "id": "post-revenue",
+      "actingRoleRef": "c2afa6cd-9daf-4204-9d96-31538163d630",
+      "entityRef": "f614972d-0558-4677-98bf-f8fdb2b09e35",
+      "operation": "create",
+      "parentStepRef": "draft-revenue",
+      "asOf": "2026-06-20T10:02:00+08:00",
+      "values": {
+        "reviewed_at": "2026-06-20T10:02:00+08:00"
+      }
+    },
+    {
+      "id": "draft-cost",
+      "actingRoleRef": "6e29fe9b-bb3e-4df6-902c-6423c768ede3",
+      "entityRef": "567aae8c-ab8c-48a5-a6f1-5f945bbec11a",
+      "operation": "create",
+      "parentStepRef": "ledger",
+      "asOf": "2026-06-20T10:03:00+08:00",
+      "values": {
+        "posting_kind": "sales-cost",
+        "source_ref": "equipment-sales.accepted-delivery#accept",
+        "basis_ref": "production-task-agreement.batch#finish",
+        "business_at": "2026-06-20T10:00:00+08:00",
+        "debit_account": "主营业务成本",
+        "credit_account": "库存商品",
+        "debit_fen": 80000000,
+        "credit_fen": 80000000
+      }
+    },
+    {
+      "id": "post-cost",
+      "actingRoleRef": "c2afa6cd-9daf-4204-9d96-31538163d630",
+      "entityRef": "f614972d-0558-4677-98bf-f8fdb2b09e35",
+      "operation": "create",
+      "parentStepRef": "draft-cost",
+      "asOf": "2026-06-20T10:04:00+08:00",
+      "values": {
+        "reviewed_at": "2026-06-20T10:04:00+08:00"
+      }
+    },
+    {
+      "id": "draft-receipt",
+      "actingRoleRef": "6e29fe9b-bb3e-4df6-902c-6423c768ede3",
+      "entityRef": "567aae8c-ab8c-48a5-a6f1-5f945bbec11a",
+      "operation": "create",
+      "parentStepRef": "ledger",
+      "asOf": "2026-07-01T09:01:00+08:00",
+      "values": {
+        "posting_kind": "customer-receipt",
+        "source_ref": "partial-payment#credit",
+        "basis_ref": "partial-payment#credit",
+        "bank_reference": "SIM-PARTIAL-001",
+        "business_at": "2026-07-01T09:00:00+08:00",
+        "debit_account": "银行存款",
+        "credit_account": "应收账款",
+        "debit_fen": 40000000,
+        "credit_fen": 40000000
+      }
+    },
+    {
+      "id": "post-receipt",
+      "actingRoleRef": "c2afa6cd-9daf-4204-9d96-31538163d630",
+      "entityRef": "f614972d-0558-4677-98bf-f8fdb2b09e35",
+      "operation": "create",
+      "parentStepRef": "draft-receipt",
+      "asOf": "2026-07-01T09:02:00+08:00",
+      "values": {
+        "reviewed_at": "2026-07-01T09:02:00+08:00"
+      }
+    }
+  ],
+  "description": "远山制造人民币总账的三笔独立记账演练。6月20日凭原《客户合格验收确认》借记应收账款、贷记主营业务收入各100万元，并凭同次验收追溯的原《完工入库确认》借记主营业务成本、贷记库存商品各80万元。7月1日9时凭原《客户回款到账确认》所载银行回单借记银行存款、贷记应收账款各40万元。三笔均由公司财务人员制单、财务负责人逐笔复核入账。至7月8日10时仅此一笔到账，应收余额60万元。制单与复核时间为演练时点。"
+}

@@ -1,0 +1,16 @@
+{
+  "sourceRef": "f614972d-0558-4677-98bf-f8fdb2b09e35",
+  "targetRef": "567aae8c-ab8c-48a5-a6f1-5f945bbec11a",
+  "kind": "references",
+  "label": "复核本记账凭证",
+  "sourceCardinality": {
+    "min": 0,
+    "max": 1
+  },
+  "targetCardinality": {
+    "min": 1,
+    "max": 1
+  },
+  "type": "relationship",
+  "id": "relation.accounting-posting-references-accounting-voucher"
+}

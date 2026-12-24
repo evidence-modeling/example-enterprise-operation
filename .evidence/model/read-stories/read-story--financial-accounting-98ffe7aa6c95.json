@@ -1,0 +1,35 @@
+{
+  "type": "read_story",
+  "id": "read.financial-accounting-98ffe7aa6c95",
+  "title": "查阅财务核算 · 财务核算",
+  "origin": "ai_derived",
+  "primaryContextRef": "d804fc29-cb10-4f3e-bdaa-bdb0266b6aa0",
+  "prerequisites": [
+    {
+      "storyId": "financial-accounting.acceptance-to-receipt"
+    }
+  ],
+  "steps": [
+    {
+      "id": "get-1",
+      "sequence": 1,
+      "actorRef": "6e29fe9b-bb3e-4df6-902c-6423c768ede3",
+      "targetEntityRef": "567aae8c-ab8c-48a5-a6f1-5f945bbec11a",
+      "readKind": "contextual_collection"
+    },
+    {
+      "id": "get-2",
+      "sequence": 2,
+      "actorRef": "6e29fe9b-bb3e-4df6-902c-6423c768ede3",
+      "targetEntityRef": "0622662a-5375-4782-b291-7a709e194b86",
+      "readKind": "top_level_collection"
+    },
+    {
+      "id": "get-3",
+      "sequence": 3,
+      "actorRef": "6e29fe9b-bb3e-4df6-902c-6423c768ede3",
+      "targetEntityRef": "f614972d-0558-4677-98bf-f8fdb2b09e35",
+      "readKind": "canonical_detail"
+    }
+  ]
+}

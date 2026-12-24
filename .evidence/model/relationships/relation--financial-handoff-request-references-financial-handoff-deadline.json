@@ -1,0 +1,8 @@
+{
+  "sourceRef": "a258153d-79ba-4010-9598-ef5090dfd98d",
+  "targetRef": "02a48754-5983-47da-b25b-70f66b2b9b8e",
+  "kind": "references",
+  "label": "业务关联",
+  "type": "relationship",
+  "id": "relation.financial-handoff-request-references-financial-handoff-deadline"
+}

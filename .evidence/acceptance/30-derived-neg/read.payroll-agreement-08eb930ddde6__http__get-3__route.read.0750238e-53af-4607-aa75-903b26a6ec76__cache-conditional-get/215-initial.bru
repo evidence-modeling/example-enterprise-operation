@@ -5,7 +5,7 @@ meta {
 }
 
 get {
-  url: {{host}}/payroll-wage-payments/{{capture_346_211_1}}
+  url: {{host}}/payroll-wage-payments/{{capture_387_211_1}}
   body: none
   auth: none
 }
@@ -13,7 +13,7 @@ get {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_ff96b8c9127b2567}}
-  x-evidence-asof: {{asOf_44}}
+  x-evidence-asof: {{asOf_52}}
 }
 
 assert {
@@ -21,7 +21,7 @@ assert {
 }
 
 script:post-response {
-  bru.setVar("conditional_etag_346_215", res.getHeader("etag"));
+  bru.setVar("conditional_etag_387_215", res.getHeader("etag"));
 }
 
 tests {

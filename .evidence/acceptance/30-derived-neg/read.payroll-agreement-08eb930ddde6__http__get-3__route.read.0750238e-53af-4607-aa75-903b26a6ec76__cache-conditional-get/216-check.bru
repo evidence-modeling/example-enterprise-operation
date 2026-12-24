@@ -5,16 +5,16 @@ meta {
 }
 
 get {
-  url: {{host}}/payroll-wage-payments/{{capture_346_211_1}}
+  url: {{host}}/payroll-wage-payments/{{capture_387_211_1}}
   body: none
   auth: none
 }
 
 headers {
   Content-Type: application/json
-  If-None-Match: {{conditional_etag_346_215}}
+  If-None-Match: {{conditional_etag_387_215}}
   Authorization: Bearer {{auth_primary_ff96b8c9127b2567}}
-  x-evidence-asof: {{asOf_44}}
+  x-evidence-asof: {{asOf_52}}
 }
 
 assert {
@@ -22,7 +22,7 @@ assert {
 }
 
 tests {
-  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_346_215"});
+  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_387_215"});
 }
 
 settings {

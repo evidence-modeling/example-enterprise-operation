@@ -1,5 +1,5 @@
 meta {
-  name: payroll/production/materials/device/loan#credit#discover
+  name: payment/payroll/production/materials/device/loan#credit#discover
   type: http
   seq: 52
 }
@@ -17,8 +17,8 @@ headers {
 }
 
 vars:post-response {
-  address_35_52: req.getUrl()
-  address_35_52_1: res.body?._links?.["ev:confirm-loan-credit"]
+  address_36_52: req.getUrl()
+  address_36_52_1: res.body?._links?.["ev:confirm-loan-credit"]
 }
 
 assert {
@@ -27,7 +27,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_35_51", "address_35_51_1", null);
+  globalThis.followEvidenceLink("address_36_51", "address_36_51_1", null);
 }
 
 tests {

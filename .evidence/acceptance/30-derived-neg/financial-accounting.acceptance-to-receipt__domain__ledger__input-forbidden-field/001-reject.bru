@@ -1,0 +1,40 @@
+meta {
+  name: financial-accounting.acceptance-to-receipt__domain__ledger__input-forbidden-field#reject
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{host}}/yuanshan-cny-ledgers
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_20ace33fd453d6db}}
+  x-evidence-asof: {{asOf_12}}
+}
+
+body:json {
+  {
+    "currency": "CNY",
+    "id": "forbidden"
+  }
+}
+
+assert {
+  res.status: eq 422
+  res.body?.code: eq "input.forbiddenField"
+  res.body?.status: eq 422
+  res.body?.type: eq "https://evidence.local/problems/input.forbiddenField"
+}
+
+tests {
+  evidenceChecks.response(422);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

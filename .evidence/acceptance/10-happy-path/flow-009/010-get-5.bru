@@ -1,0 +1,30 @@
+meta {
+  name: read.dividend-agreement-5a4a5ab9ef7d#get-5
+  type: http
+  seq: 10
+}
+
+get {
+  url: {{host}}/dividend-review-requests/{{capture_13_2_1}}/confirmation
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_0a35856f20b0ed37}}
+  x-evidence-asof: {{asOf_9}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true},"required":["self"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

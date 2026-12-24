@@ -17,8 +17,8 @@ headers {
 }
 
 vars:post-response {
-  address_108_3: req.getUrl()
-  address_108_3_1: res.body?._links?.["ev:confirm-dividend-decision"]
+  address_129_3: req.getUrl()
+  address_129_3_1: res.body?._links?.["ev:confirm-dividend-decision"]
 }
 
 assert {
@@ -27,7 +27,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_108_2", "address_108_2_1", null);
+  globalThis.followEvidenceLink("address_129_2", "address_129_2_1", null);
 }
 
 tests {

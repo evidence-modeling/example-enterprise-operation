@@ -1,0 +1,10 @@
+{
+  "type": "entity",
+  "id": "778ab266-6df6-456c-b41c-b64b4eae5aae",
+  "key": "financial-handoff-preparer",
+  "kind": "party",
+  "category": "role",
+  "label": "财务人员",
+  "name": "Accounting Preparer",
+  "contextRef": "7beb1e78-3ab4-4636-aaa6-999fabaa0a1c"
+}

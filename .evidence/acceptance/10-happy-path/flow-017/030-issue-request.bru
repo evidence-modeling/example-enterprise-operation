@@ -1,5 +1,5 @@
 meta {
-  name: production#issue-request
+  name: production-task-agreement.batch#issue-request
   type: http
   seq: 30
 }
@@ -13,7 +13,7 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_03b0c095155fa68b}}
-  x-evidence-asof: {{asOf_21}}
+  x-evidence-asof: {{asOf_28}}
 }
 
 body:json {
@@ -23,11 +23,11 @@ body:json {
 }
 
 vars:post-response {
-  capture_20_30_1: res.body?.id
-  address_20_30: req.getUrl()
-  address_20_30_1: res.headers.location
-  identity_20_30: res.body?.id
-  collection_20_30: req.getUrl()
+  capture_21_30_1: res.body?.id
+  address_21_30: req.getUrl()
+  address_21_30_1: res.headers.location
+  identity_21_30: res.body?.id
+  collection_21_30: req.getUrl()
 }
 
 assert {
@@ -35,7 +35,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_20_29", "address_20_29_1", "ev:request-task-material-request", null, {"contractId":"capture_20_29_1"});
+  globalThis.followEvidenceLink("address_21_29", "address_21_29_1", "ev:request-task-material-request", null, {"contractId":"capture_21_29_1"});
 }
 
 tests {

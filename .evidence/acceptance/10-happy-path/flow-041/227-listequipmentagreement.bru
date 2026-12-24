@@ -1,0 +1,30 @@
+meta {
+  name: listEquipmentAgreement
+  type: http
+  seq: 227
+}
+
+get {
+  url: {{collection_45_55}}
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/hal+json
+  Authorization: Bearer {{auth_primary_71265530dcf2368c}}
+  x-evidence-asof: {{asOf_19}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+tests {
+  evidenceChecks.summary("ev:equipment-agreements", "\u007b\"type\":\"object\",\"properties\":\u007b\"_links\":\u007b\"$ref\":\"#/components/schemas/HALLinks\"},\"id\":\u007b\"type\":\"string\",\"title\":\"实例编号\",\"description\":\"服务端生成的资源实例唯一标识。\",\"readOnly\":true},\"price_fen\":\u007b\"type\":\"integer\",\"title\":\"设备价款（分）\",\"description\":\"约定价款60000000分，验收合格后现付，验收设备单列固定资产。\"},\"signed_at\":\u007b\"type\":\"string\",\"format\":\"date-time\",\"title\":\"发生时间\",\"description\":\"该凭证的业务发生时间。\",\"readOnly\":true}},\"required\":[\"_links\",\"id\"],\"additionalProperties\":false,\"components\":\u007b\"schemas\":\u007b\"HALLink\":\u007b\"type\":\"object\",\"properties\":\u007b\"href\":\u007b\"type\":\"string\"},\"templated\":\u007b\"type\":\"boolean\"},\"name\":\u007b\"type\":\"string\"},\"title\":\u007b\"type\":\"string\"},\"type\":\u007b\"type\":\"string\"},\"deprecation\":\u007b\"type\":\"string\"},\"profile\":\u007b\"type\":\"string\"},\"hreflang\":\u007b\"type\":\"string\"}},\"required\":[\"href\"],\"additionalProperties\":false},\"HALLinks\":\u007b\"type\":\"object\",\"properties\":\u007b\"self\":\u007b\"$ref\":\"#/components/schemas/HALLink\"},\"start\":\u007b\"$ref\":\"#/components/schemas/HALLink\"},\"collection\":\u007b\"$ref\":\"#/components/schemas/HALLink\"},\"status\":\u007b\"$ref\":\"#/components/schemas/HALLink\"},\"curies\":\u007b\"type\":\"array\",\"items\":\u007b\"type\":\"object\",\"properties\":\u007b\"href\":\u007b\"type\":\"string\"},\"templated\":\u007b\"type\":\"boolean\",\"enum\":[true]},\"name\":\u007b\"type\":\"string\"},\"title\":\u007b\"type\":\"string\"},\"type\":\u007b\"type\":\"string\"},\"deprecation\":\u007b\"type\":\"string\"},\"profile\":\u007b\"type\":\"string\"},\"hreflang\":\u007b\"type\":\"string\"}},\"required\":[\"href\",\"templated\",\"name\"],\"additionalProperties\":false}}},\"required\":[\"self\"],\"additionalProperties\":\u007b\"anyOf\":[\u007b\"$ref\":\"#/components/schemas/HALLink\"},\u007b\"type\":\"array\",\"items\":\u007b\"$ref\":\"#/components/schemas/HALLink\"}}]}}}}}");
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

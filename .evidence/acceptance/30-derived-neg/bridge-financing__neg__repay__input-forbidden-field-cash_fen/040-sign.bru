@@ -24,10 +24,10 @@ body:json {
 }
 
 vars:post-response {
-  capture_360_40_1: res.body?.id
-  address_360_40: req.getUrl()
-  address_360_40_1: res.body?._links?.["ev:request-drawdown-request"]
-  identity_360_40: res.body?.id
+  capture_401_40_1: res.body?.id
+  address_401_40: req.getUrl()
+  address_401_40_1: res.body?._links?.["ev:request-drawdown-request"]
+  identity_401_40: res.body?.id
 }
 
 assert {

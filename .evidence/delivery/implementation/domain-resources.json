@@ -3,6 +3,154 @@
     "reads": [
       {
         "allowedRoles": [
+          "6e29fe9b-bb3e-4df6-902c-6423c768ede3"
+        ],
+        "derivedChecks": [
+          {
+            "flowId": "read.financial-accounting-98ffe7aa6c95__http__get-2__route.list.0622662a-5375-4782-b291-7a709e194b86__cache-conditional-get",
+            "occurrenceId": "read.financial-accounting-98ffe7aa6c95__http__get-2__route.list.0622662a-5375-4782-b291-7a709e194b86__cache-conditional-get#check"
+          }
+        ],
+        "navigation": [
+          {
+            "cardinality": "single",
+            "hrefTemplate": "/yuanshan-cny-ledgers",
+            "kind": "link",
+            "rel": "self",
+            "sourceRouteId": "route.list.0622662a-5375-4782-b291-7a709e194b86",
+            "targetRouteId": "route.list.0622662a-5375-4782-b291-7a709e194b86",
+            "targetSliceKey": "cap-read-route-list-0622662a-5375-4782-b291--5bb974b85852e652e3bd4d930fb207e29a4233f41be10af5e2444d0b68f9aafc",
+            "templated": false
+          },
+          {
+            "hrefTemplate": "/yuanshan-cny-ledgers",
+            "kind": "action",
+            "rel": "ev:create-yuanshan-cny-ledger",
+            "sourceRouteId": "route.list.0622662a-5375-4782-b291-7a709e194b86",
+            "targetRouteId": "route.create.0622662a-5375-4782-b291-7a709e194b86",
+            "targetSliceKey": "cap-write-route-create-0622662a-5375-4782-b2-22ebfe28853e9b2535a8daa67e2a84a1d77a55ecd4f2bf57c51ce3514795250c"
+          }
+        ],
+        "occurrences": [
+          {
+            "flowId": "read.financial-accounting-98ffe7aa6c95",
+            "occurrenceId": "read.financial-accounting-98ffe7aa6c95#get-2"
+          }
+        ],
+        "operationId": "listYuanshanCnyLedger",
+        "pointer": "#/paths/~1yuanshan-cny-ledgers/get",
+        "routeId": "route.list.0622662a-5375-4782-b291-7a709e194b86",
+        "sliceKey": "cap-read-route-list-0622662a-5375-4782-b291--5bb974b85852e652e3bd4d930fb207e29a4233f41be10af5e2444d0b68f9aafc"
+      },
+      {
+        "allowedRoles": [
+          "6e29fe9b-bb3e-4df6-902c-6423c768ede3"
+        ],
+        "derivedChecks": [
+          {
+            "flowId": "read.financial-accounting-98ffe7aa6c95__http__get-1__route.list.567aae8c-ab8c-48a5-a6f1-5f945bbec11a__cache-conditional-get",
+            "occurrenceId": "read.financial-accounting-98ffe7aa6c95__http__get-1__route.list.567aae8c-ab8c-48a5-a6f1-5f945bbec11a__cache-conditional-get#check"
+          }
+        ],
+        "navigation": [
+          {
+            "cardinality": "single",
+            "hrefTemplate": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers",
+            "kind": "link",
+            "rel": "self",
+            "sourceRouteId": "route.list.567aae8c-ab8c-48a5-a6f1-5f945bbec11a",
+            "targetRouteId": "route.list.567aae8c-ab8c-48a5-a6f1-5f945bbec11a",
+            "targetSliceKey": "cap-read-route-list-567aae8c-ab8c-48a5-a6f1--80adbdb7f5b4cf3be5b2e01fd6a4595920e8dc6fffce3ea2ea594f39522d2411",
+            "templated": true
+          }
+        ],
+        "occurrences": [
+          {
+            "flowId": "read.financial-accounting-98ffe7aa6c95",
+            "occurrenceId": "read.financial-accounting-98ffe7aa6c95#get-1"
+          }
+        ],
+        "operationId": "listAccountingVoucher",
+        "pointer": "#/paths/~1yuanshan-cny-ledgers~1%7BledgerId%7D~1accounting-vouchers/get",
+        "routeId": "route.list.567aae8c-ab8c-48a5-a6f1-5f945bbec11a",
+        "sliceKey": "cap-read-route-list-567aae8c-ab8c-48a5-a6f1--80adbdb7f5b4cf3be5b2e01fd6a4595920e8dc6fffce3ea2ea594f39522d2411"
+      },
+      {
+        "allowedRoles": [],
+        "derivedChecks": [],
+        "navigation": [
+          {
+            "cardinality": "single",
+            "hrefTemplate": "/yuanshan-cny-ledgers",
+            "kind": "link",
+            "rel": "collection",
+            "sourceRouteId": "route.read.0622662a-5375-4782-b291-7a709e194b86",
+            "targetRouteId": "route.list.0622662a-5375-4782-b291-7a709e194b86",
+            "targetSliceKey": "cap-read-route-list-0622662a-5375-4782-b291--5bb974b85852e652e3bd4d930fb207e29a4233f41be10af5e2444d0b68f9aafc",
+            "templated": false
+          },
+          {
+            "cardinality": "single",
+            "hrefTemplate": "/yuanshan-cny-ledgers/{ledgerId}",
+            "kind": "link",
+            "rel": "self",
+            "sourceRouteId": "route.read.0622662a-5375-4782-b291-7a709e194b86",
+            "targetRouteId": "route.read.0622662a-5375-4782-b291-7a709e194b86",
+            "targetSliceKey": "cap-read-route-read-0622662a-5375-4782-b291--e970ab9932b763a8bbf29cc6e4735f00bff87a05ceca7fc32d265718c3a6a669",
+            "templated": true
+          },
+          {
+            "cardinality": "single",
+            "hrefTemplate": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers",
+            "kind": "link",
+            "rel": "ev:child-accounting-vouchers",
+            "sourceRouteId": "route.read.0622662a-5375-4782-b291-7a709e194b86",
+            "targetRouteId": "route.list.567aae8c-ab8c-48a5-a6f1-5f945bbec11a",
+            "targetSliceKey": "cap-read-route-list-567aae8c-ab8c-48a5-a6f1--80adbdb7f5b4cf3be5b2e01fd6a4595920e8dc6fffce3ea2ea594f39522d2411",
+            "templated": true
+          },
+          {
+            "hrefTemplate": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers",
+            "kind": "action",
+            "rel": "ev:create-accounting-voucher",
+            "sourceRouteId": "route.read.0622662a-5375-4782-b291-7a709e194b86",
+            "targetRouteId": "route.create.567aae8c-ab8c-48a5-a6f1-5f945bbec11a",
+            "targetSliceKey": "cap-write-route-create-567aae8c-ab8c-48a5-a6-31e7bd32e6037d4e8ba695cd7530ac501f426208ff5fbb7cb733373203f7a755"
+          }
+        ],
+        "occurrences": [
+          {
+            "flowId": "financial-accounting.acceptance-to-receipt",
+            "occurrenceId": "financial-accounting.acceptance-to-receipt#draft-revenue-discover"
+          },
+          {
+            "flowId": "financial-accounting.acceptance-to-receipt",
+            "occurrenceId": "financial-accounting.acceptance-to-receipt#draft-cost-discover"
+          },
+          {
+            "flowId": "financial-accounting.acceptance-to-receipt",
+            "occurrenceId": "financial-accounting.acceptance-to-receipt#draft-receipt-discover"
+          },
+          {
+            "flowId": "read.financial-accounting-98ffe7aa6c95",
+            "occurrenceId": "financial-accounting.acceptance-to-receipt#draft-revenue-discover"
+          },
+          {
+            "flowId": "read.financial-accounting-98ffe7aa6c95",
+            "occurrenceId": "financial-accounting.acceptance-to-receipt#draft-cost-discover"
+          },
+          {
+            "flowId": "read.financial-accounting-98ffe7aa6c95",
+            "occurrenceId": "financial-accounting.acceptance-to-receipt#draft-receipt-discover"
+          }
+        ],
+        "operationId": "readYuanshanCnyLedger",
+        "pointer": "#/paths/~1yuanshan-cny-ledgers~1%7BledgerId%7D/get",
+        "routeId": "route.read.0622662a-5375-4782-b291-7a709e194b86",
+        "sliceKey": "cap-read-route-read-0622662a-5375-4782-b291--e970ab9932b763a8bbf29cc6e4735f00bff87a05ceca7fc32d265718c3a6a669"
+      },
+      {
+        "allowedRoles": [
           "12027a38-2680-4e94-8b4c-c145e5338ff9"
         ],
         "derivedChecks": [
@@ -73,6 +221,14 @@
             "occurrenceId": "payroll/production/materials/device#equipment"
           },
           {
+            "flowId": "financial-accounting",
+            "occurrenceId": "payment/sale/payroll/production/materials/device#equipment"
+          },
+          {
+            "flowId": "financial-accounting.handoff",
+            "occurrenceId": "payment/sale/payroll/production/materials/device#equipment"
+          },
+          {
             "flowId": "full-payment",
             "occurrenceId": "sale/payroll/production/materials/device#equipment"
           },
@@ -135,6 +291,10 @@
           {
             "flowId": "read.equipment-sales-domain-55896a88c339",
             "occurrenceId": "payroll/production/materials/device#equipment"
+          },
+          {
+            "flowId": "read.financial-accounting-handoff-a72e9865227a",
+            "occurrenceId": "payment/sale/payroll/production/materials/device#equipment"
           },
           {
             "flowId": "read.materials-procurement-061852b376e2",
@@ -254,6 +414,14 @@
             "occurrenceId": "payroll/production/materials/device/equity#shared-account"
           },
           {
+            "flowId": "financial-accounting",
+            "occurrenceId": "payment/sale/payroll/production/materials/device/equity#shared-account"
+          },
+          {
+            "flowId": "financial-accounting.handoff",
+            "occurrenceId": "payment/sale/payroll/production/materials/device/equity#shared-account"
+          },
+          {
             "flowId": "full-payment",
             "occurrenceId": "sale/payroll/production/materials/device/equity#shared-account"
           },
@@ -328,6 +496,10 @@
           {
             "flowId": "read.equity-funding-912c25f339ca",
             "occurrenceId": "equity-funding.receipt#shared-account"
+          },
+          {
+            "flowId": "read.financial-accounting-handoff-a72e9865227a",
+            "occurrenceId": "payment/sale/payroll/production/materials/device/equity#shared-account"
           },
           {
             "flowId": "read.materials-procurement-061852b376e2",
@@ -435,6 +607,14 @@
             "occurrenceId": "equipment-sales.accepted-delivery#sales-batch"
           },
           {
+            "flowId": "financial-accounting",
+            "occurrenceId": "payment/sale#sales-batch"
+          },
+          {
+            "flowId": "financial-accounting.handoff",
+            "occurrenceId": "payment/sale#sales-batch"
+          },
+          {
             "flowId": "full-payment",
             "occurrenceId": "sale#sales-batch"
           },
@@ -471,6 +651,10 @@
             "occurrenceId": "read.equipment-sales-domain-55896a88c339#get-1"
           },
           {
+            "flowId": "read.financial-accounting-handoff-a72e9865227a",
+            "occurrenceId": "payment/sale#sales-batch"
+          },
+          {
             "flowId": "read.materials-procurement-061852b376e2",
             "occurrenceId": "sale#sales-batch"
           },
@@ -495,6 +679,70 @@
         "pointer": "#/paths/~1finished-equipment-sales-batches~1%7BbatchId%7D/get",
         "routeId": "route.read.50065e3f-2c40-442a-bb76-06c49ddb2230",
         "sliceKey": "cap-read-route-read-50065e3f-2c40-442a-bb76--f4e774e0fb1e3011a9be77b5fcfce0cf6b67283a2dee3da962fe3b8bab942bd4"
+      },
+      {
+        "allowedRoles": [],
+        "derivedChecks": [],
+        "navigation": [
+          {
+            "cardinality": "single",
+            "hrefTemplate": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}",
+            "kind": "link",
+            "rel": "self",
+            "sourceRouteId": "route.read.567aae8c-ab8c-48a5-a6f1-5f945bbec11a",
+            "targetRouteId": "route.read.567aae8c-ab8c-48a5-a6f1-5f945bbec11a",
+            "targetSliceKey": "cap-read-route-read-567aae8c-ab8c-48a5-a6f1--42b43caa23a5077c57f9743c60e440d9fe586f444e0ce3332ebe29bf891255f9",
+            "templated": true
+          },
+          {
+            "cardinality": "single",
+            "hrefTemplate": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}/accounting-posting",
+            "kind": "link",
+            "rel": "ev:child-accounting-posting",
+            "sourceRouteId": "route.read.567aae8c-ab8c-48a5-a6f1-5f945bbec11a",
+            "targetRouteId": "route.read.f614972d-0558-4677-98bf-f8fdb2b09e35",
+            "targetSliceKey": "cap-read-route-read-f614972d-0558-4677-98bf--77c6767188ea6c0bb04af8ee86ece71bc2568d3bfe78be429d8641b4d34e54d8",
+            "templated": true
+          },
+          {
+            "hrefTemplate": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}/accounting-posting",
+            "kind": "action",
+            "rel": "ev:create-accounting-posting",
+            "sourceRouteId": "route.read.567aae8c-ab8c-48a5-a6f1-5f945bbec11a",
+            "targetRouteId": "route.create.f614972d-0558-4677-98bf-f8fdb2b09e35",
+            "targetSliceKey": "cap-write-route-create-f614972d-0558-4677-98-a06c27547296238ca1215890f5dcb3ba6a480f581dd45c10913550edf09920a4"
+          }
+        ],
+        "occurrences": [
+          {
+            "flowId": "financial-accounting.acceptance-to-receipt",
+            "occurrenceId": "financial-accounting.acceptance-to-receipt#post-revenue-discover"
+          },
+          {
+            "flowId": "financial-accounting.acceptance-to-receipt",
+            "occurrenceId": "financial-accounting.acceptance-to-receipt#post-cost-discover"
+          },
+          {
+            "flowId": "financial-accounting.acceptance-to-receipt",
+            "occurrenceId": "financial-accounting.acceptance-to-receipt#post-receipt-discover"
+          },
+          {
+            "flowId": "read.financial-accounting-98ffe7aa6c95",
+            "occurrenceId": "financial-accounting.acceptance-to-receipt#post-revenue-discover"
+          },
+          {
+            "flowId": "read.financial-accounting-98ffe7aa6c95",
+            "occurrenceId": "financial-accounting.acceptance-to-receipt#post-cost-discover"
+          },
+          {
+            "flowId": "read.financial-accounting-98ffe7aa6c95",
+            "occurrenceId": "financial-accounting.acceptance-to-receipt#post-receipt-discover"
+          }
+        ],
+        "operationId": "readAccountingVoucher",
+        "pointer": "#/paths/~1yuanshan-cny-ledgers~1%7BledgerId%7D~1accounting-vouchers~1%7BvoucherId%7D/get",
+        "routeId": "route.read.567aae8c-ab8c-48a5-a6f1-5f945bbec11a",
+        "sliceKey": "cap-read-route-read-567aae8c-ab8c-48a5-a6f1--42b43caa23a5077c57f9743c60e440d9fe586f444e0ce3332ebe29bf891255f9"
       },
       {
         "allowedRoles": [
@@ -564,6 +812,14 @@
             "occurrenceId": "payroll/production/materials#materials"
           },
           {
+            "flowId": "financial-accounting",
+            "occurrenceId": "payment/sale/payroll/production/materials#materials"
+          },
+          {
+            "flowId": "financial-accounting.handoff",
+            "occurrenceId": "payment/sale/payroll/production/materials#materials"
+          },
+          {
             "flowId": "full-payment",
             "occurrenceId": "sale/payroll/production/materials#materials"
           },
@@ -620,6 +876,10 @@
             "occurrenceId": "payroll/production/materials#materials"
           },
           {
+            "flowId": "read.financial-accounting-handoff-a72e9865227a",
+            "occurrenceId": "payment/sale/payroll/production/materials#materials"
+          },
+          {
             "flowId": "read.materials-procurement-061852b376e2",
             "occurrenceId": "sale/payroll/production/materials#materials"
           },
@@ -656,6 +916,40 @@
         "pointer": "#/paths/~1purchased-materialses~1%7BmaterialsId%7D/get",
         "routeId": "route.read.8138081f-bc36-4e34-a8ce-f941a43a0acc",
         "sliceKey": "cap-read-route-read-8138081f-bc36-4e34-a8ce--44dca03a5c8f36cdd62f79029374aa0dbed66805bc412efc3c91a1e9f5d1befa"
+      },
+      {
+        "allowedRoles": [
+          "6e29fe9b-bb3e-4df6-902c-6423c768ede3",
+          "c2afa6cd-9daf-4204-9d96-31538163d630"
+        ],
+        "derivedChecks": [
+          {
+            "flowId": "read.financial-accounting-98ffe7aa6c95__http__get-3__route.read.f614972d-0558-4677-98bf-f8fdb2b09e35__cache-conditional-get",
+            "occurrenceId": "read.financial-accounting-98ffe7aa6c95__http__get-3__route.read.f614972d-0558-4677-98bf-f8fdb2b09e35__cache-conditional-get#check"
+          }
+        ],
+        "navigation": [
+          {
+            "cardinality": "single",
+            "hrefTemplate": "/yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}/accounting-posting",
+            "kind": "link",
+            "rel": "self",
+            "sourceRouteId": "route.read.f614972d-0558-4677-98bf-f8fdb2b09e35",
+            "targetRouteId": "route.read.f614972d-0558-4677-98bf-f8fdb2b09e35",
+            "targetSliceKey": "cap-read-route-read-f614972d-0558-4677-98bf--77c6767188ea6c0bb04af8ee86ece71bc2568d3bfe78be429d8641b4d34e54d8",
+            "templated": true
+          }
+        ],
+        "occurrences": [
+          {
+            "flowId": "read.financial-accounting-98ffe7aa6c95",
+            "occurrenceId": "read.financial-accounting-98ffe7aa6c95#get-3"
+          }
+        ],
+        "operationId": "readAccountingPosting",
+        "pointer": "#/paths/~1yuanshan-cny-ledgers~1%7BledgerId%7D~1accounting-vouchers~1%7BvoucherId%7D~1accounting-posting/get",
+        "routeId": "route.read.f614972d-0558-4677-98bf-f8fdb2b09e35",
+        "sliceKey": "cap-read-route-read-f614972d-0558-4677-98bf--77c6767188ea6c0bb04af8ee86ece71bc2568d3bfe78be429d8641b4d34e54d8"
       }
     ],
     "reset": "Reset the test ledger and reload seeds before each independent flow, including derived flows and retries.",
@@ -1062,6 +1356,106 @@
           "id": "yuanshan-main-account",
           "opening_balance_fen": 0,
           "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "financial-accounting",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "payment/sale/payroll/production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "financial-accounting",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "payment/sale/payroll/production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "financial-accounting",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "payment/sale/payroll/production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+        "flowId": "financial-accounting",
+        "instanceId": "finished-equipment-2026-06",
+        "path": "/finished-equipment-sales-batches/finished-equipment-2026-06",
+        "ref": "payment/sale#sales-batch",
+        "values": {
+          "id": "finished-equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "financial-accounting.handoff",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "payment/sale/payroll/production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "financial-accounting.handoff",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "payment/sale/payroll/production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "financial-accounting.handoff",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "payment/sale/payroll/production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+        "flowId": "financial-accounting.handoff",
+        "instanceId": "finished-equipment-2026-06",
+        "path": "/finished-equipment-sales-batches/finished-equipment-2026-06",
+        "ref": "payment/sale#sales-batch",
+        "values": {
+          "id": "finished-equipment-2026-06"
         }
       },
       {
@@ -1752,6 +2146,56 @@
         "captures": {},
         "dependsOn": [],
         "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
+        "flowId": "read.financial-accounting-handoff-a72e9865227a",
+        "instanceId": "yuanshan-main-account",
+        "path": "/corporate-bank-accounts/yuanshan-main-account",
+        "ref": "payment/sale/payroll/production/materials/device/equity#shared-account",
+        "values": {
+          "id": "yuanshan-main-account",
+          "opening_balance_fen": 0,
+          "overdraft_allowed": false
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "29c2a598-a769-4f2d-860f-3ad54243a20d",
+        "flowId": "read.financial-accounting-handoff-a72e9865227a",
+        "instanceId": "equipment-2026-06",
+        "path": "/purchased-equipments/equipment-2026-06",
+        "ref": "payment/sale/payroll/production/materials/device#equipment",
+        "values": {
+          "id": "equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "8138081f-bc36-4e34-a8ce-f941a43a0acc",
+        "flowId": "read.financial-accounting-handoff-a72e9865227a",
+        "instanceId": "materials-2026-06",
+        "path": "/purchased-materialses/materials-2026-06",
+        "ref": "payment/sale/payroll/production/materials#materials",
+        "values": {
+          "id": "materials-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "50065e3f-2c40-442a-bb76-06c49ddb2230",
+        "flowId": "read.financial-accounting-handoff-a72e9865227a",
+        "instanceId": "finished-equipment-2026-06",
+        "path": "/finished-equipment-sales-batches/finished-equipment-2026-06",
+        "ref": "payment/sale#sales-batch",
+        "values": {
+          "id": "finished-equipment-2026-06"
+        }
+      },
+      {
+        "captures": {},
+        "dependsOn": [],
+        "entityRef": "46db05ba-a135-43db-b777-d29fce991d48",
         "flowId": "read.materials-procurement-061852b376e2",
         "instanceId": "yuanshan-main-account",
         "path": "/corporate-bank-accounts/yuanshan-main-account",
@@ -2117,9 +2561,9 @@
   "kind": "ImplementationDomainResources",
   "source": {
     "kind": "publication",
-    "modelDigest": "sha256:36a6aede21392099b82dbffb1147fd2620ce9fbe91012280c299be78218dee8c",
+    "modelDigest": "sha256:05dd091b69a1a3acecf095ed7e37d1f0c9c010dbdc40308d4727b900707e0068",
     "modelId": "model-my0vyop5",
-    "planDigest": "sha256:be167595edec27b0efb3da062b4a5f184be87eaff979882d21ee2108dc06a2a6",
+    "planDigest": "sha256:d56e04b4f158eb64c639a7f105ca35576e07df6187e7bcc6d46a0b71bbdca19f",
     "policyDigest": "sha256:69a5b2235e1bfdaa9bd1190afe7930de858591e82e4ae59629ca50e61c42c661"
   }
 }

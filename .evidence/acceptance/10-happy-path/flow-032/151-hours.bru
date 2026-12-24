@@ -1,5 +1,5 @@
 meta {
-  name: sale/production#hours
+  name: payment/sale/production#hours
   type: http
   seq: 151
 }
@@ -13,7 +13,7 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_03b0c095155fa68b}}
-  x-evidence-asof: {{asOf_24}}
+  x-evidence-asof: {{asOf_31}}
 }
 
 body:json {
@@ -23,7 +23,7 @@ body:json {
 }
 
 vars:post-response {
-  identity_35_151: res.body?.id
+  identity_36_151: res.body?.id
 }
 
 assert {
@@ -32,7 +32,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_35_150", "address_35_150_1", "ev:confirm-task-hours-confirmation", null, {"taskHoursRequestId":"capture_35_149_1"});
+  globalThis.followEvidenceLink("address_36_150", "address_36_150_1", "ev:confirm-task-hours-confirmation", null, {"taskHoursRequestId":"capture_36_149_1"});
 }
 
 tests {

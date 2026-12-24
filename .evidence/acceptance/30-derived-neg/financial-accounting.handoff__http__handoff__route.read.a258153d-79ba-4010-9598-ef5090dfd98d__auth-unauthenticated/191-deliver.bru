@@ -1,0 +1,50 @@
+meta {
+  name: payment/sale#deliver
+  type: http
+  seq: 191
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_0f6cce20e6dedbf8}}
+  x-evidence-asof: {{asOf_40}}
+}
+
+body:json {
+  {
+    "delivered_batches": 1
+  }
+}
+
+vars:post-response {
+  identity_347_191: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.remaining_finished_batches: eq 0
+  res.body?.delivered_batches: eq 1
+  res.body?.finished_batches: eq 1
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_347_190", "address_347_190_1", "ev:confirm-equipment-sales-delivery", null, {"contractId":"capture_347_187_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract","ev:request","ev:request-equipment-sales-acceptance-request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-06-20T09:00:00+08:00", false);
+  evidenceChecks.value("$[\"production_receipt_id\"]", () => res.body?.production_receipt_id, () => bru.getVar("identity_347_160"), true);
+  evidenceChecks.value("$[\"remaining_finished_batches\"]", () => res.body?.remaining_finished_batches, () => 0, false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

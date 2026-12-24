@@ -1,0 +1,9 @@
+{
+  "type": "journey",
+  "id": "financial-accounting",
+  "title": "财务核算全程",
+  "rootStoryId": "financial-accounting.handoff",
+  "prerequisiteBindings": [],
+  "roleBindings": [],
+  "description": "Financial Accounting\n\n沿同一笔订单查看生产与完工入库、客户合格验收、银行部分到账和到期核对，最后查看财务人员提交原三笔明细、财务负责人签发《财务核对结果》。"
+}

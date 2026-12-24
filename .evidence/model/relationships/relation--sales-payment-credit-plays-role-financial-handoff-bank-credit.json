@@ -1,0 +1,8 @@
+{
+  "sourceRef": "cbe7296e-9947-4f61-a8d0-b86131c1bcfe",
+  "targetRef": "bb108ae2-89c9-420e-9e99-c10cbe6b1034",
+  "kind": "plays_role",
+  "label": "扮演银行到账依据",
+  "type": "relationship",
+  "id": "relation.sales-payment-credit-plays-role-financial-handoff-bank-credit"
+}

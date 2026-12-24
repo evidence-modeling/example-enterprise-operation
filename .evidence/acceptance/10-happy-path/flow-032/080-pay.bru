@@ -1,5 +1,5 @@
 meta {
-  name: device#pay
+  name: payment/device#pay
   type: http
   seq: 80
 }
@@ -13,7 +13,7 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_71265530dcf2368c}}
-  x-evidence-asof: {{asOf_15}}
+  x-evidence-asof: {{asOf_22}}
 }
 
 body:json {
@@ -24,7 +24,7 @@ body:json {
 }
 
 vars:post-response {
-  identity_35_80: res.body?.id
+  identity_36_80: res.body?.id
 }
 
 assert {
@@ -37,7 +37,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_35_79", "address_35_79_1", "ev:confirm-equipment-payment", null, {"equipmentPaymentRequestId":"capture_35_78_1"});
+  globalThis.followEvidenceLink("address_36_79", "address_36_79_1", "ev:confirm-equipment-payment", null, {"equipmentPaymentRequestId":"capture_36_78_1"});
 }
 
 tests {

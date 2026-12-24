@@ -1,0 +1,30 @@
+meta {
+  name: read.equipment-procurement-392f2070aac4#get-2
+  type: http
+  seq: 23
+}
+
+get {
+  url: {{host}}/equipment-agreements/{{capture_16_13_1}}/equipment-payment-requests
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_e9b9ede16399f05a}}
+  x-evidence-asof: {{asOf_22}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

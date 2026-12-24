@@ -28,10 +28,10 @@ body:json {
 }
 
 vars:post-response {
-  capture_152_2_1: res.body?.id
-  address_152_2: req.getUrl()
-  address_152_2_1: res.headers.location
-  identity_152_2: res.body?.id
+  capture_176_2_1: res.body?.id
+  address_176_2: req.getUrl()
+  address_176_2_1: res.headers.location
+  identity_176_2: res.body?.id
 }
 
 assert {
@@ -42,7 +42,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_152_1", "address_152_1_1", "ev:request-dividend-review-request", null, {"contractId":"capture_152_1_1"});
+  globalThis.followEvidenceLink("address_176_1", "address_176_1_1", "ev:request-dividend-review-request", null, {"contractId":"capture_176_1_1"});
 }
 
 tests {

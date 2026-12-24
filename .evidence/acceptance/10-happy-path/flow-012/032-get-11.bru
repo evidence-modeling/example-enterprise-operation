@@ -1,0 +1,30 @@
+meta {
+  name: read.equipment-procurement-392f2070aac4#get-11
+  type: http
+  seq: 32
+}
+
+get {
+  url: {{host}}/equipment-acceptances/{{capture_16_16_1}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_71265530dcf2368c}}
+  x-evidence-asof: {{asOf_22}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true},"required":["self"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

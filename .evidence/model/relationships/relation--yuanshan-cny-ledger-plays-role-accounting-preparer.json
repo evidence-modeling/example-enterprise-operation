@@ -1,0 +1,8 @@
+{
+  "sourceRef": "0622662a-5375-4782-b291-7a709e194b86",
+  "targetRef": "6e29fe9b-bb3e-4df6-902c-6423c768ede3",
+  "kind": "plays_role",
+  "label": "扮演公司财务人员",
+  "type": "relationship",
+  "id": "relation.yuanshan-cny-ledger-plays-role-accounting-preparer"
+}

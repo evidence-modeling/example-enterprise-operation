@@ -1,5 +1,5 @@
 meta {
-  name: equity#shared-account
+  name: equity-funding.receipt#shared-account
   type: http
   seq: 1
 }
@@ -17,7 +17,7 @@ headers {
 }
 
 vars:post-response {
-  capture_10_1_1: res.body?.id
+  capture_11_1_1: res.body?.id
 }
 
 assert {

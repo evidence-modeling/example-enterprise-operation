@@ -1,0 +1,19 @@
+{
+  "type": "rule",
+  "id": "financial-handoff.cost",
+  "label": "沿用已结转成本",
+  "description": "取同一张客户合格验收确认上已实际结转的销售成本。",
+  "bindings": {
+    "acceptance": {
+      "ref": "6a111e23-7d1e-4427-b5ae-745cd48b184d"
+    }
+  },
+  "expression": "acceptance.cost_fen",
+  "kind": "derivation",
+  "resultType": "int",
+  "target": {
+    "entityRef": "4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36",
+    "attribute": "cost_fen"
+  },
+  "contextRef": "7beb1e78-3ab4-4636-aaa6-999fabaa0a1c"
+}

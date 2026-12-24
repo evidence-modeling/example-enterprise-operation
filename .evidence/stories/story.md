@@ -31,6 +31,8 @@
   - 设备验收后现付 \(equipment\-procurement\.cash\-purchase\)
 - **股东出资约定**
   - 股东出资到账 \(equity\-funding\.receipt\)
+- **财务核算**
+  - 财务核算 \(financial\-accounting\.handoff\)
 - **内部生产任务约定**
   - 整批领料、工时核薪与完工入库 \(production\-task\-agreement\.batch\)
 
@@ -40,7 +42,7 @@
 
 ### 银行放款到账
 
-**端到端旅程** [从筹资到整批设备销售验收](journeys.md#journey-capital-to-delivery-step-4) · [原料入库、生产成本与工资应付](journeys.md#journey-production-management.cost-to-payroll-step-4)
+**端到端旅程** [从筹资到整批设备销售验收](journeys.md#journey-capital-to-delivery-step-4) · [原料入库、生产成本与工资应付](journeys.md#journey-production-management.cost-to-payroll-step-4) · [财务核算全程](journeys.md#journey-financial-accounting-step-4)
 
 **业务目标**：逐步核对银行放款到账中的单据流转、经办责任与履约依据。
 
@@ -300,7 +302,7 @@
 
 ### 整批设备交付与客户验收
 
-**端到端旅程** [从筹资到整批设备销售验收](journeys.md#journey-capital-to-delivery-step-51)
+**端到端旅程** [从筹资到整批设备销售验收](journeys.md#journey-capital-to-delivery-step-51) · [财务核算全程](journeys.md#journey-financial-accounting-step-103)
 
 **业务目标**：逐步核对整批设备交付与客户验收中的单据流转、经办责任与履约依据。
 
@@ -385,7 +387,7 @@
 
 客户签发《客户合格验收确认》，完成整批设备验收。
 
-##### 客户合格验收确认
+##### 客户合格验收确认（扮演：验收及结转依据）
 
 - 客户验收合格：是
 - 发生时间：2026年6月20日 10:00 UTC\+08:00
@@ -428,7 +430,7 @@
 
 客户凭银行流水确认本笔价款足额到账。
 
-##### 客户回款到账确认
+##### 客户回款到账确认（扮演：银行到账依据）
 
 - 银行流水号：SIM\-FULL\-001
 - 实收款（分）：100000000
@@ -447,7 +449,7 @@
 
 双方按截止时点核对到账及待付义务。
 
-##### 到期回款核对确认
+##### 到期回款核对确认（扮演：到期回款核对依据）
 
 - 发生时间：2026年7月8日 10:00 UTC\+08:00
 - 预计结余（分）：40000000（按「预计结余」自动核算）
@@ -496,7 +498,7 @@
 
 双方到期核对零到账、全额欠款和应付资金缺口。
 
-##### 到期回款核对确认
+##### 到期回款核对确认（扮演：到期回款核对依据）
 
 - 发生时间：2026年7月8日 10:00 UTC\+08:00
 - 预计结余（分）：0（按「预计结余」自动核算）
@@ -515,6 +517,8 @@
 <a id="story-partial-payment"></a>
 
 ### 客户到期仅回款四十万元
+
+**端到端旅程** [财务核算全程](journeys.md#journey-financial-accounting-step-108)
 
 **业务目标**：逐步核对客户到期仅回款四十万元中的单据流转、经办责任与履约依据。
 
@@ -545,7 +549,7 @@
 
 客户凭银行流水确认首笔回款到账。
 
-##### 客户回款到账确认
+##### 客户回款到账确认（扮演：银行到账依据）
 
 - 银行流水号：SIM\-PARTIAL\-001
 - 实收款（分）：40000000
@@ -564,7 +568,7 @@
 
 双方到期核对客户尚有欠款及应付资金缺口。
 
-##### 到期回款核对确认
+##### 到期回款核对确认（扮演：到期回款核对依据）
 
 - 发生时间：2026年7月8日 10:00 UTC\+08:00
 - 预计结余（分）：0（按「预计结余」自动核算）
@@ -613,7 +617,7 @@
 
 客户凭银行流水确认首笔回款到账。
 
-##### 客户回款到账确认
+##### 客户回款到账确认（扮演：银行到账依据）
 
 - 银行流水号：SIM\-SPLIT\-001
 - 实收款（分）：40000000
@@ -631,7 +635,7 @@
 
 客户凭另一笔银行流水确认余款到账。
 
-##### 客户回款到账确认
+##### 客户回款到账确认（扮演：银行到账依据）
 
 - 银行流水号：SIM\-SPLIT\-002
 - 实收款（分）：60000000
@@ -651,7 +655,7 @@
 
 双方到期核对两笔入账及待付义务。
 
-##### 到期回款核对确认
+##### 到期回款核对确认（扮演：到期回款核对依据）
 
 - 发生时间：2026年7月8日 10:00 UTC\+08:00
 - 预计结余（分）：40000000（按「预计结余」自动核算）
@@ -695,7 +699,7 @@
 
 ### 原料验收入库并确认应付
 
-**端到端旅程** [从筹资到整批设备销售验收](journeys.md#journey-capital-to-delivery-step-23) · [原料入库、生产成本与工资应付](journeys.md#journey-production-management.cost-to-payroll-step-12)
+**端到端旅程** [从筹资到整批设备销售验收](journeys.md#journey-capital-to-delivery-step-23) · [原料入库、生产成本与工资应付](journeys.md#journey-production-management.cost-to-payroll-step-12) · [财务核算全程](journeys.md#journey-financial-accounting-step-56)
 
 **业务目标**：逐步核对原料验收入库并确认应付中的单据流转、经办责任与履约依据。
 
@@ -796,7 +800,7 @@
 
 ### 凭工时核定直接工资应付
 
-**端到端旅程** [从筹资到整批设备销售验收](journeys.md#journey-capital-to-delivery-step-49) · [原料入库、生产成本与工资应付](journeys.md#journey-production-management.cost-to-payroll-step-25)
+**端到端旅程** [从筹资到整批设备销售验收](journeys.md#journey-capital-to-delivery-step-49) · [原料入库、生产成本与工资应付](journeys.md#journey-production-management.cost-to-payroll-step-25) · [财务核算全程](journeys.md#journey-financial-accounting-step-99)
 
 **业务目标**：逐步核对凭工时核定直接工资应付中的单据流转、经办责任与履约依据。
 
@@ -1046,7 +1050,7 @@
 
 ### 设备验收后现付
 
-**端到端旅程** [从筹资到整批设备销售验收](journeys.md#journey-capital-to-delivery-step-13) · [原料入库、生产成本与工资应付](journeys.md#journey-production-management.cost-to-payroll-step-7)
+**端到端旅程** [从筹资到整批设备销售验收](journeys.md#journey-capital-to-delivery-step-13) · [原料入库、生产成本与工资应付](journeys.md#journey-production-management.cost-to-payroll-step-7) · [财务核算全程](journeys.md#journey-financial-accounting-step-31)
 
 **业务目标**：逐步核对设备验收后现付中的单据流转、经办责任与履约依据。
 
@@ -1144,7 +1148,7 @@
 
 ### 股东出资到账
 
-**端到端旅程** [从筹资到整批设备销售验收](journeys.md#journey-capital-to-delivery-step-1) · [原料入库、生产成本与工资应付](journeys.md#journey-production-management.cost-to-payroll-step-1)
+**端到端旅程** [从筹资到整批设备销售验收](journeys.md#journey-capital-to-delivery-step-1) · [原料入库、生产成本与工资应付](journeys.md#journey-production-management.cost-to-payroll-step-1) · [财务核算全程](journeys.md#journey-financial-accounting-step-1)
 
 **业务目标**：逐步核对股东出资到账中的单据流转、经办责任与履约依据。
 
@@ -1197,13 +1201,74 @@
 - 出资实收（分）：30000000
 - 出资实际到账时刻：2026年6月1日 10:00 UTC\+08:00
 
+## 财务核算
+
+<a id="story-financial-accounting.handoff"></a>
+
+### 财务核算
+
+**端到端旅程** [财务核算全程](journeys.md#journey-financial-accounting-step-111)
+
+**业务目标**：逐步核对财务核算中的单据流转、经办责任与履约依据。
+
+#### 1. 财务人员签署《财务核算交接约定》
+
+2026年7月8日 09:50 UTC\+08:00 · 财务人员（远山制造） → 财务负责人（远山制造）
+
+[`signFinancialHandoffTerms`](../delivery/release/openapi.json#/paths/~1financial-handoff-termses/post) · `ev:sign-financial-handoff-terms`
+
+财务人员与负责人签署《财务核算交接约定》。
+
+##### 财务核算交接约定
+
+- 发生时间：2026年7月8日 09:50 UTC\+08:00
+- 复核范围：财务人员提交已验收收入、验收时实际结转成本与银行实际收款三笔明细。财务负责人复核账实相符并签发五项金额，只出具核对结果。
+
+> **协同待办**：待财务人员接续财务明细交接单。
+
+#### 2. 财务人员提交《财务明细交接单》
+
+2026年7月8日 10:00 UTC\+08:00 · 财务人员（远山制造） → 财务负责人（远山制造）
+
+[`requestFinancialHandoffRequest`](../delivery/release/openapi.json#/paths/~1financial-handoff-termses~1%7BcontractId%7D~1financial-handoff-requests/post) · `ev:request-financial-handoff-request`
+
+- **承接第 1 步**：财务人员签署《财务核算交接约定》
+
+财务人员凭同一套验收、银行回单及到期核对资料提交三笔明细。
+
+##### 财务明细交接单
+
+- 发起时间：2026年7月8日 10:00 UTC\+08:00
+- 截止时间：2026年7月8日 17:00 UTC\+08:00
+
+> **协同待办**：待财务负责人于2026年7月8日 17:00 UTC\+08:00前接续验收及结转依据、银行到账依据、到期回款核对依据、财务核对结果。
+
+#### 3. 财务负责人签发《财务核对结果》
+
+2026年7月8日 10:05 UTC\+08:00 · 财务负责人（远山制造） → 财务人员（远山制造）
+
+[`confirmFinancialHandoffResult`](../delivery/release/openapi.json#/paths/~1financial-handoff-requests~1%7BfinancialHandoffRequestId%7D~1confirmation/post) · `ev:confirm-financial-handoff-result`
+
+- **承接第 2 步**：财务人员提交《财务明细交接单》
+
+财务负责人核对三笔明细并签发《财务核对结果》。
+
+##### 财务核对结果
+
+- 发生时间：2026年7月8日 10:05 UTC\+08:00
+- 银行实收（分）：40000000（按「沿用银行实收」自动核算）
+- 已结转成本（分）：80000000（按「沿用已结转成本」自动核算）
+- 未收金额（分）：60000000（按「沿用到期未收金额」自动核算）
+- 利润（分）：20000000（按「核对验收利润」自动核算）
+- 已验收收入（分）：100000000（按「沿用验收收入」自动核算）
+
 ## 内部生产任务约定
 
 <a id="story-production-task-agreement.batch"></a>
 
 ### 整批领料、工时核薪与完工入库
 
-**端到端旅程** [从筹资到整批设备销售验收](journeys.md#journey-capital-to-delivery-step-31) · [原料入库、生产成本与工资应付](journeys.md#journey-production-management.cost-to-payroll-step-16)
+**端到端旅程** [从筹资到整批设备销售验收](journeys.md#journey-capital-to-delivery-step-31) · [原料入库、生产成本与工资应付](journeys.md#journey-production-management.cost-to-payroll-step-16) · [财务核算全程](journeys.md#journey-financial-accounting-step-72)
 
 **业务目标**：逐步核对整批领料、工时核薪与完工入库中的单据流转、经办责任与履约依据。
 

@@ -1,0 +1,34 @@
+meta {
+  name: read.financial-accounting-98ffe7aa6c95__http__get-3__route.read.f614972d-0558-4677-98bf-f8fdb2b09e35__cache-conditional-get#check#initial
+  type: http
+  seq: 17
+}
+
+get {
+  url: {{host}}/yuanshan-cny-ledgers/{{capture_159_2_1}}/accounting-vouchers/{{capture_159_12_1}}/accounting-posting
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_20ace33fd453d6db}}
+  x-evidence-asof: {{asOf_18}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+script:post-response {
+  bru.setVar("conditional_etag_159_17", res.getHeader("etag"));
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true},"initialEtag":true});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

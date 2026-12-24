@@ -1,0 +1,49 @@
+{
+  "type": "entity",
+  "id": "6a111e23-7d1e-4427-b5ae-745cd48b184d",
+  "key": "financial-handoff-acceptance",
+  "kind": "evidence",
+  "category": "role",
+  "label": "验收及结转依据",
+  "name": "Acceptance Evidence",
+  "contextRef": "7beb1e78-3ab4-4636-aaa6-999fabaa0a1c",
+  "attributes": [
+    {
+      "name": "confirmed_at",
+      "label": "验收时刻",
+      "meaning": "原验收确认时刻。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": false
+    },
+    {
+      "name": "revenue_fen",
+      "label": "验收收入（分）",
+      "meaning": "原验收收入。",
+      "valueType": "int",
+      "required": true,
+      "keyData": false
+    },
+    {
+      "name": "finished_cost_fen",
+      "label": "结转成本（分）",
+      "meaning": "原验收已结转成本。",
+      "valueType": "int",
+      "required": true,
+      "keyData": false
+    },
+    {
+      "name": "cost_fen",
+      "label": "验收时实际结转成本",
+      "meaning": "同一批设备经客户合格验收时实际结转的销售成本，人民币分。",
+      "valueType": "int",
+      "required": true,
+      "keyData": false,
+      "source": {
+        "kind": "reference",
+        "entityRef": "a629a41e-66b1-4c65-87c8-0f2516408299",
+        "attribute": "cost_fen"
+      }
+    }
+  ]
+}

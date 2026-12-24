@@ -5,16 +5,16 @@ meta {
 }
 
 get {
-  url: {{host}}/task-hours-requests/{{capture_242_35_1}}/confirmation
+  url: {{host}}/task-hours-requests/{{capture_266_35_1}}/confirmation
   body: none
   auth: none
 }
 
 headers {
   Content-Type: application/json
-  If-None-Match: {{conditional_etag_242_60}}
+  If-None-Match: {{conditional_etag_266_60}}
   Authorization: Bearer {{auth_primary_a9673baf18856ce7}}
-  x-evidence-asof: {{asOf_28}}
+  x-evidence-asof: {{asOf_35}}
 }
 
 assert {
@@ -22,7 +22,7 @@ assert {
 }
 
 tests {
-  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_242_60"});
+  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_266_60"});
 }
 
 settings {

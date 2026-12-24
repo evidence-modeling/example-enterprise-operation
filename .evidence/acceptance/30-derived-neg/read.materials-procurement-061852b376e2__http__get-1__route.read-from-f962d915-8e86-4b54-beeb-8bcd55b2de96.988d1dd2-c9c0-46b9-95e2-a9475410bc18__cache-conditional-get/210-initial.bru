@@ -5,7 +5,7 @@ meta {
 }
 
 get {
-  url: {{host}}/materials-payables/{{capture_330_123_1}}/confirmation
+  url: {{host}}/materials-payables/{{capture_371_123_1}}/confirmation
   body: none
   auth: none
 }
@@ -13,7 +13,7 @@ get {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_2e055434b428483b}}
-  x-evidence-asof: {{asOf_43}}
+  x-evidence-asof: {{asOf_51}}
 }
 
 assert {
@@ -21,7 +21,7 @@ assert {
 }
 
 script:post-response {
-  bru.setVar("conditional_etag_330_210", res.getHeader("etag"));
+  bru.setVar("conditional_etag_371_210", res.getHeader("etag"));
 }
 
 tests {

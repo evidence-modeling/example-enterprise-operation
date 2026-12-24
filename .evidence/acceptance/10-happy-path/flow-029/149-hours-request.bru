@@ -1,5 +1,5 @@
 meta {
-  name: sale/production#hours-request
+  name: payment/sale/production#hours-request
   type: http
   seq: 149
 }
@@ -13,7 +13,7 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_a9673baf18856ce7}}
-  x-evidence-asof: {{asOf_23}}
+  x-evidence-asof: {{asOf_30}}
 }
 
 body:json {
@@ -23,10 +23,10 @@ body:json {
 }
 
 vars:post-response {
-  capture_32_149_1: res.body?.id
-  address_32_149: req.getUrl()
-  address_32_149_1: res.headers.location
-  identity_32_149: res.body?.id
+  capture_33_149_1: res.body?.id
+  address_33_149: req.getUrl()
+  address_33_149_1: res.headers.location
+  identity_33_149: res.body?.id
 }
 
 assert {
@@ -34,7 +34,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_32_148", "address_32_148_1", "ev:request-task-hours-request", null, {"contractId":"capture_32_143_1"});
+  globalThis.followEvidenceLink("address_33_148", "address_33_148_1", "ev:request-task-hours-request", null, {"contractId":"capture_33_143_1"});
 }
 
 tests {

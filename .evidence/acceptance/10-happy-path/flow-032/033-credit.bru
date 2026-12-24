@@ -1,5 +1,5 @@
 meta {
-  name: device/loan#credit
+  name: payment/device/loan#credit
   type: http
   seq: 33
 }
@@ -24,7 +24,7 @@ body:json {
 }
 
 vars:post-response {
-  identity_35_33: res.body?.id
+  identity_36_33: res.body?.id
 }
 
 assert {
@@ -34,7 +34,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_35_32", "address_35_32_1", "ev:confirm-loan-credit", null, {"contractId":"capture_35_30_1"});
+  globalThis.followEvidenceLink("address_36_32", "address_36_32_1", "ev:confirm-loan-credit", null, {"contractId":"capture_36_30_1"});
 }
 
 tests {

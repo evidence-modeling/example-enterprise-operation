@@ -1,5 +1,5 @@
 meta {
-  name: materials#sign
+  name: materials-procurement.credit-purchase#sign
   type: http
   seq: 23
 }
@@ -13,7 +13,7 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_2e055434b428483b}}
-  x-evidence-asof: {{asOf_16}}
+  x-evidence-asof: {{asOf_23}}
 }
 
 body:json {
@@ -23,11 +23,11 @@ body:json {
 }
 
 vars:post-response {
-  capture_17_23_1: res.body?.id
-  address_17_23: req.getUrl()
-  address_17_23_1: res.body?._links?.["ev:request-materials-purchase-request"]
-  identity_17_23: res.body?.id
-  collection_17_23: req.getUrl()
+  capture_18_23_1: res.body?.id
+  address_18_23: req.getUrl()
+  address_18_23_1: res.body?._links?.["ev:request-materials-purchase-request"]
+  identity_18_23: res.body?.id
+  collection_18_23: req.getUrl()
 }
 
 assert {

@@ -1,5 +1,5 @@
 meta {
-  name: sale/payroll/production/materials#order
+  name: payment/sale/payroll/production/materials#order
   type: http
   seq: 101
 }
@@ -13,7 +13,7 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_2e055434b428483b}}
-  x-evidence-asof: {{asOf_17}}
+  x-evidence-asof: {{asOf_24}}
 }
 
 body:json {
@@ -23,11 +23,11 @@ body:json {
 }
 
 vars:post-response {
-  capture_35_101_1: res.body?.id
-  address_35_101: req.getUrl()
-  address_35_101_1: res.headers.location
-  identity_35_101: res.body?.id
-  collection_35_101: req.getUrl()
+  capture_36_101_1: res.body?.id
+  address_36_101: req.getUrl()
+  address_36_101_1: res.headers.location
+  identity_36_101: res.body?.id
+  collection_36_101: req.getUrl()
 }
 
 assert {
@@ -35,7 +35,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_35_100", "address_35_100_1", "ev:request-materials-purchase-request", null, {"contractId":"capture_35_100_1"});
+  globalThis.followEvidenceLink("address_36_100", "address_36_100_1", "ev:request-materials-purchase-request", null, {"contractId":"capture_36_100_1"});
 }
 
 tests {

@@ -1,0 +1,98 @@
+{
+  "type": "read_story",
+  "id": "read.financial-accounting-handoff-a72e9865227a",
+  "title": "查阅财务核算全程 · 财务核算",
+  "origin": "authored",
+  "primaryContextRef": "7beb1e78-3ab4-4636-aaa6-999fabaa0a1c",
+  "prerequisites": [
+    {
+      "storyId": "financial-accounting.handoff"
+    }
+  ],
+  "steps": [
+    {
+      "id": "get-1",
+      "sequence": 1,
+      "actorRef": "778ab266-6df6-456c-b41c-b64b4eae5aae",
+      "readKind": "contextual_collection",
+      "targetEntityRef": "a258153d-79ba-4010-9598-ef5090dfd98d"
+    },
+    {
+      "id": "get-2",
+      "sequence": 2,
+      "actorRef": "88c64d9b-6323-4fa3-befc-7bcdda574070",
+      "readKind": "contextual_collection",
+      "targetEntityRef": "a258153d-79ba-4010-9598-ef5090dfd98d"
+    },
+    {
+      "id": "get-3",
+      "sequence": 3,
+      "actorRef": "778ab266-6df6-456c-b41c-b64b4eae5aae",
+      "readKind": "top_level_collection",
+      "targetEntityRef": "492fbc60-6cc6-4229-a222-d12e4d559791"
+    },
+    {
+      "id": "get-4",
+      "sequence": 4,
+      "actorRef": "88c64d9b-6323-4fa3-befc-7bcdda574070",
+      "readKind": "top_level_collection",
+      "targetEntityRef": "492fbc60-6cc6-4229-a222-d12e4d559791"
+    },
+    {
+      "id": "get-5",
+      "sequence": 5,
+      "actorRef": "778ab266-6df6-456c-b41c-b64b4eae5aae",
+      "readKind": "contextual_collection",
+      "targetEntityRef": "4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36"
+    },
+    {
+      "id": "get-6",
+      "sequence": 6,
+      "actorRef": "88c64d9b-6323-4fa3-befc-7bcdda574070",
+      "readKind": "contextual_collection",
+      "targetEntityRef": "4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36"
+    },
+    {
+      "id": "get-7",
+      "sequence": 7,
+      "actorRef": "778ab266-6df6-456c-b41c-b64b4eae5aae",
+      "readKind": "canonical_detail",
+      "targetEntityRef": "a258153d-79ba-4010-9598-ef5090dfd98d"
+    },
+    {
+      "id": "get-8",
+      "sequence": 8,
+      "actorRef": "88c64d9b-6323-4fa3-befc-7bcdda574070",
+      "readKind": "canonical_detail",
+      "targetEntityRef": "a258153d-79ba-4010-9598-ef5090dfd98d"
+    },
+    {
+      "id": "get-9",
+      "sequence": 9,
+      "actorRef": "778ab266-6df6-456c-b41c-b64b4eae5aae",
+      "readKind": "canonical_detail",
+      "targetEntityRef": "4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36"
+    },
+    {
+      "id": "get-10",
+      "sequence": 10,
+      "actorRef": "88c64d9b-6323-4fa3-befc-7bcdda574070",
+      "readKind": "canonical_detail",
+      "targetEntityRef": "4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36"
+    },
+    {
+      "id": "get-11",
+      "sequence": 11,
+      "actorRef": "778ab266-6df6-456c-b41c-b64b4eae5aae",
+      "readKind": "canonical_detail",
+      "targetEntityRef": "492fbc60-6cc6-4229-a222-d12e4d559791"
+    },
+    {
+      "id": "get-12",
+      "sequence": 12,
+      "actorRef": "88c64d9b-6323-4fa3-befc-7bcdda574070",
+      "readKind": "canonical_detail",
+      "targetEntityRef": "492fbc60-6cc6-4229-a222-d12e4d559791"
+    }
+  ]
+}

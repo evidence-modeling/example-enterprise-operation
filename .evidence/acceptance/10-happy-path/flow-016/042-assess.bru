@@ -1,5 +1,5 @@
 meta {
-  name: production-task-agreement.batch#assess
+  name: production#assess
   type: http
   seq: 42
 }
@@ -13,7 +13,7 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_03b0c095155fa68b}}
-  x-evidence-asof: {{asOf_26}}
+  x-evidence-asof: {{asOf_33}}
 }
 
 body:json {
@@ -23,8 +23,7 @@ body:json {
 }
 
 vars:post-response {
-  capture_19_42_1: res.body?.id
-  identity_19_42: res.body?.id
+  identity_20_42: res.body?.id
 }
 
 assert {
@@ -33,7 +32,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_19_41", "address_19_41_1", "ev:confirm-task-wage-assessment", null, {"taskWageRequestId":"capture_19_40_1"});
+  globalThis.followEvidenceLink("address_20_41", "address_20_41_1", "ev:confirm-task-wage-assessment", null, {"taskWageRequestId":"capture_20_40_1"});
 }
 
 tests {

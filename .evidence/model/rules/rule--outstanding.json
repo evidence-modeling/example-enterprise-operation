@@ -1,0 +1,19 @@
+{
+  "type": "rule",
+  "id": "financial-handoff.outstanding",
+  "label": "沿用到期未收金额",
+  "description": "取原到期回款核对确认的未收金额。",
+  "bindings": {
+    "review": {
+      "ref": "02a48754-5983-47da-b25b-70f66b2b9b8e"
+    }
+  },
+  "expression": "review.outstanding_fen",
+  "kind": "derivation",
+  "resultType": "int",
+  "target": {
+    "entityRef": "4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36",
+    "attribute": "outstanding_fen"
+  },
+  "contextRef": "7beb1e78-3ab4-4636-aaa6-999fabaa0a1c"
+}

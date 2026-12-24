@@ -1,5 +1,5 @@
 meta {
-  name: full-payment#review#discover
+  name: partial-payment#review#discover
   type: http
   seq: 200
 }
@@ -13,12 +13,12 @@ get {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
-  x-evidence-asof: {{asOf_37}}
+  x-evidence-asof: {{asOf_44}}
 }
 
 vars:post-response {
-  address_26_200: req.getUrl()
-  address_26_200_1: res.body?._links?.["ev:confirm-sales-payment-deadline-review"]
+  address_27_200: req.getUrl()
+  address_27_200_1: res.body?._links?.["ev:confirm-sales-payment-deadline-review"]
 }
 
 assert {
@@ -27,7 +27,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_26_197", "address_26_197_1", null);
+  globalThis.followEvidenceLink("address_27_197", "address_27_197_1", null);
 }
 
 tests {

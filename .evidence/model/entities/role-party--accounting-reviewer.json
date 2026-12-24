@@ -1,0 +1,10 @@
+{
+  "type": "entity",
+  "id": "c2afa6cd-9daf-4204-9d96-31538163d630",
+  "key": "accounting-reviewer",
+  "kind": "party",
+  "category": "role",
+  "label": "财务负责人",
+  "name": "Accounting Reviewer",
+  "contextRef": "d804fc29-cb10-4f3e-bdaa-bdb0266b6aa0"
+}

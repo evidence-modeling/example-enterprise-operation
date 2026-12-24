@@ -1,0 +1,24 @@
+{
+  "type": "rule",
+  "id": "rule.financial-handoff-request-completed",
+  "kind": "completion",
+  "trigger": {
+    "event": "on_emit",
+    "subjectRef": "4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36",
+    "requestRef": "a258153d-79ba-4010-9598-ef5090dfd98d"
+  },
+  "label": "财务明细交接单完成判断",
+  "description": "财务核对结果在请求有效期内形成时，财务明细交接单履约完成。",
+  "contextRef": "7beb1e78-3ab4-4636-aaa6-999fabaa0a1c",
+  "bindings": {
+    "request": {
+      "ref": "a258153d-79ba-4010-9598-ef5090dfd98d"
+    },
+    "confirmations": {
+      "ref": "4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36",
+      "cardinality": "many"
+    }
+  },
+  "expression": "confirmations.exists(c, c.confirmed_at >= request.started_at && c.confirmed_at <= request.expired_at)",
+  "resultType": "bool"
+}

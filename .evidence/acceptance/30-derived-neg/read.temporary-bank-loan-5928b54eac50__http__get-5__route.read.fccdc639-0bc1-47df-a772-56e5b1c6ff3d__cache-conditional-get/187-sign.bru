@@ -13,7 +13,7 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_0f6cce20e6dedbf8}}
-  x-evidence-asof: {{asOf_31}}
+  x-evidence-asof: {{asOf_38}}
 }
 
 body:json {
@@ -23,13 +23,13 @@ body:json {
 }
 
 vars:post-response {
-  capture_365_187_1: res.body?.id
-  address_365_187: req.getUrl()
-  address_365_187_1: res.headers.location
-  address_365_187_2: res.body?._links?.["ev:request-equipment-sales-acceptance-request"]
-  address_365_187_3: res.body?._links?.["ev:request-sales-payment-request"]
-  address_365_187_4: res.body?._links?.["ev:request-sales-arrears-request"]
-  identity_365_187: res.body?.id
+  capture_406_187_1: res.body?.id
+  address_406_187: req.getUrl()
+  address_406_187_1: res.headers.location
+  address_406_187_2: res.body?._links?.["ev:request-equipment-sales-acceptance-request"]
+  address_406_187_3: res.body?._links?.["ev:request-sales-payment-request"]
+  address_406_187_4: res.body?._links?.["ev:request-sales-arrears-request"]
+  identity_406_187: res.body?.id
 }
 
 assert {

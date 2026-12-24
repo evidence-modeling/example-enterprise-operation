@@ -1,19 +1,19 @@
 meta {
-  name: read.materials-procurement-65891fc29234#get-1
+  name: read.equipment-procurement-domain-65891fc29234#get-1
   type: http
   seq: 29
 }
 
 get {
-  url: {{host}}/materials-agreements/{{capture_16_23_1}}/materials-payables
+  url: {{host}}/purchased-materialses/{{capture_17_3_1}}
   body: none
   auth: none
 }
 
 headers {
   Content-Type: application/json
-  Authorization: Bearer {{auth_primary_2e055434b428483b}}
-  x-evidence-asof: {{asOf_19}}
+  Authorization: Bearer {{auth_primary_b8ffec92cf724403}}
+  x-evidence-asof: {{asOf_26}}
 }
 
 assert {
@@ -21,7 +21,7 @@ assert {
 }
 
 tests {
-  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self"]});
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true},"required":["self"]});
 }
 
 settings {

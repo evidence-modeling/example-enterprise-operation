@@ -1,5 +1,5 @@
 meta {
-  name: materials/device#pay#discover
+  name: payment/materials/device#pay#discover
   type: http
   seq: 88
 }
@@ -13,12 +13,12 @@ get {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_71265530dcf2368c}}
-  x-evidence-asof: {{asOf_15}}
+  x-evidence-asof: {{asOf_22}}
 }
 
 vars:post-response {
-  address_32_88: req.getUrl()
-  address_32_88_1: res.body?._links?.["ev:confirm-equipment-payment"]
+  address_33_88: req.getUrl()
+  address_33_88_1: res.body?._links?.["ev:confirm-equipment-payment"]
 }
 
 assert {
@@ -27,7 +27,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_32_87", "address_32_87_1", null);
+  globalThis.followEvidenceLink("address_33_87", "address_33_87_1", null);
 }
 
 tests {

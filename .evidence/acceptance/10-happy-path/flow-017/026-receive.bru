@@ -1,5 +1,5 @@
 meta {
-  name: production/materials#receive
+  name: materials#receive
   type: http
   seq: 26
 }
@@ -13,7 +13,7 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_b02dbdb041994f87}}
-  x-evidence-asof: {{asOf_18}}
+  x-evidence-asof: {{asOf_25}}
 }
 
 body:json {
@@ -24,9 +24,9 @@ body:json {
 }
 
 vars:post-response {
-  address_20_26: req.getUrl()
-  address_20_26_1: res.body?._links?.["ev:request-materials-payable"]
-  identity_20_26: res.body?.id
+  address_21_26: req.getUrl()
+  address_21_26_1: res.body?._links?.["ev:request-materials-payable"]
+  identity_21_26: res.body?.id
 }
 
 assert {
@@ -36,7 +36,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_20_25", "address_20_25_1", "ev:confirm-materials-receipt", null, {"materialsPurchaseRequestId":"capture_20_24_1"});
+  globalThis.followEvidenceLink("address_21_25", "address_21_25_1", "ev:confirm-materials-receipt", null, {"materialsPurchaseRequestId":"capture_21_24_1"});
 }
 
 tests {

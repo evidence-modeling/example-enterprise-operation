@@ -1,0 +1,51 @@
+meta {
+  name: bridge-financing#repay
+  type: http
+  seq: 219
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_dba15cff09ae9c01}}
+  x-evidence-asof: {{asOf_56}}
+}
+
+body:json {
+  {
+    "bank_reference": "SIM-BRIDGE-REPAY",
+    "paid_fen": 20000000
+  }
+}
+
+vars:post-response {
+  capture_46_219_1: res.body?.id
+  identity_46_219: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.cash_fen: eq 40000000
+  res.body?.bank_reference: eq "SIM-BRIDGE-REPAY"
+  res.body?.paid_fen: eq 20000000
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_46_218", "address_46_218_1", "ev:confirm-temporary-repaid", null, {"temporaryRepayId":"capture_46_217_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract","ev:request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"cash_fen\"]", () => res.body?.cash_fen, () => 40000000, false);
+  evidenceChecks.value("$[\"confirmed_at\"]", () => res.body?.confirmed_at, () => "2026-07-23T10:10:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

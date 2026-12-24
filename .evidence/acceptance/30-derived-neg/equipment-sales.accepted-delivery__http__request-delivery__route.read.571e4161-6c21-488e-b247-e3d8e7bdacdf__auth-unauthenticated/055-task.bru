@@ -13,7 +13,7 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_03b0c095155fa68b}}
-  x-evidence-asof: {{asOf_20}}
+  x-evidence-asof: {{asOf_27}}
 }
 
 body:json {
@@ -23,12 +23,12 @@ body:json {
 }
 
 vars:post-response {
-  capture_262_55_1: res.body?.id
-  address_262_55: req.getUrl()
-  address_262_55_1: res.body?._links?.["ev:request-task-material-request"]
-  address_262_55_2: res.headers.location
-  address_262_55_3: res.body?._links?.["ev:request-task-finish-request"]
-  identity_262_55: res.body?.id
+  capture_286_55_1: res.body?.id
+  address_286_55: req.getUrl()
+  address_286_55_1: res.body?._links?.["ev:request-task-material-request"]
+  address_286_55_2: res.headers.location
+  address_286_55_3: res.body?._links?.["ev:request-task-finish-request"]
+  identity_286_55: res.body?.id
 }
 
 assert {

@@ -5,7 +5,7 @@ meta {
 }
 
 get {
-  url: {{host}}/dividend-paids/{{capture_126_8_1}}
+  url: {{host}}/dividend-paids/{{capture_147_8_1}}
   body: none
   auth: none
 }
@@ -21,7 +21,7 @@ assert {
 }
 
 script:post-response {
-  bru.setVar("conditional_etag_126_14", res.getHeader("etag"));
+  bru.setVar("conditional_etag_147_14", res.getHeader("etag"));
 }
 
 tests {

@@ -1,0 +1,12 @@
+{
+  "type": "relationship",
+  "id": "relation.financial-handoff-request-uses-financial-handoff-terms",
+  "kind": "references",
+  "sourceRef": "a258153d-79ba-4010-9598-ef5090dfd98d",
+  "targetRef": "492fbc60-6cc6-4229-a222-d12e4d559791",
+  "label": "请求依据根合同",
+  "targetCardinality": {
+    "min": 1,
+    "max": 1
+  }
+}

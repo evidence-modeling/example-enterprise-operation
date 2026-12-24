@@ -1,0 +1,30 @@
+meta {
+  name: read.temporary-bank-loan-281bcb6c73fd#get-8
+  type: http
+  seq: 214
+}
+
+get {
+  url: {{host}}/temporary-credits/{{capture_39_205_1}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_9284edbc6a84132f}}
+  x-evidence-asof: {{asOf_49}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true},"required":["self"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

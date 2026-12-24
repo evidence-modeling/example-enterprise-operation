@@ -1,5 +1,5 @@
 meta {
-  name: sale/payroll#payable#discover
+  name: payment/sale/payroll#payable#discover
   type: http
   seq: 182
 }
@@ -13,12 +13,12 @@ get {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_ff96b8c9127b2567}}
-  x-evidence-asof: {{asOf_30}}
+  x-evidence-asof: {{asOf_37}}
 }
 
 vars:post-response {
-  address_37_182: req.getUrl()
-  address_37_182_1: res.body?._links?.["ev:request-payroll-wage-payable"]
+  address_38_182: req.getUrl()
+  address_38_182_1: res.body?._links?.["ev:request-payroll-wage-payable"]
 }
 
 assert {
@@ -26,7 +26,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_37_181", "address_37_181_1", null);
+  globalThis.followEvidenceLink("address_38_181", "address_38_181_1", null);
 }
 
 tests {

@@ -1,5 +1,5 @@
 meta {
-  name: sale/payroll/production/materials/device/loan#sign
+  name: payroll/production/materials/device/loan#sign
   type: http
   seq: 10
 }
@@ -24,11 +24,11 @@ body:json {
 }
 
 vars:post-response {
-  capture_24_10_1: res.body?.id
-  address_24_10: req.getUrl()
-  address_24_10_1: res.body?._links?.["ev:request-drawdown-request"]
-  identity_24_10: res.body?.id
-  collection_24_10: req.getUrl()
+  capture_25_10_1: res.body?.id
+  address_25_10: req.getUrl()
+  address_25_10_1: res.body?._links?.["ev:request-drawdown-request"]
+  identity_25_10: res.body?.id
+  collection_25_10: req.getUrl()
 }
 
 assert {

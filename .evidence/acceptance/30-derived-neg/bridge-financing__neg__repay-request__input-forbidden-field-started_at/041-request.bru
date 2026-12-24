@@ -23,10 +23,10 @@ body:json {
 }
 
 vars:post-response {
-  capture_354_41_1: res.body?.id
-  address_354_41: req.getUrl()
-  address_354_41_1: res.headers.location
-  identity_354_41: res.body?.id
+  capture_395_41_1: res.body?.id
+  address_395_41: req.getUrl()
+  address_395_41_1: res.headers.location
+  identity_395_41: res.body?.id
 }
 
 assert {
@@ -35,7 +35,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_354_40", "address_354_40_1", "ev:request-drawdown-request", null, {"contractId":"capture_354_40_1"});
+  globalThis.followEvidenceLink("address_395_40", "address_395_40_1", "ev:request-drawdown-request", null, {"contractId":"capture_395_40_1"});
 }
 
 tests {

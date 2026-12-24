@@ -1,5 +1,5 @@
 meta {
-  name: production#hours-request
+  name: production-task-agreement.batch#hours-request
   type: http
   seq: 35
 }
@@ -13,7 +13,7 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_a9673baf18856ce7}}
-  x-evidence-asof: {{asOf_23}}
+  x-evidence-asof: {{asOf_30}}
 }
 
 body:json {
@@ -23,11 +23,11 @@ body:json {
 }
 
 vars:post-response {
-  capture_18_35_1: res.body?.id
-  address_18_35: req.getUrl()
-  address_18_35_1: res.headers.location
-  identity_18_35: res.body?.id
-  collection_18_35: req.getUrl()
+  capture_19_35_1: res.body?.id
+  address_19_35: req.getUrl()
+  address_19_35_1: res.headers.location
+  identity_19_35: res.body?.id
+  collection_19_35: req.getUrl()
 }
 
 assert {
@@ -35,7 +35,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_18_34", "address_18_34_1", "ev:request-task-hours-request", null, {"contractId":"capture_18_29_1"});
+  globalThis.followEvidenceLink("address_19_34", "address_19_34_1", "ev:request-task-hours-request", null, {"contractId":"capture_19_29_1"});
 }
 
 tests {

@@ -386,6 +386,54 @@
 - **初始及终止状态** `requestState` · `open` · `completed` · `breached`
 - **状态变化** `open` → `completed` · `on_emit` · `dividend.paid`
 
+<a id="cap-read-route-ledger-a258153d-79ba-4010-959-5c6d74455a03f5d89873c7daabf1a79f3b530314ab757754016fa9088715b8e3"></a>
+
+## [读取资源集合](slices/cap-read-route-ledger-a258153d-79ba-4010-959-5c6d74455a03f5d89873c7daabf1a79f3b530314ab757754016fa9088715b8e3.json)
+
+<a id="cap-read-route-ledger-a258153d-79ba-4010-959-5c6d74455a03f5d89873c7daabf1a79f3b530314ab757754016fa9088715b8e3--interaction-21ba7957c907086b5070c3f556f79184a4b16631bfa0055b1e43ba7a6481bb41"></a>
+
+### 读取资源集合
+
+- **角色** `88c64d9b-6323-4fa3-befc-7bcdda574070`
+- **业务前置** `financial-accounting.handoff#sign`
+- **关联任务** [服务端](tasks.md#implementation-task-88df10de99f2bb79a899c44551f0082e8c3c18cdcc579b30f2a7b102727304e2) · [前端对接](tasks.md#implementation-task-5a4936f4fa74edc5725e13eb13d3ecb6d31a78c2fb159bad63321cf2998eb689) · [HTTP 验收](tasks.md#implementation-task-18b98a49c49dd5bd7995d70bc2c8394a2fa9c976d864472e82dfa434ac8143ec)
+- **成功结果** `a258153d-79ba-4010-9598-ef5090dfd98d` · `a258153d-79ba-4010-9598-ef5090dfd98d.id` · `a258153d-79ba-4010-9598-ef5090dfd98d.started_at` · `a258153d-79ba-4010-9598-ef5090dfd98d.expired_at`
+
+<a id="cap-read-route-ledger-a258153d-79ba-4010-959-5c6d74455a03f5d89873c7daabf1a79f3b530314ab757754016fa9088715b8e3--interaction-21ba7957c907086b5070c3f556f79184a4b16631bfa0055b1e43ba7a6481bb41--18b10628123833890f4bdb1b583bbe1136b7f6c07b6b27c5ece04fceea9981fd"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a#get-2`
+
+- **执行角色** `88c64d9b-6323-4fa3-befc-7bcdda574070`
+- **入口操作** `ledgerFinancialHandoffRequest` · `GET /financial-handoff-termses/{contractId}/financial-handoff-requests`
+- **场景前置** `financial-accounting.handoff#sign`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_202_0`
+- **响应状态** `200`
+- **响应提供的关系** `self`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.financial-handoff-request-completed`
+
+<a id="cap-read-route-ledger-a258153d-79ba-4010-959-5c6d74455a03f5d89873c7daabf1a79f3b530314ab757754016fa9088715b8e3--interaction-39cd3af4d055797e3fca2fc00ae6956b6da725e7113f1ffabdb676fc099826d2"></a>
+
+### 读取资源集合
+
+- **角色** `778ab266-6df6-456c-b41c-b64b4eae5aae`
+- **业务前置** `financial-accounting.handoff#sign`
+- **关联任务** [服务端](tasks.md#implementation-task-88df10de99f2bb79a899c44551f0082e8c3c18cdcc579b30f2a7b102727304e2) · [前端对接](tasks.md#implementation-task-5a4936f4fa74edc5725e13eb13d3ecb6d31a78c2fb159bad63321cf2998eb689) · [HTTP 验收](tasks.md#implementation-task-18b98a49c49dd5bd7995d70bc2c8394a2fa9c976d864472e82dfa434ac8143ec)
+- **成功结果** `a258153d-79ba-4010-9598-ef5090dfd98d` · `a258153d-79ba-4010-9598-ef5090dfd98d.id` · `a258153d-79ba-4010-9598-ef5090dfd98d.started_at` · `a258153d-79ba-4010-9598-ef5090dfd98d.expired_at`
+
+<a id="cap-read-route-ledger-a258153d-79ba-4010-959-5c6d74455a03f5d89873c7daabf1a79f3b530314ab757754016fa9088715b8e3--interaction-39cd3af4d055797e3fca2fc00ae6956b6da725e7113f1ffabdb676fc099826d2--bfdbeedc92df26f4115949832eca6a9bf5a8030290c4b92e2555cc5766b2e5aa"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a#get-1`
+
+- **执行角色** `778ab266-6df6-456c-b41c-b64b4eae5aae`
+- **入口操作** `ledgerFinancialHandoffRequest` · `GET /financial-handoff-termses/{contractId}/financial-handoff-requests`
+- **场景前置** `financial-accounting.handoff#sign`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_202_0`
+- **响应状态** `200`
+- **响应提供的关系** `self`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.financial-handoff-request-completed`
+
 <a id="cap-read-route-ledger-a2bc1222-f4f1-4a78-b20-a78fb378b11f1c7275f218df42eaa42abfcb5eaa2944dd1c6685f1ea7917d3d7"></a>
 
 ## [读取资源集合](slices/cap-read-route-ledger-a2bc1222-f4f1-4a78-b20-a78fb378b11f1c7275f218df42eaa42abfcb5eaa2944dd1c6685f1ea7917d3d7.json)
@@ -832,6 +880,44 @@
 - **响应状态** `200`
 - **响应提供的关系** `self`
 
+<a id="cap-read-route-list-492fbc60-6cc6-4229-a222--57161b1d85c0ba57f272baac0c1ff23e50b9bb4f4f039aede73490e248c0035b"></a>
+
+## [财务核算交接约定列表](slices/cap-read-route-list-492fbc60-6cc6-4229-a222--57161b1d85c0ba57f272baac0c1ff23e50b9bb4f4f039aede73490e248c0035b.json)
+
+<a id="cap-read-route-list-492fbc60-6cc6-4229-a222--57161b1d85c0ba57f272baac0c1ff23e50b9bb4f4f039aede73490e248c0035b--interaction-a8fc0935ed6e2bfd71860fbaa900a6181586214d4af2fb5c509620a8ea62abc5"></a>
+
+### 财务核算交接约定列表
+
+- **角色** `778ab266-6df6-456c-b41c-b64b4eae5aae`
+- **关联任务** [服务端](tasks.md#implementation-task-1cdbc9da76889b8fc6bfa94cc5c0a567508e826d740ed2ca278b52621c85921e) · [前端对接](tasks.md#implementation-task-6b718996d80ac462677b979cb4d9744b7f84a614af57d2142b29e58592ec8e86) · [HTTP 验收](tasks.md#implementation-task-83c58c12d4641f3bd41dc4ecdd3102342e984b84c6d5455049e6c1118f66dde7)
+- **成功结果** `492fbc60-6cc6-4229-a222-d12e4d559791` · `492fbc60-6cc6-4229-a222-d12e4d559791.id` · `492fbc60-6cc6-4229-a222-d12e4d559791.review_scope` · `492fbc60-6cc6-4229-a222-d12e4d559791.signed_at`
+
+<a id="cap-read-route-list-492fbc60-6cc6-4229-a222--57161b1d85c0ba57f272baac0c1ff23e50b9bb4f4f039aede73490e248c0035b--interaction-a8fc0935ed6e2bfd71860fbaa900a6181586214d4af2fb5c509620a8ea62abc5--b69fe7202a0c412834874f49f2468dd9a4380d3db4b812a0671070a0956b9d08"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a#get-3`
+
+- **执行角色** `778ab266-6df6-456c-b41c-b64b4eae5aae`
+- **入口操作** `listFinancialHandoffTerms` · `GET /financial-handoff-termses`
+- **响应状态** `200`
+- **响应提供的关系** `self`
+
+<a id="cap-read-route-list-492fbc60-6cc6-4229-a222--57161b1d85c0ba57f272baac0c1ff23e50b9bb4f4f039aede73490e248c0035b--interaction-fa8e633c30ab33dafce4ac6233e2949e4adc8eaa63eccf26e6190978c458677a"></a>
+
+### 财务核算交接约定列表
+
+- **角色** `88c64d9b-6323-4fa3-befc-7bcdda574070`
+- **关联任务** [服务端](tasks.md#implementation-task-1cdbc9da76889b8fc6bfa94cc5c0a567508e826d740ed2ca278b52621c85921e) · [前端对接](tasks.md#implementation-task-6b718996d80ac462677b979cb4d9744b7f84a614af57d2142b29e58592ec8e86) · [HTTP 验收](tasks.md#implementation-task-83c58c12d4641f3bd41dc4ecdd3102342e984b84c6d5455049e6c1118f66dde7)
+- **成功结果** `492fbc60-6cc6-4229-a222-d12e4d559791` · `492fbc60-6cc6-4229-a222-d12e4d559791.id` · `492fbc60-6cc6-4229-a222-d12e4d559791.review_scope` · `492fbc60-6cc6-4229-a222-d12e4d559791.signed_at`
+
+<a id="cap-read-route-list-492fbc60-6cc6-4229-a222--57161b1d85c0ba57f272baac0c1ff23e50b9bb4f4f039aede73490e248c0035b--interaction-fa8e633c30ab33dafce4ac6233e2949e4adc8eaa63eccf26e6190978c458677a--a59167aaa0daadb579223899603b7fe1b49eda4a1f6dc4d87ef838b22cc7c152"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a#get-4`
+
+- **执行角色** `88c64d9b-6323-4fa3-befc-7bcdda574070`
+- **入口操作** `listFinancialHandoffTerms` · `GET /financial-handoff-termses`
+- **响应状态** `200`
+- **响应提供的关系** `self`
+
 <a id="cap-read-route-list-5506b871-9077-4470-922c--d76deeae992dc1f54e25a1c36e526165f4344ed81a1caefa7a26e01a199976ce"></a>
 
 ## [薪酬协议列表](slices/cap-read-route-list-5506b871-9077-4470-922c--d76deeae992dc1f54e25a1c36e526165f4344ed81a1caefa7a26e01a199976ce.json)
@@ -1050,7 +1136,7 @@
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `production-task-agreement.batch#wage-request`
-- **关联任务** [服务端](tasks.md#implementation-task-6775f9f638e0e62a3a7de448a18891a7fd31a001b9872db3afd32a3f871b357e) · [前端对接](tasks.md#implementation-task-29a2d89907940b2bf4522c2817bbc70d40ef7e3ca4b27768e5052ec067b050ab) · [HTTP 验收](tasks.md#implementation-task-75a9ec04ac347686683c61737bf2b54c50b97a982d5fef86bf17000452746100)
+- **关联任务** [服务端](tasks.md#implementation-task-a6d96cd0ccdc6894d20b1762db9bf0a62b5eee1aeb8500abb67f052cf6164991) · [前端对接](tasks.md#implementation-task-29a2d89907940b2bf4522c2817bbc70d40ef7e3ca4b27768e5052ec067b050ab) · [HTTP 验收](tasks.md#implementation-task-4bfc0cb129162568665a1a7b86dc8d6a01cc8d25122909c5ba0492fff81801da)
 - **成功结果** `02c4c604-107b-49a7-9e6b-0a384c470c47` · `02c4c604-107b-49a7-9e6b-0a384c470c47.id` · `02c4c604-107b-49a7-9e6b-0a384c470c47.started_at` · `02c4c604-107b-49a7-9e6b-0a384c470c47.expired_at`
 
 <a id="cap-read-route-read-02c4c604-107b-49a7-9e6b--7826d7df7c0f792d5c166c8d6b8157275e6cb9e889e0ec3a39ad0067284b1927--interaction-21a789441a47c951086c101206f969f2bff9749412d85c66225a9723249215a4--cabddeb2b5103590a7d2ac4859cb7b6036208d24bbe94ce12defe86636381002"></a>
@@ -1072,7 +1158,7 @@
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `production-task-agreement.batch#wage-request`
-- **关联任务** [服务端](tasks.md#implementation-task-6775f9f638e0e62a3a7de448a18891a7fd31a001b9872db3afd32a3f871b357e) · [前端对接](tasks.md#implementation-task-29a2d89907940b2bf4522c2817bbc70d40ef7e3ca4b27768e5052ec067b050ab) · [HTTP 验收](tasks.md#implementation-task-75a9ec04ac347686683c61737bf2b54c50b97a982d5fef86bf17000452746100)
+- **关联任务** [服务端](tasks.md#implementation-task-a6d96cd0ccdc6894d20b1762db9bf0a62b5eee1aeb8500abb67f052cf6164991) · [前端对接](tasks.md#implementation-task-29a2d89907940b2bf4522c2817bbc70d40ef7e3ca4b27768e5052ec067b050ab) · [HTTP 验收](tasks.md#implementation-task-4bfc0cb129162568665a1a7b86dc8d6a01cc8d25122909c5ba0492fff81801da)
 - **成功结果** `02c4c604-107b-49a7-9e6b-0a384c470c47` · `02c4c604-107b-49a7-9e6b-0a384c470c47.id` · `02c4c604-107b-49a7-9e6b-0a384c470c47.started_at` · `02c4c604-107b-49a7-9e6b-0a384c470c47.expired_at`
 
 <a id="cap-read-route-read-02c4c604-107b-49a7-9e6b--7826d7df7c0f792d5c166c8d6b8157275e6cb9e889e0ec3a39ad0067284b1927--interaction-c46117e57127fbea12dc7a88275bd75c571b66c4e932f7cd2c21907cfb0adae5--104d8d9e35d829ac81e3c6380505dd436ce8868655b91f9544db21328bd7817a"></a>
@@ -1098,7 +1184,7 @@
 
 - **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
 - **业务前置** `no-payment#request`
-- **关联任务** [服务端](tasks.md#implementation-task-8597e1f73c6d9411069639a31ef44d1a9817f4ea1d86f1addf772f7a325f3720) · [前端对接](tasks.md#implementation-task-0cf910c6f89490a279ffbc5fb895444aa21ed2a7cf6fc4e14f6268caacddf5d3) · [HTTP 验收](tasks.md#implementation-task-1d1a416aaf444eba37580e990abc01b3c3af232d72b9abd789e7af75215bc4cb)
+- **关联任务** [服务端](tasks.md#implementation-task-1632e2337e9e84c3d89e19a8779bd754e63f88b96e8719acb74959008a09e279) · [前端对接](tasks.md#implementation-task-0cf910c6f89490a279ffbc5fb895444aa21ed2a7cf6fc4e14f6268caacddf5d3) · [HTTP 验收](tasks.md#implementation-task-ba263ccf78dea54967c91048b511690793d4d43d62473bd84696a3cc29c12a06)
 - **成功结果** `03ac2707-4c1d-4df9-9d5c-fad5cd1bddde` · `03ac2707-4c1d-4df9-9d5c-fad5cd1bddde.id` · `03ac2707-4c1d-4df9-9d5c-fad5cd1bddde.receivable_fen` · `03ac2707-4c1d-4df9-9d5c-fad5cd1bddde.started_at` · `03ac2707-4c1d-4df9-9d5c-fad5cd1bddde.expired_at`
 
 <a id="cap-read-route-read-03ac2707-4c1d-4df9-9d5c--2d6e4d6575a89bbfdec732da6a9ff408a237bd1254af8ffecbd2d109f7390fb6--interaction-1f0e32d15c012a2f0d477c8dadf012349311444b1910ad33b9cc151fda5e3389--9d1c1da4cd4a2c2dc1cc51d35b19ad53222c67f275c4e8569ddee479e0f0f23f"></a>
@@ -1120,7 +1206,7 @@
 
 - **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
 - **业务前置** `no-payment#request`
-- **关联任务** [服务端](tasks.md#implementation-task-8597e1f73c6d9411069639a31ef44d1a9817f4ea1d86f1addf772f7a325f3720) · [前端对接](tasks.md#implementation-task-0cf910c6f89490a279ffbc5fb895444aa21ed2a7cf6fc4e14f6268caacddf5d3) · [HTTP 验收](tasks.md#implementation-task-1d1a416aaf444eba37580e990abc01b3c3af232d72b9abd789e7af75215bc4cb)
+- **关联任务** [服务端](tasks.md#implementation-task-1632e2337e9e84c3d89e19a8779bd754e63f88b96e8719acb74959008a09e279) · [前端对接](tasks.md#implementation-task-0cf910c6f89490a279ffbc5fb895444aa21ed2a7cf6fc4e14f6268caacddf5d3) · [HTTP 验收](tasks.md#implementation-task-ba263ccf78dea54967c91048b511690793d4d43d62473bd84696a3cc29c12a06)
 - **成功结果** `03ac2707-4c1d-4df9-9d5c-fad5cd1bddde` · `03ac2707-4c1d-4df9-9d5c-fad5cd1bddde.id` · `03ac2707-4c1d-4df9-9d5c-fad5cd1bddde.receivable_fen` · `03ac2707-4c1d-4df9-9d5c-fad5cd1bddde.started_at` · `03ac2707-4c1d-4df9-9d5c-fad5cd1bddde.expired_at`
 
 <a id="cap-read-route-read-03ac2707-4c1d-4df9-9d5c--2d6e4d6575a89bbfdec732da6a9ff408a237bd1254af8ffecbd2d109f7390fb6--interaction-974332d988b06c3b39a82b39cbb78d8894f8f6e453aef99c507dd8ff46c1ee12--7a19ccae4cc60c2994981a09ceecd87a2492cb95ef81127c368475c87929c3ee"></a>
@@ -1190,7 +1276,7 @@
 
 - **角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
 - **业务前置** `materials-procurement.credit-purchase#order`
-- **关联任务** [服务端](tasks.md#implementation-task-efa601f9e69287877249bdc705f17fd73eee891d157d379b7d4e852d108b2dcd) · [前端对接](tasks.md#implementation-task-29ecda82e6676b18cd58a7da37e37c340715be9a520f7af362a398d81c36b77d) · [HTTP 验收](tasks.md#implementation-task-2824186358e68d2556b8537f445e85f926adc00f6e8d628ab55a02cb63ba68fe)
+- **关联任务** [服务端](tasks.md#implementation-task-e8481de20b81658f1e76cb8fb59d4cdcc7f41a76fd495f8d97cca4c78eb32be6) · [前端对接](tasks.md#implementation-task-29ecda82e6676b18cd58a7da37e37c340715be9a520f7af362a398d81c36b77d) · [HTTP 验收](tasks.md#implementation-task-44cc9c6d291a239bd74d87e25ff7be39517448c704bc7e43677b218a10ef3146)
 - **成功结果** `0972f75c-1ef3-493b-9cef-975fb8916e9b` · `0972f75c-1ef3-493b-9cef-975fb8916e9b.id` · `0972f75c-1ef3-493b-9cef-975fb8916e9b.started_at` · `0972f75c-1ef3-493b-9cef-975fb8916e9b.expired_at`
 
 <a id="cap-read-route-read-0972f75c-1ef3-493b-9cef--c1a520476aebf88ef5bcef368bc2f945fd856a8b71e2ab7105a07be398086a06--interaction-6c743f5046d65f46cb39b4b7b3a4275038b3efba3004f66eefda367f3f5fb209--47978162483e9c95fb691e5c22c8bfb7b0c7ef6c2ee724b961b45c4ad72b81e7"></a>
@@ -1212,7 +1298,7 @@
 
 - **角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
 - **业务前置** `materials-procurement.credit-purchase#order`
-- **关联任务** [服务端](tasks.md#implementation-task-efa601f9e69287877249bdc705f17fd73eee891d157d379b7d4e852d108b2dcd) · [前端对接](tasks.md#implementation-task-29ecda82e6676b18cd58a7da37e37c340715be9a520f7af362a398d81c36b77d) · [HTTP 验收](tasks.md#implementation-task-2824186358e68d2556b8537f445e85f926adc00f6e8d628ab55a02cb63ba68fe)
+- **关联任务** [服务端](tasks.md#implementation-task-e8481de20b81658f1e76cb8fb59d4cdcc7f41a76fd495f8d97cca4c78eb32be6) · [前端对接](tasks.md#implementation-task-29ecda82e6676b18cd58a7da37e37c340715be9a520f7af362a398d81c36b77d) · [HTTP 验收](tasks.md#implementation-task-44cc9c6d291a239bd74d87e25ff7be39517448c704bc7e43677b218a10ef3146)
 - **成功结果** `0972f75c-1ef3-493b-9cef-975fb8916e9b` · `0972f75c-1ef3-493b-9cef-975fb8916e9b.id` · `0972f75c-1ef3-493b-9cef-975fb8916e9b.started_at` · `0972f75c-1ef3-493b-9cef-975fb8916e9b.expired_at`
 
 <a id="cap-read-route-read-0972f75c-1ef3-493b-9cef--c1a520476aebf88ef5bcef368bc2f945fd856a8b71e2ab7105a07be398086a06--interaction-e289223f6cedab35a5c1f56ed9acc9066254460da689fda60ff00a38f0c22053--49b076fecf53bcf960aee280d1a8b14255fe0a9374c8a2a3aa99541bc52a0e93"></a>
@@ -1238,7 +1324,7 @@
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `production-task-agreement.batch#finish-request`
-- **关联任务** [服务端](tasks.md#implementation-task-f942fcbe94203fc8b732ece8880a10f4e0dd1570850cd4ab86f39b56d500f58b) · [前端对接](tasks.md#implementation-task-a8df3cc75ba7bf6581632cbeb3320a6b063268d8e426f2bb27c7a36a83304516) · [HTTP 验收](tasks.md#implementation-task-bf110914d6687da363f0e5dc185044fd3d917647493a60e97932a03ec202a007)
+- **关联任务** [服务端](tasks.md#implementation-task-0e31a82c907ef1815775ecc25ee7b98851252dd30ab8102b62d3e5e902bcf542) · [前端对接](tasks.md#implementation-task-a8df3cc75ba7bf6581632cbeb3320a6b063268d8e426f2bb27c7a36a83304516) · [HTTP 验收](tasks.md#implementation-task-18310676c0674550cbd29f51ab6d782cc2b9000b819492ab0f8497277622b76a)
 - **成功结果** `108f34a7-ae90-41fe-a85e-6789f193b58b` · `108f34a7-ae90-41fe-a85e-6789f193b58b.id` · `108f34a7-ae90-41fe-a85e-6789f193b58b.started_at` · `108f34a7-ae90-41fe-a85e-6789f193b58b.expired_at`
 
 <a id="cap-read-route-read-108f34a7-ae90-41fe-a85e--16dec325589ec0644c536b54ff9965d52b98bf16b623278f9bc96926f93581e8--interaction-417fc9224ad2ec56f31fa57c1dc9cc1667eba91916b9da9bad10eaff0770278c--99d3980ea9b5f8eb13baeab2c1b3281e46053e2a7bf04f5b5e31e91fdb60d76a"></a>
@@ -1260,7 +1346,7 @@
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `production-task-agreement.batch#finish-request`
-- **关联任务** [服务端](tasks.md#implementation-task-f942fcbe94203fc8b732ece8880a10f4e0dd1570850cd4ab86f39b56d500f58b) · [前端对接](tasks.md#implementation-task-a8df3cc75ba7bf6581632cbeb3320a6b063268d8e426f2bb27c7a36a83304516) · [HTTP 验收](tasks.md#implementation-task-bf110914d6687da363f0e5dc185044fd3d917647493a60e97932a03ec202a007)
+- **关联任务** [服务端](tasks.md#implementation-task-0e31a82c907ef1815775ecc25ee7b98851252dd30ab8102b62d3e5e902bcf542) · [前端对接](tasks.md#implementation-task-a8df3cc75ba7bf6581632cbeb3320a6b063268d8e426f2bb27c7a36a83304516) · [HTTP 验收](tasks.md#implementation-task-18310676c0674550cbd29f51ab6d782cc2b9000b819492ab0f8497277622b76a)
 - **成功结果** `108f34a7-ae90-41fe-a85e-6789f193b58b` · `108f34a7-ae90-41fe-a85e-6789f193b58b.id` · `108f34a7-ae90-41fe-a85e-6789f193b58b.started_at` · `108f34a7-ae90-41fe-a85e-6789f193b58b.expired_at`
 
 <a id="cap-read-route-read-108f34a7-ae90-41fe-a85e--16dec325589ec0644c536b54ff9965d52b98bf16b623278f9bc96926f93581e8--interaction-d5f1af622d7dbf30b1cd701b5ab4e9a68f28dc270ed3f4bb64f8d7621ce2f787--58b9c615575a3665e256e9414ed1466f8d3143f7ce5c4bc600d686252df358a4"></a>
@@ -1286,7 +1372,7 @@
 
 - **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
 - **业务前置** `equipment-sales.accepted-delivery#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-e5cf370d3e731fc2c45dc34befb66f21ff8a48864581dd714d8b8a849e48ab1c) · [前端对接](tasks.md#implementation-task-158a74cab982f82c4fa8ab995123f5a6c88a3a841afc46ccbbb0ae59ccf601ab) · [HTTP 验收](tasks.md#implementation-task-01fd591682b4ac7b96894f7808a882e161cae1d91beae05563733a4e100220fa)
+- **关联任务** [服务端](tasks.md#implementation-task-d890d8312e375ec71f2bebefa50f001dd435eb04809a0969241db7adc971674e) · [前端对接](tasks.md#implementation-task-158a74cab982f82c4fa8ab995123f5a6c88a3a841afc46ccbbb0ae59ccf601ab) · [HTTP 验收](tasks.md#implementation-task-9988e1a4d419c423c65a564d61bbcb7d8fe7ae800b81ef8de2ca040ece5f921e)
 - **成功结果** `149562a2-f52c-4721-92d7-c77f54cdedda` · `149562a2-f52c-4721-92d7-c77f54cdedda.id` · `149562a2-f52c-4721-92d7-c77f54cdedda.price_fen` · `149562a2-f52c-4721-92d7-c77f54cdedda.signed_at`
 
 <a id="cap-read-route-read-149562a2-f52c-4721-92d7--faf73b8f15e391177168c8bed3462c0f5fd895388da53ea5c880292faffd684c--interaction-135ba3ddcbcb7f3df576a46588f746c47d82d7fef1581f45e2d1affcd3cbd18c--7c89db36f95f302bccf2ff718ccd9d37cad6a25a6f063b8ae90477581a8031a9"></a>
@@ -1306,7 +1392,7 @@
 
 - **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
 - **业务前置** `equipment-sales.accepted-delivery#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-e5cf370d3e731fc2c45dc34befb66f21ff8a48864581dd714d8b8a849e48ab1c) · [前端对接](tasks.md#implementation-task-158a74cab982f82c4fa8ab995123f5a6c88a3a841afc46ccbbb0ae59ccf601ab) · [HTTP 验收](tasks.md#implementation-task-01fd591682b4ac7b96894f7808a882e161cae1d91beae05563733a4e100220fa)
+- **关联任务** [服务端](tasks.md#implementation-task-d890d8312e375ec71f2bebefa50f001dd435eb04809a0969241db7adc971674e) · [前端对接](tasks.md#implementation-task-158a74cab982f82c4fa8ab995123f5a6c88a3a841afc46ccbbb0ae59ccf601ab) · [HTTP 验收](tasks.md#implementation-task-9988e1a4d419c423c65a564d61bbcb7d8fe7ae800b81ef8de2ca040ece5f921e)
 - **成功结果** `149562a2-f52c-4721-92d7-c77f54cdedda` · `149562a2-f52c-4721-92d7-c77f54cdedda.id` · `149562a2-f52c-4721-92d7-c77f54cdedda.price_fen` · `149562a2-f52c-4721-92d7-c77f54cdedda.signed_at`
 
 <a id="cap-read-route-read-149562a2-f52c-4721-92d7--faf73b8f15e391177168c8bed3462c0f5fd895388da53ea5c880292faffd684c--interaction-6903c9e3d7676b479d026c7598615b9247e76fab89c7a98548add98decf48066--97b4f8a9c49c9ad294af5383008c566b29f85947234c76ac04caf988e9140557"></a>
@@ -1642,7 +1728,7 @@
 
 - **角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
 - **业务前置** `equipment-procurement.cash-purchase#order`
-- **关联任务** [服务端](tasks.md#implementation-task-a6df2c682dbb7da2d9789c812423d74ab8264bfa088e2ec495561aa43e03079a) · [前端对接](tasks.md#implementation-task-0bb2c673a923ec89aed61f4b8bb8b9df30651270ad7211da29eec8bdbe05482f) · [HTTP 验收](tasks.md#implementation-task-ab01812d68f30189cd26feee3b9d4792ebec28c1e672762df5db8dfb1ae6343e)
+- **关联任务** [服务端](tasks.md#implementation-task-8ec78c52ef2773d3e941c2dff663913d8cc16382fbbb011d774014ecb0284b9d) · [前端对接](tasks.md#implementation-task-0bb2c673a923ec89aed61f4b8bb8b9df30651270ad7211da29eec8bdbe05482f) · [HTTP 验收](tasks.md#implementation-task-8e04bc527a0c1a76584740095d858b6f0f5318beefa06ae82dea90022b7a4596)
 - **成功结果** `36365bb7-e974-4460-89f2-efbc1ae095f3` · `36365bb7-e974-4460-89f2-efbc1ae095f3.id` · `36365bb7-e974-4460-89f2-efbc1ae095f3.started_at` · `36365bb7-e974-4460-89f2-efbc1ae095f3.expired_at`
 
 <a id="cap-read-route-read-36365bb7-e974-4460-89f2--0981fd46380db75b3a9f469dbaec5417de300ba397da6f73b6bf31201e4e9263--interaction-581585ee75bc29200dc0344d698dca8993eb3cf180efbe132fb108a88cb571ae--d769819ac06de6ede4877f7c8b05873ed8b0a9c15240e4630220cfe20cf5640d"></a>
@@ -1664,7 +1750,7 @@
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
 - **业务前置** `equipment-procurement.cash-purchase#order`
-- **关联任务** [服务端](tasks.md#implementation-task-a6df2c682dbb7da2d9789c812423d74ab8264bfa088e2ec495561aa43e03079a) · [前端对接](tasks.md#implementation-task-0bb2c673a923ec89aed61f4b8bb8b9df30651270ad7211da29eec8bdbe05482f) · [HTTP 验收](tasks.md#implementation-task-ab01812d68f30189cd26feee3b9d4792ebec28c1e672762df5db8dfb1ae6343e)
+- **关联任务** [服务端](tasks.md#implementation-task-8ec78c52ef2773d3e941c2dff663913d8cc16382fbbb011d774014ecb0284b9d) · [前端对接](tasks.md#implementation-task-0bb2c673a923ec89aed61f4b8bb8b9df30651270ad7211da29eec8bdbe05482f) · [HTTP 验收](tasks.md#implementation-task-8e04bc527a0c1a76584740095d858b6f0f5318beefa06ae82dea90022b7a4596)
 - **成功结果** `36365bb7-e974-4460-89f2-efbc1ae095f3` · `36365bb7-e974-4460-89f2-efbc1ae095f3.id` · `36365bb7-e974-4460-89f2-efbc1ae095f3.started_at` · `36365bb7-e974-4460-89f2-efbc1ae095f3.expired_at`
 
 <a id="cap-read-route-read-36365bb7-e974-4460-89f2--0981fd46380db75b3a9f469dbaec5417de300ba397da6f73b6bf31201e4e9263--interaction-920e21b60e84a2e6ff9ac6e2d61a31c77f89c06706587bd4c0f905afea1f7535--9938db82aa83f7ef9b723827102fdb9a1af39d99d74a0aa9a2c75135bd23b8bd"></a>
@@ -1820,6 +1906,94 @@
 - **初始及终止状态** `requestState` · `open` · `completed` · `breached`
 - **状态变化** `open` → `completed` · `on_emit` · `rule.dividend-review-request-completed`
 
+<a id="cap-read-route-read-492fbc60-6cc6-4229-a222--b46503421f9c01841c4c7361d96338075db76460cef6f68d62311397f47da61a"></a>
+
+## [读取资源详情](slices/cap-read-route-read-492fbc60-6cc6-4229-a222--b46503421f9c01841c4c7361d96338075db76460cef6f68d62311397f47da61a.json)
+
+<a id="cap-read-route-read-492fbc60-6cc6-4229-a222--b46503421f9c01841c4c7361d96338075db76460cef6f68d62311397f47da61a--interaction-3197d04d1eb168c7759dfb0fd564c0695b8885da002ff650a516467ee6704c12"></a>
+
+### 读取资源详情
+
+- **角色** `88c64d9b-6323-4fa3-befc-7bcdda574070`
+- **业务前置** `financial-accounting.handoff#sign`
+- **关联任务** [服务端](tasks.md#implementation-task-408f43b02bd597bc729168ecf2794ff3e62e9a635918920791adce341a96cbdf) · [前端对接](tasks.md#implementation-task-9150f44c87dfd82860fb2147771f12606afc1cbb9c8487446d676e0f560abdfd) · [HTTP 验收](tasks.md#implementation-task-e93b87e9f7702c6d6c8c9826489a956d5ad1830b75b316873615df6ee029fd5a)
+- **成功结果** `492fbc60-6cc6-4229-a222-d12e4d559791` · `492fbc60-6cc6-4229-a222-d12e4d559791.id` · `492fbc60-6cc6-4229-a222-d12e4d559791.review_scope` · `492fbc60-6cc6-4229-a222-d12e4d559791.signed_at`
+
+<a id="cap-read-route-read-492fbc60-6cc6-4229-a222--b46503421f9c01841c4c7361d96338075db76460cef6f68d62311397f47da61a--interaction-3197d04d1eb168c7759dfb0fd564c0695b8885da002ff650a516467ee6704c12--3d29c41e3feedc75c43b35d46ccea79fc0fd78e05729b983f2dbb0263404c33f"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a#get-12`
+
+- **执行角色** `88c64d9b-6323-4fa3-befc-7bcdda574070`
+- **入口操作** `readFinancialHandoffTerms` · `GET /financial-handoff-termses/{contractId}`
+- **场景前置** `financial-accounting.handoff#sign`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_202_0`
+- **响应状态** `200`
+- **响应提供的关系** `self`
+
+<a id="cap-read-route-read-492fbc60-6cc6-4229-a222--b46503421f9c01841c4c7361d96338075db76460cef6f68d62311397f47da61a--interaction-e2d9a1688c1c2674efca37895e56bafcf8937b1bd03304817a6573eabf0f4904"></a>
+
+### 读取资源详情
+
+- **角色** `778ab266-6df6-456c-b41c-b64b4eae5aae`
+- **业务前置** `financial-accounting.handoff#sign`
+- **关联任务** [服务端](tasks.md#implementation-task-408f43b02bd597bc729168ecf2794ff3e62e9a635918920791adce341a96cbdf) · [前端对接](tasks.md#implementation-task-9150f44c87dfd82860fb2147771f12606afc1cbb9c8487446d676e0f560abdfd) · [HTTP 验收](tasks.md#implementation-task-e93b87e9f7702c6d6c8c9826489a956d5ad1830b75b316873615df6ee029fd5a)
+- **成功结果** `492fbc60-6cc6-4229-a222-d12e4d559791` · `492fbc60-6cc6-4229-a222-d12e4d559791.id` · `492fbc60-6cc6-4229-a222-d12e4d559791.review_scope` · `492fbc60-6cc6-4229-a222-d12e4d559791.signed_at`
+
+<a id="cap-read-route-read-492fbc60-6cc6-4229-a222--b46503421f9c01841c4c7361d96338075db76460cef6f68d62311397f47da61a--interaction-e2d9a1688c1c2674efca37895e56bafcf8937b1bd03304817a6573eabf0f4904--7edd452571fcebd8400e390f96a7bce9cddfd04f7e08afb213a848757c202f94"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a#get-11`
+
+- **执行角色** `778ab266-6df6-456c-b41c-b64b4eae5aae`
+- **入口操作** `readFinancialHandoffTerms` · `GET /financial-handoff-termses/{contractId}`
+- **场景前置** `financial-accounting.handoff#sign`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_202_0`
+- **响应状态** `200`
+- **响应提供的关系** `self`
+
+<a id="cap-read-route-read-4e5748e1-6d6e-4cbe-9a85--5763f956d03d9832fa37746cff1b448b9cc8627cd5ae8dcb0abb1cf6d9ab34e0"></a>
+
+## [读取资源详情](slices/cap-read-route-read-4e5748e1-6d6e-4cbe-9a85--5763f956d03d9832fa37746cff1b448b9cc8627cd5ae8dcb0abb1cf6d9ab34e0.json)
+
+<a id="cap-read-route-read-4e5748e1-6d6e-4cbe-9a85--5763f956d03d9832fa37746cff1b448b9cc8627cd5ae8dcb0abb1cf6d9ab34e0--interaction-0f8af89b19e680a65cb49c51182e8a62c3a5fcabd3dff6b9898eba115c296709"></a>
+
+### 读取资源详情
+
+- **角色** `778ab266-6df6-456c-b41c-b64b4eae5aae`
+- **业务前置** `financial-accounting.handoff#review`
+- **关联任务** [服务端](tasks.md#implementation-task-395094ae2a0ee19589adb1bd149d220a60bee24e44f7bb297b1c27f593808397) · [前端对接](tasks.md#implementation-task-6d92d91e124ce1380ddabc5f7073d467c7ab3e1e2ee46c66d173b45d032da8e9) · [HTTP 验收](tasks.md#implementation-task-1cb6cdfd2f00f1c116a9b25ac8d084bf4f79ce53d97c5e8b941464e5fdc9c29a)
+- **成功结果** `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.id` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.revenue_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.cost_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.collected_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.outstanding_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.profit_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.confirmed_at`
+
+<a id="cap-read-route-read-4e5748e1-6d6e-4cbe-9a85--5763f956d03d9832fa37746cff1b448b9cc8627cd5ae8dcb0abb1cf6d9ab34e0--interaction-0f8af89b19e680a65cb49c51182e8a62c3a5fcabd3dff6b9898eba115c296709--21ac494287f9813280ee52b73dec804c4d853968a7167e660cb5996fb5eb25d0"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a#get-9`
+
+- **执行角色** `778ab266-6df6-456c-b41c-b64b4eae5aae`
+- **入口操作** `readFinancialHandoffResult` · `GET /financial-handoff-results/{financialHandoffResultId}`
+- **场景前置** `financial-accounting.handoff#review`
+- **资源绑定** `financialHandoffResultId` 来自 `read_204_financialHandoffResultId`
+- **响应状态** `200`
+- **响应提供的关系** `self`
+
+<a id="cap-read-route-read-4e5748e1-6d6e-4cbe-9a85--5763f956d03d9832fa37746cff1b448b9cc8627cd5ae8dcb0abb1cf6d9ab34e0--interaction-81d50a6bb7af52bf652195f64b5d567b9bfe03d0f321382b86414ff34e4c3e7b"></a>
+
+### 读取资源详情
+
+- **角色** `88c64d9b-6323-4fa3-befc-7bcdda574070`
+- **业务前置** `financial-accounting.handoff#review`
+- **关联任务** [服务端](tasks.md#implementation-task-395094ae2a0ee19589adb1bd149d220a60bee24e44f7bb297b1c27f593808397) · [前端对接](tasks.md#implementation-task-6d92d91e124ce1380ddabc5f7073d467c7ab3e1e2ee46c66d173b45d032da8e9) · [HTTP 验收](tasks.md#implementation-task-1cb6cdfd2f00f1c116a9b25ac8d084bf4f79ce53d97c5e8b941464e5fdc9c29a)
+- **成功结果** `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.id` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.revenue_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.cost_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.collected_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.outstanding_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.profit_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.confirmed_at`
+
+<a id="cap-read-route-read-4e5748e1-6d6e-4cbe-9a85--5763f956d03d9832fa37746cff1b448b9cc8627cd5ae8dcb0abb1cf6d9ab34e0--interaction-81d50a6bb7af52bf652195f64b5d567b9bfe03d0f321382b86414ff34e4c3e7b--91f5c6e1a135df64857108c6904537882de48906df4a0f8062291de2c284f02d"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a#get-10`
+
+- **执行角色** `88c64d9b-6323-4fa3-befc-7bcdda574070`
+- **入口操作** `readFinancialHandoffResult` · `GET /financial-handoff-results/{financialHandoffResultId}`
+- **场景前置** `financial-accounting.handoff#review`
+- **资源绑定** `financialHandoffResultId` 来自 `read_204_financialHandoffResultId`
+- **响应状态** `200`
+- **响应提供的关系** `self`
+
 <a id="cap-read-route-read-4f60bc8b-a282-4c2d-837f--32886b50663c105ef82f0413963f99bdf3c83f7130900474e89efc06a5e96953"></a>
 
 ## [读取资源详情](slices/cap-read-route-read-4f60bc8b-a282-4c2d-837f--32886b50663c105ef82f0413963f99bdf3c83f7130900474e89efc06a5e96953.json)
@@ -1874,7 +2048,7 @@
 
 - **角色** `85404c11-56ad-45ce-a119-dd1476045262`
 - **业务前置** `payroll-agreement.accrue#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-885b650649c930df00f809ea52e9924154bc396f3a9f33374919eb91d354122a) · [前端对接](tasks.md#implementation-task-0e06663f19a9c6d2d806c8bf170efd1b48d0a2d7c62992f25b931fd96f6b4f83) · [HTTP 验收](tasks.md#implementation-task-7cf5e36689183a62cf03c826312520d42598a353fce2ae56e20ed1819272b3df)
+- **关联任务** [服务端](tasks.md#implementation-task-84cfc82d5bda8a32b814623f884fbc81521f9a2c587ef6b7a60ecc8ccd64aebe) · [前端对接](tasks.md#implementation-task-0e06663f19a9c6d2d806c8bf170efd1b48d0a2d7c62992f25b931fd96f6b4f83) · [HTTP 验收](tasks.md#implementation-task-586fcdf6ab67162dc4ccd13d299ee070f5f40c169061fe6eaeaec64d94d06ab5)
 - **成功结果** `5506b871-9077-4470-922c-318c08776eb0` · `5506b871-9077-4470-922c-318c08776eb0.id` · `5506b871-9077-4470-922c-318c08776eb0.wage_due_at` · `5506b871-9077-4470-922c-318c08776eb0.signed_at`
 
 <a id="cap-read-route-read-5506b871-9077-4470-922c--9d5dd290d46807ce637c141b19fd765ac4a48b2592e262e26de5ab41f532b0f0--interaction-8cf14afae59f2fe8f3ad2649a63bef676b0a54a657607fef665420cb66756e6d--247c12aedd0d69e5bcf8381c53e1fca8d64734f1ee6a96deec108b6e10c39926"></a>
@@ -1894,7 +2068,7 @@
 
 - **角色** `52e74955-c091-4203-b4d2-815b4c643c67`
 - **业务前置** `payroll-agreement.accrue#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-885b650649c930df00f809ea52e9924154bc396f3a9f33374919eb91d354122a) · [前端对接](tasks.md#implementation-task-0e06663f19a9c6d2d806c8bf170efd1b48d0a2d7c62992f25b931fd96f6b4f83) · [HTTP 验收](tasks.md#implementation-task-7cf5e36689183a62cf03c826312520d42598a353fce2ae56e20ed1819272b3df)
+- **关联任务** [服务端](tasks.md#implementation-task-84cfc82d5bda8a32b814623f884fbc81521f9a2c587ef6b7a60ecc8ccd64aebe) · [前端对接](tasks.md#implementation-task-0e06663f19a9c6d2d806c8bf170efd1b48d0a2d7c62992f25b931fd96f6b4f83) · [HTTP 验收](tasks.md#implementation-task-586fcdf6ab67162dc4ccd13d299ee070f5f40c169061fe6eaeaec64d94d06ab5)
 - **成功结果** `5506b871-9077-4470-922c-318c08776eb0` · `5506b871-9077-4470-922c-318c08776eb0.id` · `5506b871-9077-4470-922c-318c08776eb0.wage_due_at` · `5506b871-9077-4470-922c-318c08776eb0.signed_at`
 
 <a id="cap-read-route-read-5506b871-9077-4470-922c--9d5dd290d46807ce637c141b19fd765ac4a48b2592e262e26de5ab41f532b0f0--interaction-df1cff0867237b71fa45b15e95d36a5468f2646c6243ce657a68e3ec0460b90d--de9636fb8fad35352432141d8a52848f690f83242830fb3c0949009ed9fc9590"></a>
@@ -1918,7 +2092,7 @@
 
 - **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
 - **业务前置** `equipment-sales.accepted-delivery#request-delivery`
-- **关联任务** [服务端](tasks.md#implementation-task-4fb0e0eefa1e4d4e50347ed9ab2d71794af348949064f1d5e8c2f1b486a8fa9e) · [前端对接](tasks.md#implementation-task-a0d6b5f10a5ce4ac7bacc12616f40189f2fe4749fa994d5cc59fffb06a90d63e) · [HTTP 验收](tasks.md#implementation-task-fc46c795d03a64f8fc4d0d0494d708fb66c23cf4cc812685dbca6c6927ca6bf5)
+- **关联任务** [服务端](tasks.md#implementation-task-d2e1da72015cd72acc1e21d4ad1dedb6d4f652df03650de865acbf6bb0fd2dc8) · [前端对接](tasks.md#implementation-task-a0d6b5f10a5ce4ac7bacc12616f40189f2fe4749fa994d5cc59fffb06a90d63e) · [HTTP 验收](tasks.md#implementation-task-29cabe1d63876a1562a44e7d52a5a62e32fbfce31e4ba9f98582d3d113305504)
 - **成功结果** `571e4161-6c21-488e-b247-e3d8e7bdacdf` · `571e4161-6c21-488e-b247-e3d8e7bdacdf.id` · `571e4161-6c21-488e-b247-e3d8e7bdacdf.started_at` · `571e4161-6c21-488e-b247-e3d8e7bdacdf.expired_at`
 
 <a id="cap-read-route-read-571e4161-6c21-488e-b247--20d40bc76064c59f2397d6a6704241d8110e45cbeae02544dbb8887f62505cc9--interaction-c73549b2c4019da3ead73cea7db6200c36b482f5a1e1e7b6bfa07b46e7eba4a8--3052b2c71cb98821663fe3e71aeb447a355cf45c5931eaef4063e2053cbca396"></a>
@@ -1940,7 +2114,7 @@
 
 - **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
 - **业务前置** `equipment-sales.accepted-delivery#request-delivery`
-- **关联任务** [服务端](tasks.md#implementation-task-4fb0e0eefa1e4d4e50347ed9ab2d71794af348949064f1d5e8c2f1b486a8fa9e) · [前端对接](tasks.md#implementation-task-a0d6b5f10a5ce4ac7bacc12616f40189f2fe4749fa994d5cc59fffb06a90d63e) · [HTTP 验收](tasks.md#implementation-task-fc46c795d03a64f8fc4d0d0494d708fb66c23cf4cc812685dbca6c6927ca6bf5)
+- **关联任务** [服务端](tasks.md#implementation-task-d2e1da72015cd72acc1e21d4ad1dedb6d4f652df03650de865acbf6bb0fd2dc8) · [前端对接](tasks.md#implementation-task-a0d6b5f10a5ce4ac7bacc12616f40189f2fe4749fa994d5cc59fffb06a90d63e) · [HTTP 验收](tasks.md#implementation-task-29cabe1d63876a1562a44e7d52a5a62e32fbfce31e4ba9f98582d3d113305504)
 - **成功结果** `571e4161-6c21-488e-b247-e3d8e7bdacdf` · `571e4161-6c21-488e-b247-e3d8e7bdacdf.id` · `571e4161-6c21-488e-b247-e3d8e7bdacdf.started_at` · `571e4161-6c21-488e-b247-e3d8e7bdacdf.expired_at`
 
 <a id="cap-read-route-read-571e4161-6c21-488e-b247--20d40bc76064c59f2397d6a6704241d8110e45cbeae02544dbb8887f62505cc9--interaction-eca2502d9cb46719050aec3dffed37190b60e67ef90d41a3aef1bd2e88c52582--a010ca194855d2477b53a6cb2ddc3ae44718722b2034ce0f2d73970e4bd57e17"></a>
@@ -2010,7 +2184,7 @@
 
 - **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
 - **业务前置** `equipment-sales.accepted-delivery#request-acceptance`
-- **关联任务** [服务端](tasks.md#implementation-task-0082b7a0b082cefedeff1b29be5db8d40bd222095709badc9c4af876d8d79594) · [前端对接](tasks.md#implementation-task-149031dbadca9eeedb2be309e267c7031cabfa5f94494e666612f96bfc6a0994) · [HTTP 验收](tasks.md#implementation-task-d42eb3c2eae2817cbb36eb4ec4e769bf38e28f5b2b33bc090951896d0b8a7ca7)
+- **关联任务** [服务端](tasks.md#implementation-task-f202964702c9f481e48fb9df10c43e939c55456fdc76d402269f667b7d632310) · [前端对接](tasks.md#implementation-task-149031dbadca9eeedb2be309e267c7031cabfa5f94494e666612f96bfc6a0994) · [HTTP 验收](tasks.md#implementation-task-1b97b6cecee27114bbb2d4133fe33675689e9bce16d576ac464d2cb7795ef3a1)
 - **成功结果** `5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c` · `5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c.id` · `5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c.started_at` · `5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c.expired_at`
 
 <a id="cap-read-route-read-5bc32b62-298d-42d7-8e2b--65309829bbac9001ef01399ba0be68d58e09a49f2c1f62d7223e62f728895007--interaction-c7cc28abdc0767fcfb3bf5ad0ff5829910e38d18229c52ba65d7ebc839fafeea--c797fd2e93f4b02e735b512bebfea5880513637f475001b152958b36bbf77f12"></a>
@@ -2032,7 +2206,7 @@
 
 - **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
 - **业务前置** `equipment-sales.accepted-delivery#request-acceptance`
-- **关联任务** [服务端](tasks.md#implementation-task-0082b7a0b082cefedeff1b29be5db8d40bd222095709badc9c4af876d8d79594) · [前端对接](tasks.md#implementation-task-149031dbadca9eeedb2be309e267c7031cabfa5f94494e666612f96bfc6a0994) · [HTTP 验收](tasks.md#implementation-task-d42eb3c2eae2817cbb36eb4ec4e769bf38e28f5b2b33bc090951896d0b8a7ca7)
+- **关联任务** [服务端](tasks.md#implementation-task-f202964702c9f481e48fb9df10c43e939c55456fdc76d402269f667b7d632310) · [前端对接](tasks.md#implementation-task-149031dbadca9eeedb2be309e267c7031cabfa5f94494e666612f96bfc6a0994) · [HTTP 验收](tasks.md#implementation-task-1b97b6cecee27114bbb2d4133fe33675689e9bce16d576ac464d2cb7795ef3a1)
 - **成功结果** `5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c` · `5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c.id` · `5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c.started_at` · `5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c.expired_at`
 
 <a id="cap-read-route-read-5bc32b62-298d-42d7-8e2b--65309829bbac9001ef01399ba0be68d58e09a49f2c1f62d7223e62f728895007--interaction-e912d10e4d7f6af21d1fe9486c5a6bcdb1ca355b20a563ef850f0c916f194b5d--a3b8961fa260c1163fc67ee3d178f30a6734da7c37ec28abb9c4a2fa57af63ea"></a>
@@ -2058,7 +2232,7 @@
 
 - **角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
 - **业务前置** `equipment-procurement.cash-purchase#request-payment`
-- **关联任务** [服务端](tasks.md#implementation-task-728807c149f35c0281d17e529e0936e584f25dac2ef6f918df722e448932be32) · [前端对接](tasks.md#implementation-task-7f3e76d03e7c94206c7920edafaa4f0f2702adc7490f93c85a71e08016108052) · [HTTP 验收](tasks.md#implementation-task-46d46c717e4f6f875194e6d9dba9d323e0fb33a4595adcb08e069f4b5f2b5805)
+- **关联任务** [服务端](tasks.md#implementation-task-e86dc3102d888328d5db9bf7dbade948d21abe05ba8874f317afab73244aee32) · [前端对接](tasks.md#implementation-task-7f3e76d03e7c94206c7920edafaa4f0f2702adc7490f93c85a71e08016108052) · [HTTP 验收](tasks.md#implementation-task-40d36501b188928378478240418fc9401b9e5197f8e485eadb4f56ba008c097e)
 - **成功结果** `63ba4fcf-fe7b-4398-a299-f3440eade48f` · `63ba4fcf-fe7b-4398-a299-f3440eade48f.id` · `63ba4fcf-fe7b-4398-a299-f3440eade48f.payable_fen` · `63ba4fcf-fe7b-4398-a299-f3440eade48f.started_at` · `63ba4fcf-fe7b-4398-a299-f3440eade48f.expired_at`
 
 <a id="cap-read-route-read-63ba4fcf-fe7b-4398-a299--0455fe72cde61df19ed3716201878da20e0fc095c945c6f402c3eb571dc8e084--interaction-38f108f9f442c37eae82b0383a0a910bbf14df1d8e13b3fc0874f33618fb44e5--252d777aebae2cf7c87c2498a8ebd4d1926e6b9c30d465cf5b3189646311b377"></a>
@@ -2080,7 +2254,7 @@
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
 - **业务前置** `equipment-procurement.cash-purchase#request-payment`
-- **关联任务** [服务端](tasks.md#implementation-task-728807c149f35c0281d17e529e0936e584f25dac2ef6f918df722e448932be32) · [前端对接](tasks.md#implementation-task-7f3e76d03e7c94206c7920edafaa4f0f2702adc7490f93c85a71e08016108052) · [HTTP 验收](tasks.md#implementation-task-46d46c717e4f6f875194e6d9dba9d323e0fb33a4595adcb08e069f4b5f2b5805)
+- **关联任务** [服务端](tasks.md#implementation-task-e86dc3102d888328d5db9bf7dbade948d21abe05ba8874f317afab73244aee32) · [前端对接](tasks.md#implementation-task-7f3e76d03e7c94206c7920edafaa4f0f2702adc7490f93c85a71e08016108052) · [HTTP 验收](tasks.md#implementation-task-40d36501b188928378478240418fc9401b9e5197f8e485eadb4f56ba008c097e)
 - **成功结果** `63ba4fcf-fe7b-4398-a299-f3440eade48f` · `63ba4fcf-fe7b-4398-a299-f3440eade48f.id` · `63ba4fcf-fe7b-4398-a299-f3440eade48f.payable_fen` · `63ba4fcf-fe7b-4398-a299-f3440eade48f.started_at` · `63ba4fcf-fe7b-4398-a299-f3440eade48f.expired_at`
 
 <a id="cap-read-route-read-63ba4fcf-fe7b-4398-a299--0455fe72cde61df19ed3716201878da20e0fc095c945c6f402c3eb571dc8e084--interaction-e729a7c7af82fb5d910634f74152edcecd2238b92273137ef3f309a4745c61b0--2c55954e09be04a2479b9d87c1740309e75f572e75c967dc4ae704df07bc67f3"></a>
@@ -2496,6 +2670,54 @@
 - **响应状态** `200`
 - **响应提供的关系** `self`
 
+<a id="cap-read-route-read-a258153d-79ba-4010-9598--e26639f2ddd974289fd9123313f85975b9ab15c4bc36eb40e50d0c0dfaae0a13"></a>
+
+## [读取资源详情](slices/cap-read-route-read-a258153d-79ba-4010-9598--e26639f2ddd974289fd9123313f85975b9ab15c4bc36eb40e50d0c0dfaae0a13.json)
+
+<a id="cap-read-route-read-a258153d-79ba-4010-9598--e26639f2ddd974289fd9123313f85975b9ab15c4bc36eb40e50d0c0dfaae0a13--interaction-a57a504ce7853c5135c0dc776174ad730edd5bf55d558a4848b344e802ae9cca"></a>
+
+### 读取资源详情
+
+- **角色** `88c64d9b-6323-4fa3-befc-7bcdda574070`
+- **业务前置** `financial-accounting.handoff#handoff`
+- **关联任务** [服务端](tasks.md#implementation-task-2076ceaebf8c5fbde549985796a485eb97e52408a812f40ae24f7803efdbf519) · [前端对接](tasks.md#implementation-task-4d66daccd0b35cdbed749a48177e63966af527174e413e99c5bd689fa7592a2d) · [HTTP 验收](tasks.md#implementation-task-0151e0cec7e990b5fcf6265f722be2257f8465551acd07f781ff209981f62b16)
+- **成功结果** `a258153d-79ba-4010-9598-ef5090dfd98d` · `a258153d-79ba-4010-9598-ef5090dfd98d.id` · `a258153d-79ba-4010-9598-ef5090dfd98d.started_at` · `a258153d-79ba-4010-9598-ef5090dfd98d.expired_at`
+
+<a id="cap-read-route-read-a258153d-79ba-4010-9598--e26639f2ddd974289fd9123313f85975b9ab15c4bc36eb40e50d0c0dfaae0a13--interaction-a57a504ce7853c5135c0dc776174ad730edd5bf55d558a4848b344e802ae9cca--ca009d5b70bbdc992d72c9e85c201e09a81a7a2e76bcf62fcd005dc848a15b18"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a#get-8`
+
+- **执行角色** `88c64d9b-6323-4fa3-befc-7bcdda574070`
+- **入口操作** `readFinancialHandoffRequest` · `GET /financial-handoff-requests/{financialHandoffRequestId}`
+- **场景前置** `financial-accounting.handoff#handoff`
+- **资源绑定** `financialHandoffRequestId` 来自 `financial-accounting.handoff_capture_203_0`
+- **响应状态** `200`
+- **响应提供的关系** `self`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.financial-handoff-request-completed`
+
+<a id="cap-read-route-read-a258153d-79ba-4010-9598--e26639f2ddd974289fd9123313f85975b9ab15c4bc36eb40e50d0c0dfaae0a13--interaction-dd1b0fdf738efdd32e3c61636f3e280747930bc567f953813db98d2d3ae00fad"></a>
+
+### 读取资源详情
+
+- **角色** `778ab266-6df6-456c-b41c-b64b4eae5aae`
+- **业务前置** `financial-accounting.handoff#handoff`
+- **关联任务** [服务端](tasks.md#implementation-task-2076ceaebf8c5fbde549985796a485eb97e52408a812f40ae24f7803efdbf519) · [前端对接](tasks.md#implementation-task-4d66daccd0b35cdbed749a48177e63966af527174e413e99c5bd689fa7592a2d) · [HTTP 验收](tasks.md#implementation-task-0151e0cec7e990b5fcf6265f722be2257f8465551acd07f781ff209981f62b16)
+- **成功结果** `a258153d-79ba-4010-9598-ef5090dfd98d` · `a258153d-79ba-4010-9598-ef5090dfd98d.id` · `a258153d-79ba-4010-9598-ef5090dfd98d.started_at` · `a258153d-79ba-4010-9598-ef5090dfd98d.expired_at`
+
+<a id="cap-read-route-read-a258153d-79ba-4010-9598--e26639f2ddd974289fd9123313f85975b9ab15c4bc36eb40e50d0c0dfaae0a13--interaction-dd1b0fdf738efdd32e3c61636f3e280747930bc567f953813db98d2d3ae00fad--3b44bc136b6a02440345fdadf39746a5fea46a89aa7498181c6a2ee17fc444aa"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a#get-7`
+
+- **执行角色** `778ab266-6df6-456c-b41c-b64b4eae5aae`
+- **入口操作** `readFinancialHandoffRequest` · `GET /financial-handoff-requests/{financialHandoffRequestId}`
+- **场景前置** `financial-accounting.handoff#handoff`
+- **资源绑定** `financialHandoffRequestId` 来自 `financial-accounting.handoff_capture_203_0`
+- **响应状态** `200`
+- **响应提供的关系** `self`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.financial-handoff-request-completed`
+
 <a id="cap-read-route-read-a2bc1222-f4f1-4a78-b204--f620854132968f3e1e28501682408aff2c4eafc357e059f07c04831ca80f2ebd"></a>
 
 ## [读取资源详情](slices/cap-read-route-read-a2bc1222-f4f1-4a78-b204--f620854132968f3e1e28501682408aff2c4eafc357e059f07c04831ca80f2ebd.json)
@@ -2506,7 +2728,7 @@
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `production-task-agreement.batch#hours-request`
-- **关联任务** [服务端](tasks.md#implementation-task-e49273618c3dc3d9f24f1e119613ede230a364baeddc6e1ea1c78d46cc4536e5) · [前端对接](tasks.md#implementation-task-541695337ce017408c76ab49331a520c60e8c77c71f226dbe975ea80d2ae67e8) · [HTTP 验收](tasks.md#implementation-task-9b39d27bb5114837d799ca30bd04334f0703a3619e65b652f5001681681edd3c)
+- **关联任务** [服务端](tasks.md#implementation-task-4d96c83b114da0c5900c6b9d79ef99bc663bf27a038f1c136111abacdf546a45) · [前端对接](tasks.md#implementation-task-541695337ce017408c76ab49331a520c60e8c77c71f226dbe975ea80d2ae67e8) · [HTTP 验收](tasks.md#implementation-task-569bfbd657fb9c1f59958247974646f08e5cf3205f1c69e9e61d6af3cb17a60a)
 - **成功结果** `a2bc1222-f4f1-4a78-b204-38b88ca2f2b1` · `a2bc1222-f4f1-4a78-b204-38b88ca2f2b1.id` · `a2bc1222-f4f1-4a78-b204-38b88ca2f2b1.started_at` · `a2bc1222-f4f1-4a78-b204-38b88ca2f2b1.expired_at`
 
 <a id="cap-read-route-read-a2bc1222-f4f1-4a78-b204--f620854132968f3e1e28501682408aff2c4eafc357e059f07c04831ca80f2ebd--interaction-4f87d56b8c936dde7ac8d8d4de50d8d49aaabc7e7363925c3dfe8d597766e592--fdd08bc9b49a704d048bbe869478233b849252cc3c6158f4d931c4797d076eb0"></a>
@@ -2528,7 +2750,7 @@
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `production-task-agreement.batch#hours-request`
-- **关联任务** [服务端](tasks.md#implementation-task-e49273618c3dc3d9f24f1e119613ede230a364baeddc6e1ea1c78d46cc4536e5) · [前端对接](tasks.md#implementation-task-541695337ce017408c76ab49331a520c60e8c77c71f226dbe975ea80d2ae67e8) · [HTTP 验收](tasks.md#implementation-task-9b39d27bb5114837d799ca30bd04334f0703a3619e65b652f5001681681edd3c)
+- **关联任务** [服务端](tasks.md#implementation-task-4d96c83b114da0c5900c6b9d79ef99bc663bf27a038f1c136111abacdf546a45) · [前端对接](tasks.md#implementation-task-541695337ce017408c76ab49331a520c60e8c77c71f226dbe975ea80d2ae67e8) · [HTTP 验收](tasks.md#implementation-task-569bfbd657fb9c1f59958247974646f08e5cf3205f1c69e9e61d6af3cb17a60a)
 - **成功结果** `a2bc1222-f4f1-4a78-b204-38b88ca2f2b1` · `a2bc1222-f4f1-4a78-b204-38b88ca2f2b1.id` · `a2bc1222-f4f1-4a78-b204-38b88ca2f2b1.started_at` · `a2bc1222-f4f1-4a78-b204-38b88ca2f2b1.expired_at`
 
 <a id="cap-read-route-read-a2bc1222-f4f1-4a78-b204--f620854132968f3e1e28501682408aff2c4eafc357e059f07c04831ca80f2ebd--interaction-71f279fca84e6e1829af5bef1f06cabae529c80f526d9e679ee9b4ad9e601b93--dd7fe15d85d402d7f8a531c2df712fc82dc238c332fdfe586ae64c60197ec280"></a>
@@ -2646,7 +2868,7 @@
 
 - **角色** `25d90c68-f337-4886-a247-269b8e696125`
 - **业务前置** `equity-funding.receipt#request`
-- **关联任务** [服务端](tasks.md#implementation-task-87da1ccb61b838a63235dbaf91ab3e6ec5a64836b024c6522dedf47cef3a9ca8) · [前端对接](tasks.md#implementation-task-a23ef4c09625a6a2e0efe6f754f17b2e87728e78db9c38b66c2da3f220df4aee) · [HTTP 验收](tasks.md#implementation-task-01f42122d8951dc6d5e39914499f5ffdc9e1019dc73fb85dcec75bb50ec2a7fd)
+- **关联任务** [服务端](tasks.md#implementation-task-ee9ccd6bd01c581a8d06852537d8828c01c34ef019dca6bede53fc5c94ca685b) · [前端对接](tasks.md#implementation-task-a23ef4c09625a6a2e0efe6f754f17b2e87728e78db9c38b66c2da3f220df4aee) · [HTTP 验收](tasks.md#implementation-task-4a8defd25199b463957cd2461877817a0eb88a0dcff1deb1948abd1a1f17c132)
 - **成功结果** `ae554522-b1aa-42aa-a5cf-57c2d44d06c8` · `ae554522-b1aa-42aa-a5cf-57c2d44d06c8.id` · `ae554522-b1aa-42aa-a5cf-57c2d44d06c8.requested_fen` · `ae554522-b1aa-42aa-a5cf-57c2d44d06c8.started_at` · `ae554522-b1aa-42aa-a5cf-57c2d44d06c8.expired_at`
 
 <a id="cap-read-route-read-ae554522-b1aa-42aa-a5cf--6ca1923e74534c046df5bbe7f0777560ba2bf5ca7aae61f1e3cd9312bfd2737a--interaction-7cb6503b67feea4289403a8a3fe160079441819cd3afcbb5c6f647339a9d4ea2--1a0aa3f9371d523432805f4110a5f3c7053c3e13223508c41ad8f0b6cf704ada"></a>
@@ -2668,7 +2890,7 @@
 
 - **角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
 - **业务前置** `equity-funding.receipt#request`
-- **关联任务** [服务端](tasks.md#implementation-task-87da1ccb61b838a63235dbaf91ab3e6ec5a64836b024c6522dedf47cef3a9ca8) · [前端对接](tasks.md#implementation-task-a23ef4c09625a6a2e0efe6f754f17b2e87728e78db9c38b66c2da3f220df4aee) · [HTTP 验收](tasks.md#implementation-task-01f42122d8951dc6d5e39914499f5ffdc9e1019dc73fb85dcec75bb50ec2a7fd)
+- **关联任务** [服务端](tasks.md#implementation-task-ee9ccd6bd01c581a8d06852537d8828c01c34ef019dca6bede53fc5c94ca685b) · [前端对接](tasks.md#implementation-task-a23ef4c09625a6a2e0efe6f754f17b2e87728e78db9c38b66c2da3f220df4aee) · [HTTP 验收](tasks.md#implementation-task-4a8defd25199b463957cd2461877817a0eb88a0dcff1deb1948abd1a1f17c132)
 - **成功结果** `ae554522-b1aa-42aa-a5cf-57c2d44d06c8` · `ae554522-b1aa-42aa-a5cf-57c2d44d06c8.id` · `ae554522-b1aa-42aa-a5cf-57c2d44d06c8.requested_fen` · `ae554522-b1aa-42aa-a5cf-57c2d44d06c8.started_at` · `ae554522-b1aa-42aa-a5cf-57c2d44d06c8.expired_at`
 
 <a id="cap-read-route-read-ae554522-b1aa-42aa-a5cf--6ca1923e74534c046df5bbe7f0777560ba2bf5ca7aae61f1e3cd9312bfd2737a--interaction-e5e6f6f71a2cce4a8ac065f3e48a2d0131367eb5df9b97a84939fd86cc3cfed9--cb5baab77d31b14c122e60944382aec56ed1bd0a168ce2f4b9888f92b87fb9dc"></a>
@@ -2738,7 +2960,7 @@
 
 - **角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
 - **业务前置** `bank-borrowing.receipt#request`
-- **关联任务** [服务端](tasks.md#implementation-task-26d9d25ce097490c369293519c063f31eb01f640a971b29961bbcd2188ed6c16) · [前端对接](tasks.md#implementation-task-7e47f4f43802f55cf4f214c8a9fa557595eed704f9857b7eff893f2f0452b938) · [HTTP 验收](tasks.md#implementation-task-3ce603fe571b17d37820ec8dc9b506dfbc5e62c1a66b5dddd828ac4ff2848ae0)
+- **关联任务** [服务端](tasks.md#implementation-task-84e37450bc800f64cd5d5a38a29bdb31dbe0ece56e2505bcddb7539198c39eb3) · [前端对接](tasks.md#implementation-task-7e47f4f43802f55cf4f214c8a9fa557595eed704f9857b7eff893f2f0452b938) · [HTTP 验收](tasks.md#implementation-task-8d1eab70149c357081c60f04f0db7691cfcf3a4eac17955899335687ae55791e)
 - **成功结果** `c3648bc8-9634-418c-949f-132373609470` · `c3648bc8-9634-418c-949f-132373609470.id` · `c3648bc8-9634-418c-949f-132373609470.requested_fen` · `c3648bc8-9634-418c-949f-132373609470.started_at` · `c3648bc8-9634-418c-949f-132373609470.expired_at`
 
 <a id="cap-read-route-read-c3648bc8-9634-418c-949f--365c86ee58da4743b700f2bbaadea6d79b470fa95e18d2f5536597fd6f90e3ce--interaction-1ce7ab42087fcc59d55d510461a279ffa3f38567f14137925b9d98240b15cb5b--36a0c6bd65fd01990de21ac90f5e123a01b66f3204cb1129114f37b473ac663a"></a>
@@ -2760,7 +2982,7 @@
 
 - **角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
 - **业务前置** `bank-borrowing.receipt#request`
-- **关联任务** [服务端](tasks.md#implementation-task-26d9d25ce097490c369293519c063f31eb01f640a971b29961bbcd2188ed6c16) · [前端对接](tasks.md#implementation-task-7e47f4f43802f55cf4f214c8a9fa557595eed704f9857b7eff893f2f0452b938) · [HTTP 验收](tasks.md#implementation-task-3ce603fe571b17d37820ec8dc9b506dfbc5e62c1a66b5dddd828ac4ff2848ae0)
+- **关联任务** [服务端](tasks.md#implementation-task-84e37450bc800f64cd5d5a38a29bdb31dbe0ece56e2505bcddb7539198c39eb3) · [前端对接](tasks.md#implementation-task-7e47f4f43802f55cf4f214c8a9fa557595eed704f9857b7eff893f2f0452b938) · [HTTP 验收](tasks.md#implementation-task-8d1eab70149c357081c60f04f0db7691cfcf3a4eac17955899335687ae55791e)
 - **成功结果** `c3648bc8-9634-418c-949f-132373609470` · `c3648bc8-9634-418c-949f-132373609470.id` · `c3648bc8-9634-418c-949f-132373609470.requested_fen` · `c3648bc8-9634-418c-949f-132373609470.started_at` · `c3648bc8-9634-418c-949f-132373609470.expired_at`
 
 <a id="cap-read-route-read-c3648bc8-9634-418c-949f--365c86ee58da4743b700f2bbaadea6d79b470fa95e18d2f5536597fd6f90e3ce--interaction-66b6bc57ae058997974d0677418eb3bc14a5b5d5dea39345d5ed13ab506b7dec--61dd92dc1f6a3ecca86f076a9c360637a25ef99b791be78fc433641ed254a7c3"></a>
@@ -3006,7 +3228,7 @@
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `production-task-agreement.batch#issue-request`
-- **关联任务** [服务端](tasks.md#implementation-task-397315e0b439dd607880d997bb6001f7b6b36f45a1da943334516feae36667d4) · [前端对接](tasks.md#implementation-task-32173f505b50b5dd14a84d79690b11f94542bca7c8bffee092b27fd3ac2e9352) · [HTTP 验收](tasks.md#implementation-task-4cafed8c49bff3c3d2e93ca994a8a45c2dfdc4b8f9619c997ff95e50447bfa48)
+- **关联任务** [服务端](tasks.md#implementation-task-4b59f272bf18bd2f9dd39fecfc257bb55fea1028ece36502a7334bd64d52010b) · [前端对接](tasks.md#implementation-task-32173f505b50b5dd14a84d79690b11f94542bca7c8bffee092b27fd3ac2e9352) · [HTTP 验收](tasks.md#implementation-task-a4fba3dc25c6a7c4b1092882f40b0bdff06e7cd3283b3eaa1594e19ee7bae476)
 - **成功结果** `eb8c09b1-4b01-4b77-9d60-4ff99f8bec44` · `eb8c09b1-4b01-4b77-9d60-4ff99f8bec44.id` · `eb8c09b1-4b01-4b77-9d60-4ff99f8bec44.started_at` · `eb8c09b1-4b01-4b77-9d60-4ff99f8bec44.expired_at`
 
 <a id="cap-read-route-read-eb8c09b1-4b01-4b77-9d60--6ed855e552b183e122068d12eb1c912e3e2ea47c13b386baa84cdb3598b08bdd--interaction-16b4bad3229fd56465fe7e030d8561d2a84b03adc41f4e97b7a6c3d13f396cb7--da8567a43fc42a4cc19772944379bbbab399834c1e4ec92b5ff6b4d63f9a5cee"></a>
@@ -3028,7 +3250,7 @@
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `production-task-agreement.batch#issue-request`
-- **关联任务** [服务端](tasks.md#implementation-task-397315e0b439dd607880d997bb6001f7b6b36f45a1da943334516feae36667d4) · [前端对接](tasks.md#implementation-task-32173f505b50b5dd14a84d79690b11f94542bca7c8bffee092b27fd3ac2e9352) · [HTTP 验收](tasks.md#implementation-task-4cafed8c49bff3c3d2e93ca994a8a45c2dfdc4b8f9619c997ff95e50447bfa48)
+- **关联任务** [服务端](tasks.md#implementation-task-4b59f272bf18bd2f9dd39fecfc257bb55fea1028ece36502a7334bd64d52010b) · [前端对接](tasks.md#implementation-task-32173f505b50b5dd14a84d79690b11f94542bca7c8bffee092b27fd3ac2e9352) · [HTTP 验收](tasks.md#implementation-task-a4fba3dc25c6a7c4b1092882f40b0bdff06e7cd3283b3eaa1594e19ee7bae476)
 - **成功结果** `eb8c09b1-4b01-4b77-9d60-4ff99f8bec44` · `eb8c09b1-4b01-4b77-9d60-4ff99f8bec44.id` · `eb8c09b1-4b01-4b77-9d60-4ff99f8bec44.started_at` · `eb8c09b1-4b01-4b77-9d60-4ff99f8bec44.expired_at`
 
 <a id="cap-read-route-read-eb8c09b1-4b01-4b77-9d60--6ed855e552b183e122068d12eb1c912e3e2ea47c13b386baa84cdb3598b08bdd--interaction-d64b6830cbe82fb0dc978605c8f46a579568e6d8952387c0d8d3c0de38af94db--0ad393a30e1c141cc783c42619fe67c9337f8ef52b072e5e0ec3c5059b3fd5bd"></a>
@@ -3054,7 +3276,7 @@
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `production-task-agreement.batch#task`
-- **关联任务** [服务端](tasks.md#implementation-task-32d6df6cf1ecf9822093862c5a6072acb584f82c790c2dd40eb3add72c4d1b3e) · [前端对接](tasks.md#implementation-task-d46b5f8a3393d057b78b87c43aa21f7323c5eacfd5be82aef71117b3ba4177c6) · [HTTP 验收](tasks.md#implementation-task-04824253312e1940c9687a83703ba2b22cea9e057d5f78a131fd5e2d831ed3d9)
+- **关联任务** [服务端](tasks.md#implementation-task-a4b8cafb79692a5791bb0bb3384d263bb5739f43820a1d42b0b7587666b19c0c) · [前端对接](tasks.md#implementation-task-d46b5f8a3393d057b78b87c43aa21f7323c5eacfd5be82aef71117b3ba4177c6) · [HTTP 验收](tasks.md#implementation-task-c889b49664b23a085c173d642df6adb6bd710197e26eb386f7317f8254355d63)
 - **成功结果** `f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91` · `f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91.id` · `f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91.task_number` · `f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91.signed_at`
 
 <a id="cap-read-route-read-f0fe41bf-fd5e-4a31-ae96--7ea21e251714804f59badcf92bce01f79cd6656ca66480445924ce734a0b3ec7--interaction-3f66fdc91b128e187e27aa5e75c338bc55d98804450367f43ecb8b2865d8534f--9aed9834456248d37f9d370e2ee87bf9de2dd8fc276b3095e711d181d5e04983"></a>
@@ -3074,7 +3296,7 @@
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `production-task-agreement.batch#task`
-- **关联任务** [服务端](tasks.md#implementation-task-32d6df6cf1ecf9822093862c5a6072acb584f82c790c2dd40eb3add72c4d1b3e) · [前端对接](tasks.md#implementation-task-d46b5f8a3393d057b78b87c43aa21f7323c5eacfd5be82aef71117b3ba4177c6) · [HTTP 验收](tasks.md#implementation-task-04824253312e1940c9687a83703ba2b22cea9e057d5f78a131fd5e2d831ed3d9)
+- **关联任务** [服务端](tasks.md#implementation-task-a4b8cafb79692a5791bb0bb3384d263bb5739f43820a1d42b0b7587666b19c0c) · [前端对接](tasks.md#implementation-task-d46b5f8a3393d057b78b87c43aa21f7323c5eacfd5be82aef71117b3ba4177c6) · [HTTP 验收](tasks.md#implementation-task-c889b49664b23a085c173d642df6adb6bd710197e26eb386f7317f8254355d63)
 - **成功结果** `f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91` · `f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91.id` · `f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91.task_number` · `f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91.signed_at`
 
 <a id="cap-read-route-read-f0fe41bf-fd5e-4a31-ae96--7ea21e251714804f59badcf92bce01f79cd6656ca66480445924ce734a0b3ec7--interaction-b7a9a9d9de0b63cee84f8161a02c543fe61ec1d18c49119ee2b13b4f4072d48e--ff610f8840f106f468bf4b198857b59657f11d1a7cc648759e4fe9c5238bead6"></a>
@@ -4044,6 +4266,50 @@
 - **响应状态** `200`
 - **响应提供的关系** `self`
 
+<a id="cap-read-route-read-from-a258153d-79ba-4010--f59869df2823a110965065b516fddaefc6455e1d8f69f515e505922e8bc73d43"></a>
+
+## [读取资源详情](slices/cap-read-route-read-from-a258153d-79ba-4010--f59869df2823a110965065b516fddaefc6455e1d8f69f515e505922e8bc73d43.json)
+
+<a id="cap-read-route-read-from-a258153d-79ba-4010--f59869df2823a110965065b516fddaefc6455e1d8f69f515e505922e8bc73d43--interaction-0e6b5f2cbe999be3c76f07bcdd23efb9facfdb7b8f20e6c0a636be20e2bd78e3"></a>
+
+### 读取资源详情
+
+- **角色** `778ab266-6df6-456c-b41c-b64b4eae5aae`
+- **业务前置** `financial-accounting.handoff#handoff`
+- **关联任务** [服务端](tasks.md#implementation-task-6844da4e38630be5f3d0478e2230a6d40c739061801a9ed4af3519cb03aa8619) · [前端对接](tasks.md#implementation-task-d6dc0856369a0b31fa8a2ddb1117dd2b7de39c43596491abd0b4443a77f2f762) · [HTTP 验收](tasks.md#implementation-task-537e5121240dd2bba0fa1fae51158adf5fc390b7ccad89548fc2e336b4756ce5)
+- **成功结果** `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.id` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.revenue_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.cost_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.collected_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.outstanding_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.profit_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.confirmed_at`
+
+<a id="cap-read-route-read-from-a258153d-79ba-4010--f59869df2823a110965065b516fddaefc6455e1d8f69f515e505922e8bc73d43--interaction-0e6b5f2cbe999be3c76f07bcdd23efb9facfdb7b8f20e6c0a636be20e2bd78e3--be9401fa5f9cc81a822aaad7cc7f344e7759042177870dfaaa8ecfd640e2dc6e"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a#get-5`
+
+- **执行角色** `778ab266-6df6-456c-b41c-b64b4eae5aae`
+- **入口操作** `read-from-financial-handoff-requestFinancialHandoffResult` · `GET /financial-handoff-requests/{financialHandoffRequestId}/confirmation`
+- **场景前置** `financial-accounting.handoff#handoff`
+- **资源绑定** `financialHandoffRequestId` 来自 `financial-accounting.handoff_capture_203_0`
+- **响应状态** `200`
+- **响应提供的关系** `self`
+
+<a id="cap-read-route-read-from-a258153d-79ba-4010--f59869df2823a110965065b516fddaefc6455e1d8f69f515e505922e8bc73d43--interaction-9dba008ed3a465468c9a1e713058aaec4e1ab8ba3bc731ba4d8a9fc8e76f0cf3"></a>
+
+### 读取资源详情
+
+- **角色** `88c64d9b-6323-4fa3-befc-7bcdda574070`
+- **业务前置** `financial-accounting.handoff#handoff`
+- **关联任务** [服务端](tasks.md#implementation-task-6844da4e38630be5f3d0478e2230a6d40c739061801a9ed4af3519cb03aa8619) · [前端对接](tasks.md#implementation-task-d6dc0856369a0b31fa8a2ddb1117dd2b7de39c43596491abd0b4443a77f2f762) · [HTTP 验收](tasks.md#implementation-task-537e5121240dd2bba0fa1fae51158adf5fc390b7ccad89548fc2e336b4756ce5)
+- **成功结果** `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.id` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.revenue_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.cost_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.collected_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.outstanding_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.profit_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.confirmed_at`
+
+<a id="cap-read-route-read-from-a258153d-79ba-4010--f59869df2823a110965065b516fddaefc6455e1d8f69f515e505922e8bc73d43--interaction-9dba008ed3a465468c9a1e713058aaec4e1ab8ba3bc731ba4d8a9fc8e76f0cf3--49c893ae72264aa0d93f0288fc9efa527e20780cf4a754c684f628173f47c5ce"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a#get-6`
+
+- **执行角色** `88c64d9b-6323-4fa3-befc-7bcdda574070`
+- **入口操作** `read-from-financial-handoff-requestFinancialHandoffResult` · `GET /financial-handoff-requests/{financialHandoffRequestId}/confirmation`
+- **场景前置** `financial-accounting.handoff#handoff`
+- **资源绑定** `financialHandoffRequestId` 来自 `financial-accounting.handoff_capture_203_0`
+- **响应状态** `200`
+- **响应提供的关系** `self`
+
 <a id="cap-read-route-read-from-a2bc1222-f4f1-4a78--8b40c4669e147bd391cfb83ddc7ea9220a72f9d253196b52f300a79c10535447"></a>
 
 ## [读取资源详情](slices/cap-read-route-read-from-a2bc1222-f4f1-4a78--8b40c4669e147bd391cfb83ddc7ea9220a72f9d253196b52f300a79c10535447.json)
@@ -4487,7 +4753,7 @@
 ### 银行凭账户入账流水确认放款到账。
 
 - **角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
-- **关联任务** [服务端](tasks.md#implementation-task-f2d4f019e14c780e0a0884ac4d47b9b2d85204aba65f8a0979ecec015362f00d) · [前端对接](tasks.md#implementation-task-7d00e3c98e56446a3f2cacd0b5c57108ff652c37abe8b0229cb8cdde23eae2fe) · [HTTP 验收](tasks.md#implementation-task-80a0eb59ef4d9ccf18a76314c17c5fb078843df7144d120152ed25357a7857e7)
+- **关联任务** [服务端](tasks.md#implementation-task-11846dbb8f5b1fbe4c2651f63181f348dd11ff43960c2b61464ef7b553fb3e2d) · [前端对接](tasks.md#implementation-task-551769133d4b197a5c3d481053e664a9e27d56101f985d390be4ea0ffd891f05) · [HTTP 验收](tasks.md#implementation-task-5187853cf2542075da666960b3ca4cf23ae30b9c411e83a2a648ff12797ba94d)
 - **输入责任** `credited_fen` · `user` · `int` · 必填
 - **输入责任** `credit_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -4980,7 +5246,7 @@
 
 - **角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
 - **业务前置** `device/loan#request` · `device/loan#credit#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-f2d4f019e14c780e0a0884ac4d47b9b2d85204aba65f8a0979ecec015362f00d) · [前端对接](tasks.md#implementation-task-7d00e3c98e56446a3f2cacd0b5c57108ff652c37abe8b0229cb8cdde23eae2fe) · [HTTP 验收](tasks.md#implementation-task-80a0eb59ef4d9ccf18a76314c17c5fb078843df7144d120152ed25357a7857e7)
+- **关联任务** [服务端](tasks.md#implementation-task-11846dbb8f5b1fbe4c2651f63181f348dd11ff43960c2b61464ef7b553fb3e2d) · [前端对接](tasks.md#implementation-task-551769133d4b197a5c3d481053e664a9e27d56101f985d390be4ea0ffd891f05) · [HTTP 验收](tasks.md#implementation-task-5187853cf2542075da666960b3ca4cf23ae30b9c411e83a2a648ff12797ba94d)
 - **输入责任** `credited_fen` · `user` · `int` · 必填
 - **输入责任** `credit_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -5278,7 +5544,7 @@
 
 - **角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
 - **业务前置** `materials/device/loan#request` · `materials/device/loan#credit#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-f2d4f019e14c780e0a0884ac4d47b9b2d85204aba65f8a0979ecec015362f00d) · [前端对接](tasks.md#implementation-task-7d00e3c98e56446a3f2cacd0b5c57108ff652c37abe8b0229cb8cdde23eae2fe) · [HTTP 验收](tasks.md#implementation-task-80a0eb59ef4d9ccf18a76314c17c5fb078843df7144d120152ed25357a7857e7)
+- **关联任务** [服务端](tasks.md#implementation-task-11846dbb8f5b1fbe4c2651f63181f348dd11ff43960c2b61464ef7b553fb3e2d) · [前端对接](tasks.md#implementation-task-551769133d4b197a5c3d481053e664a9e27d56101f985d390be4ea0ffd891f05) · [HTTP 验收](tasks.md#implementation-task-5187853cf2542075da666960b3ca4cf23ae30b9c411e83a2a648ff12797ba94d)
 - **输入责任** `credited_fen` · `user` · `int` · 必填
 - **输入责任** `credit_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -5555,13 +5821,175 @@
 - **详情读取** `GET /loan-credits/{loanCreditId}`
 - **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-02T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-LOAN-001"` · `$["credited_fen"]` = `50000000` · `$["id"]` = `"story-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-63-72-65-64-69-74"`
 
+<a id="cap-write-route-confirm-1f7ad444-a795-4fd3-b-3b949f93295e81541eb4c9a51bd87e4f349f50ea244bae64ed277bd9e66d348a--interaction-42e9060c7a88490aa90644bd6188953e13e5b8950b12a1fa9d804f1810a7b9e0"></a>
+
+### 银行凭账户入账流水确认放款到账。
+
+- **角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
+- **关联任务** [服务端](tasks.md#implementation-task-11846dbb8f5b1fbe4c2651f63181f348dd11ff43960c2b61464ef7b553fb3e2d) · [前端对接](tasks.md#implementation-task-551769133d4b197a5c3d481053e664a9e27d56101f985d390be4ea0ffd891f05) · [HTTP 验收](tasks.md#implementation-task-5187853cf2542075da666960b3ca4cf23ae30b9c411e83a2a648ff12797ba94d)
+- **输入责任** `credited_fen` · `user` · `int` · 必填
+- **输入责任** `credit_reference` · `user` · `string` · 必填
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc` · `1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc.id` · `1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc.confirmed_at` · `1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc.credited_fen` · `1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc.credit_reference`
+
+<a id="cap-write-route-confirm-1f7ad444-a795-4fd3-b-3b949f93295e81541eb4c9a51bd87e4f349f50ea244bae64ed277bd9e66d348a--interaction-42e9060c7a88490aa90644bd6188953e13e5b8950b12a1fa9d804f1810a7b9e0--93a8b65be1fdf989422daf9fa8ee2f09393c08e5f7568e868d6a5e9c0d9c0e7a"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll/production/materials/device/loan#credit`
+
+- **执行角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
+- **入口操作** `confirmLoanCredit` · `POST /loan-agreements/{contractId}/drawdown-request/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production/materials/device/loan#credit#discover` 提供的当前关系 `ev:confirm-loan-credit` 进入
+- **场景前置** `payment/sale/payroll/production/materials/device/loan#request` · `payment/sale/payroll/production/materials/device/loan#credit#discover`
+- **资源绑定** `contractId` 来自 `capture_10_0`
+- **请求示例** `credit_reference` = `"SIM-LOAN-001"` · `credited_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /loan-credits/{loanCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-02T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-LOAN-001"` · `$["credited_fen"]` = `50000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-1f7ad444-a795-4fd3-b-3b949f93295e81541eb4c9a51bd87e4f349f50ea244bae64ed277bd9e66d348a--interaction-42e9060c7a88490aa90644bd6188953e13e5b8950b12a1fa9d804f1810a7b9e0--e02808c690dcaa5aab3323ef2c304b27bfc6c25e415f22daf13b4aef629a857c"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/production/materials/device/loan#credit`
+
+- **执行角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
+- **入口操作** `confirmLoanCredit` · `POST /loan-agreements/{contractId}/drawdown-request/confirmation`
+- **入口资格** 从 `payment/sale/production/materials/device/loan#credit#discover` 提供的当前关系 `ev:confirm-loan-credit` 进入
+- **场景前置** `payment/sale/production/materials/device/loan#request` · `payment/sale/production/materials/device/loan#credit#discover`
+- **资源绑定** `contractId` 来自 `capture_20_0`
+- **请求示例** `credit_reference` = `"SIM-LOAN-001"` · `credited_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /loan-credits/{loanCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-02T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-LOAN-001"` · `$["credited_fen"]` = `50000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-1f7ad444-a795-4fd3-b-3b949f93295e81541eb4c9a51bd87e4f349f50ea244bae64ed277bd9e66d348a--interaction-42e9060c7a88490aa90644bd6188953e13e5b8950b12a1fa9d804f1810a7b9e0--9a42be855c7567de551aa029ca4b3211916a25160a719feaeace34ecd7bbb2f2"></a>
+
+#### `financial-accounting.handoff` / `payment/device/loan#credit`
+
+- **执行角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
+- **入口操作** `confirmLoanCredit` · `POST /loan-agreements/{contractId}/drawdown-request/confirmation`
+- **入口资格** 从 `payment/device/loan#credit#discover` 提供的当前关系 `ev:confirm-loan-credit` 进入
+- **场景前置** `payment/device/loan#request` · `payment/device/loan#credit#discover`
+- **资源绑定** `contractId` 来自 `capture_30_0`
+- **请求示例** `credit_reference` = `"SIM-LOAN-001"` · `credited_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /loan-credits/{loanCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-02T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-LOAN-001"` · `$["credited_fen"]` = `50000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-1f7ad444-a795-4fd3-b-3b949f93295e81541eb4c9a51bd87e4f349f50ea244bae64ed277bd9e66d348a--interaction-42e9060c7a88490aa90644bd6188953e13e5b8950b12a1fa9d804f1810a7b9e0--79f1a99c64b29682e00334fdb5fa59ac579185cc20581591df5cbf881417f96e"></a>
+
+#### `financial-accounting.handoff` / `payment/materials/device/loan#credit`
+
+- **执行角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
+- **入口操作** `confirmLoanCredit` · `POST /loan-agreements/{contractId}/drawdown-request/confirmation`
+- **入口资格** 从 `payment/materials/device/loan#credit#discover` 提供的当前关系 `ev:confirm-loan-credit` 进入
+- **场景前置** `payment/materials/device/loan#request` · `payment/materials/device/loan#credit#discover`
+- **资源绑定** `contractId` 来自 `capture_40_0`
+- **请求示例** `credit_reference` = `"SIM-LOAN-001"` · `credited_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /loan-credits/{loanCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-02T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-LOAN-001"` · `$["credited_fen"]` = `50000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-1f7ad444-a795-4fd3-b-3b949f93295e81541eb4c9a51bd87e4f349f50ea244bae64ed277bd9e66d348a--interaction-42e9060c7a88490aa90644bd6188953e13e5b8950b12a1fa9d804f1810a7b9e0--9c909856f923db6d30b92244c78142232886043c14ea4576109b301f6f430a0d"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll/production/materials/device/loan#credit`
+
+- **执行角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
+- **入口操作** `confirmLoanCredit` · `POST /loan-agreements/{contractId}/drawdown-request/confirmation`
+- **入口资格** 从 `payment/payroll/production/materials/device/loan#credit#discover` 提供的当前关系 `ev:confirm-loan-credit` 进入
+- **场景前置** `payment/payroll/production/materials/device/loan#request` · `payment/payroll/production/materials/device/loan#credit#discover`
+- **资源绑定** `contractId` 来自 `capture_50_0`
+- **请求示例** `credit_reference` = `"SIM-LOAN-001"` · `credited_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /loan-credits/{loanCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-02T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-LOAN-001"` · `$["credited_fen"]` = `50000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-1f7ad444-a795-4fd3-b-3b949f93295e81541eb4c9a51bd87e4f349f50ea244bae64ed277bd9e66d348a--interaction-42e9060c7a88490aa90644bd6188953e13e5b8950b12a1fa9d804f1810a7b9e0--c1dd5c29c0732a6029d325516cb4a15cc9555f776b01f0980afec3d812154584"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll/production/materials/device/loan#credit`
+
+- **执行角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
+- **入口操作** `confirmLoanCredit` · `POST /loan-agreements/{contractId}/drawdown-request/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production/materials/device/loan#credit#discover` 提供的当前关系 `ev:confirm-loan-credit` 进入
+- **场景前置** `payment/sale/payroll/production/materials/device/loan#request` · `payment/sale/payroll/production/materials/device/loan#credit#discover`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_10_0`
+- **请求示例** `credit_reference` = `"SIM-LOAN-001"` · `credited_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /loan-credits/{loanCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-02T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-LOAN-001"` · `$["credited_fen"]` = `50000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-1f7ad444-a795-4fd3-b-3b949f93295e81541eb4c9a51bd87e4f349f50ea244bae64ed277bd9e66d348a--interaction-42e9060c7a88490aa90644bd6188953e13e5b8950b12a1fa9d804f1810a7b9e0--07cbcebd8efa9f30dac5d3d14ed8e7acf86d2fcebd51027927b89ab3e96b6198"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/production/materials/device/loan#credit`
+
+- **执行角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
+- **入口操作** `confirmLoanCredit` · `POST /loan-agreements/{contractId}/drawdown-request/confirmation`
+- **入口资格** 从 `payment/sale/production/materials/device/loan#credit#discover` 提供的当前关系 `ev:confirm-loan-credit` 进入
+- **场景前置** `payment/sale/production/materials/device/loan#request` · `payment/sale/production/materials/device/loan#credit#discover`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_20_0`
+- **请求示例** `credit_reference` = `"SIM-LOAN-001"` · `credited_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /loan-credits/{loanCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-02T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-LOAN-001"` · `$["credited_fen"]` = `50000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-1f7ad444-a795-4fd3-b-3b949f93295e81541eb4c9a51bd87e4f349f50ea244bae64ed277bd9e66d348a--interaction-42e9060c7a88490aa90644bd6188953e13e5b8950b12a1fa9d804f1810a7b9e0--4a08b53cfe77e0ff4a976949edfc0bbb0c7453249811767238fc19ba14e5566c"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/device/loan#credit`
+
+- **执行角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
+- **入口操作** `confirmLoanCredit` · `POST /loan-agreements/{contractId}/drawdown-request/confirmation`
+- **入口资格** 从 `payment/device/loan#credit#discover` 提供的当前关系 `ev:confirm-loan-credit` 进入
+- **场景前置** `payment/device/loan#request` · `payment/device/loan#credit#discover`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_30_0`
+- **请求示例** `credit_reference` = `"SIM-LOAN-001"` · `credited_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /loan-credits/{loanCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-02T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-LOAN-001"` · `$["credited_fen"]` = `50000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-1f7ad444-a795-4fd3-b-3b949f93295e81541eb4c9a51bd87e4f349f50ea244bae64ed277bd9e66d348a--interaction-42e9060c7a88490aa90644bd6188953e13e5b8950b12a1fa9d804f1810a7b9e0--d7eb3860949f483a880fc7532fc7e8dce15f3cea6cacac0030684ee231d1624b"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/materials/device/loan#credit`
+
+- **执行角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
+- **入口操作** `confirmLoanCredit` · `POST /loan-agreements/{contractId}/drawdown-request/confirmation`
+- **入口资格** 从 `payment/materials/device/loan#credit#discover` 提供的当前关系 `ev:confirm-loan-credit` 进入
+- **场景前置** `payment/materials/device/loan#request` · `payment/materials/device/loan#credit#discover`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_40_0`
+- **请求示例** `credit_reference` = `"SIM-LOAN-001"` · `credited_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /loan-credits/{loanCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-02T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-LOAN-001"` · `$["credited_fen"]` = `50000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-1f7ad444-a795-4fd3-b-3b949f93295e81541eb4c9a51bd87e4f349f50ea244bae64ed277bd9e66d348a--interaction-42e9060c7a88490aa90644bd6188953e13e5b8950b12a1fa9d804f1810a7b9e0--8930d113d3300b5734e138e26066eeb16af860d0f9076f84a71a97b30d7b76a3"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll/production/materials/device/loan#credit`
+
+- **执行角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
+- **入口操作** `confirmLoanCredit` · `POST /loan-agreements/{contractId}/drawdown-request/confirmation`
+- **入口资格** 从 `payment/payroll/production/materials/device/loan#credit#discover` 提供的当前关系 `ev:confirm-loan-credit` 进入
+- **场景前置** `payment/payroll/production/materials/device/loan#request` · `payment/payroll/production/materials/device/loan#credit#discover`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_50_0`
+- **请求示例** `credit_reference` = `"SIM-LOAN-001"` · `credited_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /loan-credits/{loanCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-02T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-LOAN-001"` · `$["credited_fen"]` = `50000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-63-72-65-64-69-74"`
+
 <a id="cap-write-route-confirm-1f7ad444-a795-4fd3-b-3b949f93295e81541eb4c9a51bd87e4f349f50ea244bae64ed277bd9e66d348a--interaction-4460d7dd2f700f542249762b5d2ad0dfaab25a01ba589b8ed06e648ab9db6bf8"></a>
 
 ### 银行凭账户入账流水确认放款到账。
 
 - **角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
 - **业务前置** `production/materials/device/loan#request` · `production/materials/device/loan#credit#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-f2d4f019e14c780e0a0884ac4d47b9b2d85204aba65f8a0979ecec015362f00d) · [前端对接](tasks.md#implementation-task-7d00e3c98e56446a3f2cacd0b5c57108ff652c37abe8b0229cb8cdde23eae2fe) · [HTTP 验收](tasks.md#implementation-task-80a0eb59ef4d9ccf18a76314c17c5fb078843df7144d120152ed25357a7857e7)
+- **关联任务** [服务端](tasks.md#implementation-task-11846dbb8f5b1fbe4c2651f63181f348dd11ff43960c2b61464ef7b553fb3e2d) · [前端对接](tasks.md#implementation-task-551769133d4b197a5c3d481053e664a9e27d56101f985d390be4ea0ffd891f05) · [HTTP 验收](tasks.md#implementation-task-5187853cf2542075da666960b3ca4cf23ae30b9c411e83a2a648ff12797ba94d)
 - **输入责任** `credited_fen` · `user` · `int` · 必填
 - **输入责任** `credit_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -5619,7 +6047,7 @@
 
 - **角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
 - **业务前置** `payroll/production/materials/device/loan#request` · `payroll/production/materials/device/loan#credit#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-f2d4f019e14c780e0a0884ac4d47b9b2d85204aba65f8a0979ecec015362f00d) · [前端对接](tasks.md#implementation-task-7d00e3c98e56446a3f2cacd0b5c57108ff652c37abe8b0229cb8cdde23eae2fe) · [HTTP 验收](tasks.md#implementation-task-80a0eb59ef4d9ccf18a76314c17c5fb078843df7144d120152ed25357a7857e7)
+- **关联任务** [服务端](tasks.md#implementation-task-11846dbb8f5b1fbe4c2651f63181f348dd11ff43960c2b61464ef7b553fb3e2d) · [前端对接](tasks.md#implementation-task-551769133d4b197a5c3d481053e664a9e27d56101f985d390be4ea0ffd891f05) · [HTTP 验收](tasks.md#implementation-task-5187853cf2542075da666960b3ca4cf23ae30b9c411e83a2a648ff12797ba94d)
 - **输入责任** `credited_fen` · `user` · `int` · 必填
 - **输入责任** `credit_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -5677,7 +6105,7 @@
 
 - **角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
 - **业务前置** `production/materials/device/loan#request` · `production/materials/device/loan#credit#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-f2d4f019e14c780e0a0884ac4d47b9b2d85204aba65f8a0979ecec015362f00d) · [前端对接](tasks.md#implementation-task-7d00e3c98e56446a3f2cacd0b5c57108ff652c37abe8b0229cb8cdde23eae2fe) · [HTTP 验收](tasks.md#implementation-task-80a0eb59ef4d9ccf18a76314c17c5fb078843df7144d120152ed25357a7857e7)
+- **关联任务** [服务端](tasks.md#implementation-task-11846dbb8f5b1fbe4c2651f63181f348dd11ff43960c2b61464ef7b553fb3e2d) · [前端对接](tasks.md#implementation-task-551769133d4b197a5c3d481053e664a9e27d56101f985d390be4ea0ffd891f05) · [HTTP 验收](tasks.md#implementation-task-5187853cf2542075da666960b3ca4cf23ae30b9c411e83a2a648ff12797ba94d)
 - **输入责任** `credited_fen` · `user` · `int` · 必填
 - **输入责任** `credit_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -5705,7 +6133,7 @@
 
 - **角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
 - **业务前置** `production/materials/device/loan#request` · `production/materials/device/loan#credit#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-f2d4f019e14c780e0a0884ac4d47b9b2d85204aba65f8a0979ecec015362f00d) · [前端对接](tasks.md#implementation-task-7d00e3c98e56446a3f2cacd0b5c57108ff652c37abe8b0229cb8cdde23eae2fe) · [HTTP 验收](tasks.md#implementation-task-80a0eb59ef4d9ccf18a76314c17c5fb078843df7144d120152ed25357a7857e7)
+- **关联任务** [服务端](tasks.md#implementation-task-11846dbb8f5b1fbe4c2651f63181f348dd11ff43960c2b61464ef7b553fb3e2d) · [前端对接](tasks.md#implementation-task-551769133d4b197a5c3d481053e664a9e27d56101f985d390be4ea0ffd891f05) · [HTTP 验收](tasks.md#implementation-task-5187853cf2542075da666960b3ca4cf23ae30b9c411e83a2a648ff12797ba94d)
 - **输入责任** `credited_fen` · `user` · `int` · 必填
 - **输入责任** `credit_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -5763,7 +6191,7 @@
 
 - **角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
 - **业务前置** `loan#request` · `loan#credit#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-f2d4f019e14c780e0a0884ac4d47b9b2d85204aba65f8a0979ecec015362f00d) · [前端对接](tasks.md#implementation-task-7d00e3c98e56446a3f2cacd0b5c57108ff652c37abe8b0229cb8cdde23eae2fe) · [HTTP 验收](tasks.md#implementation-task-80a0eb59ef4d9ccf18a76314c17c5fb078843df7144d120152ed25357a7857e7)
+- **关联任务** [服务端](tasks.md#implementation-task-11846dbb8f5b1fbe4c2651f63181f348dd11ff43960c2b61464ef7b553fb3e2d) · [前端对接](tasks.md#implementation-task-551769133d4b197a5c3d481053e664a9e27d56101f985d390be4ea0ffd891f05) · [HTTP 验收](tasks.md#implementation-task-5187853cf2542075da666960b3ca4cf23ae30b9c411e83a2a648ff12797ba94d)
 - **输入责任** `credited_fen` · `user` · `int` · 必填
 - **输入责任** `credit_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -5821,7 +6249,7 @@
 
 - **角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
 - **业务前置** `payroll/production/materials/device/loan#request` · `payroll/production/materials/device/loan#credit#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-f2d4f019e14c780e0a0884ac4d47b9b2d85204aba65f8a0979ecec015362f00d) · [前端对接](tasks.md#implementation-task-7d00e3c98e56446a3f2cacd0b5c57108ff652c37abe8b0229cb8cdde23eae2fe) · [HTTP 验收](tasks.md#implementation-task-80a0eb59ef4d9ccf18a76314c17c5fb078843df7144d120152ed25357a7857e7)
+- **关联任务** [服务端](tasks.md#implementation-task-11846dbb8f5b1fbe4c2651f63181f348dd11ff43960c2b61464ef7b553fb3e2d) · [前端对接](tasks.md#implementation-task-551769133d4b197a5c3d481053e664a9e27d56101f985d390be4ea0ffd891f05) · [HTTP 验收](tasks.md#implementation-task-5187853cf2542075da666960b3ca4cf23ae30b9c411e83a2a648ff12797ba94d)
 - **输入责任** `credited_fen` · `user` · `int` · 必填
 - **输入责任** `credit_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -6089,7 +6517,7 @@
 
 - **角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
 - **业务前置** `bank-borrowing.receipt#request` · `bank-borrowing.receipt#credit#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-f2d4f019e14c780e0a0884ac4d47b9b2d85204aba65f8a0979ecec015362f00d) · [前端对接](tasks.md#implementation-task-7d00e3c98e56446a3f2cacd0b5c57108ff652c37abe8b0229cb8cdde23eae2fe) · [HTTP 验收](tasks.md#implementation-task-80a0eb59ef4d9ccf18a76314c17c5fb078843df7144d120152ed25357a7857e7)
+- **关联任务** [服务端](tasks.md#implementation-task-11846dbb8f5b1fbe4c2651f63181f348dd11ff43960c2b61464ef7b553fb3e2d) · [前端对接](tasks.md#implementation-task-551769133d4b197a5c3d481053e664a9e27d56101f985d390be4ea0ffd891f05) · [HTTP 验收](tasks.md#implementation-task-5187853cf2542075da666960b3ca4cf23ae30b9c411e83a2a648ff12797ba94d)
 - **输入责任** `credited_fen` · `user` · `int` · 必填
 - **输入责任** `credit_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -6145,9 +6573,141 @@
 - **详情读取** `GET /loan-credits/{loanCreditId}`
 - **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-02T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-LOAN-001"` · `$["credited_fen"]` = `50000000` · `$["id"]` = `"story-62-61-6e-6b-2d-62-6f-72-72-6f-77-69-6e-67-2e-72-65-63-65-69-70-74-23-63-72-65-64-69-74"`
 
+<a id="cap-write-route-confirm-1f7ad444-a795-4fd3-b-3b949f93295e81541eb4c9a51bd87e4f349f50ea244bae64ed277bd9e66d348a--interaction-d7a0c6ddc2ea4f5a44cb23ce105063e5f9eca83e00c7d54a222c1f6ad3729caf"></a>
+
+### 银行凭账户入账流水确认放款到账。
+
+- **角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
+- **关联任务** [服务端](tasks.md#implementation-task-11846dbb8f5b1fbe4c2651f63181f348dd11ff43960c2b61464ef7b553fb3e2d) · [前端对接](tasks.md#implementation-task-551769133d4b197a5c3d481053e664a9e27d56101f985d390be4ea0ffd891f05) · [HTTP 验收](tasks.md#implementation-task-5187853cf2542075da666960b3ca4cf23ae30b9c411e83a2a648ff12797ba94d)
+- **输入责任** `credited_fen` · `user` · `int` · 必填
+- **输入责任** `credit_reference` · `user` · `string` · 必填
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc` · `1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc.id` · `1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc.confirmed_at` · `1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc.credited_fen` · `1f7ad444-a795-4fd3-bc6b-b6a7aa8897bc.credit_reference`
+
+<a id="cap-write-route-confirm-1f7ad444-a795-4fd3-b-3b949f93295e81541eb4c9a51bd87e4f349f50ea244bae64ed277bd9e66d348a--interaction-d7a0c6ddc2ea4f5a44cb23ce105063e5f9eca83e00c7d54a222c1f6ad3729caf--3de626cd93a5175b5226fa8e2dc65658ac89f09335e0c3845e54b3956dd354c5"></a>
+
+#### `financial-accounting` / `payment/sale/payroll/production/materials/device/loan#credit`
+
+- **执行角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
+- **入口操作** `confirmLoanCredit` · `POST /loan-agreements/{contractId}/drawdown-request/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production/materials/device/loan#credit#discover` 提供的当前关系 `ev:confirm-loan-credit` 进入
+- **场景前置** `payment/sale/payroll/production/materials/device/loan#request` · `payment/sale/payroll/production/materials/device/loan#credit#discover`
+- **资源绑定** `contractId` 来自 `capture_10_0`
+- **请求示例** `credit_reference` = `"SIM-LOAN-001"` · `credited_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /loan-credits/{loanCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-02T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-LOAN-001"` · `$["credited_fen"]` = `50000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-1f7ad444-a795-4fd3-b-3b949f93295e81541eb4c9a51bd87e4f349f50ea244bae64ed277bd9e66d348a--interaction-d7a0c6ddc2ea4f5a44cb23ce105063e5f9eca83e00c7d54a222c1f6ad3729caf--eb23fec9214d79ac237569de0856de59a02df40a699cf0ad9ea654707c97192b"></a>
+
+#### `financial-accounting` / `payment/sale/production/materials/device/loan#credit`
+
+- **执行角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
+- **入口操作** `confirmLoanCredit` · `POST /loan-agreements/{contractId}/drawdown-request/confirmation`
+- **入口资格** 从 `payment/sale/production/materials/device/loan#credit#discover` 提供的当前关系 `ev:confirm-loan-credit` 进入
+- **场景前置** `payment/sale/production/materials/device/loan#request` · `payment/sale/production/materials/device/loan#credit#discover`
+- **资源绑定** `contractId` 来自 `capture_20_0`
+- **请求示例** `credit_reference` = `"SIM-LOAN-001"` · `credited_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /loan-credits/{loanCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-02T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-LOAN-001"` · `$["credited_fen"]` = `50000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-1f7ad444-a795-4fd3-b-3b949f93295e81541eb4c9a51bd87e4f349f50ea244bae64ed277bd9e66d348a--interaction-d7a0c6ddc2ea4f5a44cb23ce105063e5f9eca83e00c7d54a222c1f6ad3729caf--f48b3f0e4358fabe96e4e249cbdcfd0fdbe4fc5517b026ad5982c9dd4659db53"></a>
+
+#### `financial-accounting` / `payment/device/loan#credit`
+
+- **执行角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
+- **入口操作** `confirmLoanCredit` · `POST /loan-agreements/{contractId}/drawdown-request/confirmation`
+- **入口资格** 从 `payment/device/loan#credit#discover` 提供的当前关系 `ev:confirm-loan-credit` 进入
+- **场景前置** `payment/device/loan#request` · `payment/device/loan#credit#discover`
+- **资源绑定** `contractId` 来自 `capture_30_0`
+- **请求示例** `credit_reference` = `"SIM-LOAN-001"` · `credited_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /loan-credits/{loanCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-02T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-LOAN-001"` · `$["credited_fen"]` = `50000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-1f7ad444-a795-4fd3-b-3b949f93295e81541eb4c9a51bd87e4f349f50ea244bae64ed277bd9e66d348a--interaction-d7a0c6ddc2ea4f5a44cb23ce105063e5f9eca83e00c7d54a222c1f6ad3729caf--7cf5c7c7180d90deca9bb0529b2231a77096bce26b1c37610638a10ec1c47eb2"></a>
+
+#### `financial-accounting` / `payment/materials/device/loan#credit`
+
+- **执行角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
+- **入口操作** `confirmLoanCredit` · `POST /loan-agreements/{contractId}/drawdown-request/confirmation`
+- **入口资格** 从 `payment/materials/device/loan#credit#discover` 提供的当前关系 `ev:confirm-loan-credit` 进入
+- **场景前置** `payment/materials/device/loan#request` · `payment/materials/device/loan#credit#discover`
+- **资源绑定** `contractId` 来自 `capture_40_0`
+- **请求示例** `credit_reference` = `"SIM-LOAN-001"` · `credited_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /loan-credits/{loanCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-02T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-LOAN-001"` · `$["credited_fen"]` = `50000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-1f7ad444-a795-4fd3-b-3b949f93295e81541eb4c9a51bd87e4f349f50ea244bae64ed277bd9e66d348a--interaction-d7a0c6ddc2ea4f5a44cb23ce105063e5f9eca83e00c7d54a222c1f6ad3729caf--5f2ba5a7ac55a381fffb0b6a4f9ea7cc883dd99d7e3e076dbc5f4a77923350cb"></a>
+
+#### `financial-accounting` / `payment/payroll/production/materials/device/loan#credit`
+
+- **执行角色** `7f5c8762-d57c-48fe-9520-f3edb59f025c`
+- **入口操作** `confirmLoanCredit` · `POST /loan-agreements/{contractId}/drawdown-request/confirmation`
+- **入口资格** 从 `payment/payroll/production/materials/device/loan#credit#discover` 提供的当前关系 `ev:confirm-loan-credit` 进入
+- **场景前置** `payment/payroll/production/materials/device/loan#request` · `payment/payroll/production/materials/device/loan#credit#discover`
+- **资源绑定** `contractId` 来自 `capture_50_0`
+- **请求示例** `credit_reference` = `"SIM-LOAN-001"` · `credited_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /loan-credits/{loanCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-02T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-LOAN-001"` · `$["credited_fen"]` = `50000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-63-72-65-64-69-74"`
+
 <a id="cap-write-route-confirm-2dcc443d-af81-4614-9-57f0de4957f92b4d221bafa871bee6a6aaab1294f70b24c641380f8131dee3e0"></a>
 
 ## [登记整批设备交付确认](slices/cap-write-route-confirm-2dcc443d-af81-4614-9-57f0de4957f92b4d221bafa871bee6a6aaab1294f70b24c641380f8131dee3e0.json)
+
+<a id="cap-write-route-confirm-2dcc443d-af81-4614-9-57f0de4957f92b4d221bafa871bee6a6aaab1294f70b24c641380f8131dee3e0--interaction-160f18fecd28b63b6fb0ca29640d09a5fb658c7a60edc323af155cb3d3abe565"></a>
+
+### 远山制造凭《完工入库确认》向客户交付一批设备。
+
+- **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
+- **业务前置** `payment/sale#request-delivery` · `payment/sale/production#finish` · `payment/sale#deliver#discover`
+- **关联任务** [服务端](tasks.md#implementation-task-ecc4b239eae183d82f9aa95517cc30c8406513a025d539b7c703b2d4bf184969) · [前端对接](tasks.md#implementation-task-cfd6a0c687a9a120d741f199fa0323c1e30a545e291932481be81947a8a3407c) · [HTTP 验收](tasks.md#implementation-task-8199db51ce7aa736d7eba5036a2e2231d2ae002a0525c7d25d3e414a518b99d8)
+- **输入责任** `delivered_batches` · `user` · `int` · 必填
+- **输入责任** `remaining_finished_batches` · `service` · `int` · 禁填 · derived
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **输入责任** `production_receipt_id` · `service` · `id` · 禁填 · service-value
+- **输入责任** `finished_batches` · `service` · `int` · 禁填 · service-value
+- **成功结果** `2dcc443d-af81-4614-9489-9c92d017a9d1` · `2dcc443d-af81-4614-9489-9c92d017a9d1.id` · `2dcc443d-af81-4614-9489-9c92d017a9d1.delivered_batches` · `2dcc443d-af81-4614-9489-9c92d017a9d1.production_receipt_id` · `2dcc443d-af81-4614-9489-9c92d017a9d1.confirmed_at` · `2dcc443d-af81-4614-9489-9c92d017a9d1.finished_batches` · `2dcc443d-af81-4614-9489-9c92d017a9d1.remaining_finished_batches`
+
+<a id="cap-write-route-confirm-2dcc443d-af81-4614-9-57f0de4957f92b4d221bafa871bee6a6aaab1294f70b24c641380f8131dee3e0--interaction-160f18fecd28b63b6fb0ca29640d09a5fb658c7a60edc323af155cb3d3abe565--61420a9926a42d1428da61cd8661a7889c66679d4d53434250bee5314dfa4450"></a>
+
+#### `financial-accounting.handoff` / `payment/sale#deliver`
+
+- **执行角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
+- **入口操作** `confirmEquipmentSalesDelivery` · `POST /equipment-sales-termses/{contractId}/equipment-sales-delivery-request/confirmation`
+- **入口资格** 从 `payment/sale#deliver#discover` 提供的当前关系 `ev:confirm-equipment-sales-delivery` 进入
+- **场景前置** `payment/sale#request-delivery` · `payment/sale/production#finish` · `payment/sale#deliver#discover`
+- **资源绑定** `contractId` 来自 `capture_187_0`
+- **请求示例** `delivered_batches` = `1`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-equipment-sales-acceptance-request`
+- **详情读取** `GET /equipment-sales-deliveries/{equipmentSalesDeliveryId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-20T09:00:00+08:00"` · `$["delivered_batches"]` = `1` · `$["finished_batches"]` = `1` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-23-64-65-6c-69-76-65-72"` · `$["production_receipt_id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-66-69-6e-69-73-68"` · `$["remaining_finished_batches"]` = `0` · `$.remaining_finished_batches` = `0`
+
+<a id="cap-write-route-confirm-2dcc443d-af81-4614-9-57f0de4957f92b4d221bafa871bee6a6aaab1294f70b24c641380f8131dee3e0--interaction-160f18fecd28b63b6fb0ca29640d09a5fb658c7a60edc323af155cb3d3abe565--7f2d8ac50e0576666c5acaa6c44c6dd38ea4089cb4fd939a7051a9db287ae283"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale#deliver`
+
+- **执行角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
+- **入口操作** `confirmEquipmentSalesDelivery` · `POST /equipment-sales-termses/{contractId}/equipment-sales-delivery-request/confirmation`
+- **入口资格** 从 `payment/sale#deliver#discover` 提供的当前关系 `ev:confirm-equipment-sales-delivery` 进入
+- **场景前置** `payment/sale#request-delivery` · `payment/sale/production#finish` · `payment/sale#deliver#discover`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_187_0`
+- **请求示例** `delivered_batches` = `1`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-equipment-sales-acceptance-request`
+- **详情读取** `GET /equipment-sales-deliveries/{equipmentSalesDeliveryId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-20T09:00:00+08:00"` · `$["delivered_batches"]` = `1` · `$["finished_batches"]` = `1` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-23-64-65-6c-69-76-65-72"` · `$["production_receipt_id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-66-69-6e-69-73-68"` · `$["remaining_finished_batches"]` = `0` · `$.remaining_finished_batches` = `0`
 
 <a id="cap-write-route-confirm-2dcc443d-af81-4614-9-57f0de4957f92b4d221bafa871bee6a6aaab1294f70b24c641380f8131dee3e0--interaction-352aed5c3e94ba0916d4b9a63e7763e23be5adbed8a2fcf371894eb0e67fb631"></a>
 
@@ -6155,7 +6715,7 @@
 
 - **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
 - **业务前置** `equipment-sales.accepted-delivery#request-delivery` · `production#finish` · `equipment-sales.accepted-delivery#deliver#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-343da609e2edff66ade5ca7861f4b124dc4a42c74eb194b07e85ab7a320de233) · [前端对接](tasks.md#implementation-task-a145d300ed1424d1b6498c130dbd4762841be5fa0c2df47890e0bced5917f17a) · [HTTP 验收](tasks.md#implementation-task-e38e82998888d77add8021358f2612e899d54e700110eb8287bf65bc1bcb625f)
+- **关联任务** [服务端](tasks.md#implementation-task-ecc4b239eae183d82f9aa95517cc30c8406513a025d539b7c703b2d4bf184969) · [前端对接](tasks.md#implementation-task-cfd6a0c687a9a120d741f199fa0323c1e30a545e291932481be81947a8a3407c) · [HTTP 验收](tasks.md#implementation-task-8199db51ce7aa736d7eba5036a2e2231d2ae002a0525c7d25d3e414a518b99d8)
 - **输入责任** `delivered_batches` · `user` · `int` · 必填
 - **输入责任** `remaining_finished_batches` · `service` · `int` · 禁填 · derived
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -6215,7 +6775,7 @@
 
 - **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
 - **业务前置** `equipment-sales.accepted-delivery#request-delivery` · `production#finish` · `equipment-sales.accepted-delivery#deliver#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-343da609e2edff66ade5ca7861f4b124dc4a42c74eb194b07e85ab7a320de233) · [前端对接](tasks.md#implementation-task-a145d300ed1424d1b6498c130dbd4762841be5fa0c2df47890e0bced5917f17a) · [HTTP 验收](tasks.md#implementation-task-e38e82998888d77add8021358f2612e899d54e700110eb8287bf65bc1bcb625f)
+- **关联任务** [服务端](tasks.md#implementation-task-ecc4b239eae183d82f9aa95517cc30c8406513a025d539b7c703b2d4bf184969) · [前端对接](tasks.md#implementation-task-cfd6a0c687a9a120d741f199fa0323c1e30a545e291932481be81947a8a3407c) · [HTTP 验收](tasks.md#implementation-task-8199db51ce7aa736d7eba5036a2e2231d2ae002a0525c7d25d3e414a518b99d8)
 - **输入责任** `delivered_batches` · `user` · `int` · 必填
 - **输入责任** `remaining_finished_batches` · `service` · `int` · 禁填 · derived
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -6250,7 +6810,7 @@
 
 - **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
 - **业务前置** `sale#request-delivery` · `sale/production#finish` · `sale#deliver#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-343da609e2edff66ade5ca7861f4b124dc4a42c74eb194b07e85ab7a320de233) · [前端对接](tasks.md#implementation-task-a145d300ed1424d1b6498c130dbd4762841be5fa0c2df47890e0bced5917f17a) · [HTTP 验收](tasks.md#implementation-task-e38e82998888d77add8021358f2612e899d54e700110eb8287bf65bc1bcb625f)
+- **关联任务** [服务端](tasks.md#implementation-task-ecc4b239eae183d82f9aa95517cc30c8406513a025d539b7c703b2d4bf184969) · [前端对接](tasks.md#implementation-task-cfd6a0c687a9a120d741f199fa0323c1e30a545e291932481be81947a8a3407c) · [HTTP 验收](tasks.md#implementation-task-8199db51ce7aa736d7eba5036a2e2231d2ae002a0525c7d25d3e414a518b99d8)
 - **输入责任** `delivered_batches` · `user` · `int` · 必填
 - **输入责任** `remaining_finished_batches` · `service` · `int` · 禁填 · derived
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -6499,9 +7059,201 @@
 - **详情读取** `GET /equipment-sales-deliveries/{equipmentSalesDeliveryId}`
 - **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-20T09:00:00+08:00"` · `$["delivered_batches"]` = `1` · `$["finished_batches"]` = `1` · `$["id"]` = `"story-73-61-6c-65-23-64-65-6c-69-76-65-72"` · `$["production_receipt_id"]` = `"story-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-66-69-6e-69-73-68"` · `$["remaining_finished_batches"]` = `0` · `$.remaining_finished_batches` = `0`
 
+<a id="cap-write-route-confirm-2dcc443d-af81-4614-9-57f0de4957f92b4d221bafa871bee6a6aaab1294f70b24c641380f8131dee3e0--interaction-e1313ef3824f47340497971ae423a135368595204dfa12120519e7defb169f45"></a>
+
+### 远山制造凭《完工入库确认》向客户交付一批设备。
+
+- **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
+- **业务前置** `payment/sale#request-delivery` · `payment/sale/production#finish` · `payment/sale#deliver#discover`
+- **关联任务** [服务端](tasks.md#implementation-task-ecc4b239eae183d82f9aa95517cc30c8406513a025d539b7c703b2d4bf184969) · [前端对接](tasks.md#implementation-task-cfd6a0c687a9a120d741f199fa0323c1e30a545e291932481be81947a8a3407c) · [HTTP 验收](tasks.md#implementation-task-8199db51ce7aa736d7eba5036a2e2231d2ae002a0525c7d25d3e414a518b99d8)
+- **输入责任** `delivered_batches` · `user` · `int` · 必填
+- **输入责任** `remaining_finished_batches` · `service` · `int` · 禁填 · derived
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **输入责任** `production_receipt_id` · `service` · `id` · 禁填 · service-value
+- **输入责任** `finished_batches` · `service` · `int` · 禁填 · service-value
+- **成功结果** `2dcc443d-af81-4614-9489-9c92d017a9d1` · `2dcc443d-af81-4614-9489-9c92d017a9d1.id` · `2dcc443d-af81-4614-9489-9c92d017a9d1.delivered_batches` · `2dcc443d-af81-4614-9489-9c92d017a9d1.production_receipt_id` · `2dcc443d-af81-4614-9489-9c92d017a9d1.confirmed_at` · `2dcc443d-af81-4614-9489-9c92d017a9d1.finished_batches` · `2dcc443d-af81-4614-9489-9c92d017a9d1.remaining_finished_batches`
+
+<a id="cap-write-route-confirm-2dcc443d-af81-4614-9-57f0de4957f92b4d221bafa871bee6a6aaab1294f70b24c641380f8131dee3e0--interaction-e1313ef3824f47340497971ae423a135368595204dfa12120519e7defb169f45--591719828b4c330fefffdf5f4f80ad48d8247186cc854ae1e145cb4d1cb43330"></a>
+
+#### `financial-accounting` / `payment/sale#deliver`
+
+- **执行角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
+- **入口操作** `confirmEquipmentSalesDelivery` · `POST /equipment-sales-termses/{contractId}/equipment-sales-delivery-request/confirmation`
+- **入口资格** 从 `payment/sale#deliver#discover` 提供的当前关系 `ev:confirm-equipment-sales-delivery` 进入
+- **场景前置** `payment/sale#request-delivery` · `payment/sale/production#finish` · `payment/sale#deliver#discover`
+- **资源绑定** `contractId` 来自 `capture_187_0`
+- **请求示例** `delivered_batches` = `1`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-equipment-sales-acceptance-request`
+- **详情读取** `GET /equipment-sales-deliveries/{equipmentSalesDeliveryId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-20T09:00:00+08:00"` · `$["delivered_batches"]` = `1` · `$["finished_batches"]` = `1` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-23-64-65-6c-69-76-65-72"` · `$["production_receipt_id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-66-69-6e-69-73-68"` · `$["remaining_finished_batches"]` = `0` · `$.remaining_finished_batches` = `0`
+
 <a id="cap-write-route-confirm-3d8fb10b-98f4-4c02-a-bf3e9c64b36eb978afe52cbf2cc297d18d08625b3b5b32a76221e33c67e6b6f3"></a>
 
 ## [登记设备验收确认](slices/cap-write-route-confirm-3d8fb10b-98f4-4c02-a-bf3e9c64b36eb978afe52cbf2cc297d18d08625b3b5b32a76221e33c67e6b6f3.json)
+
+<a id="cap-write-route-confirm-3d8fb10b-98f4-4c02-a-bf3e9c64b36eb978afe52cbf2cc297d18d08625b3b5b32a76221e33c67e6b6f3--interaction-44428606f27b2069b55c1eb5bca2a8655e1ef3e8e5c4de07b8e5aa3f653291d4"></a>
+
+### 供应商凭采购方验收单确认交付，设备单列固定资产。
+
+- **角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **关联任务** [服务端](tasks.md#implementation-task-b13c64856e88c5680cd7607074f5cb2cc1e4865c999cec7f44be958b227040be) · [前端对接](tasks.md#implementation-task-ae2f4bf1a0d64bf8727fb2df267cd8017c152700f98aff00feefc3356b6daf99) · [HTTP 验收](tasks.md#implementation-task-aa5d46627b001e0fbf83558a9a6cfb611632ec163a6f3c3b5126e03de0ab0b3e)
+- **输入责任** `acceptance_reference` · `user` · `string` · 必填
+- **输入责任** `asset_reference` · `user` · `string` · 必填
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6` · `3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6.id` · `3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6.confirmed_at` · `3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6.acceptance_reference` · `3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6.asset_reference`
+
+<a id="cap-write-route-confirm-3d8fb10b-98f4-4c02-a-bf3e9c64b36eb978afe52cbf2cc297d18d08625b3b5b32a76221e33c67e6b6f3--interaction-44428606f27b2069b55c1eb5bca2a8655e1ef3e8e5c4de07b8e5aa3f653291d4--820d32dc97363f4dc841c1890bdfb1f618ed80ca460d9e3130a65cc60291c11b"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll/production/materials/device#accept`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `confirmEquipmentAcceptance` · `POST /equipment-purchase-requests/{equipmentPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production/materials/device#accept#discover` 提供的当前关系 `ev:confirm-equipment-acceptance` 进入
+- **场景前置** `payment/sale/payroll/production/materials/device#order` · `payment/sale/payroll/production/materials/device#accept#discover`
+- **资源绑定** `equipmentPurchaseRequestId` 来自 `capture_56_0`
+- **请求示例** `acceptance_reference` = `"SIM-EQP-ACCEPT-001"` · `asset_reference` = `"FA-2026-06-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-acceptances/{equipmentAcceptanceId}`
+- **可读取的响应事实** `$["acceptance_reference"]` = `"SIM-EQP-ACCEPT-001"` · `$["asset_reference"]` = `"FA-2026-06-001"` · `$["confirmed_at"]` = `"2026-06-05T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-61-63-63-65-70-74"`
+
+<a id="cap-write-route-confirm-3d8fb10b-98f4-4c02-a-bf3e9c64b36eb978afe52cbf2cc297d18d08625b3b5b32a76221e33c67e6b6f3--interaction-44428606f27b2069b55c1eb5bca2a8655e1ef3e8e5c4de07b8e5aa3f653291d4--2ca0e96b858a47efb5a8e3c52f145fb45925c75a77516c7bd04bc271b023d512"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/production/materials/device#accept`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `confirmEquipmentAcceptance` · `POST /equipment-purchase-requests/{equipmentPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/production/materials/device#accept#discover` 提供的当前关系 `ev:confirm-equipment-acceptance` 进入
+- **场景前置** `payment/sale/production/materials/device#order` · `payment/sale/production/materials/device#accept#discover`
+- **资源绑定** `equipmentPurchaseRequestId` 来自 `capture_65_0`
+- **请求示例** `acceptance_reference` = `"SIM-EQP-ACCEPT-001"` · `asset_reference` = `"FA-2026-06-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-acceptances/{equipmentAcceptanceId}`
+- **可读取的响应事实** `$["acceptance_reference"]` = `"SIM-EQP-ACCEPT-001"` · `$["asset_reference"]` = `"FA-2026-06-001"` · `$["confirmed_at"]` = `"2026-06-05T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-61-63-63-65-70-74"`
+
+<a id="cap-write-route-confirm-3d8fb10b-98f4-4c02-a-bf3e9c64b36eb978afe52cbf2cc297d18d08625b3b5b32a76221e33c67e6b6f3--interaction-44428606f27b2069b55c1eb5bca2a8655e1ef3e8e5c4de07b8e5aa3f653291d4--def22825cf7728284755a1c8f0ecaa3597ed70ffd961d01de90516d227c576e5"></a>
+
+#### `financial-accounting.handoff` / `payment/device#accept`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `confirmEquipmentAcceptance` · `POST /equipment-purchase-requests/{equipmentPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/device#accept#discover` 提供的当前关系 `ev:confirm-equipment-acceptance` 进入
+- **场景前置** `payment/device#order` · `payment/device#accept#discover`
+- **资源绑定** `equipmentPurchaseRequestId` 来自 `capture_74_0`
+- **请求示例** `acceptance_reference` = `"SIM-EQP-ACCEPT-001"` · `asset_reference` = `"FA-2026-06-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-acceptances/{equipmentAcceptanceId}`
+- **可读取的响应事实** `$["acceptance_reference"]` = `"SIM-EQP-ACCEPT-001"` · `$["asset_reference"]` = `"FA-2026-06-001"` · `$["confirmed_at"]` = `"2026-06-05T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-23-61-63-63-65-70-74"`
+
+<a id="cap-write-route-confirm-3d8fb10b-98f4-4c02-a-bf3e9c64b36eb978afe52cbf2cc297d18d08625b3b5b32a76221e33c67e6b6f3--interaction-44428606f27b2069b55c1eb5bca2a8655e1ef3e8e5c4de07b8e5aa3f653291d4--6ef95e0971500279cf9714aa4d436588513b6fa6dfdbccb3477745aa55704f85"></a>
+
+#### `financial-accounting.handoff` / `payment/materials/device#accept`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `confirmEquipmentAcceptance` · `POST /equipment-purchase-requests/{equipmentPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/materials/device#accept#discover` 提供的当前关系 `ev:confirm-equipment-acceptance` 进入
+- **场景前置** `payment/materials/device#order` · `payment/materials/device#accept#discover`
+- **资源绑定** `equipmentPurchaseRequestId` 来自 `capture_83_0`
+- **请求示例** `acceptance_reference` = `"SIM-EQP-ACCEPT-001"` · `asset_reference` = `"FA-2026-06-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-acceptances/{equipmentAcceptanceId}`
+- **可读取的响应事实** `$["acceptance_reference"]` = `"SIM-EQP-ACCEPT-001"` · `$["asset_reference"]` = `"FA-2026-06-001"` · `$["confirmed_at"]` = `"2026-06-05T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-61-63-63-65-70-74"`
+
+<a id="cap-write-route-confirm-3d8fb10b-98f4-4c02-a-bf3e9c64b36eb978afe52cbf2cc297d18d08625b3b5b32a76221e33c67e6b6f3--interaction-44428606f27b2069b55c1eb5bca2a8655e1ef3e8e5c4de07b8e5aa3f653291d4--027afc3f5a7c48f8a8c3a2af17ad87e165d719f0496779d8a209032e526d8906"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll/production/materials/device#accept`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `confirmEquipmentAcceptance` · `POST /equipment-purchase-requests/{equipmentPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/payroll/production/materials/device#accept#discover` 提供的当前关系 `ev:confirm-equipment-acceptance` 进入
+- **场景前置** `payment/payroll/production/materials/device#order` · `payment/payroll/production/materials/device#accept#discover`
+- **资源绑定** `equipmentPurchaseRequestId` 来自 `capture_92_0`
+- **请求示例** `acceptance_reference` = `"SIM-EQP-ACCEPT-001"` · `asset_reference` = `"FA-2026-06-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-acceptances/{equipmentAcceptanceId}`
+- **可读取的响应事实** `$["acceptance_reference"]` = `"SIM-EQP-ACCEPT-001"` · `$["asset_reference"]` = `"FA-2026-06-001"` · `$["confirmed_at"]` = `"2026-06-05T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-61-63-63-65-70-74"`
+
+<a id="cap-write-route-confirm-3d8fb10b-98f4-4c02-a-bf3e9c64b36eb978afe52cbf2cc297d18d08625b3b5b32a76221e33c67e6b6f3--interaction-44428606f27b2069b55c1eb5bca2a8655e1ef3e8e5c4de07b8e5aa3f653291d4--1a52164fbda78a2c60f76f1f14f0bc3e6e246f14b01fa136be926f4a05f63216"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll/production/materials/device#accept`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `confirmEquipmentAcceptance` · `POST /equipment-purchase-requests/{equipmentPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production/materials/device#accept#discover` 提供的当前关系 `ev:confirm-equipment-acceptance` 进入
+- **场景前置** `payment/sale/payroll/production/materials/device#order` · `payment/sale/payroll/production/materials/device#accept#discover`
+- **资源绑定** `equipmentPurchaseRequestId` 来自 `financial-accounting.handoff_capture_56_0`
+- **请求示例** `acceptance_reference` = `"SIM-EQP-ACCEPT-001"` · `asset_reference` = `"FA-2026-06-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-acceptances/{equipmentAcceptanceId}`
+- **可读取的响应事实** `$["acceptance_reference"]` = `"SIM-EQP-ACCEPT-001"` · `$["asset_reference"]` = `"FA-2026-06-001"` · `$["confirmed_at"]` = `"2026-06-05T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-61-63-63-65-70-74"`
+
+<a id="cap-write-route-confirm-3d8fb10b-98f4-4c02-a-bf3e9c64b36eb978afe52cbf2cc297d18d08625b3b5b32a76221e33c67e6b6f3--interaction-44428606f27b2069b55c1eb5bca2a8655e1ef3e8e5c4de07b8e5aa3f653291d4--828c0dff52cb250763d859991ca19946cdea6331de009b2011ee8b8f11d2bf46"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/production/materials/device#accept`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `confirmEquipmentAcceptance` · `POST /equipment-purchase-requests/{equipmentPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/production/materials/device#accept#discover` 提供的当前关系 `ev:confirm-equipment-acceptance` 进入
+- **场景前置** `payment/sale/production/materials/device#order` · `payment/sale/production/materials/device#accept#discover`
+- **资源绑定** `equipmentPurchaseRequestId` 来自 `financial-accounting.handoff_capture_65_0`
+- **请求示例** `acceptance_reference` = `"SIM-EQP-ACCEPT-001"` · `asset_reference` = `"FA-2026-06-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-acceptances/{equipmentAcceptanceId}`
+- **可读取的响应事实** `$["acceptance_reference"]` = `"SIM-EQP-ACCEPT-001"` · `$["asset_reference"]` = `"FA-2026-06-001"` · `$["confirmed_at"]` = `"2026-06-05T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-61-63-63-65-70-74"`
+
+<a id="cap-write-route-confirm-3d8fb10b-98f4-4c02-a-bf3e9c64b36eb978afe52cbf2cc297d18d08625b3b5b32a76221e33c67e6b6f3--interaction-44428606f27b2069b55c1eb5bca2a8655e1ef3e8e5c4de07b8e5aa3f653291d4--61131b8900b60a5dc7c69647bcd1722cbb6147c8e4c31115bbcb5fb43d0ebfd8"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/device#accept`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `confirmEquipmentAcceptance` · `POST /equipment-purchase-requests/{equipmentPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/device#accept#discover` 提供的当前关系 `ev:confirm-equipment-acceptance` 进入
+- **场景前置** `payment/device#order` · `payment/device#accept#discover`
+- **资源绑定** `equipmentPurchaseRequestId` 来自 `financial-accounting.handoff_capture_74_0`
+- **请求示例** `acceptance_reference` = `"SIM-EQP-ACCEPT-001"` · `asset_reference` = `"FA-2026-06-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-acceptances/{equipmentAcceptanceId}`
+- **可读取的响应事实** `$["acceptance_reference"]` = `"SIM-EQP-ACCEPT-001"` · `$["asset_reference"]` = `"FA-2026-06-001"` · `$["confirmed_at"]` = `"2026-06-05T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-23-61-63-63-65-70-74"`
+
+<a id="cap-write-route-confirm-3d8fb10b-98f4-4c02-a-bf3e9c64b36eb978afe52cbf2cc297d18d08625b3b5b32a76221e33c67e6b6f3--interaction-44428606f27b2069b55c1eb5bca2a8655e1ef3e8e5c4de07b8e5aa3f653291d4--fb2c23f92a19fa7f73865d15a86f11bd57cba4699f7a4f6ce43eeb99f321439f"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/materials/device#accept`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `confirmEquipmentAcceptance` · `POST /equipment-purchase-requests/{equipmentPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/materials/device#accept#discover` 提供的当前关系 `ev:confirm-equipment-acceptance` 进入
+- **场景前置** `payment/materials/device#order` · `payment/materials/device#accept#discover`
+- **资源绑定** `equipmentPurchaseRequestId` 来自 `financial-accounting.handoff_capture_83_0`
+- **请求示例** `acceptance_reference` = `"SIM-EQP-ACCEPT-001"` · `asset_reference` = `"FA-2026-06-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-acceptances/{equipmentAcceptanceId}`
+- **可读取的响应事实** `$["acceptance_reference"]` = `"SIM-EQP-ACCEPT-001"` · `$["asset_reference"]` = `"FA-2026-06-001"` · `$["confirmed_at"]` = `"2026-06-05T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-61-63-63-65-70-74"`
+
+<a id="cap-write-route-confirm-3d8fb10b-98f4-4c02-a-bf3e9c64b36eb978afe52cbf2cc297d18d08625b3b5b32a76221e33c67e6b6f3--interaction-44428606f27b2069b55c1eb5bca2a8655e1ef3e8e5c4de07b8e5aa3f653291d4--d3d3f85085203fe39423a3b527c89c86b374db2ee8d2a43b962169b2ad989ab8"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll/production/materials/device#accept`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `confirmEquipmentAcceptance` · `POST /equipment-purchase-requests/{equipmentPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/payroll/production/materials/device#accept#discover` 提供的当前关系 `ev:confirm-equipment-acceptance` 进入
+- **场景前置** `payment/payroll/production/materials/device#order` · `payment/payroll/production/materials/device#accept#discover`
+- **资源绑定** `equipmentPurchaseRequestId` 来自 `financial-accounting.handoff_capture_92_0`
+- **请求示例** `acceptance_reference` = `"SIM-EQP-ACCEPT-001"` · `asset_reference` = `"FA-2026-06-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-acceptances/{equipmentAcceptanceId}`
+- **可读取的响应事实** `$["acceptance_reference"]` = `"SIM-EQP-ACCEPT-001"` · `$["asset_reference"]` = `"FA-2026-06-001"` · `$["confirmed_at"]` = `"2026-06-05T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-61-63-63-65-70-74"`
 
 <a id="cap-write-route-confirm-3d8fb10b-98f4-4c02-a-bf3e9c64b36eb978afe52cbf2cc297d18d08625b3b5b32a76221e33c67e6b6f3--interaction-4b0cfde4958061fe0a599f2e19230d10ea8271d918cf4cff9e9e4e85700943d3"></a>
 
@@ -6509,7 +7261,7 @@
 
 - **角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
 - **业务前置** `materials/device#order` · `materials/device#accept#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-8330a797f9fba28129c78595ed47bec57cc649a4e11e2b9978de84064456fb0f) · [前端对接](tasks.md#implementation-task-0ad4580606a4e55c9b9e6e62fbd510d60b35f5f1de09c1dd356e4d6b07baf1b0) · [HTTP 验收](tasks.md#implementation-task-4490671b2d5b3437e51d23256f6aa8d92c4044808280c5fd282ae4164dd18b3f)
+- **关联任务** [服务端](tasks.md#implementation-task-b13c64856e88c5680cd7607074f5cb2cc1e4865c999cec7f44be958b227040be) · [前端对接](tasks.md#implementation-task-ae2f4bf1a0d64bf8727fb2df267cd8017c152700f98aff00feefc3356b6daf99) · [HTTP 验收](tasks.md#implementation-task-aa5d46627b001e0fbf83558a9a6cfb611632ec163a6f3c3b5126e03de0ab0b3e)
 - **输入责任** `acceptance_reference` · `user` · `string` · 必填
 - **输入责任** `asset_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -6792,7 +7544,7 @@
 
 - **角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
 - **业务前置** `production/materials/device#order` · `production/materials/device#accept#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-8330a797f9fba28129c78595ed47bec57cc649a4e11e2b9978de84064456fb0f) · [前端对接](tasks.md#implementation-task-0ad4580606a4e55c9b9e6e62fbd510d60b35f5f1de09c1dd356e4d6b07baf1b0) · [HTTP 验收](tasks.md#implementation-task-4490671b2d5b3437e51d23256f6aa8d92c4044808280c5fd282ae4164dd18b3f)
+- **关联任务** [服务端](tasks.md#implementation-task-b13c64856e88c5680cd7607074f5cb2cc1e4865c999cec7f44be958b227040be) · [前端对接](tasks.md#implementation-task-ae2f4bf1a0d64bf8727fb2df267cd8017c152700f98aff00feefc3356b6daf99) · [HTTP 验收](tasks.md#implementation-task-aa5d46627b001e0fbf83558a9a6cfb611632ec163a6f3c3b5126e03de0ab0b3e)
 - **输入责任** `acceptance_reference` · `user` · `string` · 必填
 - **输入责任** `asset_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -6850,7 +7602,7 @@
 
 - **角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
 - **业务前置** `equipment-procurement.cash-purchase#order` · `equipment-procurement.cash-purchase#accept#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-8330a797f9fba28129c78595ed47bec57cc649a4e11e2b9978de84064456fb0f) · [前端对接](tasks.md#implementation-task-0ad4580606a4e55c9b9e6e62fbd510d60b35f5f1de09c1dd356e4d6b07baf1b0) · [HTTP 验收](tasks.md#implementation-task-4490671b2d5b3437e51d23256f6aa8d92c4044808280c5fd282ae4164dd18b3f)
+- **关联任务** [服务端](tasks.md#implementation-task-b13c64856e88c5680cd7607074f5cb2cc1e4865c999cec7f44be958b227040be) · [前端对接](tasks.md#implementation-task-ae2f4bf1a0d64bf8727fb2df267cd8017c152700f98aff00feefc3356b6daf99) · [HTTP 验收](tasks.md#implementation-task-aa5d46627b001e0fbf83558a9a6cfb611632ec163a6f3c3b5126e03de0ab0b3e)
 - **输入责任** `acceptance_reference` · `user` · `string` · 必填
 - **输入责任** `asset_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -6912,7 +7664,7 @@
 
 - **角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
 - **业务前置** `production/materials/device#order` · `production/materials/device#accept#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-8330a797f9fba28129c78595ed47bec57cc649a4e11e2b9978de84064456fb0f) · [前端对接](tasks.md#implementation-task-0ad4580606a4e55c9b9e6e62fbd510d60b35f5f1de09c1dd356e4d6b07baf1b0) · [HTTP 验收](tasks.md#implementation-task-4490671b2d5b3437e51d23256f6aa8d92c4044808280c5fd282ae4164dd18b3f)
+- **关联任务** [服务端](tasks.md#implementation-task-b13c64856e88c5680cd7607074f5cb2cc1e4865c999cec7f44be958b227040be) · [前端对接](tasks.md#implementation-task-ae2f4bf1a0d64bf8727fb2df267cd8017c152700f98aff00feefc3356b6daf99) · [HTTP 验收](tasks.md#implementation-task-aa5d46627b001e0fbf83558a9a6cfb611632ec163a6f3c3b5126e03de0ab0b3e)
 - **输入责任** `acceptance_reference` · `user` · `string` · 必填
 - **输入责任** `asset_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -6969,7 +7721,7 @@
 ### 供应商凭采购方验收单确认交付，设备单列固定资产。
 
 - **角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
-- **关联任务** [服务端](tasks.md#implementation-task-8330a797f9fba28129c78595ed47bec57cc649a4e11e2b9978de84064456fb0f) · [前端对接](tasks.md#implementation-task-0ad4580606a4e55c9b9e6e62fbd510d60b35f5f1de09c1dd356e4d6b07baf1b0) · [HTTP 验收](tasks.md#implementation-task-4490671b2d5b3437e51d23256f6aa8d92c4044808280c5fd282ae4164dd18b3f)
+- **关联任务** [服务端](tasks.md#implementation-task-b13c64856e88c5680cd7607074f5cb2cc1e4865c999cec7f44be958b227040be) · [前端对接](tasks.md#implementation-task-ae2f4bf1a0d64bf8727fb2df267cd8017c152700f98aff00feefc3356b6daf99) · [HTTP 验收](tasks.md#implementation-task-aa5d46627b001e0fbf83558a9a6cfb611632ec163a6f3c3b5126e03de0ab0b3e)
 - **输入责任** `acceptance_reference` · `user` · `string` · 必填
 - **输入责任** `asset_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -7462,7 +8214,7 @@
 
 - **角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
 - **业务前置** `payroll/production/materials/device#order` · `payroll/production/materials/device#accept#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-8330a797f9fba28129c78595ed47bec57cc649a4e11e2b9978de84064456fb0f) · [前端对接](tasks.md#implementation-task-0ad4580606a4e55c9b9e6e62fbd510d60b35f5f1de09c1dd356e4d6b07baf1b0) · [HTTP 验收](tasks.md#implementation-task-4490671b2d5b3437e51d23256f6aa8d92c4044808280c5fd282ae4164dd18b3f)
+- **关联任务** [服务端](tasks.md#implementation-task-b13c64856e88c5680cd7607074f5cb2cc1e4865c999cec7f44be958b227040be) · [前端对接](tasks.md#implementation-task-ae2f4bf1a0d64bf8727fb2df267cd8017c152700f98aff00feefc3356b6daf99) · [HTTP 验收](tasks.md#implementation-task-aa5d46627b001e0fbf83558a9a6cfb611632ec163a6f3c3b5126e03de0ab0b3e)
 - **输入责任** `acceptance_reference` · `user` · `string` · 必填
 - **输入责任** `asset_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -7520,7 +8272,7 @@
 
 - **角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
 - **业务前置** `device#order` · `device#accept#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-8330a797f9fba28129c78595ed47bec57cc649a4e11e2b9978de84064456fb0f) · [前端对接](tasks.md#implementation-task-0ad4580606a4e55c9b9e6e62fbd510d60b35f5f1de09c1dd356e4d6b07baf1b0) · [HTTP 验收](tasks.md#implementation-task-4490671b2d5b3437e51d23256f6aa8d92c4044808280c5fd282ae4164dd18b3f)
+- **关联任务** [服务端](tasks.md#implementation-task-b13c64856e88c5680cd7607074f5cb2cc1e4865c999cec7f44be958b227040be) · [前端对接](tasks.md#implementation-task-ae2f4bf1a0d64bf8727fb2df267cd8017c152700f98aff00feefc3356b6daf99) · [HTTP 验收](tasks.md#implementation-task-aa5d46627b001e0fbf83558a9a6cfb611632ec163a6f3c3b5126e03de0ab0b3e)
 - **输入责任** `acceptance_reference` · `user` · `string` · 必填
 - **输入责任** `asset_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -7818,7 +8570,7 @@
 
 - **角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
 - **业务前置** `payroll/production/materials/device#order` · `payroll/production/materials/device#accept#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-8330a797f9fba28129c78595ed47bec57cc649a4e11e2b9978de84064456fb0f) · [前端对接](tasks.md#implementation-task-0ad4580606a4e55c9b9e6e62fbd510d60b35f5f1de09c1dd356e4d6b07baf1b0) · [HTTP 验收](tasks.md#implementation-task-4490671b2d5b3437e51d23256f6aa8d92c4044808280c5fd282ae4164dd18b3f)
+- **关联任务** [服务端](tasks.md#implementation-task-b13c64856e88c5680cd7607074f5cb2cc1e4865c999cec7f44be958b227040be) · [前端对接](tasks.md#implementation-task-ae2f4bf1a0d64bf8727fb2df267cd8017c152700f98aff00feefc3356b6daf99) · [HTTP 验收](tasks.md#implementation-task-aa5d46627b001e0fbf83558a9a6cfb611632ec163a6f3c3b5126e03de0ab0b3e)
 - **输入责任** `acceptance_reference` · `user` · `string` · 必填
 - **输入责任** `asset_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -8086,7 +8838,7 @@
 
 - **角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
 - **业务前置** `production/materials/device#order` · `production/materials/device#accept#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-8330a797f9fba28129c78595ed47bec57cc649a4e11e2b9978de84064456fb0f) · [前端对接](tasks.md#implementation-task-0ad4580606a4e55c9b9e6e62fbd510d60b35f5f1de09c1dd356e4d6b07baf1b0) · [HTTP 验收](tasks.md#implementation-task-4490671b2d5b3437e51d23256f6aa8d92c4044808280c5fd282ae4164dd18b3f)
+- **关联任务** [服务端](tasks.md#implementation-task-b13c64856e88c5680cd7607074f5cb2cc1e4865c999cec7f44be958b227040be) · [前端对接](tasks.md#implementation-task-ae2f4bf1a0d64bf8727fb2df267cd8017c152700f98aff00feefc3356b6daf99) · [HTTP 验收](tasks.md#implementation-task-aa5d46627b001e0fbf83558a9a6cfb611632ec163a6f3c3b5126e03de0ab0b3e)
 - **输入责任** `acceptance_reference` · `user` · `string` · 必填
 - **输入责任** `asset_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -8108,6 +8860,174 @@
 - **详情读取** `GET /equipment-acceptances/{equipmentAcceptanceId}`
 - **可读取的响应事实** `$["acceptance_reference"]` = `"SIM-EQP-ACCEPT-001"` · `$["asset_reference"]` = `"FA-2026-06-001"` · `$["confirmed_at"]` = `"2026-06-05T10:00:00+08:00"` · `$["id"]` = `"story-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-61-63-63-65-70-74"`
 
+<a id="cap-write-route-confirm-3d8fb10b-98f4-4c02-a-bf3e9c64b36eb978afe52cbf2cc297d18d08625b3b5b32a76221e33c67e6b6f3--interaction-fff61aff876120a895ce3ac770592f4af8a8ec860c5b93979c055187dcef630c"></a>
+
+### 供应商凭采购方验收单确认交付，设备单列固定资产。
+
+- **角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **关联任务** [服务端](tasks.md#implementation-task-b13c64856e88c5680cd7607074f5cb2cc1e4865c999cec7f44be958b227040be) · [前端对接](tasks.md#implementation-task-ae2f4bf1a0d64bf8727fb2df267cd8017c152700f98aff00feefc3356b6daf99) · [HTTP 验收](tasks.md#implementation-task-aa5d46627b001e0fbf83558a9a6cfb611632ec163a6f3c3b5126e03de0ab0b3e)
+- **输入责任** `acceptance_reference` · `user` · `string` · 必填
+- **输入责任** `asset_reference` · `user` · `string` · 必填
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6` · `3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6.id` · `3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6.confirmed_at` · `3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6.acceptance_reference` · `3d8fb10b-98f4-4c02-a61e-f0e8d9c7d4e6.asset_reference`
+
+<a id="cap-write-route-confirm-3d8fb10b-98f4-4c02-a-bf3e9c64b36eb978afe52cbf2cc297d18d08625b3b5b32a76221e33c67e6b6f3--interaction-fff61aff876120a895ce3ac770592f4af8a8ec860c5b93979c055187dcef630c--9a8579b0b09dd659cef659f439933c0432c36ce27e182a649d7527910cac7849"></a>
+
+#### `financial-accounting` / `payment/sale/payroll/production/materials/device#accept`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `confirmEquipmentAcceptance` · `POST /equipment-purchase-requests/{equipmentPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production/materials/device#accept#discover` 提供的当前关系 `ev:confirm-equipment-acceptance` 进入
+- **场景前置** `payment/sale/payroll/production/materials/device#order` · `payment/sale/payroll/production/materials/device#accept#discover`
+- **资源绑定** `equipmentPurchaseRequestId` 来自 `capture_56_0`
+- **请求示例** `acceptance_reference` = `"SIM-EQP-ACCEPT-001"` · `asset_reference` = `"FA-2026-06-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-acceptances/{equipmentAcceptanceId}`
+- **可读取的响应事实** `$["acceptance_reference"]` = `"SIM-EQP-ACCEPT-001"` · `$["asset_reference"]` = `"FA-2026-06-001"` · `$["confirmed_at"]` = `"2026-06-05T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-61-63-63-65-70-74"`
+
+<a id="cap-write-route-confirm-3d8fb10b-98f4-4c02-a-bf3e9c64b36eb978afe52cbf2cc297d18d08625b3b5b32a76221e33c67e6b6f3--interaction-fff61aff876120a895ce3ac770592f4af8a8ec860c5b93979c055187dcef630c--959ff4b3bb2cb3be41e96b25011f13cb42d5fe8c90e6eca36fd926409cbd46b4"></a>
+
+#### `financial-accounting` / `payment/sale/production/materials/device#accept`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `confirmEquipmentAcceptance` · `POST /equipment-purchase-requests/{equipmentPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/production/materials/device#accept#discover` 提供的当前关系 `ev:confirm-equipment-acceptance` 进入
+- **场景前置** `payment/sale/production/materials/device#order` · `payment/sale/production/materials/device#accept#discover`
+- **资源绑定** `equipmentPurchaseRequestId` 来自 `capture_65_0`
+- **请求示例** `acceptance_reference` = `"SIM-EQP-ACCEPT-001"` · `asset_reference` = `"FA-2026-06-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-acceptances/{equipmentAcceptanceId}`
+- **可读取的响应事实** `$["acceptance_reference"]` = `"SIM-EQP-ACCEPT-001"` · `$["asset_reference"]` = `"FA-2026-06-001"` · `$["confirmed_at"]` = `"2026-06-05T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-61-63-63-65-70-74"`
+
+<a id="cap-write-route-confirm-3d8fb10b-98f4-4c02-a-bf3e9c64b36eb978afe52cbf2cc297d18d08625b3b5b32a76221e33c67e6b6f3--interaction-fff61aff876120a895ce3ac770592f4af8a8ec860c5b93979c055187dcef630c--4779259517d14625033aeb8636fd89f4cdd8060ce2c508e678627e5a4d2a439d"></a>
+
+#### `financial-accounting` / `payment/device#accept`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `confirmEquipmentAcceptance` · `POST /equipment-purchase-requests/{equipmentPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/device#accept#discover` 提供的当前关系 `ev:confirm-equipment-acceptance` 进入
+- **场景前置** `payment/device#order` · `payment/device#accept#discover`
+- **资源绑定** `equipmentPurchaseRequestId` 来自 `capture_74_0`
+- **请求示例** `acceptance_reference` = `"SIM-EQP-ACCEPT-001"` · `asset_reference` = `"FA-2026-06-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-acceptances/{equipmentAcceptanceId}`
+- **可读取的响应事实** `$["acceptance_reference"]` = `"SIM-EQP-ACCEPT-001"` · `$["asset_reference"]` = `"FA-2026-06-001"` · `$["confirmed_at"]` = `"2026-06-05T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-23-61-63-63-65-70-74"`
+
+<a id="cap-write-route-confirm-3d8fb10b-98f4-4c02-a-bf3e9c64b36eb978afe52cbf2cc297d18d08625b3b5b32a76221e33c67e6b6f3--interaction-fff61aff876120a895ce3ac770592f4af8a8ec860c5b93979c055187dcef630c--56a5e9ebd6a576606367c11eac26a5834313e09266db916c1019c30f5d5f531f"></a>
+
+#### `financial-accounting` / `payment/materials/device#accept`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `confirmEquipmentAcceptance` · `POST /equipment-purchase-requests/{equipmentPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/materials/device#accept#discover` 提供的当前关系 `ev:confirm-equipment-acceptance` 进入
+- **场景前置** `payment/materials/device#order` · `payment/materials/device#accept#discover`
+- **资源绑定** `equipmentPurchaseRequestId` 来自 `capture_83_0`
+- **请求示例** `acceptance_reference` = `"SIM-EQP-ACCEPT-001"` · `asset_reference` = `"FA-2026-06-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-acceptances/{equipmentAcceptanceId}`
+- **可读取的响应事实** `$["acceptance_reference"]` = `"SIM-EQP-ACCEPT-001"` · `$["asset_reference"]` = `"FA-2026-06-001"` · `$["confirmed_at"]` = `"2026-06-05T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-61-63-63-65-70-74"`
+
+<a id="cap-write-route-confirm-3d8fb10b-98f4-4c02-a-bf3e9c64b36eb978afe52cbf2cc297d18d08625b3b5b32a76221e33c67e6b6f3--interaction-fff61aff876120a895ce3ac770592f4af8a8ec860c5b93979c055187dcef630c--34bf98fea4a7970b05606ad65c825ec1e1f5f5ce1487f0e45ddee1629254fcb4"></a>
+
+#### `financial-accounting` / `payment/payroll/production/materials/device#accept`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `confirmEquipmentAcceptance` · `POST /equipment-purchase-requests/{equipmentPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/payroll/production/materials/device#accept#discover` 提供的当前关系 `ev:confirm-equipment-acceptance` 进入
+- **场景前置** `payment/payroll/production/materials/device#order` · `payment/payroll/production/materials/device#accept#discover`
+- **资源绑定** `equipmentPurchaseRequestId` 来自 `capture_92_0`
+- **请求示例** `acceptance_reference` = `"SIM-EQP-ACCEPT-001"` · `asset_reference` = `"FA-2026-06-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-acceptances/{equipmentAcceptanceId}`
+- **可读取的响应事实** `$["acceptance_reference"]` = `"SIM-EQP-ACCEPT-001"` · `$["asset_reference"]` = `"FA-2026-06-001"` · `$["confirmed_at"]` = `"2026-06-05T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-61-63-63-65-70-74"`
+
+<a id="cap-write-route-confirm-4e5748e1-6d6e-4cbe-9-34d8447900c5a491881a79dadf0138b544622bb7cbbb857b73ef103a35110366"></a>
+
+## [登记财务核对结果](slices/cap-write-route-confirm-4e5748e1-6d6e-4cbe-9-34d8447900c5a491881a79dadf0138b544622bb7cbbb857b73ef103a35110366.json)
+
+<a id="cap-write-route-confirm-4e5748e1-6d6e-4cbe-9-34d8447900c5a491881a79dadf0138b544622bb7cbbb857b73ef103a35110366--interaction-43951430b73f0e07a23afe7874238cc7d5888721840b4b4d5b8d84f24440b969"></a>
+
+### 财务负责人核对三笔明细并签发《财务核对结果》。
+
+- **角色** `88c64d9b-6323-4fa3-befc-7bcdda574070`
+- **业务前置** `financial-accounting.handoff#handoff` · `payment#credit` · `payment#review` · `financial-accounting.handoff#review#discover`
+- **关联任务** [服务端](tasks.md#implementation-task-66cca706ff2afb2df6f8857e55d971e4e874b613afb92dc8ee6b5514e70f1a16) · [前端对接](tasks.md#implementation-task-19cac682e9bf2092b541c9d026280fe7d24a63232acaddf034a51e5371a7bd8a) · [HTTP 验收](tasks.md#implementation-task-f6d66ae30679537dbb5ea2fb8ea85c208bb0d9bc7f784706e7a6816741ce37d7)
+- **输入责任** `revenue_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `cost_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `collected_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `outstanding_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `profit_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.id` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.revenue_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.cost_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.collected_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.outstanding_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.profit_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.confirmed_at`
+- **失败与恢复** auth.unauthenticated · 停止当前操作
+- **失败与恢复** state.duplicate\_singleton · 停止当前操作
+
+<a id="cap-write-route-confirm-4e5748e1-6d6e-4cbe-9-34d8447900c5a491881a79dadf0138b544622bb7cbbb857b73ef103a35110366--interaction-43951430b73f0e07a23afe7874238cc7d5888721840b4b4d5b8d84f24440b969--0c099fd5b27056c6c77536d19bad91ee9d358f30dbba67844129342a0441b3ed"></a>
+
+#### `financial-accounting.handoff#review`
+
+- **执行角色** `88c64d9b-6323-4fa3-befc-7bcdda574070`
+- **入口操作** `confirmFinancialHandoffResult` · `POST /financial-handoff-requests/{financialHandoffRequestId}/confirmation`
+- **入口资格** 从 `financial-accounting.handoff#review#discover` 提供的当前关系 `ev:confirm-financial-handoff-result` 进入
+- **场景前置** `financial-accounting.handoff#handoff` · `payment#credit` · `payment#review` · `financial-accounting.handoff#review#discover`
+- **资源绑定** `financialHandoffRequestId` 来自 `capture_203_0`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /financial-handoff-results/{financialHandoffResultId}`
+- **可读取的响应事实** `$["collected_fen"]` = `40000000` · `$["confirmed_at"]` = `"2026-07-08T10:05:00+08:00"` · `$["cost_fen"]` = `80000000` · `$["id"]` = `"story-66-69-6e-61-6e-63-69-61-6c-2d-61-63-63-6f-75-6e-74-69-6e-67-2e-68-61-6e-64-6f-66-66-23-72-65-76-69-65-77"` · `$["outstanding_fen"]` = `60000000` · `$["profit_fen"]` = `20000000` · `$["revenue_fen"]` = `100000000` · `$.collected_fen` = `40000000` · `$.cost_fen` = `80000000` · `$.outstanding_fen` = `60000000` · `$.profit_fen` = `20000000` · `$.revenue_fen` = `100000000`
+- **拒绝条件** `HTTP 401` `auth.unauthenticated` · `HTTP 403` `role.forbidden` · `HTTP 422` `input.forbiddenField` `/revenue_fen` · `HTTP 409` `state.conflict`
+
+<a id="cap-write-route-confirm-4e5748e1-6d6e-4cbe-9-34d8447900c5a491881a79dadf0138b544622bb7cbbb857b73ef103a35110366--interaction-43951430b73f0e07a23afe7874238cc7d5888721840b4b4d5b8d84f24440b969--50b8750eb63b21e02f42a29fd11f9de5d885c14766b5322c2e7795b54d0e1510"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `financial-accounting.handoff#review`
+
+- **执行角色** `88c64d9b-6323-4fa3-befc-7bcdda574070`
+- **入口操作** `confirmFinancialHandoffResult` · `POST /financial-handoff-requests/{financialHandoffRequestId}/confirmation`
+- **入口资格** 从 `financial-accounting.handoff#review#discover` 提供的当前关系 `ev:confirm-financial-handoff-result` 进入
+- **场景前置** `financial-accounting.handoff#handoff` · `payment#credit` · `payment#review` · `financial-accounting.handoff#review#discover`
+- **资源绑定** `financialHandoffRequestId` 来自 `financial-accounting.handoff_capture_203_0`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /financial-handoff-results/{financialHandoffResultId}`
+- **可读取的响应事实** `$["collected_fen"]` = `40000000` · `$["confirmed_at"]` = `"2026-07-08T10:05:00+08:00"` · `$["cost_fen"]` = `80000000` · `$["id"]` = `"story-66-69-6e-61-6e-63-69-61-6c-2d-61-63-63-6f-75-6e-74-69-6e-67-2e-68-61-6e-64-6f-66-66-23-72-65-76-69-65-77"` · `$["outstanding_fen"]` = `60000000` · `$["profit_fen"]` = `20000000` · `$["revenue_fen"]` = `100000000` · `$.collected_fen` = `40000000` · `$.cost_fen` = `80000000` · `$.outstanding_fen` = `60000000` · `$.profit_fen` = `20000000` · `$.revenue_fen` = `100000000`
+
+<a id="cap-write-route-confirm-4e5748e1-6d6e-4cbe-9-34d8447900c5a491881a79dadf0138b544622bb7cbbb857b73ef103a35110366--interaction-ba38cd921070ae303d95677723c6f7663ffca9c9801d3c2b515afaf17ea84edd"></a>
+
+### 财务负责人核对三笔明细并签发《财务核对结果》。
+
+- **角色** `88c64d9b-6323-4fa3-befc-7bcdda574070`
+- **业务前置** `financial-accounting.handoff#handoff` · `payment#credit` · `payment#review` · `financial-accounting.handoff#review#discover`
+- **关联任务** [服务端](tasks.md#implementation-task-66cca706ff2afb2df6f8857e55d971e4e874b613afb92dc8ee6b5514e70f1a16) · [前端对接](tasks.md#implementation-task-19cac682e9bf2092b541c9d026280fe7d24a63232acaddf034a51e5371a7bd8a) · [HTTP 验收](tasks.md#implementation-task-f6d66ae30679537dbb5ea2fb8ea85c208bb0d9bc7f784706e7a6816741ce37d7)
+- **输入责任** `revenue_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `cost_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `collected_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `outstanding_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `profit_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.id` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.revenue_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.cost_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.collected_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.outstanding_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.profit_fen` · `4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36.confirmed_at`
+
+<a id="cap-write-route-confirm-4e5748e1-6d6e-4cbe-9-34d8447900c5a491881a79dadf0138b544622bb7cbbb857b73ef103a35110366--interaction-ba38cd921070ae303d95677723c6f7663ffca9c9801d3c2b515afaf17ea84edd--98b145085b3903469392f6c92ed14648aeb4214e3eea3ac212f2da2e195fba7c"></a>
+
+#### `financial-accounting` / `financial-accounting.handoff#review`
+
+- **执行角色** `88c64d9b-6323-4fa3-befc-7bcdda574070`
+- **入口操作** `confirmFinancialHandoffResult` · `POST /financial-handoff-requests/{financialHandoffRequestId}/confirmation`
+- **入口资格** 从 `financial-accounting.handoff#review#discover` 提供的当前关系 `ev:confirm-financial-handoff-result` 进入
+- **场景前置** `financial-accounting.handoff#handoff` · `payment#credit` · `payment#review` · `financial-accounting.handoff#review#discover`
+- **资源绑定** `financialHandoffRequestId` 来自 `capture_203_0`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /financial-handoff-results/{financialHandoffResultId}`
+- **可读取的响应事实** `$["collected_fen"]` = `40000000` · `$["confirmed_at"]` = `"2026-07-08T10:05:00+08:00"` · `$["cost_fen"]` = `80000000` · `$["id"]` = `"story-66-69-6e-61-6e-63-69-61-6c-2d-61-63-63-6f-75-6e-74-69-6e-67-2e-68-61-6e-64-6f-66-66-23-72-65-76-69-65-77"` · `$["outstanding_fen"]` = `60000000` · `$["profit_fen"]` = `20000000` · `$["revenue_fen"]` = `100000000` · `$.collected_fen` = `40000000` · `$.cost_fen` = `80000000` · `$.outstanding_fen` = `60000000` · `$.profit_fen` = `20000000` · `$.revenue_fen` = `100000000`
+
 <a id="cap-write-route-confirm-4f60bc8b-a282-4c2d-8-3f415d9ee123a64ac21e716fbd829832bc7226cd98c80b91dca13cbcc152d333"></a>
 
 ## [登记整批领料确认](slices/cap-write-route-confirm-4f60bc8b-a282-4c2d-8-3f415d9ee123a64ac21e716fbd829832bc7226cd98c80b91dca13cbcc152d333.json)
@@ -8118,7 +9038,7 @@
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `production#issue-request` · `production/materials#receive` · `production/materials#sign` · `production#issue#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-35b43113c4ef9b1d80066b341a860760f7ac48c6df3886d24e3643d762633fe7) · [前端对接](tasks.md#implementation-task-5fe5d23b596a35baaabed8d4600e2987e727036d0210345d527a6d4723ffe6e0) · [HTTP 验收](tasks.md#implementation-task-59dfd1dc2648ed11a590e744cf4d105e54bbbc5e234a55a8ab2660d5fa20567c)
+- **关联任务** [服务端](tasks.md#implementation-task-9543bc79cacffce482ed1790d065135989ae42e44eec3d2dd5769b7a972e29b9) · [前端对接](tasks.md#implementation-task-1ca2654a82a83373cb33854797620ed666536c451f681a4c5dc5304f51c4339f) · [HTTP 验收](tasks.md#implementation-task-f3e4c87ec312fc6753615ccf5c0e62a2f1810a404f6ef7992568af205248856d)
 - **输入责任** `issued_batches` · `user` · `int` · 必填
 - **输入责任** `remaining_material_batches` · `service` · `int` · 禁填 · derived
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -8176,13 +9096,189 @@
 - **详情读取** `GET /task-material-issues/{taskMaterialIssueId}`
 - **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-09T09:00:00+08:00"` · `$["id"]` = `"story-70-72-6f-64-75-63-74-69-6f-6e-23-69-73-73-75-65"` · `$["issued_batches"]` = `1` · `$["material_fen"]` = `60000000` · `$["received_batches"]` = `1` · `$["remaining_material_batches"]` = `0` · `$["stock_batch_id"]` = `"materials-2026-06"` · `$.material_fen` = `60000000` · `$.remaining_material_batches` = `0` · `$.stock_batch_id` = `"materials-2026-06"`
 
+<a id="cap-write-route-confirm-4f60bc8b-a282-4c2d-8-3f415d9ee123a64ac21e716fbd829832bc7226cd98c80b91dca13cbcc152d333--interaction-370eeff7bbb391babbab61282122ef09640cf8ed7c8830609f1dc1e6361fb9ca"></a>
+
+### 生产部门凭《原料验收入库确认》领用整批原料。
+
+- **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **业务前置** `payment/sale/payroll/production/materials#materials`
+- **关联任务** [服务端](tasks.md#implementation-task-9543bc79cacffce482ed1790d065135989ae42e44eec3d2dd5769b7a972e29b9) · [前端对接](tasks.md#implementation-task-1ca2654a82a83373cb33854797620ed666536c451f681a4c5dc5304f51c4339f) · [HTTP 验收](tasks.md#implementation-task-f3e4c87ec312fc6753615ccf5c0e62a2f1810a404f6ef7992568af205248856d)
+- **输入责任** `issued_batches` · `user` · `int` · 必填
+- **输入责任** `remaining_material_batches` · `service` · `int` · 禁填 · derived
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **输入责任** `stock_batch_id` · `service` · `id` · 禁填 · service-value
+- **输入责任** `material_fen` · `service` · `int` · 禁填 · service-value
+- **输入责任** `received_batches` · `service` · `int` · 禁填 · service-value
+- **成功结果** `4f60bc8b-a282-4c2d-837f-4ade3f168e31` · `4f60bc8b-a282-4c2d-837f-4ade3f168e31.id` · `4f60bc8b-a282-4c2d-837f-4ade3f168e31.stock_batch_id` · `4f60bc8b-a282-4c2d-837f-4ade3f168e31.issued_batches` · `4f60bc8b-a282-4c2d-837f-4ade3f168e31.material_fen` · `4f60bc8b-a282-4c2d-837f-4ade3f168e31.confirmed_at` · `4f60bc8b-a282-4c2d-837f-4ade3f168e31.received_batches` · `4f60bc8b-a282-4c2d-837f-4ade3f168e31.remaining_material_batches`
+
+<a id="cap-write-route-confirm-4f60bc8b-a282-4c2d-8-3f415d9ee123a64ac21e716fbd829832bc7226cd98c80b91dca13cbcc152d333--interaction-370eeff7bbb391babbab61282122ef09640cf8ed7c8830609f1dc1e6361fb9ca--d49ad4c2b4b854ec74084e8e9a4e7e86c3fceae5dbff5448c6759ccf20059d36"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll/production#issue`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `confirmTaskMaterialIssue` · `POST /task-material-requests/{taskMaterialRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production#issue#discover` 提供的当前关系 `ev:confirm-task-material-issue` 进入
+- **场景前置** `payment/sale/payroll/production#issue-request` · `payment/sale/payroll/production/materials#receive` · `payment/sale/payroll/production/materials#sign` · `payment/sale/payroll/production/materials#materials` · `payment/sale/payroll/production#issue#discover`
+- **资源绑定** `taskMaterialRequestId` 来自 `capture_125_0`
+- **请求示例** `issued_batches` = `1`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **响应中不可用的关系** `ev:request-task-finish-request`
+- **详情读取** `GET /task-material-issues/{taskMaterialIssueId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-09T09:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-69-73-73-75-65"` · `$["issued_batches"]` = `1` · `$["material_fen"]` = `60000000` · `$["received_batches"]` = `1` · `$["remaining_material_batches"]` = `0` · `$["stock_batch_id"]` = `"materials-2026-06"` · `$.material_fen` = `60000000` · `$.remaining_material_batches` = `0` · `$.stock_batch_id` = `"materials-2026-06"`
+
+<a id="cap-write-route-confirm-4f60bc8b-a282-4c2d-8-3f415d9ee123a64ac21e716fbd829832bc7226cd98c80b91dca13cbcc152d333--interaction-370eeff7bbb391babbab61282122ef09640cf8ed7c8830609f1dc1e6361fb9ca--8ccdc107b7700f9ecfba52ac926e3feef2c265e250e98b0b03d667f79d642ac4"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/production#issue`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `confirmTaskMaterialIssue` · `POST /task-material-requests/{taskMaterialRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/production#issue#discover` 提供的当前关系 `ev:confirm-task-material-issue` 进入
+- **场景前置** `payment/sale/production#issue-request` · `payment/sale/production/materials#receive` · `payment/sale/production/materials#sign` · `payment/sale/payroll/production/materials#materials` · `payment/sale/production#issue#discover`
+- **资源绑定** `taskMaterialRequestId` 来自 `capture_144_0`
+- **请求示例** `issued_batches` = `1`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **响应中不可用的关系** `ev:request-task-finish-request`
+- **详情读取** `GET /task-material-issues/{taskMaterialIssueId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-09T09:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-69-73-73-75-65"` · `$["issued_batches"]` = `1` · `$["material_fen"]` = `60000000` · `$["received_batches"]` = `1` · `$["remaining_material_batches"]` = `0` · `$["stock_batch_id"]` = `"materials-2026-06"` · `$.material_fen` = `60000000` · `$.remaining_material_batches` = `0` · `$.stock_batch_id` = `"materials-2026-06"`
+
+<a id="cap-write-route-confirm-4f60bc8b-a282-4c2d-8-3f415d9ee123a64ac21e716fbd829832bc7226cd98c80b91dca13cbcc152d333--interaction-370eeff7bbb391babbab61282122ef09640cf8ed7c8830609f1dc1e6361fb9ca--b38df99e8297969ab0785bad946a56cb5c8bc5e541bbd4ddad5f996e75d78569"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll/production#issue`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `confirmTaskMaterialIssue` · `POST /task-material-requests/{taskMaterialRequestId}/confirmation`
+- **入口资格** 从 `payment/payroll/production#issue#discover` 提供的当前关系 `ev:confirm-task-material-issue` 进入
+- **场景前置** `payment/payroll/production#issue-request` · `payment/payroll/production/materials#receive` · `payment/payroll/production/materials#sign` · `payment/sale/payroll/production/materials#materials` · `payment/payroll/production#issue#discover`
+- **资源绑定** `taskMaterialRequestId` 来自 `capture_163_0`
+- **请求示例** `issued_batches` = `1`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **响应中不可用的关系** `ev:request-task-finish-request`
+- **详情读取** `GET /task-material-issues/{taskMaterialIssueId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-09T09:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-69-73-73-75-65"` · `$["issued_batches"]` = `1` · `$["material_fen"]` = `60000000` · `$["received_batches"]` = `1` · `$["remaining_material_batches"]` = `0` · `$["stock_batch_id"]` = `"materials-2026-06"` · `$.material_fen` = `60000000` · `$.remaining_material_batches` = `0` · `$.stock_batch_id` = `"materials-2026-06"`
+
+<a id="cap-write-route-confirm-4f60bc8b-a282-4c2d-8-3f415d9ee123a64ac21e716fbd829832bc7226cd98c80b91dca13cbcc152d333--interaction-370eeff7bbb391babbab61282122ef09640cf8ed7c8830609f1dc1e6361fb9ca--d6234552f8ff9d77f07ace8b30bc57f33a4036126c8f7464321f24086136ff8e"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll/production#issue`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `confirmTaskMaterialIssue` · `POST /task-material-requests/{taskMaterialRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production#issue#discover` 提供的当前关系 `ev:confirm-task-material-issue` 进入
+- **场景前置** `payment/sale/payroll/production#issue-request` · `payment/sale/payroll/production/materials#receive` · `payment/sale/payroll/production/materials#sign` · `payment/sale/payroll/production/materials#materials` · `payment/sale/payroll/production#issue#discover`
+- **资源绑定** `taskMaterialRequestId` 来自 `financial-accounting.handoff_capture_125_0`
+- **请求示例** `issued_batches` = `1`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **响应中不可用的关系** `ev:request-task-finish-request`
+- **详情读取** `GET /task-material-issues/{taskMaterialIssueId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-09T09:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-69-73-73-75-65"` · `$["issued_batches"]` = `1` · `$["material_fen"]` = `60000000` · `$["received_batches"]` = `1` · `$["remaining_material_batches"]` = `0` · `$["stock_batch_id"]` = `"materials-2026-06"` · `$.material_fen` = `60000000` · `$.remaining_material_batches` = `0` · `$.stock_batch_id` = `"materials-2026-06"`
+
+<a id="cap-write-route-confirm-4f60bc8b-a282-4c2d-8-3f415d9ee123a64ac21e716fbd829832bc7226cd98c80b91dca13cbcc152d333--interaction-370eeff7bbb391babbab61282122ef09640cf8ed7c8830609f1dc1e6361fb9ca--73cde5e324e91af06c3c664fc5e70118fc6f366d961d8d25260de9dfd35eb77e"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/production#issue`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `confirmTaskMaterialIssue` · `POST /task-material-requests/{taskMaterialRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/production#issue#discover` 提供的当前关系 `ev:confirm-task-material-issue` 进入
+- **场景前置** `payment/sale/production#issue-request` · `payment/sale/production/materials#receive` · `payment/sale/production/materials#sign` · `payment/sale/payroll/production/materials#materials` · `payment/sale/production#issue#discover`
+- **资源绑定** `taskMaterialRequestId` 来自 `financial-accounting.handoff_capture_144_0`
+- **请求示例** `issued_batches` = `1`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **响应中不可用的关系** `ev:request-task-finish-request`
+- **详情读取** `GET /task-material-issues/{taskMaterialIssueId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-09T09:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-69-73-73-75-65"` · `$["issued_batches"]` = `1` · `$["material_fen"]` = `60000000` · `$["received_batches"]` = `1` · `$["remaining_material_batches"]` = `0` · `$["stock_batch_id"]` = `"materials-2026-06"` · `$.material_fen` = `60000000` · `$.remaining_material_batches` = `0` · `$.stock_batch_id` = `"materials-2026-06"`
+
+<a id="cap-write-route-confirm-4f60bc8b-a282-4c2d-8-3f415d9ee123a64ac21e716fbd829832bc7226cd98c80b91dca13cbcc152d333--interaction-370eeff7bbb391babbab61282122ef09640cf8ed7c8830609f1dc1e6361fb9ca--0fbddee8652dcc64aca8f584671cc278699b0889b33fdd17e7f3edf4f8f2f919"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll/production#issue`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `confirmTaskMaterialIssue` · `POST /task-material-requests/{taskMaterialRequestId}/confirmation`
+- **入口资格** 从 `payment/payroll/production#issue#discover` 提供的当前关系 `ev:confirm-task-material-issue` 进入
+- **场景前置** `payment/payroll/production#issue-request` · `payment/payroll/production/materials#receive` · `payment/payroll/production/materials#sign` · `payment/sale/payroll/production/materials#materials` · `payment/payroll/production#issue#discover`
+- **资源绑定** `taskMaterialRequestId` 来自 `financial-accounting.handoff_capture_163_0`
+- **请求示例** `issued_batches` = `1`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **响应中不可用的关系** `ev:request-task-finish-request`
+- **详情读取** `GET /task-material-issues/{taskMaterialIssueId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-09T09:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-69-73-73-75-65"` · `$["issued_batches"]` = `1` · `$["material_fen"]` = `60000000` · `$["received_batches"]` = `1` · `$["remaining_material_batches"]` = `0` · `$["stock_batch_id"]` = `"materials-2026-06"` · `$.material_fen` = `60000000` · `$.remaining_material_batches` = `0` · `$.stock_batch_id` = `"materials-2026-06"`
+
+<a id="cap-write-route-confirm-4f60bc8b-a282-4c2d-8-3f415d9ee123a64ac21e716fbd829832bc7226cd98c80b91dca13cbcc152d333--interaction-4ce367ee2f7e4a8a7f3651b540af46122d58a07260618552f00ac9b3e0c6599a"></a>
+
+### 生产部门凭《原料验收入库确认》领用整批原料。
+
+- **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **业务前置** `payment/sale/payroll/production/materials#materials`
+- **关联任务** [服务端](tasks.md#implementation-task-9543bc79cacffce482ed1790d065135989ae42e44eec3d2dd5769b7a972e29b9) · [前端对接](tasks.md#implementation-task-1ca2654a82a83373cb33854797620ed666536c451f681a4c5dc5304f51c4339f) · [HTTP 验收](tasks.md#implementation-task-f3e4c87ec312fc6753615ccf5c0e62a2f1810a404f6ef7992568af205248856d)
+- **输入责任** `issued_batches` · `user` · `int` · 必填
+- **输入责任** `remaining_material_batches` · `service` · `int` · 禁填 · derived
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **输入责任** `stock_batch_id` · `service` · `id` · 禁填 · service-value
+- **输入责任** `material_fen` · `service` · `int` · 禁填 · service-value
+- **输入责任** `received_batches` · `service` · `int` · 禁填 · service-value
+- **成功结果** `4f60bc8b-a282-4c2d-837f-4ade3f168e31` · `4f60bc8b-a282-4c2d-837f-4ade3f168e31.id` · `4f60bc8b-a282-4c2d-837f-4ade3f168e31.stock_batch_id` · `4f60bc8b-a282-4c2d-837f-4ade3f168e31.issued_batches` · `4f60bc8b-a282-4c2d-837f-4ade3f168e31.material_fen` · `4f60bc8b-a282-4c2d-837f-4ade3f168e31.confirmed_at` · `4f60bc8b-a282-4c2d-837f-4ade3f168e31.received_batches` · `4f60bc8b-a282-4c2d-837f-4ade3f168e31.remaining_material_batches`
+
+<a id="cap-write-route-confirm-4f60bc8b-a282-4c2d-8-3f415d9ee123a64ac21e716fbd829832bc7226cd98c80b91dca13cbcc152d333--interaction-4ce367ee2f7e4a8a7f3651b540af46122d58a07260618552f00ac9b3e0c6599a--2a90c06935f1478bf7d73a4b7139e45a6cdaebf17acbd686a6ac921824bc3d9b"></a>
+
+#### `financial-accounting` / `payment/sale/payroll/production#issue`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `confirmTaskMaterialIssue` · `POST /task-material-requests/{taskMaterialRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production#issue#discover` 提供的当前关系 `ev:confirm-task-material-issue` 进入
+- **场景前置** `payment/sale/payroll/production#issue-request` · `payment/sale/payroll/production/materials#receive` · `payment/sale/payroll/production/materials#sign` · `payment/sale/payroll/production/materials#materials` · `payment/sale/payroll/production#issue#discover`
+- **资源绑定** `taskMaterialRequestId` 来自 `capture_125_0`
+- **请求示例** `issued_batches` = `1`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **响应中不可用的关系** `ev:request-task-finish-request`
+- **详情读取** `GET /task-material-issues/{taskMaterialIssueId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-09T09:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-69-73-73-75-65"` · `$["issued_batches"]` = `1` · `$["material_fen"]` = `60000000` · `$["received_batches"]` = `1` · `$["remaining_material_batches"]` = `0` · `$["stock_batch_id"]` = `"materials-2026-06"` · `$.material_fen` = `60000000` · `$.remaining_material_batches` = `0` · `$.stock_batch_id` = `"materials-2026-06"`
+
+<a id="cap-write-route-confirm-4f60bc8b-a282-4c2d-8-3f415d9ee123a64ac21e716fbd829832bc7226cd98c80b91dca13cbcc152d333--interaction-4ce367ee2f7e4a8a7f3651b540af46122d58a07260618552f00ac9b3e0c6599a--df73184f01c8d1a4613a21699af860ffca36e1cc1695b19fbdb67064e04727d4"></a>
+
+#### `financial-accounting` / `payment/sale/production#issue`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `confirmTaskMaterialIssue` · `POST /task-material-requests/{taskMaterialRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/production#issue#discover` 提供的当前关系 `ev:confirm-task-material-issue` 进入
+- **场景前置** `payment/sale/production#issue-request` · `payment/sale/production/materials#receive` · `payment/sale/production/materials#sign` · `payment/sale/payroll/production/materials#materials` · `payment/sale/production#issue#discover`
+- **资源绑定** `taskMaterialRequestId` 来自 `capture_144_0`
+- **请求示例** `issued_batches` = `1`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **响应中不可用的关系** `ev:request-task-finish-request`
+- **详情读取** `GET /task-material-issues/{taskMaterialIssueId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-09T09:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-69-73-73-75-65"` · `$["issued_batches"]` = `1` · `$["material_fen"]` = `60000000` · `$["received_batches"]` = `1` · `$["remaining_material_batches"]` = `0` · `$["stock_batch_id"]` = `"materials-2026-06"` · `$.material_fen` = `60000000` · `$.remaining_material_batches` = `0` · `$.stock_batch_id` = `"materials-2026-06"`
+
+<a id="cap-write-route-confirm-4f60bc8b-a282-4c2d-8-3f415d9ee123a64ac21e716fbd829832bc7226cd98c80b91dca13cbcc152d333--interaction-4ce367ee2f7e4a8a7f3651b540af46122d58a07260618552f00ac9b3e0c6599a--209d2ebd9a73082e266204dba6312906ecb9534e846066d92ac4758001470b55"></a>
+
+#### `financial-accounting` / `payment/payroll/production#issue`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `confirmTaskMaterialIssue` · `POST /task-material-requests/{taskMaterialRequestId}/confirmation`
+- **入口资格** 从 `payment/payroll/production#issue#discover` 提供的当前关系 `ev:confirm-task-material-issue` 进入
+- **场景前置** `payment/payroll/production#issue-request` · `payment/payroll/production/materials#receive` · `payment/payroll/production/materials#sign` · `payment/sale/payroll/production/materials#materials` · `payment/payroll/production#issue#discover`
+- **资源绑定** `taskMaterialRequestId` 来自 `capture_163_0`
+- **请求示例** `issued_batches` = `1`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **响应中不可用的关系** `ev:request-task-finish-request`
+- **详情读取** `GET /task-material-issues/{taskMaterialIssueId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-09T09:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-69-73-73-75-65"` · `$["issued_batches"]` = `1` · `$["material_fen"]` = `60000000` · `$["received_batches"]` = `1` · `$["remaining_material_batches"]` = `0` · `$["stock_batch_id"]` = `"materials-2026-06"` · `$.material_fen` = `60000000` · `$.remaining_material_batches` = `0` · `$.stock_batch_id` = `"materials-2026-06"`
+
 <a id="cap-write-route-confirm-4f60bc8b-a282-4c2d-8-3f415d9ee123a64ac21e716fbd829832bc7226cd98c80b91dca13cbcc152d333--interaction-66124eb4789507d763f2aaed0c2db977ca6da326dc70c916bdd33a9ecaf8f5db"></a>
 
 ### 生产部门凭《原料验收入库确认》领用整批原料。
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `sale/payroll/production/materials#materials`
-- **关联任务** [服务端](tasks.md#implementation-task-35b43113c4ef9b1d80066b341a860760f7ac48c6df3886d24e3643d762633fe7) · [前端对接](tasks.md#implementation-task-5fe5d23b596a35baaabed8d4600e2987e727036d0210345d527a6d4723ffe6e0) · [HTTP 验收](tasks.md#implementation-task-59dfd1dc2648ed11a590e744cf4d105e54bbbc5e234a55a8ab2660d5fa20567c)
+- **关联任务** [服务端](tasks.md#implementation-task-9543bc79cacffce482ed1790d065135989ae42e44eec3d2dd5769b7a972e29b9) · [前端对接](tasks.md#implementation-task-1ca2654a82a83373cb33854797620ed666536c451f681a4c5dc5304f51c4339f) · [HTTP 验收](tasks.md#implementation-task-f3e4c87ec312fc6753615ccf5c0e62a2f1810a404f6ef7992568af205248856d)
 - **输入责任** `issued_batches` · `user` · `int` · 必填
 - **输入责任** `remaining_material_batches` · `service` · `int` · 禁填 · derived
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -8710,7 +9806,7 @@
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `production-task-agreement.batch#issue-request` · `materials#receive` · `materials#sign` · `materials#materials` · `production-task-agreement.batch#issue#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-35b43113c4ef9b1d80066b341a860760f7ac48c6df3886d24e3643d762633fe7) · [前端对接](tasks.md#implementation-task-5fe5d23b596a35baaabed8d4600e2987e727036d0210345d527a6d4723ffe6e0) · [HTTP 验收](tasks.md#implementation-task-59dfd1dc2648ed11a590e744cf4d105e54bbbc5e234a55a8ab2660d5fa20567c)
+- **关联任务** [服务端](tasks.md#implementation-task-9543bc79cacffce482ed1790d065135989ae42e44eec3d2dd5769b7a972e29b9) · [前端对接](tasks.md#implementation-task-1ca2654a82a83373cb33854797620ed666536c451f681a4c5dc5304f51c4339f) · [HTTP 验收](tasks.md#implementation-task-f3e4c87ec312fc6753615ccf5c0e62a2f1810a404f6ef7992568af205248856d)
 - **输入责任** `issued_batches` · `user` · `int` · 必填
 - **输入责任** `remaining_material_batches` · `service` · `int` · 禁填 · derived
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -8763,7 +9859,7 @@
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `payroll/production#issue-request` · `payroll/production/materials#receive` · `payroll/production/materials#sign` · `payroll/production#issue#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-35b43113c4ef9b1d80066b341a860760f7ac48c6df3886d24e3643d762633fe7) · [前端对接](tasks.md#implementation-task-5fe5d23b596a35baaabed8d4600e2987e727036d0210345d527a6d4723ffe6e0) · [HTTP 验收](tasks.md#implementation-task-59dfd1dc2648ed11a590e744cf4d105e54bbbc5e234a55a8ab2660d5fa20567c)
+- **关联任务** [服务端](tasks.md#implementation-task-9543bc79cacffce482ed1790d065135989ae42e44eec3d2dd5769b7a972e29b9) · [前端对接](tasks.md#implementation-task-1ca2654a82a83373cb33854797620ed666536c451f681a4c5dc5304f51c4339f) · [HTTP 验收](tasks.md#implementation-task-f3e4c87ec312fc6753615ccf5c0e62a2f1810a404f6ef7992568af205248856d)
 - **输入责任** `issued_batches` · `user` · `int` · 必填
 - **输入责任** `remaining_material_batches` · `service` · `int` · 禁填 · derived
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -9051,7 +10147,7 @@
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `production#issue-request` · `production/materials#receive` · `production/materials#sign` · `production/materials#materials` · `production#issue#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-35b43113c4ef9b1d80066b341a860760f7ac48c6df3886d24e3643d762633fe7) · [前端对接](tasks.md#implementation-task-5fe5d23b596a35baaabed8d4600e2987e727036d0210345d527a6d4723ffe6e0) · [HTTP 验收](tasks.md#implementation-task-59dfd1dc2648ed11a590e744cf4d105e54bbbc5e234a55a8ab2660d5fa20567c)
+- **关联任务** [服务端](tasks.md#implementation-task-9543bc79cacffce482ed1790d065135989ae42e44eec3d2dd5769b7a972e29b9) · [前端对接](tasks.md#implementation-task-1ca2654a82a83373cb33854797620ed666536c451f681a4c5dc5304f51c4339f) · [HTTP 验收](tasks.md#implementation-task-f3e4c87ec312fc6753615ccf5c0e62a2f1810a404f6ef7992568af205248856d)
 - **输入责任** `issued_batches` · `user` · `int` · 必填
 - **输入责任** `remaining_material_batches` · `service` · `int` · 禁填 · derived
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -9083,7 +10179,7 @@
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `payroll/production#issue-request` · `payroll/production/materials#receive` · `payroll/production/materials#sign` · `payroll/production/materials#materials` · `payroll/production#issue#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-35b43113c4ef9b1d80066b341a860760f7ac48c6df3886d24e3643d762633fe7) · [前端对接](tasks.md#implementation-task-5fe5d23b596a35baaabed8d4600e2987e727036d0210345d527a6d4723ffe6e0) · [HTTP 验收](tasks.md#implementation-task-59dfd1dc2648ed11a590e744cf4d105e54bbbc5e234a55a8ab2660d5fa20567c)
+- **关联任务** [服务端](tasks.md#implementation-task-9543bc79cacffce482ed1790d065135989ae42e44eec3d2dd5769b7a972e29b9) · [前端对接](tasks.md#implementation-task-1ca2654a82a83373cb33854797620ed666536c451f681a4c5dc5304f51c4339f) · [HTTP 验收](tasks.md#implementation-task-f3e4c87ec312fc6753615ccf5c0e62a2f1810a404f6ef7992568af205248856d)
 - **输入责任** `issued_batches` · `user` · `int` · 必填
 - **输入责任** `remaining_material_batches` · `service` · `int` · 禁填 · derived
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -9147,7 +10243,7 @@
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `production#issue-request` · `production/materials#receive` · `production/materials#sign` · `payroll/production/materials#materials` · `production#issue#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-35b43113c4ef9b1d80066b341a860760f7ac48c6df3886d24e3643d762633fe7) · [前端对接](tasks.md#implementation-task-5fe5d23b596a35baaabed8d4600e2987e727036d0210345d527a6d4723ffe6e0) · [HTTP 验收](tasks.md#implementation-task-59dfd1dc2648ed11a590e744cf4d105e54bbbc5e234a55a8ab2660d5fa20567c)
+- **关联任务** [服务端](tasks.md#implementation-task-9543bc79cacffce482ed1790d065135989ae42e44eec3d2dd5769b7a972e29b9) · [前端对接](tasks.md#implementation-task-1ca2654a82a83373cb33854797620ed666536c451f681a4c5dc5304f51c4339f) · [HTTP 验收](tasks.md#implementation-task-f3e4c87ec312fc6753615ccf5c0e62a2f1810a404f6ef7992568af205248856d)
 - **输入责任** `issued_batches` · `user` · `int` · 必填
 - **输入责任** `remaining_material_batches` · `service` · `int` · 禁填 · derived
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -9215,7 +10311,7 @@
 
 - **角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
 - **业务前置** `materials#order` · `materials#receive#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-8c96ec92ac9da9060b99dc3e1271d624a2e3b7e2c5392a5f4ec11901388c93a8) · [前端对接](tasks.md#implementation-task-e2f0339e72e011c5308b24d41237825930b73937d988a0146615917789c891df) · [HTTP 验收](tasks.md#implementation-task-6f9797b2059164da8ce17899ece299a347138418a59ba09088ac62ee7764444b)
+- **关联任务** [服务端](tasks.md#implementation-task-036eea572152da6186df1b2811d40937ab6f83657d18daf2e902496c3c1faadf) · [前端对接](tasks.md#implementation-task-56ae8107882951a9eb19306ff4b4492cf3fe5570d1a3cc1902de7a045c0b0d90) · [HTTP 验收](tasks.md#implementation-task-5691cf21c061cf15b5a81840ce75692a7fe6b165d8ec415396a1f4d1443c8625)
 - **输入责任** `warehouse_receipt_reference` · `user` · `string` · 必填
 - **输入责任** `received_batches` · `user` · `int` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -9497,7 +10593,7 @@
 ### 供应商凭采购方入库单确认本批原料已入库。
 
 - **角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
-- **关联任务** [服务端](tasks.md#implementation-task-8c96ec92ac9da9060b99dc3e1271d624a2e3b7e2c5392a5f4ec11901388c93a8) · [前端对接](tasks.md#implementation-task-e2f0339e72e011c5308b24d41237825930b73937d988a0146615917789c891df) · [HTTP 验收](tasks.md#implementation-task-6f9797b2059164da8ce17899ece299a347138418a59ba09088ac62ee7764444b)
+- **关联任务** [服务端](tasks.md#implementation-task-036eea572152da6186df1b2811d40937ab6f83657d18daf2e902496c3c1faadf) · [前端对接](tasks.md#implementation-task-56ae8107882951a9eb19306ff4b4492cf3fe5570d1a3cc1902de7a045c0b0d90) · [HTTP 验收](tasks.md#implementation-task-5691cf21c061cf15b5a81840ce75692a7fe6b165d8ec415396a1f4d1443c8625)
 - **输入责任** `warehouse_receipt_reference` · `user` · `string` · 必填
 - **输入责任** `received_batches` · `user` · `int` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -9990,7 +11086,7 @@
 
 - **角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
 - **业务前置** `materials-procurement.credit-purchase#order` · `materials-procurement.credit-purchase#receive#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-8c96ec92ac9da9060b99dc3e1271d624a2e3b7e2c5392a5f4ec11901388c93a8) · [前端对接](tasks.md#implementation-task-e2f0339e72e011c5308b24d41237825930b73937d988a0146615917789c891df) · [HTTP 验收](tasks.md#implementation-task-6f9797b2059164da8ce17899ece299a347138418a59ba09088ac62ee7764444b)
+- **关联任务** [服务端](tasks.md#implementation-task-036eea572152da6186df1b2811d40937ab6f83657d18daf2e902496c3c1faadf) · [前端对接](tasks.md#implementation-task-56ae8107882951a9eb19306ff4b4492cf3fe5570d1a3cc1902de7a045c0b0d90) · [HTTP 验收](tasks.md#implementation-task-5691cf21c061cf15b5a81840ce75692a7fe6b165d8ec415396a1f4d1443c8625)
 - **输入责任** `warehouse_receipt_reference` · `user` · `string` · 必填
 - **输入责任** `received_batches` · `user` · `int` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -10052,7 +11148,7 @@
 
 - **角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
 - **业务前置** `payroll/production/materials#order` · `payroll/production/materials#receive#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-8c96ec92ac9da9060b99dc3e1271d624a2e3b7e2c5392a5f4ec11901388c93a8) · [前端对接](tasks.md#implementation-task-e2f0339e72e011c5308b24d41237825930b73937d988a0146615917789c891df) · [HTTP 验收](tasks.md#implementation-task-6f9797b2059164da8ce17899ece299a347138418a59ba09088ac62ee7764444b)
+- **关联任务** [服务端](tasks.md#implementation-task-036eea572152da6186df1b2811d40937ab6f83657d18daf2e902496c3c1faadf) · [前端对接](tasks.md#implementation-task-56ae8107882951a9eb19306ff4b4492cf3fe5570d1a3cc1902de7a045c0b0d90) · [HTTP 验收](tasks.md#implementation-task-5691cf21c061cf15b5a81840ce75692a7fe6b165d8ec415396a1f4d1443c8625)
 - **输入责任** `warehouse_receipt_reference` · `user` · `string` · 必填
 - **输入责任** `received_batches` · `user` · `int` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -10110,7 +11206,7 @@
 
 - **角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
 - **业务前置** `production/materials#order` · `production/materials#receive#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-8c96ec92ac9da9060b99dc3e1271d624a2e3b7e2c5392a5f4ec11901388c93a8) · [前端对接](tasks.md#implementation-task-e2f0339e72e011c5308b24d41237825930b73937d988a0146615917789c891df) · [HTTP 验收](tasks.md#implementation-task-6f9797b2059164da8ce17899ece299a347138418a59ba09088ac62ee7764444b)
+- **关联任务** [服务端](tasks.md#implementation-task-036eea572152da6186df1b2811d40937ab6f83657d18daf2e902496c3c1faadf) · [前端对接](tasks.md#implementation-task-56ae8107882951a9eb19306ff4b4492cf3fe5570d1a3cc1902de7a045c0b0d90) · [HTTP 验收](tasks.md#implementation-task-5691cf21c061cf15b5a81840ce75692a7fe6b165d8ec415396a1f4d1443c8625)
 - **输入责任** `warehouse_receipt_reference` · `user` · `string` · 必填
 - **输入责任** `received_batches` · `user` · `int` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -10132,13 +11228,145 @@
 - **详情读取** `GET /materials-receipts/{materialsReceiptId}`
 - **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-08T10:00:00+08:00"` · `$["id"]` = `"story-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-72-65-63-65-69-76-65"` · `$["received_batches"]` = `1` · `$["warehouse_receipt_reference"]` = `"SIM-MAT-IN-001"`
 
+<a id="cap-write-route-confirm-58fb574a-7a13-4116-9-5eb631e81128dd5e32ac4c158d71134add008716cbd226a1040b1c2e8125e20b--interaction-c54f78fca20aae426e7c5d4428f070bc7ea8f5a429827ecba39c6c1e17c6384e"></a>
+
+### 供应商凭采购方入库单确认本批原料已入库。
+
+- **角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **关联任务** [服务端](tasks.md#implementation-task-036eea572152da6186df1b2811d40937ab6f83657d18daf2e902496c3c1faadf) · [前端对接](tasks.md#implementation-task-56ae8107882951a9eb19306ff4b4492cf3fe5570d1a3cc1902de7a045c0b0d90) · [HTTP 验收](tasks.md#implementation-task-5691cf21c061cf15b5a81840ce75692a7fe6b165d8ec415396a1f4d1443c8625)
+- **输入责任** `warehouse_receipt_reference` · `user` · `string` · 必填
+- **输入责任** `received_batches` · `user` · `int` · 必填
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `58fb574a-7a13-4116-9740-e6ce79655c38` · `58fb574a-7a13-4116-9740-e6ce79655c38.id` · `58fb574a-7a13-4116-9740-e6ce79655c38.confirmed_at` · `58fb574a-7a13-4116-9740-e6ce79655c38.warehouse_receipt_reference` · `58fb574a-7a13-4116-9740-e6ce79655c38.received_batches`
+
+<a id="cap-write-route-confirm-58fb574a-7a13-4116-9-5eb631e81128dd5e32ac4c158d71134add008716cbd226a1040b1c2e8125e20b--interaction-c54f78fca20aae426e7c5d4428f070bc7ea8f5a429827ecba39c6c1e17c6384e--ba72c8a8bf9ab8b312610876f6d57bd4d15d565f12d7749ae75e73f63ae8dfd5"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll/production/materials#receive`
+
+- **执行角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **入口操作** `confirmMaterialsReceipt` · `POST /materials-purchase-requests/{materialsPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production/materials#receive#discover` 提供的当前关系 `ev:confirm-materials-receipt` 进入
+- **场景前置** `payment/sale/payroll/production/materials#order` · `payment/sale/payroll/production/materials#receive#discover`
+- **资源绑定** `materialsPurchaseRequestId` 来自 `capture_101_0`
+- **请求示例** `received_batches` = `1` · `warehouse_receipt_reference` = `"SIM-MAT-IN-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-materials-payable`
+- **详情读取** `GET /materials-receipts/{materialsReceiptId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-08T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-72-65-63-65-69-76-65"` · `$["received_batches"]` = `1` · `$["warehouse_receipt_reference"]` = `"SIM-MAT-IN-001"`
+
+<a id="cap-write-route-confirm-58fb574a-7a13-4116-9-5eb631e81128dd5e32ac4c158d71134add008716cbd226a1040b1c2e8125e20b--interaction-c54f78fca20aae426e7c5d4428f070bc7ea8f5a429827ecba39c6c1e17c6384e--dd06c8de17c337f38714d69ef0f3a5594de17c9a2455fd93469e860cb4b80609"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/production/materials#receive`
+
+- **执行角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **入口操作** `confirmMaterialsReceipt` · `POST /materials-purchase-requests/{materialsPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/production/materials#receive#discover` 提供的当前关系 `ev:confirm-materials-receipt` 进入
+- **场景前置** `payment/sale/production/materials#order` · `payment/sale/production/materials#receive#discover`
+- **资源绑定** `materialsPurchaseRequestId` 来自 `capture_107_0`
+- **请求示例** `received_batches` = `1` · `warehouse_receipt_reference` = `"SIM-MAT-IN-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-materials-payable`
+- **详情读取** `GET /materials-receipts/{materialsReceiptId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-08T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-72-65-63-65-69-76-65"` · `$["received_batches"]` = `1` · `$["warehouse_receipt_reference"]` = `"SIM-MAT-IN-001"`
+
+<a id="cap-write-route-confirm-58fb574a-7a13-4116-9-5eb631e81128dd5e32ac4c158d71134add008716cbd226a1040b1c2e8125e20b--interaction-c54f78fca20aae426e7c5d4428f070bc7ea8f5a429827ecba39c6c1e17c6384e--c94b2dcded6ed398a66b6688496bb94fd6c063c70d03ca03f580c99cfa24a59c"></a>
+
+#### `financial-accounting.handoff` / `payment/materials#receive`
+
+- **执行角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **入口操作** `confirmMaterialsReceipt` · `POST /materials-purchase-requests/{materialsPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/materials#receive#discover` 提供的当前关系 `ev:confirm-materials-receipt` 进入
+- **场景前置** `payment/materials#order` · `payment/materials#receive#discover`
+- **资源绑定** `materialsPurchaseRequestId` 来自 `capture_113_0`
+- **请求示例** `received_batches` = `1` · `warehouse_receipt_reference` = `"SIM-MAT-IN-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-materials-payable`
+- **详情读取** `GET /materials-receipts/{materialsReceiptId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-08T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-23-72-65-63-65-69-76-65"` · `$["received_batches"]` = `1` · `$["warehouse_receipt_reference"]` = `"SIM-MAT-IN-001"`
+
+<a id="cap-write-route-confirm-58fb574a-7a13-4116-9-5eb631e81128dd5e32ac4c158d71134add008716cbd226a1040b1c2e8125e20b--interaction-c54f78fca20aae426e7c5d4428f070bc7ea8f5a429827ecba39c6c1e17c6384e--fab4187d469802a77a51456195c0dc2eda49add7ddb6cd52448125705d5a2ea6"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll/production/materials#receive`
+
+- **执行角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **入口操作** `confirmMaterialsReceipt` · `POST /materials-purchase-requests/{materialsPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/payroll/production/materials#receive#discover` 提供的当前关系 `ev:confirm-materials-receipt` 进入
+- **场景前置** `payment/payroll/production/materials#order` · `payment/payroll/production/materials#receive#discover`
+- **资源绑定** `materialsPurchaseRequestId` 来自 `capture_119_0`
+- **请求示例** `received_batches` = `1` · `warehouse_receipt_reference` = `"SIM-MAT-IN-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-materials-payable`
+- **详情读取** `GET /materials-receipts/{materialsReceiptId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-08T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-72-65-63-65-69-76-65"` · `$["received_batches"]` = `1` · `$["warehouse_receipt_reference"]` = `"SIM-MAT-IN-001"`
+
+<a id="cap-write-route-confirm-58fb574a-7a13-4116-9-5eb631e81128dd5e32ac4c158d71134add008716cbd226a1040b1c2e8125e20b--interaction-c54f78fca20aae426e7c5d4428f070bc7ea8f5a429827ecba39c6c1e17c6384e--d3fc3de54bd82e487d6817f34594885df4f8d9652a357f8d04b18a15cd6653dd"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll/production/materials#receive`
+
+- **执行角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **入口操作** `confirmMaterialsReceipt` · `POST /materials-purchase-requests/{materialsPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production/materials#receive#discover` 提供的当前关系 `ev:confirm-materials-receipt` 进入
+- **场景前置** `payment/sale/payroll/production/materials#order` · `payment/sale/payroll/production/materials#receive#discover`
+- **资源绑定** `materialsPurchaseRequestId` 来自 `financial-accounting.handoff_capture_101_0`
+- **请求示例** `received_batches` = `1` · `warehouse_receipt_reference` = `"SIM-MAT-IN-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-materials-payable`
+- **详情读取** `GET /materials-receipts/{materialsReceiptId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-08T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-72-65-63-65-69-76-65"` · `$["received_batches"]` = `1` · `$["warehouse_receipt_reference"]` = `"SIM-MAT-IN-001"`
+
+<a id="cap-write-route-confirm-58fb574a-7a13-4116-9-5eb631e81128dd5e32ac4c158d71134add008716cbd226a1040b1c2e8125e20b--interaction-c54f78fca20aae426e7c5d4428f070bc7ea8f5a429827ecba39c6c1e17c6384e--6f7af58cc7cb67313bfbac8052356143b61d1c5f3033dd95202cae0f071cc050"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/production/materials#receive`
+
+- **执行角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **入口操作** `confirmMaterialsReceipt` · `POST /materials-purchase-requests/{materialsPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/production/materials#receive#discover` 提供的当前关系 `ev:confirm-materials-receipt` 进入
+- **场景前置** `payment/sale/production/materials#order` · `payment/sale/production/materials#receive#discover`
+- **资源绑定** `materialsPurchaseRequestId` 来自 `financial-accounting.handoff_capture_107_0`
+- **请求示例** `received_batches` = `1` · `warehouse_receipt_reference` = `"SIM-MAT-IN-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-materials-payable`
+- **详情读取** `GET /materials-receipts/{materialsReceiptId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-08T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-72-65-63-65-69-76-65"` · `$["received_batches"]` = `1` · `$["warehouse_receipt_reference"]` = `"SIM-MAT-IN-001"`
+
+<a id="cap-write-route-confirm-58fb574a-7a13-4116-9-5eb631e81128dd5e32ac4c158d71134add008716cbd226a1040b1c2e8125e20b--interaction-c54f78fca20aae426e7c5d4428f070bc7ea8f5a429827ecba39c6c1e17c6384e--9c906ac326007591bc945d9120d14a9d31efd9c333676124a621431b550dc039"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/materials#receive`
+
+- **执行角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **入口操作** `confirmMaterialsReceipt` · `POST /materials-purchase-requests/{materialsPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/materials#receive#discover` 提供的当前关系 `ev:confirm-materials-receipt` 进入
+- **场景前置** `payment/materials#order` · `payment/materials#receive#discover`
+- **资源绑定** `materialsPurchaseRequestId` 来自 `financial-accounting.handoff_capture_113_0`
+- **请求示例** `received_batches` = `1` · `warehouse_receipt_reference` = `"SIM-MAT-IN-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-materials-payable`
+- **详情读取** `GET /materials-receipts/{materialsReceiptId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-08T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-23-72-65-63-65-69-76-65"` · `$["received_batches"]` = `1` · `$["warehouse_receipt_reference"]` = `"SIM-MAT-IN-001"`
+
+<a id="cap-write-route-confirm-58fb574a-7a13-4116-9-5eb631e81128dd5e32ac4c158d71134add008716cbd226a1040b1c2e8125e20b--interaction-c54f78fca20aae426e7c5d4428f070bc7ea8f5a429827ecba39c6c1e17c6384e--dc535d98a5786528fb7ef2b7b063809b757fc145c6d76aafd8c0a040db1c2af9"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll/production/materials#receive`
+
+- **执行角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **入口操作** `confirmMaterialsReceipt` · `POST /materials-purchase-requests/{materialsPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/payroll/production/materials#receive#discover` 提供的当前关系 `ev:confirm-materials-receipt` 进入
+- **场景前置** `payment/payroll/production/materials#order` · `payment/payroll/production/materials#receive#discover`
+- **资源绑定** `materialsPurchaseRequestId` 来自 `financial-accounting.handoff_capture_119_0`
+- **请求示例** `received_batches` = `1` · `warehouse_receipt_reference` = `"SIM-MAT-IN-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-materials-payable`
+- **详情读取** `GET /materials-receipts/{materialsReceiptId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-08T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-72-65-63-65-69-76-65"` · `$["received_batches"]` = `1` · `$["warehouse_receipt_reference"]` = `"SIM-MAT-IN-001"`
+
 <a id="cap-write-route-confirm-58fb574a-7a13-4116-9-5eb631e81128dd5e32ac4c158d71134add008716cbd226a1040b1c2e8125e20b--interaction-d6888d5b89e98384bcc7971d72a35819608924b5de4f4e726724d3ad9c15c266"></a>
 
 ### 供应商凭采购方入库单确认本批原料已入库。
 
 - **角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
 - **业务前置** `production/materials#order` · `production/materials#receive#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-8c96ec92ac9da9060b99dc3e1271d624a2e3b7e2c5392a5f4ec11901388c93a8) · [前端对接](tasks.md#implementation-task-e2f0339e72e011c5308b24d41237825930b73937d988a0146615917789c891df) · [HTTP 验收](tasks.md#implementation-task-6f9797b2059164da8ce17899ece299a347138418a59ba09088ac62ee7764444b)
+- **关联任务** [服务端](tasks.md#implementation-task-036eea572152da6186df1b2811d40937ab6f83657d18daf2e902496c3c1faadf) · [前端对接](tasks.md#implementation-task-56ae8107882951a9eb19306ff4b4492cf3fe5570d1a3cc1902de7a045c0b0d90) · [HTTP 验收](tasks.md#implementation-task-5691cf21c061cf15b5a81840ce75692a7fe6b165d8ec415396a1f4d1443c8625)
 - **输入责任** `warehouse_receipt_reference` · `user` · `string` · 必填
 - **输入责任** `received_batches` · `user` · `int` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -10196,7 +11424,7 @@
 
 - **角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
 - **业务前置** `production/materials#order` · `production/materials#receive#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-8c96ec92ac9da9060b99dc3e1271d624a2e3b7e2c5392a5f4ec11901388c93a8) · [前端对接](tasks.md#implementation-task-e2f0339e72e011c5308b24d41237825930b73937d988a0146615917789c891df) · [HTTP 验收](tasks.md#implementation-task-6f9797b2059164da8ce17899ece299a347138418a59ba09088ac62ee7764444b)
+- **关联任务** [服务端](tasks.md#implementation-task-036eea572152da6186df1b2811d40937ab6f83657d18daf2e902496c3c1faadf) · [前端对接](tasks.md#implementation-task-56ae8107882951a9eb19306ff4b4492cf3fe5570d1a3cc1902de7a045c0b0d90) · [HTTP 验收](tasks.md#implementation-task-5691cf21c061cf15b5a81840ce75692a7fe6b165d8ec415396a1f4d1443c8625)
 - **输入责任** `warehouse_receipt_reference` · `user` · `string` · 必填
 - **输入责任** `received_batches` · `user` · `int` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -10248,13 +11476,85 @@
 - **详情读取** `GET /materials-receipts/{materialsReceiptId}`
 - **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-08T10:00:00+08:00"` · `$["id"]` = `"story-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-72-65-63-65-69-76-65"` · `$["received_batches"]` = `1` · `$["warehouse_receipt_reference"]` = `"SIM-MAT-IN-001"`
 
+<a id="cap-write-route-confirm-58fb574a-7a13-4116-9-5eb631e81128dd5e32ac4c158d71134add008716cbd226a1040b1c2e8125e20b--interaction-ecf6debb1215cc7c6e07700268802f7be98e7f8ab774bf3f1f76ea06c73ec209"></a>
+
+### 供应商凭采购方入库单确认本批原料已入库。
+
+- **角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **关联任务** [服务端](tasks.md#implementation-task-036eea572152da6186df1b2811d40937ab6f83657d18daf2e902496c3c1faadf) · [前端对接](tasks.md#implementation-task-56ae8107882951a9eb19306ff4b4492cf3fe5570d1a3cc1902de7a045c0b0d90) · [HTTP 验收](tasks.md#implementation-task-5691cf21c061cf15b5a81840ce75692a7fe6b165d8ec415396a1f4d1443c8625)
+- **输入责任** `warehouse_receipt_reference` · `user` · `string` · 必填
+- **输入责任** `received_batches` · `user` · `int` · 必填
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `58fb574a-7a13-4116-9740-e6ce79655c38` · `58fb574a-7a13-4116-9740-e6ce79655c38.id` · `58fb574a-7a13-4116-9740-e6ce79655c38.confirmed_at` · `58fb574a-7a13-4116-9740-e6ce79655c38.warehouse_receipt_reference` · `58fb574a-7a13-4116-9740-e6ce79655c38.received_batches`
+
+<a id="cap-write-route-confirm-58fb574a-7a13-4116-9-5eb631e81128dd5e32ac4c158d71134add008716cbd226a1040b1c2e8125e20b--interaction-ecf6debb1215cc7c6e07700268802f7be98e7f8ab774bf3f1f76ea06c73ec209--5a343896e119e9acf69f4a334e87bc7ff41a2a6e99d3673f2a3293b5f1770dab"></a>
+
+#### `financial-accounting` / `payment/sale/payroll/production/materials#receive`
+
+- **执行角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **入口操作** `confirmMaterialsReceipt` · `POST /materials-purchase-requests/{materialsPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production/materials#receive#discover` 提供的当前关系 `ev:confirm-materials-receipt` 进入
+- **场景前置** `payment/sale/payroll/production/materials#order` · `payment/sale/payroll/production/materials#receive#discover`
+- **资源绑定** `materialsPurchaseRequestId` 来自 `capture_101_0`
+- **请求示例** `received_batches` = `1` · `warehouse_receipt_reference` = `"SIM-MAT-IN-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-materials-payable`
+- **详情读取** `GET /materials-receipts/{materialsReceiptId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-08T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-72-65-63-65-69-76-65"` · `$["received_batches"]` = `1` · `$["warehouse_receipt_reference"]` = `"SIM-MAT-IN-001"`
+
+<a id="cap-write-route-confirm-58fb574a-7a13-4116-9-5eb631e81128dd5e32ac4c158d71134add008716cbd226a1040b1c2e8125e20b--interaction-ecf6debb1215cc7c6e07700268802f7be98e7f8ab774bf3f1f76ea06c73ec209--8958fa0029621db0c4d7ffd1370ef101eac8d14a354fece8bc426c7f2dad40b9"></a>
+
+#### `financial-accounting` / `payment/sale/production/materials#receive`
+
+- **执行角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **入口操作** `confirmMaterialsReceipt` · `POST /materials-purchase-requests/{materialsPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/production/materials#receive#discover` 提供的当前关系 `ev:confirm-materials-receipt` 进入
+- **场景前置** `payment/sale/production/materials#order` · `payment/sale/production/materials#receive#discover`
+- **资源绑定** `materialsPurchaseRequestId` 来自 `capture_107_0`
+- **请求示例** `received_batches` = `1` · `warehouse_receipt_reference` = `"SIM-MAT-IN-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-materials-payable`
+- **详情读取** `GET /materials-receipts/{materialsReceiptId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-08T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-72-65-63-65-69-76-65"` · `$["received_batches"]` = `1` · `$["warehouse_receipt_reference"]` = `"SIM-MAT-IN-001"`
+
+<a id="cap-write-route-confirm-58fb574a-7a13-4116-9-5eb631e81128dd5e32ac4c158d71134add008716cbd226a1040b1c2e8125e20b--interaction-ecf6debb1215cc7c6e07700268802f7be98e7f8ab774bf3f1f76ea06c73ec209--0b3f7f43fa5de85e598118e1dc1dd18d43ab1f2ea9d35f8aea8f595a8f3d20ee"></a>
+
+#### `financial-accounting` / `payment/materials#receive`
+
+- **执行角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **入口操作** `confirmMaterialsReceipt` · `POST /materials-purchase-requests/{materialsPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/materials#receive#discover` 提供的当前关系 `ev:confirm-materials-receipt` 进入
+- **场景前置** `payment/materials#order` · `payment/materials#receive#discover`
+- **资源绑定** `materialsPurchaseRequestId` 来自 `capture_113_0`
+- **请求示例** `received_batches` = `1` · `warehouse_receipt_reference` = `"SIM-MAT-IN-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-materials-payable`
+- **详情读取** `GET /materials-receipts/{materialsReceiptId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-08T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-23-72-65-63-65-69-76-65"` · `$["received_batches"]` = `1` · `$["warehouse_receipt_reference"]` = `"SIM-MAT-IN-001"`
+
+<a id="cap-write-route-confirm-58fb574a-7a13-4116-9-5eb631e81128dd5e32ac4c158d71134add008716cbd226a1040b1c2e8125e20b--interaction-ecf6debb1215cc7c6e07700268802f7be98e7f8ab774bf3f1f76ea06c73ec209--863abd97fd266c21221d85021fff41c406a62b2a4ea94115a4804d1c5f4b1ab3"></a>
+
+#### `financial-accounting` / `payment/payroll/production/materials#receive`
+
+- **执行角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **入口操作** `confirmMaterialsReceipt` · `POST /materials-purchase-requests/{materialsPurchaseRequestId}/confirmation`
+- **入口资格** 从 `payment/payroll/production/materials#receive#discover` 提供的当前关系 `ev:confirm-materials-receipt` 进入
+- **场景前置** `payment/payroll/production/materials#order` · `payment/payroll/production/materials#receive#discover`
+- **资源绑定** `materialsPurchaseRequestId` 来自 `capture_119_0`
+- **请求示例** `received_batches` = `1` · `warehouse_receipt_reference` = `"SIM-MAT-IN-001"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-materials-payable`
+- **详情读取** `GET /materials-receipts/{materialsReceiptId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-08T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-72-65-63-65-69-76-65"` · `$["received_batches"]` = `1` · `$["warehouse_receipt_reference"]` = `"SIM-MAT-IN-001"`
+
 <a id="cap-write-route-confirm-58fb574a-7a13-4116-9-5eb631e81128dd5e32ac4c158d71134add008716cbd226a1040b1c2e8125e20b--interaction-fac2adc07982a5d2367cb834fe62bcd09027ebe0d8a0966dd8c8e52bb90747c3"></a>
 
 ### 供应商凭采购方入库单确认本批原料已入库。
 
 - **角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
 - **业务前置** `payroll/production/materials#order` · `payroll/production/materials#receive#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-8c96ec92ac9da9060b99dc3e1271d624a2e3b7e2c5392a5f4ec11901388c93a8) · [前端对接](tasks.md#implementation-task-e2f0339e72e011c5308b24d41237825930b73937d988a0146615917789c891df) · [HTTP 验收](tasks.md#implementation-task-6f9797b2059164da8ce17899ece299a347138418a59ba09088ac62ee7764444b)
+- **关联任务** [服务端](tasks.md#implementation-task-036eea572152da6186df1b2811d40937ab6f83657d18daf2e902496c3c1faadf) · [前端对接](tasks.md#implementation-task-56ae8107882951a9eb19306ff4b4492cf3fe5570d1a3cc1902de7a045c0b0d90) · [HTTP 验收](tasks.md#implementation-task-5691cf21c061cf15b5a81840ce75692a7fe6b165d8ec415396a1f4d1443c8625)
 - **输入责任** `warehouse_receipt_reference` · `user` · `string` · 必填
 - **输入责任** `received_batches` · `user` · `int` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -10520,13 +11820,69 @@
 
 ## [登记直接工资核定](slices/cap-write-route-confirm-6f3f5732-3d73-41dc-9-6a60157e920cbc51698434893cde314496cc9d89dc28873df722766e1616661c.json)
 
+<a id="cap-write-route-confirm-6f3f5732-3d73-41dc-9-6a60157e920cbc51698434893cde314496cc9d89dc28873df722766e1616661c--interaction-41861e34afbff99e6c31a6174cdfe6a3cabfb7d2748dfb884c36cdd272e9e587"></a>
+
+### 管理层凭《工时确认》核定直接工资。
+
+- **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **关联任务** [服务端](tasks.md#implementation-task-112a3199f348fd8d4a78674630691e6ee120e15ae2e720a3e09a4fa12e824473) · [前端对接](tasks.md#implementation-task-c498d05cf34ea15d0261dc196969127ddac8acd0a555504a14a7b8a17d728b6e) · [HTTP 验收](tasks.md#implementation-task-0bab720f760d606d4240b6d31fbaf7aa6bd2abd83dba61beaf5247d8377f059d)
+- **输入责任** `wage_fen` · `user` · `int` · 必填
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `6f3f5732-3d73-41dc-968c-4d1cade822c1` · `6f3f5732-3d73-41dc-968c-4d1cade822c1.id` · `6f3f5732-3d73-41dc-968c-4d1cade822c1.wage_fen` · `6f3f5732-3d73-41dc-968c-4d1cade822c1.confirmed_at`
+
+<a id="cap-write-route-confirm-6f3f5732-3d73-41dc-9-6a60157e920cbc51698434893cde314496cc9d89dc28873df722766e1616661c--interaction-41861e34afbff99e6c31a6174cdfe6a3cabfb7d2748dfb884c36cdd272e9e587--9ec1f5d82cd2764068b222e3c5df91c9683c84708e4eb027f65d4430839cc649"></a>
+
+#### `financial-accounting` / `payment/sale/payroll/production#assess`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `confirmTaskWageAssessment` · `POST /task-wage-requests/{taskWageRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production#assess#discover` 提供的当前关系 `ev:confirm-task-wage-assessment` 进入
+- **场景前置** `payment/sale/payroll/production#wage-request` · `payment/sale/payroll/production#hours` · `payment/sale/payroll/production#assess#discover`
+- **资源绑定** `taskWageRequestId` 来自 `capture_135_0`
+- **请求示例** `wage_fen` = `20000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-task-finish-request`
+- **详情读取** `GET /task-wage-assessments/{taskWageAssessmentId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-15T09:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-61-73-73-65-73-73"` · `$["wage_fen"]` = `20000000`
+
+<a id="cap-write-route-confirm-6f3f5732-3d73-41dc-9-6a60157e920cbc51698434893cde314496cc9d89dc28873df722766e1616661c--interaction-41861e34afbff99e6c31a6174cdfe6a3cabfb7d2748dfb884c36cdd272e9e587--af4e0dfaadcb651850cb14270262cffbd6d135503e73dee1823e291f7eb0487f"></a>
+
+#### `financial-accounting` / `payment/sale/production#assess`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `confirmTaskWageAssessment` · `POST /task-wage-requests/{taskWageRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/production#assess#discover` 提供的当前关系 `ev:confirm-task-wage-assessment` 进入
+- **场景前置** `payment/sale/production#wage-request` · `payment/sale/production#hours` · `payment/sale/production#assess#discover`
+- **资源绑定** `taskWageRequestId` 来自 `capture_154_0`
+- **请求示例** `wage_fen` = `20000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-task-finish-request`
+- **详情读取** `GET /task-wage-assessments/{taskWageAssessmentId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-15T09:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-61-73-73-65-73-73"` · `$["wage_fen"]` = `20000000`
+
+<a id="cap-write-route-confirm-6f3f5732-3d73-41dc-9-6a60157e920cbc51698434893cde314496cc9d89dc28873df722766e1616661c--interaction-41861e34afbff99e6c31a6174cdfe6a3cabfb7d2748dfb884c36cdd272e9e587--d1a16262262ae4e2e8509df294fffffb24918699d8d5ab0cf742b54df80197a3"></a>
+
+#### `financial-accounting` / `payment/payroll/production#assess`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `confirmTaskWageAssessment` · `POST /task-wage-requests/{taskWageRequestId}/confirmation`
+- **入口资格** 从 `payment/payroll/production#assess#discover` 提供的当前关系 `ev:confirm-task-wage-assessment` 进入
+- **场景前置** `payment/payroll/production#wage-request` · `payment/payroll/production#hours` · `payment/payroll/production#assess#discover`
+- **资源绑定** `taskWageRequestId` 来自 `capture_173_0`
+- **请求示例** `wage_fen` = `20000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-task-finish-request`
+- **详情读取** `GET /task-wage-assessments/{taskWageAssessmentId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-15T09:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-61-73-73-65-73-73"` · `$["wage_fen"]` = `20000000`
+
 <a id="cap-write-route-confirm-6f3f5732-3d73-41dc-9-6a60157e920cbc51698434893cde314496cc9d89dc28873df722766e1616661c--interaction-49ff59e07d664868582ee2a2aa51073138fba18377b50c282261a70d2a40a80d"></a>
 
 ### 管理层凭《工时确认》核定直接工资。
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `production#wage-request` · `production#hours` · `production#assess#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-cadd20e186c5a6e79b7da559c4fbe4b690ad104c4fbc100cad0340b80cdc57c3) · [前端对接](tasks.md#implementation-task-c53e416c82f767e848bda7a6a6ce83c14d46fa0719e9939abdc26d68d79eba7a) · [HTTP 验收](tasks.md#implementation-task-5f60ffec061f9fb069a55321d87ec9b226f5a2c5649a12394028cd1eff584aa5)
+- **关联任务** [服务端](tasks.md#implementation-task-112a3199f348fd8d4a78674630691e6ee120e15ae2e720a3e09a4fa12e824473) · [前端对接](tasks.md#implementation-task-c498d05cf34ea15d0261dc196969127ddac8acd0a555504a14a7b8a17d728b6e) · [HTTP 验收](tasks.md#implementation-task-0bab720f760d606d4240b6d31fbaf7aa6bd2abd83dba61beaf5247d8377f059d)
 - **输入责任** `wage_fen` · `user` · `int` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -10583,7 +11939,7 @@
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `payroll/production#wage-request` · `payroll/production#hours` · `payroll/production#assess#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-cadd20e186c5a6e79b7da559c4fbe4b690ad104c4fbc100cad0340b80cdc57c3) · [前端对接](tasks.md#implementation-task-c53e416c82f767e848bda7a6a6ce83c14d46fa0719e9939abdc26d68d79eba7a) · [HTTP 验收](tasks.md#implementation-task-5f60ffec061f9fb069a55321d87ec9b226f5a2c5649a12394028cd1eff584aa5)
+- **关联任务** [服务端](tasks.md#implementation-task-112a3199f348fd8d4a78674630691e6ee120e15ae2e720a3e09a4fa12e824473) · [前端对接](tasks.md#implementation-task-c498d05cf34ea15d0261dc196969127ddac8acd0a555504a14a7b8a17d728b6e) · [HTTP 验收](tasks.md#implementation-task-0bab720f760d606d4240b6d31fbaf7aa6bd2abd83dba61beaf5247d8377f059d)
 - **输入责任** `wage_fen` · `user` · `int` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -10850,7 +12206,7 @@
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `production-task-agreement.batch#wage-request` · `production-task-agreement.batch#hours` · `production-task-agreement.batch#assess#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-cadd20e186c5a6e79b7da559c4fbe4b690ad104c4fbc100cad0340b80cdc57c3) · [前端对接](tasks.md#implementation-task-c53e416c82f767e848bda7a6a6ce83c14d46fa0719e9939abdc26d68d79eba7a) · [HTTP 验收](tasks.md#implementation-task-5f60ffec061f9fb069a55321d87ec9b226f5a2c5649a12394028cd1eff584aa5)
+- **关联任务** [服务端](tasks.md#implementation-task-112a3199f348fd8d4a78674630691e6ee120e15ae2e720a3e09a4fa12e824473) · [前端对接](tasks.md#implementation-task-c498d05cf34ea15d0261dc196969127ddac8acd0a555504a14a7b8a17d728b6e) · [HTTP 验收](tasks.md#implementation-task-0bab720f760d606d4240b6d31fbaf7aa6bd2abd83dba61beaf5247d8377f059d)
 - **输入责任** `wage_fen` · `user` · `int` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -10896,7 +12252,7 @@
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `payroll/production#wage-request` · `payroll/production#hours` · `payroll/production#assess#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-cadd20e186c5a6e79b7da559c4fbe4b690ad104c4fbc100cad0340b80cdc57c3) · [前端对接](tasks.md#implementation-task-c53e416c82f767e848bda7a6a6ce83c14d46fa0719e9939abdc26d68d79eba7a) · [HTTP 验收](tasks.md#implementation-task-5f60ffec061f9fb069a55321d87ec9b226f5a2c5649a12394028cd1eff584aa5)
+- **关联任务** [服务端](tasks.md#implementation-task-112a3199f348fd8d4a78674630691e6ee120e15ae2e720a3e09a4fa12e824473) · [前端对接](tasks.md#implementation-task-c498d05cf34ea15d0261dc196969127ddac8acd0a555504a14a7b8a17d728b6e) · [HTTP 验收](tasks.md#implementation-task-0bab720f760d606d4240b6d31fbaf7aa6bd2abd83dba61beaf5247d8377f059d)
 - **输入责任** `wage_fen` · `user` · `int` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -10953,7 +12309,7 @@
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `production#wage-request` · `production#hours` · `production#assess#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-cadd20e186c5a6e79b7da559c4fbe4b690ad104c4fbc100cad0340b80cdc57c3) · [前端对接](tasks.md#implementation-task-c53e416c82f767e848bda7a6a6ce83c14d46fa0719e9939abdc26d68d79eba7a) · [HTTP 验收](tasks.md#implementation-task-5f60ffec061f9fb069a55321d87ec9b226f5a2c5649a12394028cd1eff584aa5)
+- **关联任务** [服务端](tasks.md#implementation-task-112a3199f348fd8d4a78674630691e6ee120e15ae2e720a3e09a4fa12e824473) · [前端对接](tasks.md#implementation-task-c498d05cf34ea15d0261dc196969127ddac8acd0a555504a14a7b8a17d728b6e) · [HTTP 验收](tasks.md#implementation-task-0bab720f760d606d4240b6d31fbaf7aa6bd2abd83dba61beaf5247d8377f059d)
 - **输入责任** `wage_fen` · `user` · `int` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -10980,7 +12336,7 @@
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `production#wage-request` · `production#hours` · `production#assess#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-cadd20e186c5a6e79b7da559c4fbe4b690ad104c4fbc100cad0340b80cdc57c3) · [前端对接](tasks.md#implementation-task-c53e416c82f767e848bda7a6a6ce83c14d46fa0719e9939abdc26d68d79eba7a) · [HTTP 验收](tasks.md#implementation-task-5f60ffec061f9fb069a55321d87ec9b226f5a2c5649a12394028cd1eff584aa5)
+- **关联任务** [服务端](tasks.md#implementation-task-112a3199f348fd8d4a78674630691e6ee120e15ae2e720a3e09a4fa12e824473) · [前端对接](tasks.md#implementation-task-c498d05cf34ea15d0261dc196969127ddac8acd0a555504a14a7b8a17d728b6e) · [HTTP 验收](tasks.md#implementation-task-0bab720f760d606d4240b6d31fbaf7aa6bd2abd83dba61beaf5247d8377f059d)
 - **输入责任** `wage_fen` · `user` · `int` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -11031,12 +12387,113 @@
 - **详情读取** `GET /task-wage-assessments/{taskWageAssessmentId}`
 - **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-15T09:00:00+08:00"` · `$["id"]` = `"story-70-72-6f-64-75-63-74-69-6f-6e-23-61-73-73-65-73-73"` · `$["wage_fen"]` = `20000000`
 
+<a id="cap-write-route-confirm-6f3f5732-3d73-41dc-9-6a60157e920cbc51698434893cde314496cc9d89dc28873df722766e1616661c--interaction-ed0a14851e70a3f053093d4b5acb3b03ab3b0968933710a459b97588c33b5c9f"></a>
+
+### 管理层凭《工时确认》核定直接工资。
+
+- **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **关联任务** [服务端](tasks.md#implementation-task-112a3199f348fd8d4a78674630691e6ee120e15ae2e720a3e09a4fa12e824473) · [前端对接](tasks.md#implementation-task-c498d05cf34ea15d0261dc196969127ddac8acd0a555504a14a7b8a17d728b6e) · [HTTP 验收](tasks.md#implementation-task-0bab720f760d606d4240b6d31fbaf7aa6bd2abd83dba61beaf5247d8377f059d)
+- **输入责任** `wage_fen` · `user` · `int` · 必填
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `6f3f5732-3d73-41dc-968c-4d1cade822c1` · `6f3f5732-3d73-41dc-968c-4d1cade822c1.id` · `6f3f5732-3d73-41dc-968c-4d1cade822c1.wage_fen` · `6f3f5732-3d73-41dc-968c-4d1cade822c1.confirmed_at`
+
+<a id="cap-write-route-confirm-6f3f5732-3d73-41dc-9-6a60157e920cbc51698434893cde314496cc9d89dc28873df722766e1616661c--interaction-ed0a14851e70a3f053093d4b5acb3b03ab3b0968933710a459b97588c33b5c9f--e43b3c490fce1086be92390b53fed4d6ee96348d7e206710918680561c64f1ba"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll/production#assess`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `confirmTaskWageAssessment` · `POST /task-wage-requests/{taskWageRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production#assess#discover` 提供的当前关系 `ev:confirm-task-wage-assessment` 进入
+- **场景前置** `payment/sale/payroll/production#wage-request` · `payment/sale/payroll/production#hours` · `payment/sale/payroll/production#assess#discover`
+- **资源绑定** `taskWageRequestId` 来自 `capture_135_0`
+- **请求示例** `wage_fen` = `20000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-task-finish-request`
+- **详情读取** `GET /task-wage-assessments/{taskWageAssessmentId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-15T09:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-61-73-73-65-73-73"` · `$["wage_fen"]` = `20000000`
+
+<a id="cap-write-route-confirm-6f3f5732-3d73-41dc-9-6a60157e920cbc51698434893cde314496cc9d89dc28873df722766e1616661c--interaction-ed0a14851e70a3f053093d4b5acb3b03ab3b0968933710a459b97588c33b5c9f--ee4fe3dbc74a4ad5b0edd81bcf5f68ba3942eb3bdc7d0837378ea14c2342dbaa"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/production#assess`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `confirmTaskWageAssessment` · `POST /task-wage-requests/{taskWageRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/production#assess#discover` 提供的当前关系 `ev:confirm-task-wage-assessment` 进入
+- **场景前置** `payment/sale/production#wage-request` · `payment/sale/production#hours` · `payment/sale/production#assess#discover`
+- **资源绑定** `taskWageRequestId` 来自 `capture_154_0`
+- **请求示例** `wage_fen` = `20000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-task-finish-request`
+- **详情读取** `GET /task-wage-assessments/{taskWageAssessmentId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-15T09:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-61-73-73-65-73-73"` · `$["wage_fen"]` = `20000000`
+
+<a id="cap-write-route-confirm-6f3f5732-3d73-41dc-9-6a60157e920cbc51698434893cde314496cc9d89dc28873df722766e1616661c--interaction-ed0a14851e70a3f053093d4b5acb3b03ab3b0968933710a459b97588c33b5c9f--5352c376a11fc6aea2f3e2e412301a5caf43798cfaf8a99a0a14840a58625293"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll/production#assess`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `confirmTaskWageAssessment` · `POST /task-wage-requests/{taskWageRequestId}/confirmation`
+- **入口资格** 从 `payment/payroll/production#assess#discover` 提供的当前关系 `ev:confirm-task-wage-assessment` 进入
+- **场景前置** `payment/payroll/production#wage-request` · `payment/payroll/production#hours` · `payment/payroll/production#assess#discover`
+- **资源绑定** `taskWageRequestId` 来自 `capture_173_0`
+- **请求示例** `wage_fen` = `20000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-task-finish-request`
+- **详情读取** `GET /task-wage-assessments/{taskWageAssessmentId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-15T09:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-61-73-73-65-73-73"` · `$["wage_fen"]` = `20000000`
+
+<a id="cap-write-route-confirm-6f3f5732-3d73-41dc-9-6a60157e920cbc51698434893cde314496cc9d89dc28873df722766e1616661c--interaction-ed0a14851e70a3f053093d4b5acb3b03ab3b0968933710a459b97588c33b5c9f--0f3d92d1f6d6e760bb4bdb2817a1425077889be43a8d56510047d39c553d8dcc"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll/production#assess`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `confirmTaskWageAssessment` · `POST /task-wage-requests/{taskWageRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production#assess#discover` 提供的当前关系 `ev:confirm-task-wage-assessment` 进入
+- **场景前置** `payment/sale/payroll/production#wage-request` · `payment/sale/payroll/production#hours` · `payment/sale/payroll/production#assess#discover`
+- **资源绑定** `taskWageRequestId` 来自 `financial-accounting.handoff_capture_135_0`
+- **请求示例** `wage_fen` = `20000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-task-finish-request`
+- **详情读取** `GET /task-wage-assessments/{taskWageAssessmentId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-15T09:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-61-73-73-65-73-73"` · `$["wage_fen"]` = `20000000`
+
+<a id="cap-write-route-confirm-6f3f5732-3d73-41dc-9-6a60157e920cbc51698434893cde314496cc9d89dc28873df722766e1616661c--interaction-ed0a14851e70a3f053093d4b5acb3b03ab3b0968933710a459b97588c33b5c9f--6b8860203c5abde48ef3f5d789edf4d6450921db87d4b141b108b65d4ab22bea"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/production#assess`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `confirmTaskWageAssessment` · `POST /task-wage-requests/{taskWageRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/production#assess#discover` 提供的当前关系 `ev:confirm-task-wage-assessment` 进入
+- **场景前置** `payment/sale/production#wage-request` · `payment/sale/production#hours` · `payment/sale/production#assess#discover`
+- **资源绑定** `taskWageRequestId` 来自 `financial-accounting.handoff_capture_154_0`
+- **请求示例** `wage_fen` = `20000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-task-finish-request`
+- **详情读取** `GET /task-wage-assessments/{taskWageAssessmentId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-15T09:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-61-73-73-65-73-73"` · `$["wage_fen"]` = `20000000`
+
+<a id="cap-write-route-confirm-6f3f5732-3d73-41dc-9-6a60157e920cbc51698434893cde314496cc9d89dc28873df722766e1616661c--interaction-ed0a14851e70a3f053093d4b5acb3b03ab3b0968933710a459b97588c33b5c9f--9951b0709e1f578fbac7ac1065fe16644508a7c9f5d4226311e8a34001803f00"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll/production#assess`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `confirmTaskWageAssessment` · `POST /task-wage-requests/{taskWageRequestId}/confirmation`
+- **入口资格** 从 `payment/payroll/production#assess#discover` 提供的当前关系 `ev:confirm-task-wage-assessment` 进入
+- **场景前置** `payment/payroll/production#wage-request` · `payment/payroll/production#hours` · `payment/payroll/production#assess#discover`
+- **资源绑定** `taskWageRequestId` 来自 `financial-accounting.handoff_capture_173_0`
+- **请求示例** `wage_fen` = `20000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:request-task-finish-request`
+- **详情读取** `GET /task-wage-assessments/{taskWageAssessmentId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-15T09:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-61-73-73-65-73-73"` · `$["wage_fen"]` = `20000000`
+
 <a id="cap-write-route-confirm-6f3f5732-3d73-41dc-9-6a60157e920cbc51698434893cde314496cc9d89dc28873df722766e1616661c--interaction-f69147ad7edc1d8e25b077fca5ff69224d5f98005bc7e7d77db2bba6220c251c"></a>
 
 ### 管理层凭《工时确认》核定直接工资。
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
-- **关联任务** [服务端](tasks.md#implementation-task-cadd20e186c5a6e79b7da559c4fbe4b690ad104c4fbc100cad0340b80cdc57c3) · [前端对接](tasks.md#implementation-task-c53e416c82f767e848bda7a6a6ce83c14d46fa0719e9939abdc26d68d79eba7a) · [HTTP 验收](tasks.md#implementation-task-5f60ffec061f9fb069a55321d87ec9b226f5a2c5649a12394028cd1eff584aa5)
+- **关联任务** [服务端](tasks.md#implementation-task-112a3199f348fd8d4a78674630691e6ee120e15ae2e720a3e09a4fa12e824473) · [前端对接](tasks.md#implementation-task-c498d05cf34ea15d0261dc196969127ddac8acd0a555504a14a7b8a17d728b6e) · [HTTP 验收](tasks.md#implementation-task-0bab720f760d606d4240b6d31fbaf7aa6bd2abd83dba61beaf5247d8377f059d)
 - **输入责任** `wage_fen` · `user` · `int` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -11532,7 +12989,7 @@
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `payroll/production#hours-request` · `payroll/production#hours#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-00785466458a2898b05494cd889199f8c0d760a4f72e545d111d3b939e852abe) · [前端对接](tasks.md#implementation-task-05832eacee41c15dcd7a30d435ddbb2091a1bc3b6674210511878f018b2ce3eb) · [HTTP 验收](tasks.md#implementation-task-b0598abf7585c040adc34b7b3ac328d2b062427e623c36cf3ca146b89152334d)
+- **关联任务** [服务端](tasks.md#implementation-task-ee8d27196a44ee21f75861b8ed6cc73b981403ff5c014f25382c15b63bbf2394) · [前端对接](tasks.md#implementation-task-ef4dedecf5432474b7c0e3a336ca5602843bc2e76fe2c3d68aa11a4709aab3d2) · [HTTP 验收](tasks.md#implementation-task-a3b2f403f124f500c2854b10f8b21388bbcaf3b28dbb3708c295de263ffa284d)
 - **输入责任** `worked_hours` · `user` · `int` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -11586,13 +13043,120 @@
 - **详情读取** `GET /task-hours-confirmations/{taskHoursConfirmationId}`
 - **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-14T16:00:00+08:00"` · `$["id"]` = `"story-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-68-6f-75-72-73"` · `$["worked_hours"]` = `40`
 
+<a id="cap-write-route-confirm-74411016-da6f-4dff-a-3eee422f8b60aa6035f03f510043bbdc258bd61933ac9925959874597754f6a0--interaction-332d1614f1e333839d29fc7c59860c02c1882a0200b31bdbfbfc7787b4c9286f"></a>
+
+### 管理层签发《工时确认》。
+
+- **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **关联任务** [服务端](tasks.md#implementation-task-ee8d27196a44ee21f75861b8ed6cc73b981403ff5c014f25382c15b63bbf2394) · [前端对接](tasks.md#implementation-task-ef4dedecf5432474b7c0e3a336ca5602843bc2e76fe2c3d68aa11a4709aab3d2) · [HTTP 验收](tasks.md#implementation-task-a3b2f403f124f500c2854b10f8b21388bbcaf3b28dbb3708c295de263ffa284d)
+- **输入责任** `worked_hours` · `user` · `int` · 必填
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `74411016-da6f-4dff-a1e4-d0b15d50fd78` · `74411016-da6f-4dff-a1e4-d0b15d50fd78.id` · `74411016-da6f-4dff-a1e4-d0b15d50fd78.worked_hours` · `74411016-da6f-4dff-a1e4-d0b15d50fd78.confirmed_at`
+
+<a id="cap-write-route-confirm-74411016-da6f-4dff-a-3eee422f8b60aa6035f03f510043bbdc258bd61933ac9925959874597754f6a0--interaction-332d1614f1e333839d29fc7c59860c02c1882a0200b31bdbfbfc7787b4c9286f--a3ed919b5ffa1dd2e94cb9e9a4a22c311daf96e6444392e3c39bbd446601d80f"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll/production#hours`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `confirmTaskHoursConfirmation` · `POST /task-hours-requests/{taskHoursRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production#hours#discover` 提供的当前关系 `ev:confirm-task-hours-confirmation` 进入
+- **场景前置** `payment/sale/payroll/production#hours-request` · `payment/sale/payroll/production#hours#discover`
+- **资源绑定** `taskHoursRequestId` 来自 `capture_130_0`
+- **请求示例** `worked_hours` = `40`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **响应中不可用的关系** `ev:request-task-wage-request`
+- **详情读取** `GET /task-hours-confirmations/{taskHoursConfirmationId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-14T16:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-68-6f-75-72-73"` · `$["worked_hours"]` = `40`
+
+<a id="cap-write-route-confirm-74411016-da6f-4dff-a-3eee422f8b60aa6035f03f510043bbdc258bd61933ac9925959874597754f6a0--interaction-332d1614f1e333839d29fc7c59860c02c1882a0200b31bdbfbfc7787b4c9286f--ae9c2ba0ddd66a953122fc745fa8792586debb9d34a5d8c609c93352b69c7a51"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/production#hours`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `confirmTaskHoursConfirmation` · `POST /task-hours-requests/{taskHoursRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/production#hours#discover` 提供的当前关系 `ev:confirm-task-hours-confirmation` 进入
+- **场景前置** `payment/sale/production#hours-request` · `payment/sale/production#hours#discover`
+- **资源绑定** `taskHoursRequestId` 来自 `capture_149_0`
+- **请求示例** `worked_hours` = `40`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **响应中不可用的关系** `ev:request-task-wage-request`
+- **详情读取** `GET /task-hours-confirmations/{taskHoursConfirmationId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-14T16:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-68-6f-75-72-73"` · `$["worked_hours"]` = `40`
+
+<a id="cap-write-route-confirm-74411016-da6f-4dff-a-3eee422f8b60aa6035f03f510043bbdc258bd61933ac9925959874597754f6a0--interaction-332d1614f1e333839d29fc7c59860c02c1882a0200b31bdbfbfc7787b4c9286f--eaec5ff3a2ffbd1c2adaa1552da2181e44b42c06605a8a8fdc67cd10f2667660"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll/production#hours`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `confirmTaskHoursConfirmation` · `POST /task-hours-requests/{taskHoursRequestId}/confirmation`
+- **入口资格** 从 `payment/payroll/production#hours#discover` 提供的当前关系 `ev:confirm-task-hours-confirmation` 进入
+- **场景前置** `payment/payroll/production#hours-request` · `payment/payroll/production#hours#discover`
+- **资源绑定** `taskHoursRequestId` 来自 `capture_168_0`
+- **请求示例** `worked_hours` = `40`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **响应中不可用的关系** `ev:request-task-wage-request`
+- **详情读取** `GET /task-hours-confirmations/{taskHoursConfirmationId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-14T16:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-68-6f-75-72-73"` · `$["worked_hours"]` = `40`
+
+<a id="cap-write-route-confirm-74411016-da6f-4dff-a-3eee422f8b60aa6035f03f510043bbdc258bd61933ac9925959874597754f6a0--interaction-332d1614f1e333839d29fc7c59860c02c1882a0200b31bdbfbfc7787b4c9286f--2b4206d658624ff97d09e78f049146b5fb34387140f416ba056f82780b94b6d2"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll/production#hours`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `confirmTaskHoursConfirmation` · `POST /task-hours-requests/{taskHoursRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production#hours#discover` 提供的当前关系 `ev:confirm-task-hours-confirmation` 进入
+- **场景前置** `payment/sale/payroll/production#hours-request` · `payment/sale/payroll/production#hours#discover`
+- **资源绑定** `taskHoursRequestId` 来自 `financial-accounting.handoff_capture_130_0`
+- **请求示例** `worked_hours` = `40`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **响应中不可用的关系** `ev:request-task-wage-request`
+- **详情读取** `GET /task-hours-confirmations/{taskHoursConfirmationId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-14T16:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-68-6f-75-72-73"` · `$["worked_hours"]` = `40`
+
+<a id="cap-write-route-confirm-74411016-da6f-4dff-a-3eee422f8b60aa6035f03f510043bbdc258bd61933ac9925959874597754f6a0--interaction-332d1614f1e333839d29fc7c59860c02c1882a0200b31bdbfbfc7787b4c9286f--6911d6f934c371ec6213d8141c4c7016db4b47198d7c0af909826188510082e3"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/production#hours`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `confirmTaskHoursConfirmation` · `POST /task-hours-requests/{taskHoursRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/production#hours#discover` 提供的当前关系 `ev:confirm-task-hours-confirmation` 进入
+- **场景前置** `payment/sale/production#hours-request` · `payment/sale/production#hours#discover`
+- **资源绑定** `taskHoursRequestId` 来自 `financial-accounting.handoff_capture_149_0`
+- **请求示例** `worked_hours` = `40`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **响应中不可用的关系** `ev:request-task-wage-request`
+- **详情读取** `GET /task-hours-confirmations/{taskHoursConfirmationId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-14T16:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-68-6f-75-72-73"` · `$["worked_hours"]` = `40`
+
+<a id="cap-write-route-confirm-74411016-da6f-4dff-a-3eee422f8b60aa6035f03f510043bbdc258bd61933ac9925959874597754f6a0--interaction-332d1614f1e333839d29fc7c59860c02c1882a0200b31bdbfbfc7787b4c9286f--c919ce8343ec815e5f26ec3f81628f659cf50b83d87cc965b474067b1762c304"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll/production#hours`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `confirmTaskHoursConfirmation` · `POST /task-hours-requests/{taskHoursRequestId}/confirmation`
+- **入口资格** 从 `payment/payroll/production#hours#discover` 提供的当前关系 `ev:confirm-task-hours-confirmation` 进入
+- **场景前置** `payment/payroll/production#hours-request` · `payment/payroll/production#hours#discover`
+- **资源绑定** `taskHoursRequestId` 来自 `financial-accounting.handoff_capture_168_0`
+- **请求示例** `worked_hours` = `40`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **响应中不可用的关系** `ev:request-task-wage-request`
+- **详情读取** `GET /task-hours-confirmations/{taskHoursConfirmationId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-14T16:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-68-6f-75-72-73"` · `$["worked_hours"]` = `40`
+
 <a id="cap-write-route-confirm-74411016-da6f-4dff-a-3eee422f8b60aa6035f03f510043bbdc258bd61933ac9925959874597754f6a0--interaction-401102f403dd07f194db2d3c9559fab0dd4a2cce5bad93053801bd6bae7008f9"></a>
 
 ### 管理层签发《工时确认》。
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `payroll/production#hours-request` · `payroll/production#hours#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-00785466458a2898b05494cd889199f8c0d760a4f72e545d111d3b939e852abe) · [前端对接](tasks.md#implementation-task-05832eacee41c15dcd7a30d435ddbb2091a1bc3b6674210511878f018b2ce3eb) · [HTTP 验收](tasks.md#implementation-task-b0598abf7585c040adc34b7b3ac328d2b062427e623c36cf3ca146b89152334d)
+- **关联任务** [服务端](tasks.md#implementation-task-ee8d27196a44ee21f75861b8ed6cc73b981403ff5c014f25382c15b63bbf2394) · [前端对接](tasks.md#implementation-task-ef4dedecf5432474b7c0e3a336ca5602843bc2e76fe2c3d68aa11a4709aab3d2) · [HTTP 验收](tasks.md#implementation-task-a3b2f403f124f500c2854b10f8b21388bbcaf3b28dbb3708c295de263ffa284d)
 - **输入责任** `worked_hours` · `user` · `int` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -11875,7 +13439,7 @@
 ### 管理层签发《工时确认》。
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
-- **关联任务** [服务端](tasks.md#implementation-task-00785466458a2898b05494cd889199f8c0d760a4f72e545d111d3b939e852abe) · [前端对接](tasks.md#implementation-task-05832eacee41c15dcd7a30d435ddbb2091a1bc3b6674210511878f018b2ce3eb) · [HTTP 验收](tasks.md#implementation-task-b0598abf7585c040adc34b7b3ac328d2b062427e623c36cf3ca146b89152334d)
+- **关联任务** [服务端](tasks.md#implementation-task-ee8d27196a44ee21f75861b8ed6cc73b981403ff5c014f25382c15b63bbf2394) · [前端对接](tasks.md#implementation-task-ef4dedecf5432474b7c0e3a336ca5602843bc2e76fe2c3d68aa11a4709aab3d2) · [HTTP 验收](tasks.md#implementation-task-a3b2f403f124f500c2854b10f8b21388bbcaf3b28dbb3708c295de263ffa284d)
 - **输入责任** `worked_hours` · `user` · `int` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -12399,7 +13963,7 @@
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `production#hours-request` · `production#hours#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-00785466458a2898b05494cd889199f8c0d760a4f72e545d111d3b939e852abe) · [前端对接](tasks.md#implementation-task-05832eacee41c15dcd7a30d435ddbb2091a1bc3b6674210511878f018b2ce3eb) · [HTTP 验收](tasks.md#implementation-task-b0598abf7585c040adc34b7b3ac328d2b062427e623c36cf3ca146b89152334d)
+- **关联任务** [服务端](tasks.md#implementation-task-ee8d27196a44ee21f75861b8ed6cc73b981403ff5c014f25382c15b63bbf2394) · [前端对接](tasks.md#implementation-task-ef4dedecf5432474b7c0e3a336ca5602843bc2e76fe2c3d68aa11a4709aab3d2) · [HTTP 验收](tasks.md#implementation-task-a3b2f403f124f500c2854b10f8b21388bbcaf3b28dbb3708c295de263ffa284d)
 - **输入责任** `worked_hours` · `user` · `int` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -12459,7 +14023,7 @@
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `production#hours-request` · `production#hours#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-00785466458a2898b05494cd889199f8c0d760a4f72e545d111d3b939e852abe) · [前端对接](tasks.md#implementation-task-05832eacee41c15dcd7a30d435ddbb2091a1bc3b6674210511878f018b2ce3eb) · [HTTP 验收](tasks.md#implementation-task-b0598abf7585c040adc34b7b3ac328d2b062427e623c36cf3ca146b89152334d)
+- **关联任务** [服务端](tasks.md#implementation-task-ee8d27196a44ee21f75861b8ed6cc73b981403ff5c014f25382c15b63bbf2394) · [前端对接](tasks.md#implementation-task-ef4dedecf5432474b7c0e3a336ca5602843bc2e76fe2c3d68aa11a4709aab3d2) · [HTTP 验收](tasks.md#implementation-task-a3b2f403f124f500c2854b10f8b21388bbcaf3b28dbb3708c295de263ffa284d)
 - **输入责任** `worked_hours` · `user` · `int` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -12519,7 +14083,7 @@
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `production-task-agreement.batch#hours-request` · `production-task-agreement.batch#hours#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-00785466458a2898b05494cd889199f8c0d760a4f72e545d111d3b939e852abe) · [前端对接](tasks.md#implementation-task-05832eacee41c15dcd7a30d435ddbb2091a1bc3b6674210511878f018b2ce3eb) · [HTTP 验收](tasks.md#implementation-task-b0598abf7585c040adc34b7b3ac328d2b062427e623c36cf3ca146b89152334d)
+- **关联任务** [服务端](tasks.md#implementation-task-ee8d27196a44ee21f75861b8ed6cc73b981403ff5c014f25382c15b63bbf2394) · [前端对接](tasks.md#implementation-task-ef4dedecf5432474b7c0e3a336ca5602843bc2e76fe2c3d68aa11a4709aab3d2) · [HTTP 验收](tasks.md#implementation-task-a3b2f403f124f500c2854b10f8b21388bbcaf3b28dbb3708c295de263ffa284d)
 - **输入责任** `worked_hours` · `user` · `int` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -12561,13 +14125,72 @@
 - **详情读取** `GET /task-hours-confirmations/{taskHoursConfirmationId}`
 - **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-14T16:00:00+08:00"` · `$["id"]` = `"story-70-72-6f-64-75-63-74-69-6f-6e-2d-74-61-73-6b-2d-61-67-72-65-65-6d-65-6e-74-2e-62-61-74-63-68-23-68-6f-75-72-73"` · `$["worked_hours"]` = `40`
 
+<a id="cap-write-route-confirm-74411016-da6f-4dff-a-3eee422f8b60aa6035f03f510043bbdc258bd61933ac9925959874597754f6a0--interaction-f71f62fbd0ad3fe500b9c80daa77c743d35ba02cb8b35627f2163a077edae625"></a>
+
+### 管理层签发《工时确认》。
+
+- **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **关联任务** [服务端](tasks.md#implementation-task-ee8d27196a44ee21f75861b8ed6cc73b981403ff5c014f25382c15b63bbf2394) · [前端对接](tasks.md#implementation-task-ef4dedecf5432474b7c0e3a336ca5602843bc2e76fe2c3d68aa11a4709aab3d2) · [HTTP 验收](tasks.md#implementation-task-a3b2f403f124f500c2854b10f8b21388bbcaf3b28dbb3708c295de263ffa284d)
+- **输入责任** `worked_hours` · `user` · `int` · 必填
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `74411016-da6f-4dff-a1e4-d0b15d50fd78` · `74411016-da6f-4dff-a1e4-d0b15d50fd78.id` · `74411016-da6f-4dff-a1e4-d0b15d50fd78.worked_hours` · `74411016-da6f-4dff-a1e4-d0b15d50fd78.confirmed_at`
+
+<a id="cap-write-route-confirm-74411016-da6f-4dff-a-3eee422f8b60aa6035f03f510043bbdc258bd61933ac9925959874597754f6a0--interaction-f71f62fbd0ad3fe500b9c80daa77c743d35ba02cb8b35627f2163a077edae625--b81d44d6d503150333129f212407d68269db65aa86ac0c15072549f044f3da34"></a>
+
+#### `financial-accounting` / `payment/sale/payroll/production#hours`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `confirmTaskHoursConfirmation` · `POST /task-hours-requests/{taskHoursRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production#hours#discover` 提供的当前关系 `ev:confirm-task-hours-confirmation` 进入
+- **场景前置** `payment/sale/payroll/production#hours-request` · `payment/sale/payroll/production#hours#discover`
+- **资源绑定** `taskHoursRequestId` 来自 `capture_130_0`
+- **请求示例** `worked_hours` = `40`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **响应中不可用的关系** `ev:request-task-wage-request`
+- **详情读取** `GET /task-hours-confirmations/{taskHoursConfirmationId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-14T16:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-68-6f-75-72-73"` · `$["worked_hours"]` = `40`
+
+<a id="cap-write-route-confirm-74411016-da6f-4dff-a-3eee422f8b60aa6035f03f510043bbdc258bd61933ac9925959874597754f6a0--interaction-f71f62fbd0ad3fe500b9c80daa77c743d35ba02cb8b35627f2163a077edae625--bcb69bca1e9be5b2c2fc651613c63fd5a732e3871a2ee9e5c42b3a505ceb373b"></a>
+
+#### `financial-accounting` / `payment/sale/production#hours`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `confirmTaskHoursConfirmation` · `POST /task-hours-requests/{taskHoursRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/production#hours#discover` 提供的当前关系 `ev:confirm-task-hours-confirmation` 进入
+- **场景前置** `payment/sale/production#hours-request` · `payment/sale/production#hours#discover`
+- **资源绑定** `taskHoursRequestId` 来自 `capture_149_0`
+- **请求示例** `worked_hours` = `40`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **响应中不可用的关系** `ev:request-task-wage-request`
+- **详情读取** `GET /task-hours-confirmations/{taskHoursConfirmationId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-14T16:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-68-6f-75-72-73"` · `$["worked_hours"]` = `40`
+
+<a id="cap-write-route-confirm-74411016-da6f-4dff-a-3eee422f8b60aa6035f03f510043bbdc258bd61933ac9925959874597754f6a0--interaction-f71f62fbd0ad3fe500b9c80daa77c743d35ba02cb8b35627f2163a077edae625--e821f7701281ab3f74ecf9c84c59b53e759d24114fe0454d9468cdec4fbd3337"></a>
+
+#### `financial-accounting` / `payment/payroll/production#hours`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `confirmTaskHoursConfirmation` · `POST /task-hours-requests/{taskHoursRequestId}/confirmation`
+- **入口资格** 从 `payment/payroll/production#hours#discover` 提供的当前关系 `ev:confirm-task-hours-confirmation` 进入
+- **场景前置** `payment/payroll/production#hours-request` · `payment/payroll/production#hours#discover`
+- **资源绑定** `taskHoursRequestId` 来自 `capture_168_0`
+- **请求示例** `worked_hours` = `40`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **响应中不可用的关系** `ev:request-task-wage-request`
+- **详情读取** `GET /task-hours-confirmations/{taskHoursConfirmationId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-14T16:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-68-6f-75-72-73"` · `$["worked_hours"]` = `40`
+
 <a id="cap-write-route-confirm-74411016-da6f-4dff-a-3eee422f8b60aa6035f03f510043bbdc258bd61933ac9925959874597754f6a0--interaction-feb1f8bd99a5b4a28befe4e243fd9866958e87522868e5e5eddad45886105f7a"></a>
 
 ### 管理层签发《工时确认》。
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `production#hours-request` · `production#hours#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-00785466458a2898b05494cd889199f8c0d760a4f72e545d111d3b939e852abe) · [前端对接](tasks.md#implementation-task-05832eacee41c15dcd7a30d435ddbb2091a1bc3b6674210511878f018b2ce3eb) · [HTTP 验收](tasks.md#implementation-task-b0598abf7585c040adc34b7b3ac328d2b062427e623c36cf3ca146b89152334d)
+- **关联任务** [服务端](tasks.md#implementation-task-ee8d27196a44ee21f75861b8ed6cc73b981403ff5c014f25382c15b63bbf2394) · [前端对接](tasks.md#implementation-task-ef4dedecf5432474b7c0e3a336ca5602843bc2e76fe2c3d68aa11a4709aab3d2) · [HTTP 验收](tasks.md#implementation-task-a3b2f403f124f500c2854b10f8b21388bbcaf3b28dbb3708c295de263ffa284d)
 - **输入责任** `worked_hours` · `user` · `int` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -12881,7 +14504,7 @@
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
 - **业务前置** `materials/device#request-payment` · `materials/device/equity#credit` · `materials/device/loan#credit` · `materials/device#pay#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-cb0831b537f6dec37b95108b3b18d0e24f861bf354d178cdba7875ec96a7e617) · [前端对接](tasks.md#implementation-task-0d12b418a09cd8f18c5e28c19ee8c79d519e5496c9e34743c3807817426708d1) · [HTTP 验收](tasks.md#implementation-task-84e53dc3e6459ff28961c82de0be082df2d95d65c24f8744615220c9a5659f88)
+- **关联任务** [服务端](tasks.md#implementation-task-27083d70e7bc500183d9d54f48976addb6f02a1e98defc682d765107f9719d18) · [前端对接](tasks.md#implementation-task-2097317784c231c53f82431590501ea9548602f491f2654293af2d32fef3fa0d) · [HTTP 验收](tasks.md#implementation-task-b1e615857a4c082c78fd7aa965bd154a3f8b28e40352e6936b8ac772f855ce5f)
 - **输入责任** `paid_fen` · `user` · `int` · 必填
 - **输入责任** `bank_debit_reference` · `user` · `string` · 必填
 - **输入责任** `cash_after_payment_fen` · `service` · `int` · 禁填 · derived
@@ -13167,7 +14790,7 @@
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
 - **业务前置** `production/materials/device#request-payment` · `production/materials/device/equity#shared-account` · `production/materials/device/equity#credit` · `production/materials/device/loan#credit` · `production/materials/device#pay#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-cb0831b537f6dec37b95108b3b18d0e24f861bf354d178cdba7875ec96a7e617) · [前端对接](tasks.md#implementation-task-0d12b418a09cd8f18c5e28c19ee8c79d519e5496c9e34743c3807817426708d1) · [HTTP 验收](tasks.md#implementation-task-84e53dc3e6459ff28961c82de0be082df2d95d65c24f8744615220c9a5659f88)
+- **关联任务** [服务端](tasks.md#implementation-task-27083d70e7bc500183d9d54f48976addb6f02a1e98defc682d765107f9719d18) · [前端对接](tasks.md#implementation-task-2097317784c231c53f82431590501ea9548602f491f2654293af2d32fef3fa0d) · [HTTP 验收](tasks.md#implementation-task-b1e615857a4c082c78fd7aa965bd154a3f8b28e40352e6936b8ac772f855ce5f)
 - **输入责任** `paid_fen` · `user` · `int` · 必填
 - **输入责任** `bank_debit_reference` · `user` · `string` · 必填
 - **输入责任** `cash_after_payment_fen` · `service` · `int` · 禁填 · derived
@@ -13198,7 +14821,7 @@
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
 - **业务前置** `sale/payroll/production/materials/device/equity#shared-account`
-- **关联任务** [服务端](tasks.md#implementation-task-cb0831b537f6dec37b95108b3b18d0e24f861bf354d178cdba7875ec96a7e617) · [前端对接](tasks.md#implementation-task-0d12b418a09cd8f18c5e28c19ee8c79d519e5496c9e34743c3807817426708d1) · [HTTP 验收](tasks.md#implementation-task-84e53dc3e6459ff28961c82de0be082df2d95d65c24f8744615220c9a5659f88)
+- **关联任务** [服务端](tasks.md#implementation-task-27083d70e7bc500183d9d54f48976addb6f02a1e98defc682d765107f9719d18) · [前端对接](tasks.md#implementation-task-2097317784c231c53f82431590501ea9548602f491f2654293af2d32fef3fa0d) · [HTTP 验收](tasks.md#implementation-task-b1e615857a4c082c78fd7aa965bd154a3f8b28e40352e6936b8ac772f855ce5f)
 - **输入责任** `paid_fen` · `user` · `int` · 必填
 - **输入责任** `bank_debit_reference` · `user` · `string` · 必填
 - **输入责任** `cash_after_payment_fen` · `service` · `int` · 禁填 · derived
@@ -13694,7 +15317,7 @@
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
 - **业务前置** `production/materials/device#request-payment` · `production/materials/device/equity#credit` · `production/materials/device/loan#credit` · `production/materials/device#pay#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-cb0831b537f6dec37b95108b3b18d0e24f861bf354d178cdba7875ec96a7e617) · [前端对接](tasks.md#implementation-task-0d12b418a09cd8f18c5e28c19ee8c79d519e5496c9e34743c3807817426708d1) · [HTTP 验收](tasks.md#implementation-task-84e53dc3e6459ff28961c82de0be082df2d95d65c24f8744615220c9a5659f88)
+- **关联任务** [服务端](tasks.md#implementation-task-27083d70e7bc500183d9d54f48976addb6f02a1e98defc682d765107f9719d18) · [前端对接](tasks.md#implementation-task-2097317784c231c53f82431590501ea9548602f491f2654293af2d32fef3fa0d) · [HTTP 验收](tasks.md#implementation-task-b1e615857a4c082c78fd7aa965bd154a3f8b28e40352e6936b8ac772f855ce5f)
 - **输入责任** `paid_fen` · `user` · `int` · 必填
 - **输入责任** `bank_debit_reference` · `user` · `string` · 必填
 - **输入责任** `cash_after_payment_fen` · `service` · `int` · 禁填 · derived
@@ -13755,7 +15378,7 @@
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
 - **业务前置** `equipment-procurement.cash-purchase#request-payment` · `equity#shared-account` · `equity#credit` · `loan#credit` · `equipment-procurement.cash-purchase#pay#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-cb0831b537f6dec37b95108b3b18d0e24f861bf354d178cdba7875ec96a7e617) · [前端对接](tasks.md#implementation-task-0d12b418a09cd8f18c5e28c19ee8c79d519e5496c9e34743c3807817426708d1) · [HTTP 验收](tasks.md#implementation-task-84e53dc3e6459ff28961c82de0be082df2d95d65c24f8744615220c9a5659f88)
+- **关联任务** [服务端](tasks.md#implementation-task-27083d70e7bc500183d9d54f48976addb6f02a1e98defc682d765107f9719d18) · [前端对接](tasks.md#implementation-task-2097317784c231c53f82431590501ea9548602f491f2654293af2d32fef3fa0d) · [HTTP 验收](tasks.md#implementation-task-b1e615857a4c082c78fd7aa965bd154a3f8b28e40352e6936b8ac772f855ce5f)
 - **输入责任** `paid_fen` · `user` · `int` · 必填
 - **输入责任** `bank_debit_reference` · `user` · `string` · 必填
 - **输入责任** `cash_after_payment_fen` · `service` · `int` · 禁填 · derived
@@ -13820,7 +15443,7 @@
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
 - **业务前置** `payroll/production/materials/device#request-payment` · `payroll/production/materials/device/equity#credit` · `payroll/production/materials/device/loan#credit` · `payroll/production/materials/device#pay#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-cb0831b537f6dec37b95108b3b18d0e24f861bf354d178cdba7875ec96a7e617) · [前端对接](tasks.md#implementation-task-0d12b418a09cd8f18c5e28c19ee8c79d519e5496c9e34743c3807817426708d1) · [HTTP 验收](tasks.md#implementation-task-84e53dc3e6459ff28961c82de0be082df2d95d65c24f8744615220c9a5659f88)
+- **关联任务** [服务端](tasks.md#implementation-task-27083d70e7bc500183d9d54f48976addb6f02a1e98defc682d765107f9719d18) · [前端对接](tasks.md#implementation-task-2097317784c231c53f82431590501ea9548602f491f2654293af2d32fef3fa0d) · [HTTP 验收](tasks.md#implementation-task-b1e615857a4c082c78fd7aa965bd154a3f8b28e40352e6936b8ac772f855ce5f)
 - **输入责任** `paid_fen` · `user` · `int` · 必填
 - **输入责任** `bank_debit_reference` · `user` · `string` · 必填
 - **输入责任** `cash_after_payment_fen` · `service` · `int` · 禁填 · derived
@@ -14091,7 +15714,7 @@
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
 - **业务前置** `device#request-payment` · `device/equity#credit` · `device/loan#credit` · `device#pay#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-cb0831b537f6dec37b95108b3b18d0e24f861bf354d178cdba7875ec96a7e617) · [前端对接](tasks.md#implementation-task-0d12b418a09cd8f18c5e28c19ee8c79d519e5496c9e34743c3807817426708d1) · [HTTP 验收](tasks.md#implementation-task-84e53dc3e6459ff28961c82de0be082df2d95d65c24f8744615220c9a5659f88)
+- **关联任务** [服务端](tasks.md#implementation-task-27083d70e7bc500183d9d54f48976addb6f02a1e98defc682d765107f9719d18) · [前端对接](tasks.md#implementation-task-2097317784c231c53f82431590501ea9548602f491f2654293af2d32fef3fa0d) · [HTTP 验收](tasks.md#implementation-task-b1e615857a4c082c78fd7aa965bd154a3f8b28e40352e6936b8ac772f855ce5f)
 - **输入责任** `paid_fen` · `user` · `int` · 必填
 - **输入责任** `bank_debit_reference` · `user` · `string` · 必填
 - **输入责任** `cash_after_payment_fen` · `service` · `int` · 禁填 · derived
@@ -14386,13 +16009,179 @@
 - **详情读取** `GET /equipment-payments/{equipmentPaymentId}`
 - **可读取的响应事实** `$["bank_debit_reference"]` = `"SIM-EQP-DEBIT-001"` · `$["cash_after_payment_fen"]` = `20000000` · `$["confirmed_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["equity_credited_fen"]` = `30000000` · `$["id"]` = `"story-64-65-76-69-63-65-23-70-61-79"` · `$["loan_credited_fen"]` = `50000000` · `$["paid_fen"]` = `60000000` · `$.cash_after_payment_fen` = `20000000`
 
+<a id="cap-write-route-confirm-8c95bb70-b06f-45f4-9-f4214ff67e39ee4745db7862bd4f8fb4ddc17040dce59d858151ac3a40c85174--interaction-e284eecdc8909370d053451125220b0c048ac4b9e975488289a9bc855dd4cb06"></a>
+
+### 远山制造凭两笔到账回执核对资金，现付设备款。
+
+- **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **业务前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **关联任务** [服务端](tasks.md#implementation-task-27083d70e7bc500183d9d54f48976addb6f02a1e98defc682d765107f9719d18) · [前端对接](tasks.md#implementation-task-2097317784c231c53f82431590501ea9548602f491f2654293af2d32fef3fa0d) · [HTTP 验收](tasks.md#implementation-task-b1e615857a4c082c78fd7aa965bd154a3f8b28e40352e6936b8ac772f855ce5f)
+- **输入责任** `paid_fen` · `user` · `int` · 必填
+- **输入责任** `bank_debit_reference` · `user` · `string` · 必填
+- **输入责任** `cash_after_payment_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **输入责任** `equity_credited_fen` · `service` · `int` · 禁填 · service-value
+- **输入责任** `loan_credited_fen` · `service` · `int` · 禁填 · service-value
+- **成功结果** `8c95bb70-b06f-45f4-915a-cfa77861daf4` · `8c95bb70-b06f-45f4-915a-cfa77861daf4.id` · `8c95bb70-b06f-45f4-915a-cfa77861daf4.confirmed_at` · `8c95bb70-b06f-45f4-915a-cfa77861daf4.paid_fen` · `8c95bb70-b06f-45f4-915a-cfa77861daf4.bank_debit_reference` · `8c95bb70-b06f-45f4-915a-cfa77861daf4.equity_credited_fen` · `8c95bb70-b06f-45f4-915a-cfa77861daf4.loan_credited_fen` · `8c95bb70-b06f-45f4-915a-cfa77861daf4.cash_after_payment_fen`
+
+<a id="cap-write-route-confirm-8c95bb70-b06f-45f4-9-f4214ff67e39ee4745db7862bd4f8fb4ddc17040dce59d858151ac3a40c85174--interaction-e284eecdc8909370d053451125220b0c048ac4b9e975488289a9bc855dd4cb06--93a0f3996e45bd8ea9c0913ac47acaccadac050c603dd2b9d02cf686cdda09f2"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll/production/materials/device#pay`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `confirmEquipmentPayment` · `POST /equipment-payment-requests/{equipmentPaymentRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production/materials/device#pay#discover` 提供的当前关系 `ev:confirm-equipment-payment` 进入
+- **场景前置** `payment/sale/payroll/production/materials/device#request-payment` · `payment/sale/payroll/production/materials/device/equity#shared-account` · `payment/sale/payroll/production/materials/device/equity#credit` · `payment/sale/payroll/production/materials/device/loan#credit` · `payment/sale/payroll/production/materials/device#pay#discover`
+- **资源绑定** `equipmentPaymentRequestId` 来自 `capture_60_0`
+- **请求示例** `bank_debit_reference` = `"SIM-EQP-DEBIT-001"` · `paid_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:subject`
+- **详情读取** `GET /equipment-payments/{equipmentPaymentId}`
+- **可读取的响应事实** `$["bank_debit_reference"]` = `"SIM-EQP-DEBIT-001"` · `$["cash_after_payment_fen"]` = `20000000` · `$["confirmed_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["equity_credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-70-61-79"` · `$["loan_credited_fen"]` = `50000000` · `$["paid_fen"]` = `60000000` · `$.cash_after_payment_fen` = `20000000`
+
+<a id="cap-write-route-confirm-8c95bb70-b06f-45f4-9-f4214ff67e39ee4745db7862bd4f8fb4ddc17040dce59d858151ac3a40c85174--interaction-e284eecdc8909370d053451125220b0c048ac4b9e975488289a9bc855dd4cb06--6d181d84e21d53877488fbf40f3e0a76307a32b38ffc3aec26538ce0726c3fad"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/production/materials/device#pay`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `confirmEquipmentPayment` · `POST /equipment-payment-requests/{equipmentPaymentRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/production/materials/device#pay#discover` 提供的当前关系 `ev:confirm-equipment-payment` 进入
+- **场景前置** `payment/sale/production/materials/device#request-payment` · `payment/sale/payroll/production/materials/device/equity#shared-account` · `payment/sale/production/materials/device/equity#credit` · `payment/sale/production/materials/device/loan#credit` · `payment/sale/production/materials/device#pay#discover`
+- **资源绑定** `equipmentPaymentRequestId` 来自 `capture_69_0`
+- **请求示例** `bank_debit_reference` = `"SIM-EQP-DEBIT-001"` · `paid_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:subject`
+- **详情读取** `GET /equipment-payments/{equipmentPaymentId}`
+- **可读取的响应事实** `$["bank_debit_reference"]` = `"SIM-EQP-DEBIT-001"` · `$["cash_after_payment_fen"]` = `20000000` · `$["confirmed_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["equity_credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-70-61-79"` · `$["loan_credited_fen"]` = `50000000` · `$["paid_fen"]` = `60000000` · `$.cash_after_payment_fen` = `20000000`
+
+<a id="cap-write-route-confirm-8c95bb70-b06f-45f4-9-f4214ff67e39ee4745db7862bd4f8fb4ddc17040dce59d858151ac3a40c85174--interaction-e284eecdc8909370d053451125220b0c048ac4b9e975488289a9bc855dd4cb06--834cf20b4a284f41aae02e0b48341fe7d0c1e46991f81b523e2b659adaf99d13"></a>
+
+#### `financial-accounting.handoff` / `payment/device#pay`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `confirmEquipmentPayment` · `POST /equipment-payment-requests/{equipmentPaymentRequestId}/confirmation`
+- **入口资格** 从 `payment/device#pay#discover` 提供的当前关系 `ev:confirm-equipment-payment` 进入
+- **场景前置** `payment/device#request-payment` · `payment/sale/payroll/production/materials/device/equity#shared-account` · `payment/device/equity#credit` · `payment/device/loan#credit` · `payment/device#pay#discover`
+- **资源绑定** `equipmentPaymentRequestId` 来自 `capture_78_0`
+- **请求示例** `bank_debit_reference` = `"SIM-EQP-DEBIT-001"` · `paid_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:subject`
+- **详情读取** `GET /equipment-payments/{equipmentPaymentId}`
+- **可读取的响应事实** `$["bank_debit_reference"]` = `"SIM-EQP-DEBIT-001"` · `$["cash_after_payment_fen"]` = `20000000` · `$["confirmed_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["equity_credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-23-70-61-79"` · `$["loan_credited_fen"]` = `50000000` · `$["paid_fen"]` = `60000000` · `$.cash_after_payment_fen` = `20000000`
+
+<a id="cap-write-route-confirm-8c95bb70-b06f-45f4-9-f4214ff67e39ee4745db7862bd4f8fb4ddc17040dce59d858151ac3a40c85174--interaction-e284eecdc8909370d053451125220b0c048ac4b9e975488289a9bc855dd4cb06--e51b7ae03996bb6196ec4caa7567e42ccb99bdee80ff3b8f1d651874f2db46f4"></a>
+
+#### `financial-accounting.handoff` / `payment/materials/device#pay`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `confirmEquipmentPayment` · `POST /equipment-payment-requests/{equipmentPaymentRequestId}/confirmation`
+- **入口资格** 从 `payment/materials/device#pay#discover` 提供的当前关系 `ev:confirm-equipment-payment` 进入
+- **场景前置** `payment/materials/device#request-payment` · `payment/sale/payroll/production/materials/device/equity#shared-account` · `payment/materials/device/equity#credit` · `payment/materials/device/loan#credit` · `payment/materials/device#pay#discover`
+- **资源绑定** `equipmentPaymentRequestId` 来自 `capture_87_0`
+- **请求示例** `bank_debit_reference` = `"SIM-EQP-DEBIT-001"` · `paid_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:subject`
+- **详情读取** `GET /equipment-payments/{equipmentPaymentId}`
+- **可读取的响应事实** `$["bank_debit_reference"]` = `"SIM-EQP-DEBIT-001"` · `$["cash_after_payment_fen"]` = `20000000` · `$["confirmed_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["equity_credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-70-61-79"` · `$["loan_credited_fen"]` = `50000000` · `$["paid_fen"]` = `60000000` · `$.cash_after_payment_fen` = `20000000`
+
+<a id="cap-write-route-confirm-8c95bb70-b06f-45f4-9-f4214ff67e39ee4745db7862bd4f8fb4ddc17040dce59d858151ac3a40c85174--interaction-e284eecdc8909370d053451125220b0c048ac4b9e975488289a9bc855dd4cb06--346418836825b4b43d291251a9d398dd6aefab2509f3ed0733c0388284b55380"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll/production/materials/device#pay`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `confirmEquipmentPayment` · `POST /equipment-payment-requests/{equipmentPaymentRequestId}/confirmation`
+- **入口资格** 从 `payment/payroll/production/materials/device#pay#discover` 提供的当前关系 `ev:confirm-equipment-payment` 进入
+- **场景前置** `payment/payroll/production/materials/device#request-payment` · `payment/sale/payroll/production/materials/device/equity#shared-account` · `payment/payroll/production/materials/device/equity#credit` · `payment/payroll/production/materials/device/loan#credit` · `payment/payroll/production/materials/device#pay#discover`
+- **资源绑定** `equipmentPaymentRequestId` 来自 `capture_96_0`
+- **请求示例** `bank_debit_reference` = `"SIM-EQP-DEBIT-001"` · `paid_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:subject`
+- **详情读取** `GET /equipment-payments/{equipmentPaymentId}`
+- **可读取的响应事实** `$["bank_debit_reference"]` = `"SIM-EQP-DEBIT-001"` · `$["cash_after_payment_fen"]` = `20000000` · `$["confirmed_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["equity_credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-70-61-79"` · `$["loan_credited_fen"]` = `50000000` · `$["paid_fen"]` = `60000000` · `$.cash_after_payment_fen` = `20000000`
+
+<a id="cap-write-route-confirm-8c95bb70-b06f-45f4-9-f4214ff67e39ee4745db7862bd4f8fb4ddc17040dce59d858151ac3a40c85174--interaction-e284eecdc8909370d053451125220b0c048ac4b9e975488289a9bc855dd4cb06--77bfeb95833c229c647186f506fae44d8e51e20dafe4ca4bb7ec6805038c8440"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll/production/materials/device#pay`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `confirmEquipmentPayment` · `POST /equipment-payment-requests/{equipmentPaymentRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production/materials/device#pay#discover` 提供的当前关系 `ev:confirm-equipment-payment` 进入
+- **场景前置** `payment/sale/payroll/production/materials/device#request-payment` · `payment/sale/payroll/production/materials/device/equity#shared-account` · `payment/sale/payroll/production/materials/device/equity#credit` · `payment/sale/payroll/production/materials/device/loan#credit` · `payment/sale/payroll/production/materials/device#pay#discover`
+- **资源绑定** `equipmentPaymentRequestId` 来自 `financial-accounting.handoff_capture_60_0`
+- **请求示例** `bank_debit_reference` = `"SIM-EQP-DEBIT-001"` · `paid_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:subject`
+- **详情读取** `GET /equipment-payments/{equipmentPaymentId}`
+- **可读取的响应事实** `$["bank_debit_reference"]` = `"SIM-EQP-DEBIT-001"` · `$["cash_after_payment_fen"]` = `20000000` · `$["confirmed_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["equity_credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-70-61-79"` · `$["loan_credited_fen"]` = `50000000` · `$["paid_fen"]` = `60000000` · `$.cash_after_payment_fen` = `20000000`
+
+<a id="cap-write-route-confirm-8c95bb70-b06f-45f4-9-f4214ff67e39ee4745db7862bd4f8fb4ddc17040dce59d858151ac3a40c85174--interaction-e284eecdc8909370d053451125220b0c048ac4b9e975488289a9bc855dd4cb06--d710857bbc8cbb7026519d6581fc8bd39c6f3fafd59004ba0363970206c04d57"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/production/materials/device#pay`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `confirmEquipmentPayment` · `POST /equipment-payment-requests/{equipmentPaymentRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/production/materials/device#pay#discover` 提供的当前关系 `ev:confirm-equipment-payment` 进入
+- **场景前置** `payment/sale/production/materials/device#request-payment` · `payment/sale/payroll/production/materials/device/equity#shared-account` · `payment/sale/production/materials/device/equity#credit` · `payment/sale/production/materials/device/loan#credit` · `payment/sale/production/materials/device#pay#discover`
+- **资源绑定** `equipmentPaymentRequestId` 来自 `financial-accounting.handoff_capture_69_0`
+- **请求示例** `bank_debit_reference` = `"SIM-EQP-DEBIT-001"` · `paid_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:subject`
+- **详情读取** `GET /equipment-payments/{equipmentPaymentId}`
+- **可读取的响应事实** `$["bank_debit_reference"]` = `"SIM-EQP-DEBIT-001"` · `$["cash_after_payment_fen"]` = `20000000` · `$["confirmed_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["equity_credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-70-61-79"` · `$["loan_credited_fen"]` = `50000000` · `$["paid_fen"]` = `60000000` · `$.cash_after_payment_fen` = `20000000`
+
+<a id="cap-write-route-confirm-8c95bb70-b06f-45f4-9-f4214ff67e39ee4745db7862bd4f8fb4ddc17040dce59d858151ac3a40c85174--interaction-e284eecdc8909370d053451125220b0c048ac4b9e975488289a9bc855dd4cb06--f26612a3f1d29ff4c9219b888e34573e44d038b2f93e26b06d4d5ac36fec824d"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/device#pay`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `confirmEquipmentPayment` · `POST /equipment-payment-requests/{equipmentPaymentRequestId}/confirmation`
+- **入口资格** 从 `payment/device#pay#discover` 提供的当前关系 `ev:confirm-equipment-payment` 进入
+- **场景前置** `payment/device#request-payment` · `payment/sale/payroll/production/materials/device/equity#shared-account` · `payment/device/equity#credit` · `payment/device/loan#credit` · `payment/device#pay#discover`
+- **资源绑定** `equipmentPaymentRequestId` 来自 `financial-accounting.handoff_capture_78_0`
+- **请求示例** `bank_debit_reference` = `"SIM-EQP-DEBIT-001"` · `paid_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:subject`
+- **详情读取** `GET /equipment-payments/{equipmentPaymentId}`
+- **可读取的响应事实** `$["bank_debit_reference"]` = `"SIM-EQP-DEBIT-001"` · `$["cash_after_payment_fen"]` = `20000000` · `$["confirmed_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["equity_credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-23-70-61-79"` · `$["loan_credited_fen"]` = `50000000` · `$["paid_fen"]` = `60000000` · `$.cash_after_payment_fen` = `20000000`
+
+<a id="cap-write-route-confirm-8c95bb70-b06f-45f4-9-f4214ff67e39ee4745db7862bd4f8fb4ddc17040dce59d858151ac3a40c85174--interaction-e284eecdc8909370d053451125220b0c048ac4b9e975488289a9bc855dd4cb06--f4fcd3e70822e0549f0d04311bfe5d11f3a5f65894dba517028c50d937530b20"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/materials/device#pay`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `confirmEquipmentPayment` · `POST /equipment-payment-requests/{equipmentPaymentRequestId}/confirmation`
+- **入口资格** 从 `payment/materials/device#pay#discover` 提供的当前关系 `ev:confirm-equipment-payment` 进入
+- **场景前置** `payment/materials/device#request-payment` · `payment/sale/payroll/production/materials/device/equity#shared-account` · `payment/materials/device/equity#credit` · `payment/materials/device/loan#credit` · `payment/materials/device#pay#discover`
+- **资源绑定** `equipmentPaymentRequestId` 来自 `financial-accounting.handoff_capture_87_0`
+- **请求示例** `bank_debit_reference` = `"SIM-EQP-DEBIT-001"` · `paid_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:subject`
+- **详情读取** `GET /equipment-payments/{equipmentPaymentId}`
+- **可读取的响应事实** `$["bank_debit_reference"]` = `"SIM-EQP-DEBIT-001"` · `$["cash_after_payment_fen"]` = `20000000` · `$["confirmed_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["equity_credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-70-61-79"` · `$["loan_credited_fen"]` = `50000000` · `$["paid_fen"]` = `60000000` · `$.cash_after_payment_fen` = `20000000`
+
+<a id="cap-write-route-confirm-8c95bb70-b06f-45f4-9-f4214ff67e39ee4745db7862bd4f8fb4ddc17040dce59d858151ac3a40c85174--interaction-e284eecdc8909370d053451125220b0c048ac4b9e975488289a9bc855dd4cb06--e36fb440654336e56d4af13353b6e31451a7910ed3aedbc0801c4f21b4fd8c70"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll/production/materials/device#pay`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `confirmEquipmentPayment` · `POST /equipment-payment-requests/{equipmentPaymentRequestId}/confirmation`
+- **入口资格** 从 `payment/payroll/production/materials/device#pay#discover` 提供的当前关系 `ev:confirm-equipment-payment` 进入
+- **场景前置** `payment/payroll/production/materials/device#request-payment` · `payment/sale/payroll/production/materials/device/equity#shared-account` · `payment/payroll/production/materials/device/equity#credit` · `payment/payroll/production/materials/device/loan#credit` · `payment/payroll/production/materials/device#pay#discover`
+- **资源绑定** `equipmentPaymentRequestId` 来自 `financial-accounting.handoff_capture_96_0`
+- **请求示例** `bank_debit_reference` = `"SIM-EQP-DEBIT-001"` · `paid_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:subject`
+- **详情读取** `GET /equipment-payments/{equipmentPaymentId}`
+- **可读取的响应事实** `$["bank_debit_reference"]` = `"SIM-EQP-DEBIT-001"` · `$["cash_after_payment_fen"]` = `20000000` · `$["confirmed_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["equity_credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-70-61-79"` · `$["loan_credited_fen"]` = `50000000` · `$["paid_fen"]` = `60000000` · `$.cash_after_payment_fen` = `20000000`
+
 <a id="cap-write-route-confirm-8c95bb70-b06f-45f4-9-f4214ff67e39ee4745db7862bd4f8fb4ddc17040dce59d858151ac3a40c85174--interaction-ec7f92a3a23ebe78e0685b221abb7105f99fef4ea247c1e5208ad72d29833420"></a>
 
 ### 远山制造凭两笔到账回执核对资金，现付设备款。
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
 - **业务前置** `payroll/production/materials/device#request-payment` · `payroll/production/materials/device/equity#shared-account` · `payroll/production/materials/device/equity#credit` · `payroll/production/materials/device/loan#credit` · `payroll/production/materials/device#pay#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-cb0831b537f6dec37b95108b3b18d0e24f861bf354d178cdba7875ec96a7e617) · [前端对接](tasks.md#implementation-task-0d12b418a09cd8f18c5e28c19ee8c79d519e5496c9e34743c3807817426708d1) · [HTTP 验收](tasks.md#implementation-task-84e53dc3e6459ff28961c82de0be082df2d95d65c24f8744615220c9a5659f88)
+- **关联任务** [服务端](tasks.md#implementation-task-27083d70e7bc500183d9d54f48976addb6f02a1e98defc682d765107f9719d18) · [前端对接](tasks.md#implementation-task-2097317784c231c53f82431590501ea9548602f491f2654293af2d32fef3fa0d) · [HTTP 验收](tasks.md#implementation-task-b1e615857a4c082c78fd7aa965bd154a3f8b28e40352e6936b8ac772f855ce5f)
 - **输入责任** `paid_fen` · `user` · `int` · 必填
 - **输入责任** `bank_debit_reference` · `user` · `string` · 必填
 - **输入责任** `cash_after_payment_fen` · `service` · `int` · 禁填 · derived
@@ -14453,7 +16242,7 @@
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
 - **业务前置** `production/materials/device#request-payment` · `payroll/production/materials/device/equity#shared-account` · `production/materials/device/equity#credit` · `production/materials/device/loan#credit` · `production/materials/device#pay#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-cb0831b537f6dec37b95108b3b18d0e24f861bf354d178cdba7875ec96a7e617) · [前端对接](tasks.md#implementation-task-0d12b418a09cd8f18c5e28c19ee8c79d519e5496c9e34743c3807817426708d1) · [HTTP 验收](tasks.md#implementation-task-84e53dc3e6459ff28961c82de0be082df2d95d65c24f8744615220c9a5659f88)
+- **关联任务** [服务端](tasks.md#implementation-task-27083d70e7bc500183d9d54f48976addb6f02a1e98defc682d765107f9719d18) · [前端对接](tasks.md#implementation-task-2097317784c231c53f82431590501ea9548602f491f2654293af2d32fef3fa0d) · [HTTP 验收](tasks.md#implementation-task-b1e615857a4c082c78fd7aa965bd154a3f8b28e40352e6936b8ac772f855ce5f)
 - **输入责任** `paid_fen` · `user` · `int` · 必填
 - **输入责任** `bank_debit_reference` · `user` · `string` · 必填
 - **输入责任** `cash_after_payment_fen` · `service` · `int` · 禁填 · derived
@@ -14508,6 +16297,97 @@
 - **详情读取** `GET /equipment-payments/{equipmentPaymentId}`
 - **可读取的响应事实** `$["bank_debit_reference"]` = `"SIM-EQP-DEBIT-001"` · `$["cash_after_payment_fen"]` = `20000000` · `$["confirmed_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["equity_credited_fen"]` = `30000000` · `$["id"]` = `"story-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-70-61-79"` · `$["loan_credited_fen"]` = `50000000` · `$["paid_fen"]` = `60000000` · `$.cash_after_payment_fen` = `20000000`
 
+<a id="cap-write-route-confirm-8c95bb70-b06f-45f4-9-f4214ff67e39ee4745db7862bd4f8fb4ddc17040dce59d858151ac3a40c85174--interaction-f2d73b1715362536c3138c5dfa7000dc5a2b7693ec60cfb79c2e4c81fbc0f52a"></a>
+
+### 远山制造凭两笔到账回执核对资金，现付设备款。
+
+- **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **业务前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **关联任务** [服务端](tasks.md#implementation-task-27083d70e7bc500183d9d54f48976addb6f02a1e98defc682d765107f9719d18) · [前端对接](tasks.md#implementation-task-2097317784c231c53f82431590501ea9548602f491f2654293af2d32fef3fa0d) · [HTTP 验收](tasks.md#implementation-task-b1e615857a4c082c78fd7aa965bd154a3f8b28e40352e6936b8ac772f855ce5f)
+- **输入责任** `paid_fen` · `user` · `int` · 必填
+- **输入责任** `bank_debit_reference` · `user` · `string` · 必填
+- **输入责任** `cash_after_payment_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **输入责任** `equity_credited_fen` · `service` · `int` · 禁填 · service-value
+- **输入责任** `loan_credited_fen` · `service` · `int` · 禁填 · service-value
+- **成功结果** `8c95bb70-b06f-45f4-915a-cfa77861daf4` · `8c95bb70-b06f-45f4-915a-cfa77861daf4.id` · `8c95bb70-b06f-45f4-915a-cfa77861daf4.confirmed_at` · `8c95bb70-b06f-45f4-915a-cfa77861daf4.paid_fen` · `8c95bb70-b06f-45f4-915a-cfa77861daf4.bank_debit_reference` · `8c95bb70-b06f-45f4-915a-cfa77861daf4.equity_credited_fen` · `8c95bb70-b06f-45f4-915a-cfa77861daf4.loan_credited_fen` · `8c95bb70-b06f-45f4-915a-cfa77861daf4.cash_after_payment_fen`
+
+<a id="cap-write-route-confirm-8c95bb70-b06f-45f4-9-f4214ff67e39ee4745db7862bd4f8fb4ddc17040dce59d858151ac3a40c85174--interaction-f2d73b1715362536c3138c5dfa7000dc5a2b7693ec60cfb79c2e4c81fbc0f52a--178a5efc961bfbfee214ed7043cd1bca21261292808830db75770e7c5470b126"></a>
+
+#### `financial-accounting` / `payment/sale/payroll/production/materials/device#pay`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `confirmEquipmentPayment` · `POST /equipment-payment-requests/{equipmentPaymentRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production/materials/device#pay#discover` 提供的当前关系 `ev:confirm-equipment-payment` 进入
+- **场景前置** `payment/sale/payroll/production/materials/device#request-payment` · `payment/sale/payroll/production/materials/device/equity#shared-account` · `payment/sale/payroll/production/materials/device/equity#credit` · `payment/sale/payroll/production/materials/device/loan#credit` · `payment/sale/payroll/production/materials/device#pay#discover`
+- **资源绑定** `equipmentPaymentRequestId` 来自 `capture_60_0`
+- **请求示例** `bank_debit_reference` = `"SIM-EQP-DEBIT-001"` · `paid_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:subject`
+- **详情读取** `GET /equipment-payments/{equipmentPaymentId}`
+- **可读取的响应事实** `$["bank_debit_reference"]` = `"SIM-EQP-DEBIT-001"` · `$["cash_after_payment_fen"]` = `20000000` · `$["confirmed_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["equity_credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-70-61-79"` · `$["loan_credited_fen"]` = `50000000` · `$["paid_fen"]` = `60000000` · `$.cash_after_payment_fen` = `20000000`
+
+<a id="cap-write-route-confirm-8c95bb70-b06f-45f4-9-f4214ff67e39ee4745db7862bd4f8fb4ddc17040dce59d858151ac3a40c85174--interaction-f2d73b1715362536c3138c5dfa7000dc5a2b7693ec60cfb79c2e4c81fbc0f52a--7ae9b378f8d68dcced6d9979b228d313bdb48cde82fd64602f35aeb609e90382"></a>
+
+#### `financial-accounting` / `payment/sale/production/materials/device#pay`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `confirmEquipmentPayment` · `POST /equipment-payment-requests/{equipmentPaymentRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/production/materials/device#pay#discover` 提供的当前关系 `ev:confirm-equipment-payment` 进入
+- **场景前置** `payment/sale/production/materials/device#request-payment` · `payment/sale/payroll/production/materials/device/equity#shared-account` · `payment/sale/production/materials/device/equity#credit` · `payment/sale/production/materials/device/loan#credit` · `payment/sale/production/materials/device#pay#discover`
+- **资源绑定** `equipmentPaymentRequestId` 来自 `capture_69_0`
+- **请求示例** `bank_debit_reference` = `"SIM-EQP-DEBIT-001"` · `paid_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:subject`
+- **详情读取** `GET /equipment-payments/{equipmentPaymentId}`
+- **可读取的响应事实** `$["bank_debit_reference"]` = `"SIM-EQP-DEBIT-001"` · `$["cash_after_payment_fen"]` = `20000000` · `$["confirmed_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["equity_credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-70-61-79"` · `$["loan_credited_fen"]` = `50000000` · `$["paid_fen"]` = `60000000` · `$.cash_after_payment_fen` = `20000000`
+
+<a id="cap-write-route-confirm-8c95bb70-b06f-45f4-9-f4214ff67e39ee4745db7862bd4f8fb4ddc17040dce59d858151ac3a40c85174--interaction-f2d73b1715362536c3138c5dfa7000dc5a2b7693ec60cfb79c2e4c81fbc0f52a--9f5833796032ba15d7903c9f32f04ffad10b924c9ace58a204ecc419c77653c1"></a>
+
+#### `financial-accounting` / `payment/device#pay`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `confirmEquipmentPayment` · `POST /equipment-payment-requests/{equipmentPaymentRequestId}/confirmation`
+- **入口资格** 从 `payment/device#pay#discover` 提供的当前关系 `ev:confirm-equipment-payment` 进入
+- **场景前置** `payment/device#request-payment` · `payment/sale/payroll/production/materials/device/equity#shared-account` · `payment/device/equity#credit` · `payment/device/loan#credit` · `payment/device#pay#discover`
+- **资源绑定** `equipmentPaymentRequestId` 来自 `capture_78_0`
+- **请求示例** `bank_debit_reference` = `"SIM-EQP-DEBIT-001"` · `paid_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:subject`
+- **详情读取** `GET /equipment-payments/{equipmentPaymentId}`
+- **可读取的响应事实** `$["bank_debit_reference"]` = `"SIM-EQP-DEBIT-001"` · `$["cash_after_payment_fen"]` = `20000000` · `$["confirmed_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["equity_credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-23-70-61-79"` · `$["loan_credited_fen"]` = `50000000` · `$["paid_fen"]` = `60000000` · `$.cash_after_payment_fen` = `20000000`
+
+<a id="cap-write-route-confirm-8c95bb70-b06f-45f4-9-f4214ff67e39ee4745db7862bd4f8fb4ddc17040dce59d858151ac3a40c85174--interaction-f2d73b1715362536c3138c5dfa7000dc5a2b7693ec60cfb79c2e4c81fbc0f52a--e3c8c307b366896b910c2681ecc8fd1793bff17f1af26470ea20ff3829b41879"></a>
+
+#### `financial-accounting` / `payment/materials/device#pay`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `confirmEquipmentPayment` · `POST /equipment-payment-requests/{equipmentPaymentRequestId}/confirmation`
+- **入口资格** 从 `payment/materials/device#pay#discover` 提供的当前关系 `ev:confirm-equipment-payment` 进入
+- **场景前置** `payment/materials/device#request-payment` · `payment/sale/payroll/production/materials/device/equity#shared-account` · `payment/materials/device/equity#credit` · `payment/materials/device/loan#credit` · `payment/materials/device#pay#discover`
+- **资源绑定** `equipmentPaymentRequestId` 来自 `capture_87_0`
+- **请求示例** `bank_debit_reference` = `"SIM-EQP-DEBIT-001"` · `paid_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:subject`
+- **详情读取** `GET /equipment-payments/{equipmentPaymentId}`
+- **可读取的响应事实** `$["bank_debit_reference"]` = `"SIM-EQP-DEBIT-001"` · `$["cash_after_payment_fen"]` = `20000000` · `$["confirmed_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["equity_credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-70-61-79"` · `$["loan_credited_fen"]` = `50000000` · `$["paid_fen"]` = `60000000` · `$.cash_after_payment_fen` = `20000000`
+
+<a id="cap-write-route-confirm-8c95bb70-b06f-45f4-9-f4214ff67e39ee4745db7862bd4f8fb4ddc17040dce59d858151ac3a40c85174--interaction-f2d73b1715362536c3138c5dfa7000dc5a2b7693ec60cfb79c2e4c81fbc0f52a--ef66c83d981ae4a320f4a23ba218e97b956135a31c5a5c93133791121d6ccf89"></a>
+
+#### `financial-accounting` / `payment/payroll/production/materials/device#pay`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `confirmEquipmentPayment` · `POST /equipment-payment-requests/{equipmentPaymentRequestId}/confirmation`
+- **入口资格** 从 `payment/payroll/production/materials/device#pay#discover` 提供的当前关系 `ev:confirm-equipment-payment` 进入
+- **场景前置** `payment/payroll/production/materials/device#request-payment` · `payment/sale/payroll/production/materials/device/equity#shared-account` · `payment/payroll/production/materials/device/equity#credit` · `payment/payroll/production/materials/device/loan#credit` · `payment/payroll/production/materials/device#pay#discover`
+- **资源绑定** `equipmentPaymentRequestId` 来自 `capture_96_0`
+- **请求示例** `bank_debit_reference` = `"SIM-EQP-DEBIT-001"` · `paid_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request` · `ev:subject`
+- **详情读取** `GET /equipment-payments/{equipmentPaymentId}`
+- **可读取的响应事实** `$["bank_debit_reference"]` = `"SIM-EQP-DEBIT-001"` · `$["cash_after_payment_fen"]` = `20000000` · `$["confirmed_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["equity_credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-70-61-79"` · `$["loan_credited_fen"]` = `50000000` · `$["paid_fen"]` = `60000000` · `$.cash_after_payment_fen` = `20000000`
+
 <a id="cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e"></a>
 
 ## [登记到期回款核对确认](slices/cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e.json)
@@ -14518,7 +16398,7 @@
 
 - **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
 - **业务前置** `no-payment#request` · `device#pay` · `materials#payable` · `payroll#payable` · `no-payment#review#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-411de97cd6cf4e89be5bda17a309ccfff2327bab8c134564026b920da0876dfd) · [前端对接](tasks.md#implementation-task-a572c420c6441662c766dc27080330b38c66653867d40eae27870492fb869aa1) · [HTTP 验收](tasks.md#implementation-task-0a394eef32c8d2d837c22510c7e2c207f201f34caafa600a9849c399cf8c2677)
+- **关联任务** [服务端](tasks.md#implementation-task-85a5da9c9842f3275de0cda8aa8beed22626d4992e1f4e046ca15a1e2565af68) · [前端对接](tasks.md#implementation-task-6a736336a69b668965e1e2a2c18bb2cb8eaf5252834c0fd59971a0a43f1f050e) · [HTTP 验收](tasks.md#implementation-task-133e77cb506b5ef447a5310ebc1f922e211e98710701f0b6f64cdae779b66f85)
 - **输入责任** `collected_fen` · `service` · `int` · 禁填 · derived
 - **输入责任** `outstanding_fen` · `service` · `int` · 禁填 · derived
 - **输入责任** `cash_fen` · `service` · `int` · 禁填 · derived
@@ -14568,13 +16448,66 @@
 - **详情读取** `GET /sales-payment-deadline-reviews/{salesPaymentDeadlineReviewId}`
 - **可读取的响应事实** `$["available_after_due_fen"]` = `0` · `$["can_cover_due_without_overdraft"]` = `false` · `$["cash_fen"]` = `20000000` · `$["collected_fen"]` = `0` · `$["confirmed_at"]` = `"2026-07-08T10:00:00+08:00"` · `$["due_fen"]` = `80000000` · `$["funding_gap_fen"]` = `60000000` · `$["id"]` = `"story-6e-6f-2d-70-61-79-6d-65-6e-74-23-72-65-76-69-65-77"` · `$["materials_due_fen"]` = `60000000` · `$["opening_cash_fen"]` = `20000000` · `$["outstanding_fen"]` = `100000000` · `$["receivable_fen"]` = `100000000` · `$["underpaid_at_deadline"]` = `true` · `$["wages_due_fen"]` = `20000000` · `$.available_after_due_fen` = `0` · `$.can_cover_due_without_overdraft` = `false` · `$.cash_fen` = `20000000` · `$.collected_fen` = `0` · `$.due_fen` = `80000000` · `$.funding_gap_fen` = `60000000` · `$.materials_due_fen` = `60000000` · `$.outstanding_fen` = `100000000` · `$.receivable_fen` = `100000000` · `$.underpaid_at_deadline` = `true` · `$.wages_due_fen` = `20000000`
 
+<a id="cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e--interaction-7dfb7e86cc1e35940ecd64ac572b5ac73c0735f61cc6e206120f7133cebd8662"></a>
+
+### 双方到期核对客户尚有欠款及应付资金缺口。
+
+- **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
+- **业务前置** `payment#request` · `payment#credit` · `payment/device#pay` · `payment/materials#payable` · `payment/payroll#payable` · `payment#review#discover`
+- **关联任务** [服务端](tasks.md#implementation-task-85a5da9c9842f3275de0cda8aa8beed22626d4992e1f4e046ca15a1e2565af68) · [前端对接](tasks.md#implementation-task-6a736336a69b668965e1e2a2c18bb2cb8eaf5252834c0fd59971a0a43f1f050e) · [HTTP 验收](tasks.md#implementation-task-133e77cb506b5ef447a5310ebc1f922e211e98710701f0b6f64cdae779b66f85)
+- **输入责任** `collected_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `outstanding_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `cash_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `due_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `available_after_due_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `funding_gap_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `underpaid_at_deadline` · `service` · `bool` · 禁填 · derived
+- **输入责任** `can_cover_due_without_overdraft` · `service` · `bool` · 禁填 · derived
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **输入责任** `receivable_fen` · `service` · `int` · 禁填 · service-value
+- **输入责任** `opening_cash_fen` · `service` · `int` · 禁填 · service-value
+- **输入责任** `materials_due_fen` · `service` · `int` · 禁填 · service-value
+- **输入责任** `wages_due_fen` · `service` · `int` · 禁填 · service-value
+- **成功结果** `931e651b-6f12-4eee-bcb8-04742c60b935` · `931e651b-6f12-4eee-bcb8-04742c60b935.id` · `931e651b-6f12-4eee-bcb8-04742c60b935.receivable_fen` · `931e651b-6f12-4eee-bcb8-04742c60b935.opening_cash_fen` · `931e651b-6f12-4eee-bcb8-04742c60b935.materials_due_fen` · `931e651b-6f12-4eee-bcb8-04742c60b935.wages_due_fen` · `931e651b-6f12-4eee-bcb8-04742c60b935.collected_fen` · `931e651b-6f12-4eee-bcb8-04742c60b935.outstanding_fen` · `931e651b-6f12-4eee-bcb8-04742c60b935.cash_fen` · `931e651b-6f12-4eee-bcb8-04742c60b935.due_fen` · `931e651b-6f12-4eee-bcb8-04742c60b935.available_after_due_fen` · `931e651b-6f12-4eee-bcb8-04742c60b935.funding_gap_fen` · `931e651b-6f12-4eee-bcb8-04742c60b935.underpaid_at_deadline` · `931e651b-6f12-4eee-bcb8-04742c60b935.confirmed_at` · `931e651b-6f12-4eee-bcb8-04742c60b935.can_cover_due_without_overdraft`
+
+<a id="cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e--interaction-7dfb7e86cc1e35940ecd64ac572b5ac73c0735f61cc6e206120f7133cebd8662--7b223a24485dd3fd2ea93cc7bb57a2e33b1f2efb23ec487f513adfb9ed050b88"></a>
+
+#### `financial-accounting.handoff` / `payment#review`
+
+- **执行角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
+- **入口操作** `confirmSalesPaymentDeadlineReview` · `POST /equipment-sales-termses/{contractId}/sales-payment-request/confirmation`
+- **入口资格** 从 `payment#review#discover` 提供的当前关系 `ev:confirm-sales-payment-deadline-review` 进入
+- **场景前置** `payment#request` · `payment#credit` · `payment/device#pay` · `payment/materials#payable` · `payment/payroll#payable` · `payment#review#discover`
+- **资源绑定** `contractId` 来自 `capture_187_0`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **响应中不可用的关系** `ev:request-sales-arrears-request`
+- **详情读取** `GET /sales-payment-deadline-reviews/{salesPaymentDeadlineReviewId}`
+- **可读取的响应事实** `$["available_after_due_fen"]` = `0` · `$["can_cover_due_without_overdraft"]` = `false` · `$["cash_fen"]` = `60000000` · `$["collected_fen"]` = `40000000` · `$["confirmed_at"]` = `"2026-07-08T10:00:00+08:00"` · `$["due_fen"]` = `80000000` · `$["funding_gap_fen"]` = `20000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-23-72-65-76-69-65-77"` · `$["materials_due_fen"]` = `60000000` · `$["opening_cash_fen"]` = `20000000` · `$["outstanding_fen"]` = `60000000` · `$["receivable_fen"]` = `100000000` · `$["underpaid_at_deadline"]` = `true` · `$["wages_due_fen"]` = `20000000` · `$.available_after_due_fen` = `0` · `$.can_cover_due_without_overdraft` = `false` · `$.cash_fen` = `60000000` · `$.collected_fen` = `40000000` · `$.due_fen` = `80000000` · `$.funding_gap_fen` = `20000000` · `$.materials_due_fen` = `60000000` · `$.outstanding_fen` = `60000000` · `$.receivable_fen` = `100000000` · `$.underpaid_at_deadline` = `true` · `$.wages_due_fen` = `20000000`
+
+<a id="cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e--interaction-7dfb7e86cc1e35940ecd64ac572b5ac73c0735f61cc6e206120f7133cebd8662--79141e7af55a83bcc62c682987bd7bd4d91f6802fdbe78158eb1d03b287e62c8"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment#review`
+
+- **执行角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
+- **入口操作** `confirmSalesPaymentDeadlineReview` · `POST /equipment-sales-termses/{contractId}/sales-payment-request/confirmation`
+- **入口资格** 从 `payment#review#discover` 提供的当前关系 `ev:confirm-sales-payment-deadline-review` 进入
+- **场景前置** `payment#request` · `payment#credit` · `payment/device#pay` · `payment/materials#payable` · `payment/payroll#payable` · `payment#review#discover`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_187_0`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **响应中不可用的关系** `ev:request-sales-arrears-request`
+- **详情读取** `GET /sales-payment-deadline-reviews/{salesPaymentDeadlineReviewId}`
+- **可读取的响应事实** `$["available_after_due_fen"]` = `0` · `$["can_cover_due_without_overdraft"]` = `false` · `$["cash_fen"]` = `60000000` · `$["collected_fen"]` = `40000000` · `$["confirmed_at"]` = `"2026-07-08T10:00:00+08:00"` · `$["due_fen"]` = `80000000` · `$["funding_gap_fen"]` = `20000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-23-72-65-76-69-65-77"` · `$["materials_due_fen"]` = `60000000` · `$["opening_cash_fen"]` = `20000000` · `$["outstanding_fen"]` = `60000000` · `$["receivable_fen"]` = `100000000` · `$["underpaid_at_deadline"]` = `true` · `$["wages_due_fen"]` = `20000000` · `$.available_after_due_fen` = `0` · `$.can_cover_due_without_overdraft` = `false` · `$.cash_fen` = `60000000` · `$.collected_fen` = `40000000` · `$.due_fen` = `80000000` · `$.funding_gap_fen` = `20000000` · `$.materials_due_fen` = `60000000` · `$.outstanding_fen` = `60000000` · `$.receivable_fen` = `100000000` · `$.underpaid_at_deadline` = `true` · `$.wages_due_fen` = `20000000`
+
 <a id="cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e--interaction-851fd4e47be8a60525d2a671940ff4298408df1954d4ae906d03dfab83dd5269"></a>
 
 ### 双方到期核对客户尚有欠款及应付资金缺口。
 
 - **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
 - **业务前置** `partial-payment#request` · `partial-payment#credit` · `device#pay` · `materials#payable` · `payroll#payable` · `partial-payment#review#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-411de97cd6cf4e89be5bda17a309ccfff2327bab8c134564026b920da0876dfd) · [前端对接](tasks.md#implementation-task-a572c420c6441662c766dc27080330b38c66653867d40eae27870492fb869aa1) · [HTTP 验收](tasks.md#implementation-task-0a394eef32c8d2d837c22510c7e2c207f201f34caafa600a9849c399cf8c2677)
+- **关联任务** [服务端](tasks.md#implementation-task-85a5da9c9842f3275de0cda8aa8beed22626d4992e1f4e046ca15a1e2565af68) · [前端对接](tasks.md#implementation-task-6a736336a69b668965e1e2a2c18bb2cb8eaf5252834c0fd59971a0a43f1f050e) · [HTTP 验收](tasks.md#implementation-task-133e77cb506b5ef447a5310ebc1f922e211e98710701f0b6f64cdae779b66f85)
 - **输入责任** `collected_fen` · `service` · `int` · 禁填 · derived
 - **输入责任** `outstanding_fen` · `service` · `int` · 禁填 · derived
 - **输入责任** `cash_fen` · `service` · `int` · 禁填 · derived
@@ -14612,7 +16545,7 @@
 
 - **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
 - **业务前置** `split-payment#request` · `split-payment#credit-one` · `split-payment#credit-two` · `device#pay` · `materials#payable` · `payroll#payable` · `split-payment#review#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-411de97cd6cf4e89be5bda17a309ccfff2327bab8c134564026b920da0876dfd) · [前端对接](tasks.md#implementation-task-a572c420c6441662c766dc27080330b38c66653867d40eae27870492fb869aa1) · [HTTP 验收](tasks.md#implementation-task-0a394eef32c8d2d837c22510c7e2c207f201f34caafa600a9849c399cf8c2677)
+- **关联任务** [服务端](tasks.md#implementation-task-85a5da9c9842f3275de0cda8aa8beed22626d4992e1f4e046ca15a1e2565af68) · [前端对接](tasks.md#implementation-task-6a736336a69b668965e1e2a2c18bb2cb8eaf5252834c0fd59971a0a43f1f050e) · [HTTP 验收](tasks.md#implementation-task-133e77cb506b5ef447a5310ebc1f922e211e98710701f0b6f64cdae779b66f85)
 - **输入责任** `collected_fen` · `service` · `int` · 禁填 · derived
 - **输入责任** `outstanding_fen` · `service` · `int` · 禁填 · derived
 - **输入责任** `cash_fen` · `service` · `int` · 禁填 · derived
@@ -14650,7 +16583,7 @@
 
 - **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
 - **业务前置** `full-payment#request` · `full-payment#credit` · `device#pay` · `materials#payable` · `payroll#payable` · `full-payment#review#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-411de97cd6cf4e89be5bda17a309ccfff2327bab8c134564026b920da0876dfd) · [前端对接](tasks.md#implementation-task-a572c420c6441662c766dc27080330b38c66653867d40eae27870492fb869aa1) · [HTTP 验收](tasks.md#implementation-task-0a394eef32c8d2d837c22510c7e2c207f201f34caafa600a9849c399cf8c2677)
+- **关联任务** [服务端](tasks.md#implementation-task-85a5da9c9842f3275de0cda8aa8beed22626d4992e1f4e046ca15a1e2565af68) · [前端对接](tasks.md#implementation-task-6a736336a69b668965e1e2a2c18bb2cb8eaf5252834c0fd59971a0a43f1f050e) · [HTTP 验收](tasks.md#implementation-task-133e77cb506b5ef447a5310ebc1f922e211e98710701f0b6f64cdae779b66f85)
 - **输入责任** `collected_fen` · `service` · `int` · 禁填 · derived
 - **输入责任** `outstanding_fen` · `service` · `int` · 禁填 · derived
 - **输入责任** `cash_fen` · `service` · `int` · 禁填 · derived
@@ -14703,7 +16636,7 @@
 
 - **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
 - **业务前置** `partial-payment#request` · `partial-payment#credit` · `device#pay` · `materials#payable` · `payroll#payable` · `partial-payment#review#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-411de97cd6cf4e89be5bda17a309ccfff2327bab8c134564026b920da0876dfd) · [前端对接](tasks.md#implementation-task-a572c420c6441662c766dc27080330b38c66653867d40eae27870492fb869aa1) · [HTTP 验收](tasks.md#implementation-task-0a394eef32c8d2d837c22510c7e2c207f201f34caafa600a9849c399cf8c2677)
+- **关联任务** [服务端](tasks.md#implementation-task-85a5da9c9842f3275de0cda8aa8beed22626d4992e1f4e046ca15a1e2565af68) · [前端对接](tasks.md#implementation-task-6a736336a69b668965e1e2a2c18bb2cb8eaf5252834c0fd59971a0a43f1f050e) · [HTTP 验收](tasks.md#implementation-task-133e77cb506b5ef447a5310ebc1f922e211e98710701f0b6f64cdae779b66f85)
 - **输入责任** `collected_fen` · `service` · `int` · 禁填 · derived
 - **输入责任** `outstanding_fen` · `service` · `int` · 禁填 · derived
 - **输入责任** `cash_fen` · `service` · `int` · 禁填 · derived
@@ -14869,6 +16802,44 @@
 - **响应中不可用的关系** `ev:request-sales-arrears-request`
 - **详情读取** `GET /sales-payment-deadline-reviews/{salesPaymentDeadlineReviewId}`
 - **可读取的响应事实** `$["available_after_due_fen"]` = `0` · `$["can_cover_due_without_overdraft"]` = `false` · `$["cash_fen"]` = `60000000` · `$["collected_fen"]` = `40000000` · `$["confirmed_at"]` = `"2026-07-08T10:00:00+08:00"` · `$["due_fen"]` = `80000000` · `$["funding_gap_fen"]` = `20000000` · `$["id"]` = `"story-70-61-72-74-69-61-6c-2d-70-61-79-6d-65-6e-74-23-72-65-76-69-65-77"` · `$["materials_due_fen"]` = `60000000` · `$["opening_cash_fen"]` = `20000000` · `$["outstanding_fen"]` = `60000000` · `$["receivable_fen"]` = `100000000` · `$["underpaid_at_deadline"]` = `true` · `$["wages_due_fen"]` = `20000000` · `$.available_after_due_fen` = `0` · `$.can_cover_due_without_overdraft` = `false` · `$.cash_fen` = `60000000` · `$.collected_fen` = `40000000` · `$.due_fen` = `80000000` · `$.funding_gap_fen` = `20000000` · `$.materials_due_fen` = `60000000` · `$.outstanding_fen` = `60000000` · `$.receivable_fen` = `100000000` · `$.underpaid_at_deadline` = `true` · `$.wages_due_fen` = `20000000`
+
+<a id="cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e--interaction-b92115762407bb52c310d2759a9edc4dd01763bcd6186a066981243ab3e041f7"></a>
+
+### 双方到期核对客户尚有欠款及应付资金缺口。
+
+- **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
+- **业务前置** `payment#request` · `payment#credit` · `payment/device#pay` · `payment/materials#payable` · `payment/payroll#payable` · `payment#review#discover`
+- **关联任务** [服务端](tasks.md#implementation-task-85a5da9c9842f3275de0cda8aa8beed22626d4992e1f4e046ca15a1e2565af68) · [前端对接](tasks.md#implementation-task-6a736336a69b668965e1e2a2c18bb2cb8eaf5252834c0fd59971a0a43f1f050e) · [HTTP 验收](tasks.md#implementation-task-133e77cb506b5ef447a5310ebc1f922e211e98710701f0b6f64cdae779b66f85)
+- **输入责任** `collected_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `outstanding_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `cash_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `due_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `available_after_due_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `funding_gap_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `underpaid_at_deadline` · `service` · `bool` · 禁填 · derived
+- **输入责任** `can_cover_due_without_overdraft` · `service` · `bool` · 禁填 · derived
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **输入责任** `receivable_fen` · `service` · `int` · 禁填 · service-value
+- **输入责任** `opening_cash_fen` · `service` · `int` · 禁填 · service-value
+- **输入责任** `materials_due_fen` · `service` · `int` · 禁填 · service-value
+- **输入责任** `wages_due_fen` · `service` · `int` · 禁填 · service-value
+- **成功结果** `931e651b-6f12-4eee-bcb8-04742c60b935` · `931e651b-6f12-4eee-bcb8-04742c60b935.id` · `931e651b-6f12-4eee-bcb8-04742c60b935.receivable_fen` · `931e651b-6f12-4eee-bcb8-04742c60b935.opening_cash_fen` · `931e651b-6f12-4eee-bcb8-04742c60b935.materials_due_fen` · `931e651b-6f12-4eee-bcb8-04742c60b935.wages_due_fen` · `931e651b-6f12-4eee-bcb8-04742c60b935.collected_fen` · `931e651b-6f12-4eee-bcb8-04742c60b935.outstanding_fen` · `931e651b-6f12-4eee-bcb8-04742c60b935.cash_fen` · `931e651b-6f12-4eee-bcb8-04742c60b935.due_fen` · `931e651b-6f12-4eee-bcb8-04742c60b935.available_after_due_fen` · `931e651b-6f12-4eee-bcb8-04742c60b935.funding_gap_fen` · `931e651b-6f12-4eee-bcb8-04742c60b935.underpaid_at_deadline` · `931e651b-6f12-4eee-bcb8-04742c60b935.confirmed_at` · `931e651b-6f12-4eee-bcb8-04742c60b935.can_cover_due_without_overdraft`
+
+<a id="cap-write-route-confirm-931e651b-6f12-4eee-b-787eaa2d2fb4397aff3595c60b147c983ff3e7fc08ccaa2a89772e8687ab9b4e--interaction-b92115762407bb52c310d2759a9edc4dd01763bcd6186a066981243ab3e041f7--4adfc71a62ca02843c09bed4e389eacfc804df665c90064322ea1e00f04d7765"></a>
+
+#### `financial-accounting` / `payment#review`
+
+- **执行角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
+- **入口操作** `confirmSalesPaymentDeadlineReview` · `POST /equipment-sales-termses/{contractId}/sales-payment-request/confirmation`
+- **入口资格** 从 `payment#review#discover` 提供的当前关系 `ev:confirm-sales-payment-deadline-review` 进入
+- **场景前置** `payment#request` · `payment#credit` · `payment/device#pay` · `payment/materials#payable` · `payment/payroll#payable` · `payment#review#discover`
+- **资源绑定** `contractId` 来自 `capture_187_0`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **响应中不可用的关系** `ev:request-sales-arrears-request`
+- **详情读取** `GET /sales-payment-deadline-reviews/{salesPaymentDeadlineReviewId}`
+- **可读取的响应事实** `$["available_after_due_fen"]` = `0` · `$["can_cover_due_without_overdraft"]` = `false` · `$["cash_fen"]` = `60000000` · `$["collected_fen"]` = `40000000` · `$["confirmed_at"]` = `"2026-07-08T10:00:00+08:00"` · `$["due_fen"]` = `80000000` · `$["funding_gap_fen"]` = `20000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-23-72-65-76-69-65-77"` · `$["materials_due_fen"]` = `60000000` · `$["opening_cash_fen"]` = `20000000` · `$["outstanding_fen"]` = `60000000` · `$["receivable_fen"]` = `100000000` · `$["underpaid_at_deadline"]` = `true` · `$["wages_due_fen"]` = `20000000` · `$.available_after_due_fen` = `0` · `$.can_cover_due_without_overdraft` = `false` · `$.cash_fen` = `60000000` · `$.collected_fen` = `40000000` · `$.due_fen` = `80000000` · `$.funding_gap_fen` = `20000000` · `$.materials_due_fen` = `60000000` · `$.outstanding_fen` = `60000000` · `$.receivable_fen` = `100000000` · `$.underpaid_at_deadline` = `true` · `$.wages_due_fen` = `20000000`
 
 <a id="cap-write-route-confirm-988d1dd2-c9c0-46b9-9-7f913eefdf3a1f132ba17b4af9228df9ad6bb4582ffa6a0c6a9575f1527770a4"></a>
 
@@ -15036,7 +17007,7 @@
 
 - **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
 - **业务前置** `equipment-sales.accepted-delivery#request-acceptance` · `equipment-sales.accepted-delivery#deliver` · `equipment-sales.accepted-delivery#sign` · `production#finish` · `equipment-sales.accepted-delivery#accept#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-96e64c5b28766aa52140f70413aea41593174d0ccb10e71bd8065e5e5ce24c76) · [前端对接](tasks.md#implementation-task-ffa9fb1ddd522bd690a0d8e91c18bd242c1bb0d7c7d9ac0008f88037b7af49f8) · [HTTP 验收](tasks.md#implementation-task-2b227763611e86dcea5492bd840766a513e25c69a7309d799d3e6a6a535c7ce6)
+- **关联任务** [服务端](tasks.md#implementation-task-b63eeb213ed8e20525080a890506800f61c991a1dab5ab4d10d47a758e320427) · [前端对接](tasks.md#implementation-task-3ff78c74de448929258a3c54b815b5f5f9034de1a6a1347730ef508d7513b253) · [HTTP 验收](tasks.md#implementation-task-f6ca8f24fda091b1369c8f0f502a222d3ed6e7c39432106663ec80c1008f1c80)
 - **输入责任** `accepted` · `user` · `bool` · 必填
 - **输入责任** `revenue_fen` · `service` · `int` · 禁填 · derived
 - **输入责任** `cost_fen` · `service` · `int` · 禁填 · derived
@@ -15074,7 +17045,7 @@
 
 - **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
 - **业务前置** `sale#request-acceptance` · `sale#deliver` · `sale#sign` · `sale/production#finish` · `sale#accept#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-96e64c5b28766aa52140f70413aea41593174d0ccb10e71bd8065e5e5ce24c76) · [前端对接](tasks.md#implementation-task-ffa9fb1ddd522bd690a0d8e91c18bd242c1bb0d7c7d9ac0008f88037b7af49f8) · [HTTP 验收](tasks.md#implementation-task-2b227763611e86dcea5492bd840766a513e25c69a7309d799d3e6a6a535c7ce6)
+- **关联任务** [服务端](tasks.md#implementation-task-b63eeb213ed8e20525080a890506800f61c991a1dab5ab4d10d47a758e320427) · [前端对接](tasks.md#implementation-task-3ff78c74de448929258a3c54b815b5f5f9034de1a6a1347730ef508d7513b253) · [HTTP 验收](tasks.md#implementation-task-f6ca8f24fda091b1369c8f0f502a222d3ed6e7c39432106663ec80c1008f1c80)
 - **输入责任** `accepted` · `user` · `bool` · 必填
 - **输入责任** `revenue_fen` · `service` · `int` · 禁填 · derived
 - **输入责任** `cost_fen` · `service` · `int` · 禁填 · derived
@@ -15341,13 +17312,95 @@
 - **详情读取** `GET /equipment-sales-acceptances/{equipmentSalesAcceptanceId}`
 - **可读取的响应事实** `$["accepted"]` = `true` · `$["confirmed_at"]` = `"2026-06-20T10:00:00+08:00"` · `$["contract_price_fen"]` = `100000000` · `$["cost_fen"]` = `80000000` · `$["finished_cost_fen"]` = `80000000` · `$["id"]` = `"story-73-61-6c-65-23-61-63-63-65-70-74"` · `$["profit_fen"]` = `20000000` · `$["revenue_fen"]` = `100000000` · `$.confirmed_at` = `"2026-06-20T10:00:00+08:00"` · `$.cost_fen` = `80000000` · `$.profit_fen` = `20000000` · `$.revenue_fen` = `100000000`
 
+<a id="cap-write-route-confirm-a629a41e-66b1-4c65-8-66dce9d5734b1de7b082e90e589be54faa4c62dc3380955ca3fc0a00e6ead63f--interaction-8a1b1372b983f9664546acd973ca46215b79a1113ec475cbd80229733b8f0202"></a>
+
+### 客户签发《客户合格验收确认》，完成整批设备验收。
+
+- **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
+- **业务前置** `payment/sale#request-acceptance` · `payment/sale#deliver` · `payment/sale#sign` · `payment/sale/production#finish` · `payment/sale#accept#discover`
+- **关联任务** [服务端](tasks.md#implementation-task-b63eeb213ed8e20525080a890506800f61c991a1dab5ab4d10d47a758e320427) · [前端对接](tasks.md#implementation-task-3ff78c74de448929258a3c54b815b5f5f9034de1a6a1347730ef508d7513b253) · [HTTP 验收](tasks.md#implementation-task-f6ca8f24fda091b1369c8f0f502a222d3ed6e7c39432106663ec80c1008f1c80)
+- **输入责任** `accepted` · `user` · `bool` · 必填
+- **输入责任** `revenue_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `cost_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `profit_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **输入责任** `contract_price_fen` · `service` · `int` · 禁填 · service-value
+- **输入责任** `finished_cost_fen` · `service` · `int` · 禁填 · service-value
+- **成功结果** `a629a41e-66b1-4c65-87c8-0f2516408299` · `a629a41e-66b1-4c65-87c8-0f2516408299.id` · `a629a41e-66b1-4c65-87c8-0f2516408299.accepted` · `a629a41e-66b1-4c65-87c8-0f2516408299.contract_price_fen` · `a629a41e-66b1-4c65-87c8-0f2516408299.finished_cost_fen` · `a629a41e-66b1-4c65-87c8-0f2516408299.revenue_fen` · `a629a41e-66b1-4c65-87c8-0f2516408299.cost_fen` · `a629a41e-66b1-4c65-87c8-0f2516408299.profit_fen` · `a629a41e-66b1-4c65-87c8-0f2516408299.confirmed_at`
+
+<a id="cap-write-route-confirm-a629a41e-66b1-4c65-8-66dce9d5734b1de7b082e90e589be54faa4c62dc3380955ca3fc0a00e6ead63f--interaction-8a1b1372b983f9664546acd973ca46215b79a1113ec475cbd80229733b8f0202--6ac6993505300ad4e753a1c3261400fbe235c3e033a3467f743231d16b70b899"></a>
+
+#### `financial-accounting.handoff` / `payment/sale#accept`
+
+- **执行角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
+- **入口操作** `confirmEquipmentSalesAcceptance` · `POST /equipment-sales-termses/{contractId}/equipment-sales-acceptance-request/confirmation`
+- **入口资格** 从 `payment/sale#accept#discover` 提供的当前关系 `ev:confirm-equipment-sales-acceptance` 进入
+- **场景前置** `payment/sale#request-acceptance` · `payment/sale#deliver` · `payment/sale#sign` · `payment/sale/production#finish` · `payment/sale#accept#discover`
+- **资源绑定** `contractId` 来自 `capture_187_0`
+- **请求示例** `accepted` = `true`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **响应中不可用的关系** `ev:request-sales-payment-request`
+- **详情读取** `GET /equipment-sales-acceptances/{equipmentSalesAcceptanceId}`
+- **可读取的响应事实** `$["accepted"]` = `true` · `$["confirmed_at"]` = `"2026-06-20T10:00:00+08:00"` · `$["contract_price_fen"]` = `100000000` · `$["cost_fen"]` = `80000000` · `$["finished_cost_fen"]` = `80000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-23-61-63-63-65-70-74"` · `$["profit_fen"]` = `20000000` · `$["revenue_fen"]` = `100000000` · `$.confirmed_at` = `"2026-06-20T10:00:00+08:00"` · `$.cost_fen` = `80000000` · `$.profit_fen` = `20000000` · `$.revenue_fen` = `100000000`
+
+<a id="cap-write-route-confirm-a629a41e-66b1-4c65-8-66dce9d5734b1de7b082e90e589be54faa4c62dc3380955ca3fc0a00e6ead63f--interaction-8a1b1372b983f9664546acd973ca46215b79a1113ec475cbd80229733b8f0202--5164effec62bc78ba82b3900f894ba3b90b7278fa91be7555db645caa4bfd451"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale#accept`
+
+- **执行角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
+- **入口操作** `confirmEquipmentSalesAcceptance` · `POST /equipment-sales-termses/{contractId}/equipment-sales-acceptance-request/confirmation`
+- **入口资格** 从 `payment/sale#accept#discover` 提供的当前关系 `ev:confirm-equipment-sales-acceptance` 进入
+- **场景前置** `payment/sale#request-acceptance` · `payment/sale#deliver` · `payment/sale#sign` · `payment/sale/production#finish` · `payment/sale#accept#discover`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_187_0`
+- **请求示例** `accepted` = `true`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **响应中不可用的关系** `ev:request-sales-payment-request`
+- **详情读取** `GET /equipment-sales-acceptances/{equipmentSalesAcceptanceId}`
+- **可读取的响应事实** `$["accepted"]` = `true` · `$["confirmed_at"]` = `"2026-06-20T10:00:00+08:00"` · `$["contract_price_fen"]` = `100000000` · `$["cost_fen"]` = `80000000` · `$["finished_cost_fen"]` = `80000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-23-61-63-63-65-70-74"` · `$["profit_fen"]` = `20000000` · `$["revenue_fen"]` = `100000000` · `$.confirmed_at` = `"2026-06-20T10:00:00+08:00"` · `$.cost_fen` = `80000000` · `$.profit_fen` = `20000000` · `$.revenue_fen` = `100000000`
+
+<a id="cap-write-route-confirm-a629a41e-66b1-4c65-8-66dce9d5734b1de7b082e90e589be54faa4c62dc3380955ca3fc0a00e6ead63f--interaction-8cdab30a4358e49090852a38c0c35b3247f2c69c6019411dde60b7f6607d8d26"></a>
+
+### 客户签发《客户合格验收确认》，完成整批设备验收。
+
+- **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
+- **业务前置** `payment/sale#request-acceptance` · `payment/sale#deliver` · `payment/sale#sign` · `payment/sale/production#finish` · `payment/sale#accept#discover`
+- **关联任务** [服务端](tasks.md#implementation-task-b63eeb213ed8e20525080a890506800f61c991a1dab5ab4d10d47a758e320427) · [前端对接](tasks.md#implementation-task-3ff78c74de448929258a3c54b815b5f5f9034de1a6a1347730ef508d7513b253) · [HTTP 验收](tasks.md#implementation-task-f6ca8f24fda091b1369c8f0f502a222d3ed6e7c39432106663ec80c1008f1c80)
+- **输入责任** `accepted` · `user` · `bool` · 必填
+- **输入责任** `revenue_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `cost_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `profit_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **输入责任** `contract_price_fen` · `service` · `int` · 禁填 · service-value
+- **输入责任** `finished_cost_fen` · `service` · `int` · 禁填 · service-value
+- **成功结果** `a629a41e-66b1-4c65-87c8-0f2516408299` · `a629a41e-66b1-4c65-87c8-0f2516408299.id` · `a629a41e-66b1-4c65-87c8-0f2516408299.accepted` · `a629a41e-66b1-4c65-87c8-0f2516408299.contract_price_fen` · `a629a41e-66b1-4c65-87c8-0f2516408299.finished_cost_fen` · `a629a41e-66b1-4c65-87c8-0f2516408299.revenue_fen` · `a629a41e-66b1-4c65-87c8-0f2516408299.cost_fen` · `a629a41e-66b1-4c65-87c8-0f2516408299.profit_fen` · `a629a41e-66b1-4c65-87c8-0f2516408299.confirmed_at`
+
+<a id="cap-write-route-confirm-a629a41e-66b1-4c65-8-66dce9d5734b1de7b082e90e589be54faa4c62dc3380955ca3fc0a00e6ead63f--interaction-8cdab30a4358e49090852a38c0c35b3247f2c69c6019411dde60b7f6607d8d26--b75f5afd80b86d5575656e2aacb9509bc9a0f085cb812f90ebe89716f11b02c2"></a>
+
+#### `financial-accounting` / `payment/sale#accept`
+
+- **执行角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
+- **入口操作** `confirmEquipmentSalesAcceptance` · `POST /equipment-sales-termses/{contractId}/equipment-sales-acceptance-request/confirmation`
+- **入口资格** 从 `payment/sale#accept#discover` 提供的当前关系 `ev:confirm-equipment-sales-acceptance` 进入
+- **场景前置** `payment/sale#request-acceptance` · `payment/sale#deliver` · `payment/sale#sign` · `payment/sale/production#finish` · `payment/sale#accept#discover`
+- **资源绑定** `contractId` 来自 `capture_187_0`
+- **请求示例** `accepted` = `true`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **响应中不可用的关系** `ev:request-sales-payment-request`
+- **详情读取** `GET /equipment-sales-acceptances/{equipmentSalesAcceptanceId}`
+- **可读取的响应事实** `$["accepted"]` = `true` · `$["confirmed_at"]` = `"2026-06-20T10:00:00+08:00"` · `$["contract_price_fen"]` = `100000000` · `$["cost_fen"]` = `80000000` · `$["finished_cost_fen"]` = `80000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-23-61-63-63-65-70-74"` · `$["profit_fen"]` = `20000000` · `$["revenue_fen"]` = `100000000` · `$.confirmed_at` = `"2026-06-20T10:00:00+08:00"` · `$.cost_fen` = `80000000` · `$.profit_fen` = `20000000` · `$.revenue_fen` = `100000000`
+
 <a id="cap-write-route-confirm-a629a41e-66b1-4c65-8-66dce9d5734b1de7b082e90e589be54faa4c62dc3380955ca3fc0a00e6ead63f--interaction-d36f54da68562d90004421f8f889496d1e23f9c33ffc4e0979d49d7b29289684"></a>
 
 ### 客户签发《客户合格验收确认》，完成整批设备验收。
 
 - **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
 - **业务前置** `equipment-sales.accepted-delivery#request-acceptance` · `equipment-sales.accepted-delivery#deliver` · `equipment-sales.accepted-delivery#sign` · `production#finish` · `equipment-sales.accepted-delivery#accept#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-96e64c5b28766aa52140f70413aea41593174d0ccb10e71bd8065e5e5ce24c76) · [前端对接](tasks.md#implementation-task-ffa9fb1ddd522bd690a0d8e91c18bd242c1bb0d7c7d9ac0008f88037b7af49f8) · [HTTP 验收](tasks.md#implementation-task-2b227763611e86dcea5492bd840766a513e25c69a7309d799d3e6a6a535c7ce6)
+- **关联任务** [服务端](tasks.md#implementation-task-b63eeb213ed8e20525080a890506800f61c991a1dab5ab4d10d47a758e320427) · [前端对接](tasks.md#implementation-task-3ff78c74de448929258a3c54b815b5f5f9034de1a6a1347730ef508d7513b253) · [HTTP 验收](tasks.md#implementation-task-f6ca8f24fda091b1369c8f0f502a222d3ed6e7c39432106663ec80c1008f1c80)
 - **输入责任** `accepted` · `user` · `bool` · 必填
 - **输入责任** `revenue_fen` · `service` · `int` · 禁填 · derived
 - **输入责任** `cost_fen` · `service` · `int` · 禁填 · derived
@@ -15416,7 +17469,7 @@
 
 - **角色** `25d90c68-f337-4886-a247-269b8e696125`
 - **业务前置** `materials/device/equity#request` · `materials/device/equity#credit#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-407a12b1d7a93dfdeac7e414395cfabb1ba7a9216b97ef6a97c8e602981bff9a) · [前端对接](tasks.md#implementation-task-679ca69158832152ccfe6d3dd7b1b93b472a91eb3a5dbd4dfdb9f79804845c37) · [HTTP 验收](tasks.md#implementation-task-8d8616f2746d052af7e592336488e0ff219da0db986e3ebc859013330ce94103)
+- **关联任务** [服务端](tasks.md#implementation-task-5ccb250b33a93b7f213e56975e8d7a492c2190d36c8cf5aacaf7663d2632dc5a) · [前端对接](tasks.md#implementation-task-4fe778a8ec1ad9ca74918e35062cfc0ec35ad68bd27e55e6443335ba2de5b4a8) · [HTTP 验收](tasks.md#implementation-task-042e61a679345e60d2947f5f43491d081a695c39dc0228b75ce782470f22a42a)
 - **输入责任** `credited_fen` · `user` · `int` · 必填
 - **输入责任** `credit_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -15699,7 +17752,7 @@
 
 - **角色** `25d90c68-f337-4886-a247-269b8e696125`
 - **业务前置** `payroll/production/materials/device/equity#request` · `payroll/production/materials/device/equity#credit#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-407a12b1d7a93dfdeac7e414395cfabb1ba7a9216b97ef6a97c8e602981bff9a) · [前端对接](tasks.md#implementation-task-679ca69158832152ccfe6d3dd7b1b93b472a91eb3a5dbd4dfdb9f79804845c37) · [HTTP 验收](tasks.md#implementation-task-8d8616f2746d052af7e592336488e0ff219da0db986e3ebc859013330ce94103)
+- **关联任务** [服务端](tasks.md#implementation-task-5ccb250b33a93b7f213e56975e8d7a492c2190d36c8cf5aacaf7663d2632dc5a) · [前端对接](tasks.md#implementation-task-4fe778a8ec1ad9ca74918e35062cfc0ec35ad68bd27e55e6443335ba2de5b4a8) · [HTTP 验收](tasks.md#implementation-task-042e61a679345e60d2947f5f43491d081a695c39dc0228b75ce782470f22a42a)
 - **输入责任** `credited_fen` · `user` · `int` · 必填
 - **输入责任** `credit_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -15756,7 +17809,7 @@
 ### 股东凭账户入账流水确认出资到账。
 
 - **角色** `25d90c68-f337-4886-a247-269b8e696125`
-- **关联任务** [服务端](tasks.md#implementation-task-407a12b1d7a93dfdeac7e414395cfabb1ba7a9216b97ef6a97c8e602981bff9a) · [前端对接](tasks.md#implementation-task-679ca69158832152ccfe6d3dd7b1b93b472a91eb3a5dbd4dfdb9f79804845c37) · [HTTP 验收](tasks.md#implementation-task-8d8616f2746d052af7e592336488e0ff219da0db986e3ebc859013330ce94103)
+- **关联任务** [服务端](tasks.md#implementation-task-5ccb250b33a93b7f213e56975e8d7a492c2190d36c8cf5aacaf7663d2632dc5a) · [前端对接](tasks.md#implementation-task-4fe778a8ec1ad9ca74918e35062cfc0ec35ad68bd27e55e6443335ba2de5b4a8) · [HTTP 验收](tasks.md#implementation-task-042e61a679345e60d2947f5f43491d081a695c39dc0228b75ce782470f22a42a)
 - **输入责任** `credited_fen` · `user` · `int` · 必填
 - **输入责任** `credit_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -16243,13 +18296,100 @@
 - **详情读取** `GET /contribution-credits/{contributionCreditId}`
 - **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-01T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-EQUITY-001"` · `$["credited_fen"]` = `30000000` · `$["id"]` = `"story-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-63-72-65-64-69-74"`
 
+<a id="cap-write-route-confirm-bbe773bd-f917-4cb1-9-1b23f785fa4115ac00422382369dd507abf116df4142070fdda30f574a84aafd--interaction-4e2c8904b7d904bd730670882acfda02affa2464529f926a4f660198a6680b80"></a>
+
+### 股东凭账户入账流水确认出资到账。
+
+- **角色** `25d90c68-f337-4886-a247-269b8e696125`
+- **关联任务** [服务端](tasks.md#implementation-task-5ccb250b33a93b7f213e56975e8d7a492c2190d36c8cf5aacaf7663d2632dc5a) · [前端对接](tasks.md#implementation-task-4fe778a8ec1ad9ca74918e35062cfc0ec35ad68bd27e55e6443335ba2de5b4a8) · [HTTP 验收](tasks.md#implementation-task-042e61a679345e60d2947f5f43491d081a695c39dc0228b75ce782470f22a42a)
+- **输入责任** `credited_fen` · `user` · `int` · 必填
+- **输入责任** `credit_reference` · `user` · `string` · 必填
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `bbe773bd-f917-4cb1-975c-c282ce71dc5e` · `bbe773bd-f917-4cb1-975c-c282ce71dc5e.id` · `bbe773bd-f917-4cb1-975c-c282ce71dc5e.confirmed_at` · `bbe773bd-f917-4cb1-975c-c282ce71dc5e.credited_fen` · `bbe773bd-f917-4cb1-975c-c282ce71dc5e.credit_reference`
+
+<a id="cap-write-route-confirm-bbe773bd-f917-4cb1-9-1b23f785fa4115ac00422382369dd507abf116df4142070fdda30f574a84aafd--interaction-4e2c8904b7d904bd730670882acfda02affa2464529f926a4f660198a6680b80--8b635ab5f0dacf83c02990bef30942633b0fdf8b66f8411c1c71fc9bacf8c746"></a>
+
+#### `financial-accounting` / `payment/sale/payroll/production/materials/device/equity#credit`
+
+- **执行角色** `25d90c68-f337-4886-a247-269b8e696125`
+- **入口操作** `confirmContributionCredit` · `POST /equity-agreements/{contractId}/contribution-request/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production/materials/device/equity#credit#discover` 提供的当前关系 `ev:confirm-contribution-credit` 进入
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#request` · `payment/sale/payroll/production/materials/device/equity#credit#discover`
+- **资源绑定** `contractId` 来自 `capture_5_0`
+- **请求示例** `credit_reference` = `"SIM-EQUITY-001"` · `credited_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /contribution-credits/{contributionCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-01T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-EQUITY-001"` · `$["credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-bbe773bd-f917-4cb1-9-1b23f785fa4115ac00422382369dd507abf116df4142070fdda30f574a84aafd--interaction-4e2c8904b7d904bd730670882acfda02affa2464529f926a4f660198a6680b80--a8b9b7e720f09e7b77125b01d59cbb11e897a3175a58ede7fdd04bc825b713b4"></a>
+
+#### `financial-accounting` / `payment/sale/production/materials/device/equity#credit`
+
+- **执行角色** `25d90c68-f337-4886-a247-269b8e696125`
+- **入口操作** `confirmContributionCredit` · `POST /equity-agreements/{contractId}/contribution-request/confirmation`
+- **入口资格** 从 `payment/sale/production/materials/device/equity#credit#discover` 提供的当前关系 `ev:confirm-contribution-credit` 进入
+- **场景前置** `payment/sale/production/materials/device/equity#request` · `payment/sale/production/materials/device/equity#credit#discover`
+- **资源绑定** `contractId` 来自 `capture_15_0`
+- **请求示例** `credit_reference` = `"SIM-EQUITY-001"` · `credited_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /contribution-credits/{contributionCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-01T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-EQUITY-001"` · `$["credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-bbe773bd-f917-4cb1-9-1b23f785fa4115ac00422382369dd507abf116df4142070fdda30f574a84aafd--interaction-4e2c8904b7d904bd730670882acfda02affa2464529f926a4f660198a6680b80--487a695fe4bcd5bb8d06bf8429a7dc0ed818f7f87666c4dcec3ad51731b5f63b"></a>
+
+#### `financial-accounting` / `payment/device/equity#credit`
+
+- **执行角色** `25d90c68-f337-4886-a247-269b8e696125`
+- **入口操作** `confirmContributionCredit` · `POST /equity-agreements/{contractId}/contribution-request/confirmation`
+- **入口资格** 从 `payment/device/equity#credit#discover` 提供的当前关系 `ev:confirm-contribution-credit` 进入
+- **场景前置** `payment/device/equity#request` · `payment/device/equity#credit#discover`
+- **资源绑定** `contractId` 来自 `capture_25_0`
+- **请求示例** `credit_reference` = `"SIM-EQUITY-001"` · `credited_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /contribution-credits/{contributionCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-01T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-EQUITY-001"` · `$["credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-bbe773bd-f917-4cb1-9-1b23f785fa4115ac00422382369dd507abf116df4142070fdda30f574a84aafd--interaction-4e2c8904b7d904bd730670882acfda02affa2464529f926a4f660198a6680b80--7c7f16cc71e500ecafd353918431c1a4f6043b956941040483d69cf37c114a56"></a>
+
+#### `financial-accounting` / `payment/materials/device/equity#credit`
+
+- **执行角色** `25d90c68-f337-4886-a247-269b8e696125`
+- **入口操作** `confirmContributionCredit` · `POST /equity-agreements/{contractId}/contribution-request/confirmation`
+- **入口资格** 从 `payment/materials/device/equity#credit#discover` 提供的当前关系 `ev:confirm-contribution-credit` 进入
+- **场景前置** `payment/materials/device/equity#request` · `payment/materials/device/equity#credit#discover`
+- **资源绑定** `contractId` 来自 `capture_35_0`
+- **请求示例** `credit_reference` = `"SIM-EQUITY-001"` · `credited_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /contribution-credits/{contributionCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-01T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-EQUITY-001"` · `$["credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-bbe773bd-f917-4cb1-9-1b23f785fa4115ac00422382369dd507abf116df4142070fdda30f574a84aafd--interaction-4e2c8904b7d904bd730670882acfda02affa2464529f926a4f660198a6680b80--466dbde4466c0154e0e4af1d05434ef451205b25e727948ebb9ee9d682d58f5c"></a>
+
+#### `financial-accounting` / `payment/payroll/production/materials/device/equity#credit`
+
+- **执行角色** `25d90c68-f337-4886-a247-269b8e696125`
+- **入口操作** `confirmContributionCredit` · `POST /equity-agreements/{contractId}/contribution-request/confirmation`
+- **入口资格** 从 `payment/payroll/production/materials/device/equity#credit#discover` 提供的当前关系 `ev:confirm-contribution-credit` 进入
+- **场景前置** `payment/payroll/production/materials/device/equity#request` · `payment/payroll/production/materials/device/equity#credit#discover`
+- **资源绑定** `contractId` 来自 `capture_45_0`
+- **请求示例** `credit_reference` = `"SIM-EQUITY-001"` · `credited_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /contribution-credits/{contributionCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-01T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-EQUITY-001"` · `$["credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-63-72-65-64-69-74"`
+
 <a id="cap-write-route-confirm-bbe773bd-f917-4cb1-9-1b23f785fa4115ac00422382369dd507abf116df4142070fdda30f574a84aafd--interaction-7260cbc9051d8e47e152f950f44ee8102a44eeaa48094afd53068d30a5076327"></a>
 
 ### 股东凭账户入账流水确认出资到账。
 
 - **角色** `25d90c68-f337-4886-a247-269b8e696125`
 - **业务前置** `equity#request` · `equity#credit#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-407a12b1d7a93dfdeac7e414395cfabb1ba7a9216b97ef6a97c8e602981bff9a) · [前端对接](tasks.md#implementation-task-679ca69158832152ccfe6d3dd7b1b93b472a91eb3a5dbd4dfdb9f79804845c37) · [HTTP 验收](tasks.md#implementation-task-8d8616f2746d052af7e592336488e0ff219da0db986e3ebc859013330ce94103)
+- **关联任务** [服务端](tasks.md#implementation-task-5ccb250b33a93b7f213e56975e8d7a492c2190d36c8cf5aacaf7663d2632dc5a) · [前端对接](tasks.md#implementation-task-4fe778a8ec1ad9ca74918e35062cfc0ec35ad68bd27e55e6443335ba2de5b4a8) · [HTTP 验收](tasks.md#implementation-task-042e61a679345e60d2947f5f43491d081a695c39dc0228b75ce782470f22a42a)
 - **输入责任** `credited_fen` · `user` · `int` · 必填
 - **输入责任** `credit_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -16307,7 +18447,7 @@
 
 - **角色** `25d90c68-f337-4886-a247-269b8e696125`
 - **业务前置** `equity-funding.receipt#request` · `equity-funding.receipt#credit#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-407a12b1d7a93dfdeac7e414395cfabb1ba7a9216b97ef6a97c8e602981bff9a) · [前端对接](tasks.md#implementation-task-679ca69158832152ccfe6d3dd7b1b93b472a91eb3a5dbd4dfdb9f79804845c37) · [HTTP 验收](tasks.md#implementation-task-8d8616f2746d052af7e592336488e0ff219da0db986e3ebc859013330ce94103)
+- **关联任务** [服务端](tasks.md#implementation-task-5ccb250b33a93b7f213e56975e8d7a492c2190d36c8cf5aacaf7663d2632dc5a) · [前端对接](tasks.md#implementation-task-4fe778a8ec1ad9ca74918e35062cfc0ec35ad68bd27e55e6443335ba2de5b4a8) · [HTTP 验收](tasks.md#implementation-task-042e61a679345e60d2947f5f43491d081a695c39dc0228b75ce782470f22a42a)
 - **输入责任** `credited_fen` · `user` · `int` · 必填
 - **输入责任** `credit_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -16354,7 +18494,7 @@
 
 - **角色** `25d90c68-f337-4886-a247-269b8e696125`
 - **业务前置** `production/materials/device/equity#request` · `production/materials/device/equity#credit#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-407a12b1d7a93dfdeac7e414395cfabb1ba7a9216b97ef6a97c8e602981bff9a) · [前端对接](tasks.md#implementation-task-679ca69158832152ccfe6d3dd7b1b93b472a91eb3a5dbd4dfdb9f79804845c37) · [HTTP 验收](tasks.md#implementation-task-8d8616f2746d052af7e592336488e0ff219da0db986e3ebc859013330ce94103)
+- **关联任务** [服务端](tasks.md#implementation-task-5ccb250b33a93b7f213e56975e8d7a492c2190d36c8cf5aacaf7663d2632dc5a) · [前端对接](tasks.md#implementation-task-4fe778a8ec1ad9ca74918e35062cfc0ec35ad68bd27e55e6443335ba2de5b4a8) · [HTTP 验收](tasks.md#implementation-task-042e61a679345e60d2947f5f43491d081a695c39dc0228b75ce782470f22a42a)
 - **输入责任** `credited_fen` · `user` · `int` · 必填
 - **输入责任** `credit_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -16382,7 +18522,7 @@
 
 - **角色** `25d90c68-f337-4886-a247-269b8e696125`
 - **业务前置** `production/materials/device/equity#request` · `production/materials/device/equity#credit#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-407a12b1d7a93dfdeac7e414395cfabb1ba7a9216b97ef6a97c8e602981bff9a) · [前端对接](tasks.md#implementation-task-679ca69158832152ccfe6d3dd7b1b93b472a91eb3a5dbd4dfdb9f79804845c37) · [HTTP 验收](tasks.md#implementation-task-8d8616f2746d052af7e592336488e0ff219da0db986e3ebc859013330ce94103)
+- **关联任务** [服务端](tasks.md#implementation-task-5ccb250b33a93b7f213e56975e8d7a492c2190d36c8cf5aacaf7663d2632dc5a) · [前端对接](tasks.md#implementation-task-4fe778a8ec1ad9ca74918e35062cfc0ec35ad68bd27e55e6443335ba2de5b4a8) · [HTTP 验收](tasks.md#implementation-task-042e61a679345e60d2947f5f43491d081a695c39dc0228b75ce782470f22a42a)
 - **输入责任** `credited_fen` · `user` · `int` · 必填
 - **输入责任** `credit_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -16434,13 +18574,175 @@
 - **详情读取** `GET /contribution-credits/{contributionCreditId}`
 - **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-01T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-EQUITY-001"` · `$["credited_fen"]` = `30000000` · `$["id"]` = `"story-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-63-72-65-64-69-74"`
 
+<a id="cap-write-route-confirm-bbe773bd-f917-4cb1-9-1b23f785fa4115ac00422382369dd507abf116df4142070fdda30f574a84aafd--interaction-c7fc7860c0598a24653229dac5633e686e3f1eb07b76edb7707435b09fb5e29b"></a>
+
+### 股东凭账户入账流水确认出资到账。
+
+- **角色** `25d90c68-f337-4886-a247-269b8e696125`
+- **关联任务** [服务端](tasks.md#implementation-task-5ccb250b33a93b7f213e56975e8d7a492c2190d36c8cf5aacaf7663d2632dc5a) · [前端对接](tasks.md#implementation-task-4fe778a8ec1ad9ca74918e35062cfc0ec35ad68bd27e55e6443335ba2de5b4a8) · [HTTP 验收](tasks.md#implementation-task-042e61a679345e60d2947f5f43491d081a695c39dc0228b75ce782470f22a42a)
+- **输入责任** `credited_fen` · `user` · `int` · 必填
+- **输入责任** `credit_reference` · `user` · `string` · 必填
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `bbe773bd-f917-4cb1-975c-c282ce71dc5e` · `bbe773bd-f917-4cb1-975c-c282ce71dc5e.id` · `bbe773bd-f917-4cb1-975c-c282ce71dc5e.confirmed_at` · `bbe773bd-f917-4cb1-975c-c282ce71dc5e.credited_fen` · `bbe773bd-f917-4cb1-975c-c282ce71dc5e.credit_reference`
+
+<a id="cap-write-route-confirm-bbe773bd-f917-4cb1-9-1b23f785fa4115ac00422382369dd507abf116df4142070fdda30f574a84aafd--interaction-c7fc7860c0598a24653229dac5633e686e3f1eb07b76edb7707435b09fb5e29b--3873ddc7b3cb2cacbf38963ce407ce8c6e9c1a781524212e58e8ab50f75c02d6"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll/production/materials/device/equity#credit`
+
+- **执行角色** `25d90c68-f337-4886-a247-269b8e696125`
+- **入口操作** `confirmContributionCredit` · `POST /equity-agreements/{contractId}/contribution-request/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production/materials/device/equity#credit#discover` 提供的当前关系 `ev:confirm-contribution-credit` 进入
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#request` · `payment/sale/payroll/production/materials/device/equity#credit#discover`
+- **资源绑定** `contractId` 来自 `capture_5_0`
+- **请求示例** `credit_reference` = `"SIM-EQUITY-001"` · `credited_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /contribution-credits/{contributionCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-01T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-EQUITY-001"` · `$["credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-bbe773bd-f917-4cb1-9-1b23f785fa4115ac00422382369dd507abf116df4142070fdda30f574a84aafd--interaction-c7fc7860c0598a24653229dac5633e686e3f1eb07b76edb7707435b09fb5e29b--1c56713a6b0db37cf41a4ed8b252bb4b1bc03799b70dfa4bf316018bf86b936d"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/production/materials/device/equity#credit`
+
+- **执行角色** `25d90c68-f337-4886-a247-269b8e696125`
+- **入口操作** `confirmContributionCredit` · `POST /equity-agreements/{contractId}/contribution-request/confirmation`
+- **入口资格** 从 `payment/sale/production/materials/device/equity#credit#discover` 提供的当前关系 `ev:confirm-contribution-credit` 进入
+- **场景前置** `payment/sale/production/materials/device/equity#request` · `payment/sale/production/materials/device/equity#credit#discover`
+- **资源绑定** `contractId` 来自 `capture_15_0`
+- **请求示例** `credit_reference` = `"SIM-EQUITY-001"` · `credited_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /contribution-credits/{contributionCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-01T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-EQUITY-001"` · `$["credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-bbe773bd-f917-4cb1-9-1b23f785fa4115ac00422382369dd507abf116df4142070fdda30f574a84aafd--interaction-c7fc7860c0598a24653229dac5633e686e3f1eb07b76edb7707435b09fb5e29b--3d97fed699c8432fed4664cb5111270eebc1ad7700a5989db5d2a87000e9bab9"></a>
+
+#### `financial-accounting.handoff` / `payment/device/equity#credit`
+
+- **执行角色** `25d90c68-f337-4886-a247-269b8e696125`
+- **入口操作** `confirmContributionCredit` · `POST /equity-agreements/{contractId}/contribution-request/confirmation`
+- **入口资格** 从 `payment/device/equity#credit#discover` 提供的当前关系 `ev:confirm-contribution-credit` 进入
+- **场景前置** `payment/device/equity#request` · `payment/device/equity#credit#discover`
+- **资源绑定** `contractId` 来自 `capture_25_0`
+- **请求示例** `credit_reference` = `"SIM-EQUITY-001"` · `credited_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /contribution-credits/{contributionCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-01T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-EQUITY-001"` · `$["credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-bbe773bd-f917-4cb1-9-1b23f785fa4115ac00422382369dd507abf116df4142070fdda30f574a84aafd--interaction-c7fc7860c0598a24653229dac5633e686e3f1eb07b76edb7707435b09fb5e29b--99e314c36c78f38f47c7a55a83c501f93b9454a93bd10640c8c0bcb89b729b18"></a>
+
+#### `financial-accounting.handoff` / `payment/materials/device/equity#credit`
+
+- **执行角色** `25d90c68-f337-4886-a247-269b8e696125`
+- **入口操作** `confirmContributionCredit` · `POST /equity-agreements/{contractId}/contribution-request/confirmation`
+- **入口资格** 从 `payment/materials/device/equity#credit#discover` 提供的当前关系 `ev:confirm-contribution-credit` 进入
+- **场景前置** `payment/materials/device/equity#request` · `payment/materials/device/equity#credit#discover`
+- **资源绑定** `contractId` 来自 `capture_35_0`
+- **请求示例** `credit_reference` = `"SIM-EQUITY-001"` · `credited_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /contribution-credits/{contributionCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-01T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-EQUITY-001"` · `$["credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-bbe773bd-f917-4cb1-9-1b23f785fa4115ac00422382369dd507abf116df4142070fdda30f574a84aafd--interaction-c7fc7860c0598a24653229dac5633e686e3f1eb07b76edb7707435b09fb5e29b--ed102df274c1af843c6875080e88b68aa97c9f600f2d3b232da8693d413e771b"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll/production/materials/device/equity#credit`
+
+- **执行角色** `25d90c68-f337-4886-a247-269b8e696125`
+- **入口操作** `confirmContributionCredit` · `POST /equity-agreements/{contractId}/contribution-request/confirmation`
+- **入口资格** 从 `payment/payroll/production/materials/device/equity#credit#discover` 提供的当前关系 `ev:confirm-contribution-credit` 进入
+- **场景前置** `payment/payroll/production/materials/device/equity#request` · `payment/payroll/production/materials/device/equity#credit#discover`
+- **资源绑定** `contractId` 来自 `capture_45_0`
+- **请求示例** `credit_reference` = `"SIM-EQUITY-001"` · `credited_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /contribution-credits/{contributionCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-01T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-EQUITY-001"` · `$["credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-bbe773bd-f917-4cb1-9-1b23f785fa4115ac00422382369dd507abf116df4142070fdda30f574a84aafd--interaction-c7fc7860c0598a24653229dac5633e686e3f1eb07b76edb7707435b09fb5e29b--cff1b5d1f3165fcdf865600979ca376e9e67942b265927e01c7c84875c15d17c"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll/production/materials/device/equity#credit`
+
+- **执行角色** `25d90c68-f337-4886-a247-269b8e696125`
+- **入口操作** `confirmContributionCredit` · `POST /equity-agreements/{contractId}/contribution-request/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production/materials/device/equity#credit#discover` 提供的当前关系 `ev:confirm-contribution-credit` 进入
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#request` · `payment/sale/payroll/production/materials/device/equity#credit#discover`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_5_0`
+- **请求示例** `credit_reference` = `"SIM-EQUITY-001"` · `credited_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /contribution-credits/{contributionCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-01T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-EQUITY-001"` · `$["credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-bbe773bd-f917-4cb1-9-1b23f785fa4115ac00422382369dd507abf116df4142070fdda30f574a84aafd--interaction-c7fc7860c0598a24653229dac5633e686e3f1eb07b76edb7707435b09fb5e29b--5911bc03f845064b3a3a3d084fcb806736270446a7399534b5057099a332c04d"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/production/materials/device/equity#credit`
+
+- **执行角色** `25d90c68-f337-4886-a247-269b8e696125`
+- **入口操作** `confirmContributionCredit` · `POST /equity-agreements/{contractId}/contribution-request/confirmation`
+- **入口资格** 从 `payment/sale/production/materials/device/equity#credit#discover` 提供的当前关系 `ev:confirm-contribution-credit` 进入
+- **场景前置** `payment/sale/production/materials/device/equity#request` · `payment/sale/production/materials/device/equity#credit#discover`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_15_0`
+- **请求示例** `credit_reference` = `"SIM-EQUITY-001"` · `credited_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /contribution-credits/{contributionCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-01T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-EQUITY-001"` · `$["credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-bbe773bd-f917-4cb1-9-1b23f785fa4115ac00422382369dd507abf116df4142070fdda30f574a84aafd--interaction-c7fc7860c0598a24653229dac5633e686e3f1eb07b76edb7707435b09fb5e29b--5897898caf9036542fe3ad952d8034d6c66de5946da420c17851ac6921ef509e"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/device/equity#credit`
+
+- **执行角色** `25d90c68-f337-4886-a247-269b8e696125`
+- **入口操作** `confirmContributionCredit` · `POST /equity-agreements/{contractId}/contribution-request/confirmation`
+- **入口资格** 从 `payment/device/equity#credit#discover` 提供的当前关系 `ev:confirm-contribution-credit` 进入
+- **场景前置** `payment/device/equity#request` · `payment/device/equity#credit#discover`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_25_0`
+- **请求示例** `credit_reference` = `"SIM-EQUITY-001"` · `credited_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /contribution-credits/{contributionCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-01T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-EQUITY-001"` · `$["credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-bbe773bd-f917-4cb1-9-1b23f785fa4115ac00422382369dd507abf116df4142070fdda30f574a84aafd--interaction-c7fc7860c0598a24653229dac5633e686e3f1eb07b76edb7707435b09fb5e29b--14130bda4850770efa29dc51078d0bad5a589051fc606a81ce99aa15cf4aac9f"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/materials/device/equity#credit`
+
+- **执行角色** `25d90c68-f337-4886-a247-269b8e696125`
+- **入口操作** `confirmContributionCredit` · `POST /equity-agreements/{contractId}/contribution-request/confirmation`
+- **入口资格** 从 `payment/materials/device/equity#credit#discover` 提供的当前关系 `ev:confirm-contribution-credit` 进入
+- **场景前置** `payment/materials/device/equity#request` · `payment/materials/device/equity#credit#discover`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_35_0`
+- **请求示例** `credit_reference` = `"SIM-EQUITY-001"` · `credited_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /contribution-credits/{contributionCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-01T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-EQUITY-001"` · `$["credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-63-72-65-64-69-74"`
+
+<a id="cap-write-route-confirm-bbe773bd-f917-4cb1-9-1b23f785fa4115ac00422382369dd507abf116df4142070fdda30f574a84aafd--interaction-c7fc7860c0598a24653229dac5633e686e3f1eb07b76edb7707435b09fb5e29b--c5006195626b14d2f66021b721feb561bf5489a11a749fbc2c1d92f2ace8ae54"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll/production/materials/device/equity#credit`
+
+- **执行角色** `25d90c68-f337-4886-a247-269b8e696125`
+- **入口操作** `confirmContributionCredit` · `POST /equity-agreements/{contractId}/contribution-request/confirmation`
+- **入口资格** 从 `payment/payroll/production/materials/device/equity#credit#discover` 提供的当前关系 `ev:confirm-contribution-credit` 进入
+- **场景前置** `payment/payroll/production/materials/device/equity#request` · `payment/payroll/production/materials/device/equity#credit#discover`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_45_0`
+- **请求示例** `credit_reference` = `"SIM-EQUITY-001"` · `credited_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /contribution-credits/{contributionCreditId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-01T10:00:00+08:00"` · `$["credit_reference"]` = `"SIM-EQUITY-001"` · `$["credited_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-63-72-65-64-69-74"`
+
 <a id="cap-write-route-confirm-bbe773bd-f917-4cb1-9-1b23f785fa4115ac00422382369dd507abf116df4142070fdda30f574a84aafd--interaction-dccc9de3a320a87d0477b2bb0f8a935b90c976f36163fbd8d88b5e4dc6849d05"></a>
 
 ### 股东凭账户入账流水确认出资到账。
 
 - **角色** `25d90c68-f337-4886-a247-269b8e696125`
 - **业务前置** `production/materials/device/equity#request` · `production/materials/device/equity#credit#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-407a12b1d7a93dfdeac7e414395cfabb1ba7a9216b97ef6a97c8e602981bff9a) · [前端对接](tasks.md#implementation-task-679ca69158832152ccfe6d3dd7b1b93b472a91eb3a5dbd4dfdb9f79804845c37) · [HTTP 验收](tasks.md#implementation-task-8d8616f2746d052af7e592336488e0ff219da0db986e3ebc859013330ce94103)
+- **关联任务** [服务端](tasks.md#implementation-task-5ccb250b33a93b7f213e56975e8d7a492c2190d36c8cf5aacaf7663d2632dc5a) · [前端对接](tasks.md#implementation-task-4fe778a8ec1ad9ca74918e35062cfc0ec35ad68bd27e55e6443335ba2de5b4a8) · [HTTP 验收](tasks.md#implementation-task-042e61a679345e60d2947f5f43491d081a695c39dc0228b75ce782470f22a42a)
 - **输入责任** `credited_fen` · `user` · `int` · 必填
 - **输入责任** `credit_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -16498,7 +18800,7 @@
 
 - **角色** `25d90c68-f337-4886-a247-269b8e696125`
 - **业务前置** `device/equity#request` · `device/equity#credit#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-407a12b1d7a93dfdeac7e414395cfabb1ba7a9216b97ef6a97c8e602981bff9a) · [前端对接](tasks.md#implementation-task-679ca69158832152ccfe6d3dd7b1b93b472a91eb3a5dbd4dfdb9f79804845c37) · [HTTP 验收](tasks.md#implementation-task-8d8616f2746d052af7e592336488e0ff219da0db986e3ebc859013330ce94103)
+- **关联任务** [服务端](tasks.md#implementation-task-5ccb250b33a93b7f213e56975e8d7a492c2190d36c8cf5aacaf7663d2632dc5a) · [前端对接](tasks.md#implementation-task-4fe778a8ec1ad9ca74918e35062cfc0ec35ad68bd27e55e6443335ba2de5b4a8) · [HTTP 验收](tasks.md#implementation-task-042e61a679345e60d2947f5f43491d081a695c39dc0228b75ce782470f22a42a)
 - **输入责任** `credited_fen` · `user` · `int` · 必填
 - **输入责任** `credit_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -16796,7 +19098,7 @@
 
 - **角色** `25d90c68-f337-4886-a247-269b8e696125`
 - **业务前置** `payroll/production/materials/device/equity#request` · `payroll/production/materials/device/equity#credit#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-407a12b1d7a93dfdeac7e414395cfabb1ba7a9216b97ef6a97c8e602981bff9a) · [前端对接](tasks.md#implementation-task-679ca69158832152ccfe6d3dd7b1b93b472a91eb3a5dbd4dfdb9f79804845c37) · [HTTP 验收](tasks.md#implementation-task-8d8616f2746d052af7e592336488e0ff219da0db986e3ebc859013330ce94103)
+- **关联任务** [服务端](tasks.md#implementation-task-5ccb250b33a93b7f213e56975e8d7a492c2190d36c8cf5aacaf7663d2632dc5a) · [前端对接](tasks.md#implementation-task-4fe778a8ec1ad9ca74918e35062cfc0ec35ad68bd27e55e6443335ba2de5b4a8) · [HTTP 验收](tasks.md#implementation-task-042e61a679345e60d2947f5f43491d081a695c39dc0228b75ce782470f22a42a)
 - **输入责任** `credited_fen` · `user` · `int` · 必填
 - **输入责任** `credit_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -17211,7 +19513,7 @@
 
 - **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
 - **业务前置** `split-payment#request` · `split-payment#credit-two#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-e6caeaa0dcb777cada5a7e190eab04b345e96b45213f334e36f7c85ac8b2b1cc) · [前端对接](tasks.md#implementation-task-bfe9e8629336e8f5c14b4eeeef03e43c0228f9da232bc6d0380ed3a6a5838a48) · [HTTP 验收](tasks.md#implementation-task-7b8f4d648c66b3961bd7c3d4995827129eaf826edaee36221bd27c3022e49bfd)
+- **关联任务** [服务端](tasks.md#implementation-task-d3ce8f77807b1662feb17506c68c5353a1a638a23b461212ebf286bdc28628cc) · [前端对接](tasks.md#implementation-task-7046c263043fb61641e1a93cafd85ac7503e9a67dc6d1e11a6a87bc2848827f0) · [HTTP 验收](tasks.md#implementation-task-030605935573fc513cd67222e42cf30339ce6dfad1dfe49ea78ddc3bcd79c496)
 - **输入责任** `paid_fen` · `user` · `int` · 必填
 - **输入责任** `bank_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -17239,7 +19541,7 @@
 
 - **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
 - **业务前置** `full-payment#request` · `full-payment#credit#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-e6caeaa0dcb777cada5a7e190eab04b345e96b45213f334e36f7c85ac8b2b1cc) · [前端对接](tasks.md#implementation-task-bfe9e8629336e8f5c14b4eeeef03e43c0228f9da232bc6d0380ed3a6a5838a48) · [HTTP 验收](tasks.md#implementation-task-7b8f4d648c66b3961bd7c3d4995827129eaf826edaee36221bd27c3022e49bfd)
+- **关联任务** [服务端](tasks.md#implementation-task-d3ce8f77807b1662feb17506c68c5353a1a638a23b461212ebf286bdc28628cc) · [前端对接](tasks.md#implementation-task-7046c263043fb61641e1a93cafd85ac7503e9a67dc6d1e11a6a87bc2848827f0) · [HTTP 验收](tasks.md#implementation-task-030605935573fc513cd67222e42cf30339ce6dfad1dfe49ea78ddc3bcd79c496)
 - **输入责任** `paid_fen` · `user` · `int` · 必填
 - **输入责任** `bank_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -17282,7 +19584,7 @@
 
 - **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
 - **业务前置** `partial-payment#request` · `partial-payment#credit#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-e6caeaa0dcb777cada5a7e190eab04b345e96b45213f334e36f7c85ac8b2b1cc) · [前端对接](tasks.md#implementation-task-bfe9e8629336e8f5c14b4eeeef03e43c0228f9da232bc6d0380ed3a6a5838a48) · [HTTP 验收](tasks.md#implementation-task-7b8f4d648c66b3961bd7c3d4995827129eaf826edaee36221bd27c3022e49bfd)
+- **关联任务** [服务端](tasks.md#implementation-task-d3ce8f77807b1662feb17506c68c5353a1a638a23b461212ebf286bdc28628cc) · [前端对接](tasks.md#implementation-task-7046c263043fb61641e1a93cafd85ac7503e9a67dc6d1e11a6a87bc2848827f0) · [HTTP 验收](tasks.md#implementation-task-030605935573fc513cd67222e42cf30339ce6dfad1dfe49ea78ddc3bcd79c496)
 - **输入责任** `paid_fen` · `user` · `int` · 必填
 - **输入责任** `bank_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -17313,7 +19615,7 @@
 
 - **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
 - **业务前置** `partial-payment#request` · `partial-payment#credit#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-e6caeaa0dcb777cada5a7e190eab04b345e96b45213f334e36f7c85ac8b2b1cc) · [前端对接](tasks.md#implementation-task-bfe9e8629336e8f5c14b4eeeef03e43c0228f9da232bc6d0380ed3a6a5838a48) · [HTTP 验收](tasks.md#implementation-task-7b8f4d648c66b3961bd7c3d4995827129eaf826edaee36221bd27c3022e49bfd)
+- **关联任务** [服务端](tasks.md#implementation-task-d3ce8f77807b1662feb17506c68c5353a1a638a23b461212ebf286bdc28628cc) · [前端对接](tasks.md#implementation-task-7046c263043fb61641e1a93cafd85ac7503e9a67dc6d1e11a6a87bc2848827f0) · [HTTP 验收](tasks.md#implementation-task-030605935573fc513cd67222e42cf30339ce6dfad1dfe49ea78ddc3bcd79c496)
 - **输入责任** `paid_fen` · `user` · `int` · 必填
 - **输入责任** `bank_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -17470,13 +19772,84 @@
 - **详情读取** `GET /sales-payment-credits/{salesPaymentCreditId}`
 - **可读取的响应事实** `$["bank_reference"]` = `"SIM-PARTIAL-001"` · `$["confirmed_at"]` = `"2026-07-01T09:00:00+08:00"` · `$["id"]` = `"story-70-61-72-74-69-61-6c-2d-70-61-79-6d-65-6e-74-23-63-72-65-64-69-74"` · `$["paid_fen"]` = `40000000`
 
+<a id="cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8--interaction-dcb7c376413dfb996fa5675de9f7f76643c2002ab6b51f03b83d2dc908d8390d"></a>
+
+### 客户凭银行流水确认首笔回款到账。
+
+- **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
+- **业务前置** `payment#request` · `payment#credit#discover`
+- **关联任务** [服务端](tasks.md#implementation-task-d3ce8f77807b1662feb17506c68c5353a1a638a23b461212ebf286bdc28628cc) · [前端对接](tasks.md#implementation-task-7046c263043fb61641e1a93cafd85ac7503e9a67dc6d1e11a6a87bc2848827f0) · [HTTP 验收](tasks.md#implementation-task-030605935573fc513cd67222e42cf30339ce6dfad1dfe49ea78ddc3bcd79c496)
+- **输入责任** `paid_fen` · `user` · `int` · 必填
+- **输入责任** `bank_reference` · `user` · `string` · 必填
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `cbe7296e-9947-4f61-a8d0-b86131c1bcfe` · `cbe7296e-9947-4f61-a8d0-b86131c1bcfe.id` · `cbe7296e-9947-4f61-a8d0-b86131c1bcfe.paid_fen` · `cbe7296e-9947-4f61-a8d0-b86131c1bcfe.bank_reference` · `cbe7296e-9947-4f61-a8d0-b86131c1bcfe.confirmed_at`
+
+<a id="cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8--interaction-dcb7c376413dfb996fa5675de9f7f76643c2002ab6b51f03b83d2dc908d8390d--7c5e61146142f03bc784adef7baad5d359d0f30975a36683d95198f7c98673fd"></a>
+
+#### `financial-accounting` / `payment#credit`
+
+- **执行角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
+- **入口操作** `confirmSalesPaymentCredit` · `POST /equipment-sales-termses/{contractId}/sales-payment-credits`
+- **入口资格** 从 `payment#credit#discover` 提供的当前关系 `ev:confirm-sales-payment-credit` 进入
+- **场景前置** `payment#request` · `payment#credit#discover`
+- **资源绑定** `contractId` 来自 `capture_187_0`
+- **请求示例** `bank_reference` = `"SIM-PARTIAL-001"` · `paid_fen` = `40000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /sales-payment-credits/{salesPaymentCreditId}`
+- **可读取的响应事实** `$["bank_reference"]` = `"SIM-PARTIAL-001"` · `$["confirmed_at"]` = `"2026-07-01T09:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-23-63-72-65-64-69-74"` · `$["paid_fen"]` = `40000000`
+
+<a id="cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8--interaction-e6e7216b615a94bcf3a283264e6c7d78c0b63f29641aa7d6bcc6070c3f99dbb1"></a>
+
+### 客户凭银行流水确认首笔回款到账。
+
+- **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
+- **业务前置** `payment#request` · `payment#credit#discover`
+- **关联任务** [服务端](tasks.md#implementation-task-d3ce8f77807b1662feb17506c68c5353a1a638a23b461212ebf286bdc28628cc) · [前端对接](tasks.md#implementation-task-7046c263043fb61641e1a93cafd85ac7503e9a67dc6d1e11a6a87bc2848827f0) · [HTTP 验收](tasks.md#implementation-task-030605935573fc513cd67222e42cf30339ce6dfad1dfe49ea78ddc3bcd79c496)
+- **输入责任** `paid_fen` · `user` · `int` · 必填
+- **输入责任** `bank_reference` · `user` · `string` · 必填
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `cbe7296e-9947-4f61-a8d0-b86131c1bcfe` · `cbe7296e-9947-4f61-a8d0-b86131c1bcfe.id` · `cbe7296e-9947-4f61-a8d0-b86131c1bcfe.paid_fen` · `cbe7296e-9947-4f61-a8d0-b86131c1bcfe.bank_reference` · `cbe7296e-9947-4f61-a8d0-b86131c1bcfe.confirmed_at`
+
+<a id="cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8--interaction-e6e7216b615a94bcf3a283264e6c7d78c0b63f29641aa7d6bcc6070c3f99dbb1--5fbdff42a20bd1e2dfee385432e3fddd8ab3802211f0d503946d2f108d7c3057"></a>
+
+#### `financial-accounting.handoff` / `payment#credit`
+
+- **执行角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
+- **入口操作** `confirmSalesPaymentCredit` · `POST /equipment-sales-termses/{contractId}/sales-payment-credits`
+- **入口资格** 从 `payment#credit#discover` 提供的当前关系 `ev:confirm-sales-payment-credit` 进入
+- **场景前置** `payment#request` · `payment#credit#discover`
+- **资源绑定** `contractId` 来自 `capture_187_0`
+- **请求示例** `bank_reference` = `"SIM-PARTIAL-001"` · `paid_fen` = `40000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /sales-payment-credits/{salesPaymentCreditId}`
+- **可读取的响应事实** `$["bank_reference"]` = `"SIM-PARTIAL-001"` · `$["confirmed_at"]` = `"2026-07-01T09:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-23-63-72-65-64-69-74"` · `$["paid_fen"]` = `40000000`
+
+<a id="cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8--interaction-e6e7216b615a94bcf3a283264e6c7d78c0b63f29641aa7d6bcc6070c3f99dbb1--bca504e36d0fa212d9ad2a3037898b29e7dbab9da27e0103a522af50a9df03cc"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment#credit`
+
+- **执行角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
+- **入口操作** `confirmSalesPaymentCredit` · `POST /equipment-sales-termses/{contractId}/sales-payment-credits`
+- **入口资格** 从 `payment#credit#discover` 提供的当前关系 `ev:confirm-sales-payment-credit` 进入
+- **场景前置** `payment#request` · `payment#credit#discover`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_187_0`
+- **请求示例** `bank_reference` = `"SIM-PARTIAL-001"` · `paid_fen` = `40000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /sales-payment-credits/{salesPaymentCreditId}`
+- **可读取的响应事实** `$["bank_reference"]` = `"SIM-PARTIAL-001"` · `$["confirmed_at"]` = `"2026-07-01T09:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-23-63-72-65-64-69-74"` · `$["paid_fen"]` = `40000000`
+
 <a id="cap-write-route-confirm-cbe7296e-9947-4f61-a-3143077d6862307b118ff70faa268d2eea2a84e217e0f607e56c4d524a9f68a8--interaction-f16fb348770c5ba04accd253aefaa506a9aae46c46fa020241c1394a942cac85"></a>
 
 ### 客户凭银行流水确认首笔回款到账。
 
 - **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
 - **业务前置** `split-payment#request` · `split-payment#credit-one#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-e6caeaa0dcb777cada5a7e190eab04b345e96b45213f334e36f7c85ac8b2b1cc) · [前端对接](tasks.md#implementation-task-bfe9e8629336e8f5c14b4eeeef03e43c0228f9da232bc6d0380ed3a6a5838a48) · [HTTP 验收](tasks.md#implementation-task-7b8f4d648c66b3961bd7c3d4995827129eaf826edaee36221bd27c3022e49bfd)
+- **关联任务** [服务端](tasks.md#implementation-task-d3ce8f77807b1662feb17506c68c5353a1a638a23b461212ebf286bdc28628cc) · [前端对接](tasks.md#implementation-task-7046c263043fb61641e1a93cafd85ac7503e9a67dc6d1e11a6a87bc2848827f0) · [HTTP 验收](tasks.md#implementation-task-030605935573fc513cd67222e42cf30339ce6dfad1dfe49ea78ddc3bcd79c496)
 - **输入责任** `paid_fen` · `user` · `int` · 必填
 - **输入责任** `bank_reference` · `user` · `string` · 必填
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -17555,13 +19928,70 @@
 
 ## [登记完工入库确认](slices/cap-write-route-confirm-dcb6147a-b0ce-4dbf-9-cf4b9c2ed299e5a5417e2db3dc57d9450970e9e12a313774444335d3493865a6.json)
 
+<a id="cap-write-route-confirm-dcb6147a-b0ce-4dbf-9-cf4b9c2ed299e5a5417e2db3dc57d9450970e9e12a313774444335d3493865a6--interaction-0cffb8e539bb8ace967453d2fe2ce3a28cbcc21b72250a0f9d777938b1c3ce68"></a>
+
+### 生产部门凭《整批领料确认》和《直接工资核定》确认完工入库。
+
+- **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **关联任务** [服务端](tasks.md#implementation-task-367c03bc7736b2ab3e2cc2bd31b038b84abef11aff45a314edc3c4d95d3dccb9) · [前端对接](tasks.md#implementation-task-344d85c712fe50eeddef7927d4957d41c27b94b7bb327abd2f5dfeb84cf2dbed) · [HTTP 验收](tasks.md#implementation-task-f9487d07850faeb3673916160b9fbd9d04ac07df0c4180026999a93a604d839c)
+- **输入责任** `finished_batches` · `user` · `int` · 必填
+- **输入责任** `production_cost_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9` · `dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9.id` · `dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9.finished_batches` · `dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9.production_cost_fen` · `dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9.confirmed_at`
+
+<a id="cap-write-route-confirm-dcb6147a-b0ce-4dbf-9-cf4b9c2ed299e5a5417e2db3dc57d9450970e9e12a313774444335d3493865a6--interaction-0cffb8e539bb8ace967453d2fe2ce3a28cbcc21b72250a0f9d777938b1c3ce68--c2f5d79e0528045548b60954ea4a755012af027abf62d260426b9829da97bb34"></a>
+
+#### `financial-accounting` / `payment/sale/payroll/production#finish`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `confirmTaskFinishedReceipt` · `POST /task-finish-requests/{taskFinishRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production#finish#discover` 提供的当前关系 `ev:confirm-task-finished-receipt` 进入
+- **场景前置** `payment/sale/payroll/production#finish-request` · `payment/sale/payroll/production#issue` · `payment/sale/payroll/production#assess` · `payment/sale/payroll/production#finish#discover`
+- **资源绑定** `taskFinishRequestId` 来自 `capture_139_0`
+- **请求示例** `finished_batches` = `1`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /task-finished-receipts/{taskFinishedReceiptId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-16T10:00:00+08:00"` · `$["finished_batches"]` = `1` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-66-69-6e-69-73-68"` · `$["production_cost_fen"]` = `80000000` · `$.production_cost_fen` = `80000000`
+
+<a id="cap-write-route-confirm-dcb6147a-b0ce-4dbf-9-cf4b9c2ed299e5a5417e2db3dc57d9450970e9e12a313774444335d3493865a6--interaction-0cffb8e539bb8ace967453d2fe2ce3a28cbcc21b72250a0f9d777938b1c3ce68--d92819676f4ef0056b21398562978ca9fa8870e172afe69d8489cabb9588ecd2"></a>
+
+#### `financial-accounting` / `payment/sale/production#finish`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `confirmTaskFinishedReceipt` · `POST /task-finish-requests/{taskFinishRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/production#finish#discover` 提供的当前关系 `ev:confirm-task-finished-receipt` 进入
+- **场景前置** `payment/sale/production#finish-request` · `payment/sale/production#issue` · `payment/sale/production#assess` · `payment/sale/production#finish#discover`
+- **资源绑定** `taskFinishRequestId` 来自 `capture_158_0`
+- **请求示例** `finished_batches` = `1`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /task-finished-receipts/{taskFinishedReceiptId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-16T10:00:00+08:00"` · `$["finished_batches"]` = `1` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-66-69-6e-69-73-68"` · `$["production_cost_fen"]` = `80000000` · `$.production_cost_fen` = `80000000`
+
+<a id="cap-write-route-confirm-dcb6147a-b0ce-4dbf-9-cf4b9c2ed299e5a5417e2db3dc57d9450970e9e12a313774444335d3493865a6--interaction-0cffb8e539bb8ace967453d2fe2ce3a28cbcc21b72250a0f9d777938b1c3ce68--8db94c885f6465082d2d6505132cfe65d29f105dbe246a7b0dd5c837e39385af"></a>
+
+#### `financial-accounting` / `payment/payroll/production#finish`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `confirmTaskFinishedReceipt` · `POST /task-finish-requests/{taskFinishRequestId}/confirmation`
+- **入口资格** 从 `payment/payroll/production#finish#discover` 提供的当前关系 `ev:confirm-task-finished-receipt` 进入
+- **场景前置** `payment/payroll/production#finish-request` · `payment/payroll/production#issue` · `payment/payroll/production#assess` · `payment/payroll/production#finish#discover`
+- **资源绑定** `taskFinishRequestId` 来自 `capture_177_0`
+- **请求示例** `finished_batches` = `1`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /task-finished-receipts/{taskFinishedReceiptId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-16T10:00:00+08:00"` · `$["finished_batches"]` = `1` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-66-69-6e-69-73-68"` · `$["production_cost_fen"]` = `80000000` · `$.production_cost_fen` = `80000000`
+
 <a id="cap-write-route-confirm-dcb6147a-b0ce-4dbf-9-cf4b9c2ed299e5a5417e2db3dc57d9450970e9e12a313774444335d3493865a6--interaction-2251d4fc8f89c5bff7c65b0e930c8fd9f5f3408b23072babd9dcc36794c14eac"></a>
 
 ### 生产部门凭《整批领料确认》和《直接工资核定》确认完工入库。
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `production#finish-request` · `production#issue` · `production#assess` · `production#finish#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-e6048479da61525ee90987cfabcb4a53e98e3c3c91326210ed25177f16cbf577) · [前端对接](tasks.md#implementation-task-58ce9d32c7cfc4518a164ffd46e41fafba789ec0971179ff4d452fcba926588f) · [HTTP 验收](tasks.md#implementation-task-0c891475ec19964544bf91b7ef5577b602d39081c2f2ca2db0cd8204e2855655)
+- **关联任务** [服务端](tasks.md#implementation-task-367c03bc7736b2ab3e2cc2bd31b038b84abef11aff45a314edc3c4d95d3dccb9) · [前端对接](tasks.md#implementation-task-344d85c712fe50eeddef7927d4957d41c27b94b7bb327abd2f5dfeb84cf2dbed) · [HTTP 验收](tasks.md#implementation-task-f9487d07850faeb3673916160b9fbd9d04ac07df0c4180026999a93a604d839c)
 - **输入责任** `finished_batches` · `user` · `int` · 必填
 - **输入责任** `production_cost_fen` · `service` · `int` · 禁填 · derived
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -17589,7 +20019,7 @@
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `production#finish-request` · `production#issue` · `production#assess` · `production#finish#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-e6048479da61525ee90987cfabcb4a53e98e3c3c91326210ed25177f16cbf577) · [前端对接](tasks.md#implementation-task-58ce9d32c7cfc4518a164ffd46e41fafba789ec0971179ff4d452fcba926588f) · [HTTP 验收](tasks.md#implementation-task-0c891475ec19964544bf91b7ef5577b602d39081c2f2ca2db0cd8204e2855655)
+- **关联任务** [服务端](tasks.md#implementation-task-367c03bc7736b2ab3e2cc2bd31b038b84abef11aff45a314edc3c4d95d3dccb9) · [前端对接](tasks.md#implementation-task-344d85c712fe50eeddef7927d4957d41c27b94b7bb327abd2f5dfeb84cf2dbed) · [HTTP 验收](tasks.md#implementation-task-f9487d07850faeb3673916160b9fbd9d04ac07df0c4180026999a93a604d839c)
 - **输入责任** `finished_batches` · `user` · `int` · 必填
 - **输入责任** `production_cost_fen` · `service` · `int` · 禁填 · derived
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -17646,7 +20076,7 @@
 ### 生产部门凭《整批领料确认》和《直接工资核定》确认完工入库。
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
-- **关联任务** [服务端](tasks.md#implementation-task-e6048479da61525ee90987cfabcb4a53e98e3c3c91326210ed25177f16cbf577) · [前端对接](tasks.md#implementation-task-58ce9d32c7cfc4518a164ffd46e41fafba789ec0971179ff4d452fcba926588f) · [HTTP 验收](tasks.md#implementation-task-0c891475ec19964544bf91b7ef5577b602d39081c2f2ca2db0cd8204e2855655)
+- **关联任务** [服务端](tasks.md#implementation-task-367c03bc7736b2ab3e2cc2bd31b038b84abef11aff45a314edc3c4d95d3dccb9) · [前端对接](tasks.md#implementation-task-344d85c712fe50eeddef7927d4957d41c27b94b7bb327abd2f5dfeb84cf2dbed) · [HTTP 验收](tasks.md#implementation-task-f9487d07850faeb3673916160b9fbd9d04ac07df0c4180026999a93a604d839c)
 - **输入责任** `finished_batches` · `user` · `int` · 必填
 - **输入责任** `production_cost_fen` · `service` · `int` · 禁填 · derived
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -18139,7 +20569,7 @@
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `payroll/production#finish-request` · `payroll/production#issue` · `payroll/production#assess` · `payroll/production#finish#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-e6048479da61525ee90987cfabcb4a53e98e3c3c91326210ed25177f16cbf577) · [前端对接](tasks.md#implementation-task-58ce9d32c7cfc4518a164ffd46e41fafba789ec0971179ff4d452fcba926588f) · [HTTP 验收](tasks.md#implementation-task-0c891475ec19964544bf91b7ef5577b602d39081c2f2ca2db0cd8204e2855655)
+- **关联任务** [服务端](tasks.md#implementation-task-367c03bc7736b2ab3e2cc2bd31b038b84abef11aff45a314edc3c4d95d3dccb9) · [前端对接](tasks.md#implementation-task-344d85c712fe50eeddef7927d4957d41c27b94b7bb327abd2f5dfeb84cf2dbed) · [HTTP 验收](tasks.md#implementation-task-f9487d07850faeb3673916160b9fbd9d04ac07df0c4180026999a93a604d839c)
 - **输入责任** `finished_batches` · `user` · `int` · 必填
 - **输入责任** `production_cost_fen` · `service` · `int` · 禁填 · derived
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -18407,7 +20837,7 @@
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `payroll/production#finish-request` · `payroll/production#issue` · `payroll/production#assess` · `payroll/production#finish#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-e6048479da61525ee90987cfabcb4a53e98e3c3c91326210ed25177f16cbf577) · [前端对接](tasks.md#implementation-task-58ce9d32c7cfc4518a164ffd46e41fafba789ec0971179ff4d452fcba926588f) · [HTTP 验收](tasks.md#implementation-task-0c891475ec19964544bf91b7ef5577b602d39081c2f2ca2db0cd8204e2855655)
+- **关联任务** [服务端](tasks.md#implementation-task-367c03bc7736b2ab3e2cc2bd31b038b84abef11aff45a314edc3c4d95d3dccb9) · [前端对接](tasks.md#implementation-task-344d85c712fe50eeddef7927d4957d41c27b94b7bb327abd2f5dfeb84cf2dbed) · [HTTP 验收](tasks.md#implementation-task-f9487d07850faeb3673916160b9fbd9d04ac07df0c4180026999a93a604d839c)
 - **输入责任** `finished_batches` · `user` · `int` · 必填
 - **输入责任** `production_cost_fen` · `service` · `int` · 禁填 · derived
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -18459,13 +20889,115 @@
 - **详情读取** `GET /task-finished-receipts/{taskFinishedReceiptId}`
 - **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-16T10:00:00+08:00"` · `$["finished_batches"]` = `1` · `$["id"]` = `"story-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-66-69-6e-69-73-68"` · `$["production_cost_fen"]` = `80000000` · `$.production_cost_fen` = `80000000`
 
+<a id="cap-write-route-confirm-dcb6147a-b0ce-4dbf-9-cf4b9c2ed299e5a5417e2db3dc57d9450970e9e12a313774444335d3493865a6--interaction-bd85af59e4913d505ced71ce6cbe8331329e69ee49c066429f6d44d8afe12070"></a>
+
+### 生产部门凭《整批领料确认》和《直接工资核定》确认完工入库。
+
+- **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **关联任务** [服务端](tasks.md#implementation-task-367c03bc7736b2ab3e2cc2bd31b038b84abef11aff45a314edc3c4d95d3dccb9) · [前端对接](tasks.md#implementation-task-344d85c712fe50eeddef7927d4957d41c27b94b7bb327abd2f5dfeb84cf2dbed) · [HTTP 验收](tasks.md#implementation-task-f9487d07850faeb3673916160b9fbd9d04ac07df0c4180026999a93a604d839c)
+- **输入责任** `finished_batches` · `user` · `int` · 必填
+- **输入责任** `production_cost_fen` · `service` · `int` · 禁填 · derived
+- **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9` · `dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9.id` · `dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9.finished_batches` · `dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9.production_cost_fen` · `dcb6147a-b0ce-4dbf-986e-5d2e592aa4d9.confirmed_at`
+
+<a id="cap-write-route-confirm-dcb6147a-b0ce-4dbf-9-cf4b9c2ed299e5a5417e2db3dc57d9450970e9e12a313774444335d3493865a6--interaction-bd85af59e4913d505ced71ce6cbe8331329e69ee49c066429f6d44d8afe12070--0facbcbcb7a41116add77705074fa045fca0661c06ed5c7b4bdab84b39df522b"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll/production#finish`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `confirmTaskFinishedReceipt` · `POST /task-finish-requests/{taskFinishRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production#finish#discover` 提供的当前关系 `ev:confirm-task-finished-receipt` 进入
+- **场景前置** `payment/sale/payroll/production#finish-request` · `payment/sale/payroll/production#issue` · `payment/sale/payroll/production#assess` · `payment/sale/payroll/production#finish#discover`
+- **资源绑定** `taskFinishRequestId` 来自 `capture_139_0`
+- **请求示例** `finished_batches` = `1`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /task-finished-receipts/{taskFinishedReceiptId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-16T10:00:00+08:00"` · `$["finished_batches"]` = `1` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-66-69-6e-69-73-68"` · `$["production_cost_fen"]` = `80000000` · `$.production_cost_fen` = `80000000`
+
+<a id="cap-write-route-confirm-dcb6147a-b0ce-4dbf-9-cf4b9c2ed299e5a5417e2db3dc57d9450970e9e12a313774444335d3493865a6--interaction-bd85af59e4913d505ced71ce6cbe8331329e69ee49c066429f6d44d8afe12070--c65ab1e257eae1e28de39610fc389814ef3226390d73426b13ce79c5c6958063"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/production#finish`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `confirmTaskFinishedReceipt` · `POST /task-finish-requests/{taskFinishRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/production#finish#discover` 提供的当前关系 `ev:confirm-task-finished-receipt` 进入
+- **场景前置** `payment/sale/production#finish-request` · `payment/sale/production#issue` · `payment/sale/production#assess` · `payment/sale/production#finish#discover`
+- **资源绑定** `taskFinishRequestId` 来自 `capture_158_0`
+- **请求示例** `finished_batches` = `1`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /task-finished-receipts/{taskFinishedReceiptId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-16T10:00:00+08:00"` · `$["finished_batches"]` = `1` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-66-69-6e-69-73-68"` · `$["production_cost_fen"]` = `80000000` · `$.production_cost_fen` = `80000000`
+
+<a id="cap-write-route-confirm-dcb6147a-b0ce-4dbf-9-cf4b9c2ed299e5a5417e2db3dc57d9450970e9e12a313774444335d3493865a6--interaction-bd85af59e4913d505ced71ce6cbe8331329e69ee49c066429f6d44d8afe12070--bdf892fc607c8e98326f8ab9dd49fc095f25089fd6b5acaa23e325782510bea0"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll/production#finish`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `confirmTaskFinishedReceipt` · `POST /task-finish-requests/{taskFinishRequestId}/confirmation`
+- **入口资格** 从 `payment/payroll/production#finish#discover` 提供的当前关系 `ev:confirm-task-finished-receipt` 进入
+- **场景前置** `payment/payroll/production#finish-request` · `payment/payroll/production#issue` · `payment/payroll/production#assess` · `payment/payroll/production#finish#discover`
+- **资源绑定** `taskFinishRequestId` 来自 `capture_177_0`
+- **请求示例** `finished_batches` = `1`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /task-finished-receipts/{taskFinishedReceiptId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-16T10:00:00+08:00"` · `$["finished_batches"]` = `1` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-66-69-6e-69-73-68"` · `$["production_cost_fen"]` = `80000000` · `$.production_cost_fen` = `80000000`
+
+<a id="cap-write-route-confirm-dcb6147a-b0ce-4dbf-9-cf4b9c2ed299e5a5417e2db3dc57d9450970e9e12a313774444335d3493865a6--interaction-bd85af59e4913d505ced71ce6cbe8331329e69ee49c066429f6d44d8afe12070--97c65bf3910f50193b69b5b40963cbdc9f58cf6058a38b65523e8bd31010cc37"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll/production#finish`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `confirmTaskFinishedReceipt` · `POST /task-finish-requests/{taskFinishRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/payroll/production#finish#discover` 提供的当前关系 `ev:confirm-task-finished-receipt` 进入
+- **场景前置** `payment/sale/payroll/production#finish-request` · `payment/sale/payroll/production#issue` · `payment/sale/payroll/production#assess` · `payment/sale/payroll/production#finish#discover`
+- **资源绑定** `taskFinishRequestId` 来自 `financial-accounting.handoff_capture_139_0`
+- **请求示例** `finished_batches` = `1`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /task-finished-receipts/{taskFinishedReceiptId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-16T10:00:00+08:00"` · `$["finished_batches"]` = `1` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-66-69-6e-69-73-68"` · `$["production_cost_fen"]` = `80000000` · `$.production_cost_fen` = `80000000`
+
+<a id="cap-write-route-confirm-dcb6147a-b0ce-4dbf-9-cf4b9c2ed299e5a5417e2db3dc57d9450970e9e12a313774444335d3493865a6--interaction-bd85af59e4913d505ced71ce6cbe8331329e69ee49c066429f6d44d8afe12070--72f4db67f003006bf64b401268522f9716771d61dbdc06e62a4c9d54aec3270f"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/production#finish`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `confirmTaskFinishedReceipt` · `POST /task-finish-requests/{taskFinishRequestId}/confirmation`
+- **入口资格** 从 `payment/sale/production#finish#discover` 提供的当前关系 `ev:confirm-task-finished-receipt` 进入
+- **场景前置** `payment/sale/production#finish-request` · `payment/sale/production#issue` · `payment/sale/production#assess` · `payment/sale/production#finish#discover`
+- **资源绑定** `taskFinishRequestId` 来自 `financial-accounting.handoff_capture_158_0`
+- **请求示例** `finished_batches` = `1`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /task-finished-receipts/{taskFinishedReceiptId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-16T10:00:00+08:00"` · `$["finished_batches"]` = `1` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-66-69-6e-69-73-68"` · `$["production_cost_fen"]` = `80000000` · `$.production_cost_fen` = `80000000`
+
+<a id="cap-write-route-confirm-dcb6147a-b0ce-4dbf-9-cf4b9c2ed299e5a5417e2db3dc57d9450970e9e12a313774444335d3493865a6--interaction-bd85af59e4913d505ced71ce6cbe8331329e69ee49c066429f6d44d8afe12070--9f057cab92160546140befeac5c232cb093f10fceebf1f3cb99ae3744f601fdf"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll/production#finish`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `confirmTaskFinishedReceipt` · `POST /task-finish-requests/{taskFinishRequestId}/confirmation`
+- **入口资格** 从 `payment/payroll/production#finish#discover` 提供的当前关系 `ev:confirm-task-finished-receipt` 进入
+- **场景前置** `payment/payroll/production#finish-request` · `payment/payroll/production#issue` · `payment/payroll/production#assess` · `payment/payroll/production#finish#discover`
+- **资源绑定** `taskFinishRequestId` 来自 `financial-accounting.handoff_capture_177_0`
+- **请求示例** `finished_batches` = `1`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract` · `ev:request`
+- **详情读取** `GET /task-finished-receipts/{taskFinishedReceiptId}`
+- **可读取的响应事实** `$["confirmed_at"]` = `"2026-06-16T10:00:00+08:00"` · `$["finished_batches"]` = `1` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-66-69-6e-69-73-68"` · `$["production_cost_fen"]` = `80000000` · `$.production_cost_fen` = `80000000`
+
 <a id="cap-write-route-confirm-dcb6147a-b0ce-4dbf-9-cf4b9c2ed299e5a5417e2db3dc57d9450970e9e12a313774444335d3493865a6--interaction-c473c111f119997d58d744d7a8b27f8e86ef19cade5b51e50e77dfd66a64898a"></a>
 
 ### 生产部门凭《整批领料确认》和《直接工资核定》确认完工入库。
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `production#finish-request` · `production#issue` · `production#assess` · `production#finish#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-e6048479da61525ee90987cfabcb4a53e98e3c3c91326210ed25177f16cbf577) · [前端对接](tasks.md#implementation-task-58ce9d32c7cfc4518a164ffd46e41fafba789ec0971179ff4d452fcba926588f) · [HTTP 验收](tasks.md#implementation-task-0c891475ec19964544bf91b7ef5577b602d39081c2f2ca2db0cd8204e2855655)
+- **关联任务** [服务端](tasks.md#implementation-task-367c03bc7736b2ab3e2cc2bd31b038b84abef11aff45a314edc3c4d95d3dccb9) · [前端对接](tasks.md#implementation-task-344d85c712fe50eeddef7927d4957d41c27b94b7bb327abd2f5dfeb84cf2dbed) · [HTTP 验收](tasks.md#implementation-task-f9487d07850faeb3673916160b9fbd9d04ac07df0c4180026999a93a604d839c)
 - **输入责任** `finished_batches` · `user` · `int` · 必填
 - **输入责任** `production_cost_fen` · `service` · `int` · 禁填 · derived
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -18523,7 +21055,7 @@
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `production-task-agreement.batch#finish-request` · `production-task-agreement.batch#issue` · `production-task-agreement.batch#assess` · `production-task-agreement.batch#finish#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-e6048479da61525ee90987cfabcb4a53e98e3c3c91326210ed25177f16cbf577) · [前端对接](tasks.md#implementation-task-58ce9d32c7cfc4518a164ffd46e41fafba789ec0971179ff4d452fcba926588f) · [HTTP 验收](tasks.md#implementation-task-0c891475ec19964544bf91b7ef5577b602d39081c2f2ca2db0cd8204e2855655)
+- **关联任务** [服务端](tasks.md#implementation-task-367c03bc7736b2ab3e2cc2bd31b038b84abef11aff45a314edc3c4d95d3dccb9) · [前端对接](tasks.md#implementation-task-344d85c712fe50eeddef7927d4957d41c27b94b7bb327abd2f5dfeb84cf2dbed) · [HTTP 验收](tasks.md#implementation-task-f9487d07850faeb3673916160b9fbd9d04ac07df0c4180026999a93a604d839c)
 - **输入责任** `finished_batches` · `user` · `int` · 必填
 - **输入责任** `production_cost_fen` · `service` · `int` · 禁填 · derived
 - **输入责任** `confirmed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -18616,6 +21148,351 @@
 - **详情读取** `GET /temporary-repaids/{temporaryRepaidId}`
 - **可读取的响应事实** `$["bank_reference"]` = `"SIM-BRIDGE-REPAY"` · `$["cash_fen"]` = `40000000` · `$["confirmed_at"]` = `"2026-07-23T10:10:00+08:00"` · `$["id"]` = `"story-62-72-69-64-67-65-2d-66-69-6e-61-6e-63-69-6e-67-23-72-65-70-61-79"` · `$["paid_fen"]` = `20000000` · `$.cash_fen` = `40000000`
 
+<a id="cap-write-route-create-0622662a-5375-4782-b2-22ebfe28853e9b2535a8daa67e2a84a1d77a55ecd4f2bf57c51ce3514795250c"></a>
+
+## [创建远山制造人民币总账](slices/cap-write-route-create-0622662a-5375-4782-b2-22ebfe28853e9b2535a8daa67e2a84a1d77a55ecd4f2bf57c51ce3514795250c.json)
+
+<a id="cap-write-route-create-0622662a-5375-4782-b2-22ebfe28853e9b2535a8daa67e2a84a1d77a55ecd4f2bf57c51ce3514795250c--interaction-2b0406b0033f18c891072d640369b50861324e3f6c5c4110d0bf57a9d5adbfa0"></a>
+
+### 创建远山制造人民币总账
+
+- **角色** `6e29fe9b-bb3e-4df6-902c-6423c768ede3`
+- **业务前置** `financial-accounting.acceptance-to-receipt#ledger-discover`
+- **关联任务** [服务端](tasks.md#implementation-task-640c312ff0cf45b24ad9fa99e91e898fb79fd974e93c4db4efb07571472acd4d) · [前端对接](tasks.md#implementation-task-e6ab23c0058a098ee80eece136e6c626398d4fbe9729cde281b881d552c161d8) · [HTTP 验收](tasks.md#implementation-task-7e8e0eb781a2c233be3460d5ac33fe8bfb91de0c987ea456fabc874977dc64dc)
+- **输入责任** `currency` · `user` · `string` · 必填
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `0622662a-5375-4782-b291-7a709e194b86` · `0622662a-5375-4782-b291-7a709e194b86.id` · `0622662a-5375-4782-b291-7a709e194b86.currency`
+- **失败与恢复** auth.unauthenticated · 停止当前操作
+
+<a id="cap-write-route-create-0622662a-5375-4782-b2-22ebfe28853e9b2535a8daa67e2a84a1d77a55ecd4f2bf57c51ce3514795250c--interaction-2b0406b0033f18c891072d640369b50861324e3f6c5c4110d0bf57a9d5adbfa0--b05bda658cb6455ca22b8e3c37c2c48a524d4ef88e789d59691d6a22344d48ca"></a>
+
+#### `financial-accounting.acceptance-to-receipt#ledger`
+
+- **执行角色** `6e29fe9b-bb3e-4df6-902c-6423c768ede3`
+- **入口操作** `createYuanshanCnyLedger` · `POST /yuanshan-cny-ledgers`
+- **入口资格** 从 `financial-accounting.acceptance-to-receipt#ledger-discover` 提供的当前关系 `ev:create-yuanshan-cny-ledger` 进入
+- **场景前置** `financial-accounting.acceptance-to-receipt#ledger-discover`
+- **请求示例** `currency` = `"CNY"`
+- **响应状态** `201`
+- **响应提供的关系** `self`
+- **详情读取** `GET /yuanshan-cny-ledgers/{ledgerId}`
+- **可读取的响应事实** `$["currency"]` = `"CNY"` · `$["id"]` = `"yuanshan-cny-ledger-1"`
+- **拒绝条件** `HTTP 422` `input.forbiddenField` · `HTTP 401` `auth.unauthenticated`
+
+<a id="cap-write-route-create-0622662a-5375-4782-b2-22ebfe28853e9b2535a8daa67e2a84a1d77a55ecd4f2bf57c51ce3514795250c--interaction-2b0406b0033f18c891072d640369b50861324e3f6c5c4110d0bf57a9d5adbfa0--5b3b901128658b1fb095949f684ed985c9dea3b5a356ccc51a7640b9c8452285"></a>
+
+#### `read.financial-accounting-98ffe7aa6c95` / `financial-accounting.acceptance-to-receipt#ledger`
+
+- **执行角色** `6e29fe9b-bb3e-4df6-902c-6423c768ede3`
+- **入口操作** `createYuanshanCnyLedger` · `POST /yuanshan-cny-ledgers`
+- **入口资格** 从 `financial-accounting.acceptance-to-receipt#ledger-discover` 提供的当前关系 `ev:create-yuanshan-cny-ledger` 进入
+- **场景前置** `financial-accounting.acceptance-to-receipt#ledger-discover`
+- **请求示例** `currency` = `"CNY"`
+- **响应状态** `201`
+- **响应提供的关系** `self`
+- **详情读取** `GET /yuanshan-cny-ledgers/{ledgerId}`
+- **可读取的响应事实** `$["currency"]` = `"CNY"` · `$["id"]` = `"yuanshan-cny-ledger-1"`
+
+<a id="cap-write-route-create-567aae8c-ab8c-48a5-a6-31e7bd32e6037d4e8ba695cd7530ac501f426208ff5fbb7cb733373203f7a755"></a>
+
+## [创建记账凭证](slices/cap-write-route-create-567aae8c-ab8c-48a5-a6-31e7bd32e6037d4e8ba695cd7530ac501f426208ff5fbb7cb733373203f7a755.json)
+
+<a id="cap-write-route-create-567aae8c-ab8c-48a5-a6-31e7bd32e6037d4e8ba695cd7530ac501f426208ff5fbb7cb733373203f7a755--interaction-0480e40b346cfd08640e0b4eedfd56f74fdb7d2d5ac38f9ff871d2328614827d"></a>
+
+### 创建记账凭证
+
+- **角色** `6e29fe9b-bb3e-4df6-902c-6423c768ede3`
+- **业务前置** `financial-accounting.acceptance-to-receipt#ledger` · `financial-accounting.acceptance-to-receipt#draft-revenue-discover`
+- **关联任务** [服务端](tasks.md#implementation-task-66a60eb2d68c06aa6512626a20c4024c24186efc42a153f6d3694ba534f3f59b) · [前端对接](tasks.md#implementation-task-46db4066cfb9ee3f6b4b0a7a63b345010b7c141993dcf2d4e8eb1ad4943df142) · [HTTP 验收](tasks.md#implementation-task-2b3048bc9445b1ea82d7d0c0290a5b791de91be5a8ce262a4a94a7dac72f9a89)
+- **输入责任** `posting_kind` · `user` · `string` · 必填
+- **输入责任** `source_ref` · `user` · `string` · 必填
+- **输入责任** `basis_ref` · `user` · `string` · 必填
+- **输入责任** `bank_reference` · `user` · `string` · 选填
+- **输入责任** `business_at` · `user` · `timestamp` · 必填
+- **输入责任** `debit_account` · `user` · `string` · 必填
+- **输入责任** `credit_account` · `user` · `string` · 必填
+- **输入责任** `debit_fen` · `user` · `int` · 必填
+- **输入责任** `credit_fen` · `user` · `int` · 必填
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `567aae8c-ab8c-48a5-a6f1-5f945bbec11a` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.id` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.posting_kind` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.source_ref` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.basis_ref` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.bank_reference` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.business_at` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.debit_account` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.credit_account` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.debit_fen` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.credit_fen`
+- **失败与恢复** domain.on\_write · 停止当前操作
+- **失败与恢复** request.preconditionFailed · 停止当前操作
+- **失败与恢复** request.preconditionFailed · 停止当前操作
+- **失败与恢复** auth.unauthenticated · 停止当前操作
+
+<a id="cap-write-route-create-567aae8c-ab8c-48a5-a6-31e7bd32e6037d4e8ba695cd7530ac501f426208ff5fbb7cb733373203f7a755--interaction-0480e40b346cfd08640e0b4eedfd56f74fdb7d2d5ac38f9ff871d2328614827d--b0ba182bc066c7c3a612a7217f4c6fb9f6b10b18ae9638293b6ad83f154c28a3"></a>
+
+#### `financial-accounting.acceptance-to-receipt#draft-revenue`
+
+- **执行角色** `6e29fe9b-bb3e-4df6-902c-6423c768ede3`
+- **入口操作** `createAccountingVoucher` · `POST /yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers`
+- **入口资格** 从 `financial-accounting.acceptance-to-receipt#draft-revenue-discover` 提供的当前关系 `ev:create-accounting-voucher` 进入
+- **场景前置** `financial-accounting.acceptance-to-receipt#ledger` · `financial-accounting.acceptance-to-receipt#draft-revenue-discover`
+- **资源绑定** `ledgerId` 来自 `domain_financial-accounting.acceptance-to-receipt#ledger`
+- **实例版本** 使用 `financial-accounting.acceptance-to-receipt#draft-revenue-discover` 的当前版本
+- **请求示例** `basis_ref` = `"equipment-sales.accepted-delivery#accept"` · `business_at` = `"2026-06-20T10:00:00+08:00"` · `credit_account` = `"主营业务收入"` · `credit_fen` = `100000000` · `debit_account` = `"应收账款"` · `debit_fen` = `100000000` · `posting_kind` = `"sales-revenue"` · `source_ref` = `"equipment-sales.accepted-delivery#accept"`
+- **响应状态** `201`
+- **响应提供的关系** `self`
+- **详情读取** `GET /yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}`
+- **可读取的响应事实** `$["basis_ref"]` = `"equipment-sales.accepted-delivery#accept"` · `$["business_at"]` = `"2026-06-20T10:00:00+08:00"` · `$["credit_account"]` = `"主营业务收入"` · `$["credit_fen"]` = `100000000` · `$["debit_account"]` = `"应收账款"` · `$["debit_fen"]` = `100000000` · `$["id"]` = `"accounting-voucher-2"` · `$["posting_kind"]` = `"sales-revenue"` · `$["source_ref"]` = `"equipment-sales.accepted-delivery#accept"`
+- **拒绝条件** `HTTP 403` `role.forbidden` · `HTTP 404` `resource.missing` · `HTTP 409` `invariant.violated` · `HTTP 422` `input.forbiddenField` · `HTTP 412` `request.preconditionFailed` · `HTTP 401` `auth.unauthenticated`
+
+<a id="cap-write-route-create-567aae8c-ab8c-48a5-a6-31e7bd32e6037d4e8ba695cd7530ac501f426208ff5fbb7cb733373203f7a755--interaction-0480e40b346cfd08640e0b4eedfd56f74fdb7d2d5ac38f9ff871d2328614827d--71fe103395277b185d91db1108ab576ca2acaf74d07149fc2de5ae0437d288e5"></a>
+
+#### `read.financial-accounting-98ffe7aa6c95` / `financial-accounting.acceptance-to-receipt#draft-revenue`
+
+- **执行角色** `6e29fe9b-bb3e-4df6-902c-6423c768ede3`
+- **入口操作** `createAccountingVoucher` · `POST /yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers`
+- **入口资格** 从 `financial-accounting.acceptance-to-receipt#draft-revenue-discover` 提供的当前关系 `ev:create-accounting-voucher` 进入
+- **场景前置** `financial-accounting.acceptance-to-receipt#ledger` · `financial-accounting.acceptance-to-receipt#draft-revenue-discover`
+- **资源绑定** `ledgerId` 来自 `financial-accounting.acceptance-to-receipt_domain_financial-accounting.acceptance-to-receipt#ledger`
+- **实例版本** 使用 `financial-accounting.acceptance-to-receipt#draft-revenue-discover` 的当前版本
+- **请求示例** `basis_ref` = `"equipment-sales.accepted-delivery#accept"` · `business_at` = `"2026-06-20T10:00:00+08:00"` · `credit_account` = `"主营业务收入"` · `credit_fen` = `100000000` · `debit_account` = `"应收账款"` · `debit_fen` = `100000000` · `posting_kind` = `"sales-revenue"` · `source_ref` = `"equipment-sales.accepted-delivery#accept"`
+- **响应状态** `201`
+- **响应提供的关系** `self`
+- **详情读取** `GET /yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}`
+- **可读取的响应事实** `$["basis_ref"]` = `"equipment-sales.accepted-delivery#accept"` · `$["business_at"]` = `"2026-06-20T10:00:00+08:00"` · `$["credit_account"]` = `"主营业务收入"` · `$["credit_fen"]` = `100000000` · `$["debit_account"]` = `"应收账款"` · `$["debit_fen"]` = `100000000` · `$["id"]` = `"accounting-voucher-2"` · `$["posting_kind"]` = `"sales-revenue"` · `$["source_ref"]` = `"equipment-sales.accepted-delivery#accept"`
+
+<a id="cap-write-route-create-567aae8c-ab8c-48a5-a6-31e7bd32e6037d4e8ba695cd7530ac501f426208ff5fbb7cb733373203f7a755--interaction-47dc788cd635f8b9f1fe277ae44bbfe1748c4d3bd1d94a763c0bd932a28239bc"></a>
+
+### 创建记账凭证
+
+- **角色** `6e29fe9b-bb3e-4df6-902c-6423c768ede3`
+- **业务前置** `financial-accounting.acceptance-to-receipt#ledger` · `financial-accounting.acceptance-to-receipt#post-cost` · `financial-accounting.acceptance-to-receipt#draft-receipt-discover`
+- **关联任务** [服务端](tasks.md#implementation-task-66a60eb2d68c06aa6512626a20c4024c24186efc42a153f6d3694ba534f3f59b) · [前端对接](tasks.md#implementation-task-46db4066cfb9ee3f6b4b0a7a63b345010b7c141993dcf2d4e8eb1ad4943df142) · [HTTP 验收](tasks.md#implementation-task-2b3048bc9445b1ea82d7d0c0290a5b791de91be5a8ce262a4a94a7dac72f9a89)
+- **输入责任** `posting_kind` · `user` · `string` · 必填
+- **输入责任** `source_ref` · `user` · `string` · 必填
+- **输入责任** `basis_ref` · `user` · `string` · 必填
+- **输入责任** `bank_reference` · `user` · `string` · 选填
+- **输入责任** `business_at` · `user` · `timestamp` · 必填
+- **输入责任** `debit_account` · `user` · `string` · 必填
+- **输入责任** `credit_account` · `user` · `string` · 必填
+- **输入责任** `debit_fen` · `user` · `int` · 必填
+- **输入责任** `credit_fen` · `user` · `int` · 必填
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `567aae8c-ab8c-48a5-a6f1-5f945bbec11a` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.id` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.posting_kind` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.source_ref` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.basis_ref` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.bank_reference` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.business_at` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.debit_account` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.credit_account` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.debit_fen` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.credit_fen`
+
+<a id="cap-write-route-create-567aae8c-ab8c-48a5-a6-31e7bd32e6037d4e8ba695cd7530ac501f426208ff5fbb7cb733373203f7a755--interaction-47dc788cd635f8b9f1fe277ae44bbfe1748c4d3bd1d94a763c0bd932a28239bc--82611cbe39c0001c08552dbc713c0e1c6a0a41a65a2159d1f51708d8ed1798e5"></a>
+
+#### `financial-accounting.acceptance-to-receipt#draft-receipt`
+
+- **执行角色** `6e29fe9b-bb3e-4df6-902c-6423c768ede3`
+- **入口操作** `createAccountingVoucher` · `POST /yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers`
+- **入口资格** 从 `financial-accounting.acceptance-to-receipt#draft-receipt-discover` 提供的当前关系 `ev:create-accounting-voucher` 进入
+- **场景前置** `financial-accounting.acceptance-to-receipt#ledger` · `financial-accounting.acceptance-to-receipt#post-cost` · `financial-accounting.acceptance-to-receipt#draft-receipt-discover`
+- **资源绑定** `ledgerId` 来自 `domain_financial-accounting.acceptance-to-receipt#ledger`
+- **实例版本** 使用 `financial-accounting.acceptance-to-receipt#draft-receipt-discover` 的当前版本
+- **请求示例** `bank_reference` = `"SIM-PARTIAL-001"` · `basis_ref` = `"partial-payment#credit"` · `business_at` = `"2026-07-01T09:00:00+08:00"` · `credit_account` = `"应收账款"` · `credit_fen` = `40000000` · `debit_account` = `"银行存款"` · `debit_fen` = `40000000` · `posting_kind` = `"customer-receipt"` · `source_ref` = `"partial-payment#credit"`
+- **响应状态** `201`
+- **响应提供的关系** `self`
+- **详情读取** `GET /yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}`
+- **可读取的响应事实** `$["bank_reference"]` = `"SIM-PARTIAL-001"` · `$["basis_ref"]` = `"partial-payment#credit"` · `$["business_at"]` = `"2026-07-01T09:00:00+08:00"` · `$["credit_account"]` = `"应收账款"` · `$["credit_fen"]` = `40000000` · `$["debit_account"]` = `"银行存款"` · `$["debit_fen"]` = `40000000` · `$["id"]` = `"accounting-voucher-6"` · `$["posting_kind"]` = `"customer-receipt"` · `$["source_ref"]` = `"partial-payment#credit"`
+
+<a id="cap-write-route-create-567aae8c-ab8c-48a5-a6-31e7bd32e6037d4e8ba695cd7530ac501f426208ff5fbb7cb733373203f7a755--interaction-47dc788cd635f8b9f1fe277ae44bbfe1748c4d3bd1d94a763c0bd932a28239bc--9d8e54e921745f133ba5cbe6b8031a5c447d6064f8bca926e95404aac38adf40"></a>
+
+#### `read.financial-accounting-98ffe7aa6c95` / `financial-accounting.acceptance-to-receipt#draft-receipt`
+
+- **执行角色** `6e29fe9b-bb3e-4df6-902c-6423c768ede3`
+- **入口操作** `createAccountingVoucher` · `POST /yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers`
+- **入口资格** 从 `financial-accounting.acceptance-to-receipt#draft-receipt-discover` 提供的当前关系 `ev:create-accounting-voucher` 进入
+- **场景前置** `financial-accounting.acceptance-to-receipt#ledger` · `financial-accounting.acceptance-to-receipt#post-cost` · `financial-accounting.acceptance-to-receipt#draft-receipt-discover`
+- **资源绑定** `ledgerId` 来自 `financial-accounting.acceptance-to-receipt_domain_financial-accounting.acceptance-to-receipt#ledger`
+- **实例版本** 使用 `financial-accounting.acceptance-to-receipt#draft-receipt-discover` 的当前版本
+- **请求示例** `bank_reference` = `"SIM-PARTIAL-001"` · `basis_ref` = `"partial-payment#credit"` · `business_at` = `"2026-07-01T09:00:00+08:00"` · `credit_account` = `"应收账款"` · `credit_fen` = `40000000` · `debit_account` = `"银行存款"` · `debit_fen` = `40000000` · `posting_kind` = `"customer-receipt"` · `source_ref` = `"partial-payment#credit"`
+- **响应状态** `201`
+- **响应提供的关系** `self`
+- **详情读取** `GET /yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}`
+- **可读取的响应事实** `$["bank_reference"]` = `"SIM-PARTIAL-001"` · `$["basis_ref"]` = `"partial-payment#credit"` · `$["business_at"]` = `"2026-07-01T09:00:00+08:00"` · `$["credit_account"]` = `"应收账款"` · `$["credit_fen"]` = `40000000` · `$["debit_account"]` = `"银行存款"` · `$["debit_fen"]` = `40000000` · `$["id"]` = `"accounting-voucher-6"` · `$["posting_kind"]` = `"customer-receipt"` · `$["source_ref"]` = `"partial-payment#credit"`
+
+<a id="cap-write-route-create-567aae8c-ab8c-48a5-a6-31e7bd32e6037d4e8ba695cd7530ac501f426208ff5fbb7cb733373203f7a755--interaction-7aac7eb5d744ab506319976d7d81c01f74ea92cf407817e1498cbf44684014aa"></a>
+
+### 创建记账凭证
+
+- **角色** `6e29fe9b-bb3e-4df6-902c-6423c768ede3`
+- **业务前置** `financial-accounting.acceptance-to-receipt#ledger` · `financial-accounting.acceptance-to-receipt#post-revenue` · `financial-accounting.acceptance-to-receipt#draft-cost-discover`
+- **关联任务** [服务端](tasks.md#implementation-task-66a60eb2d68c06aa6512626a20c4024c24186efc42a153f6d3694ba534f3f59b) · [前端对接](tasks.md#implementation-task-46db4066cfb9ee3f6b4b0a7a63b345010b7c141993dcf2d4e8eb1ad4943df142) · [HTTP 验收](tasks.md#implementation-task-2b3048bc9445b1ea82d7d0c0290a5b791de91be5a8ce262a4a94a7dac72f9a89)
+- **输入责任** `posting_kind` · `user` · `string` · 必填
+- **输入责任** `source_ref` · `user` · `string` · 必填
+- **输入责任** `basis_ref` · `user` · `string` · 必填
+- **输入责任** `bank_reference` · `user` · `string` · 选填
+- **输入责任** `business_at` · `user` · `timestamp` · 必填
+- **输入责任** `debit_account` · `user` · `string` · 必填
+- **输入责任** `credit_account` · `user` · `string` · 必填
+- **输入责任** `debit_fen` · `user` · `int` · 必填
+- **输入责任** `credit_fen` · `user` · `int` · 必填
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `567aae8c-ab8c-48a5-a6f1-5f945bbec11a` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.id` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.posting_kind` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.source_ref` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.basis_ref` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.bank_reference` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.business_at` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.debit_account` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.credit_account` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.debit_fen` · `567aae8c-ab8c-48a5-a6f1-5f945bbec11a.credit_fen`
+
+<a id="cap-write-route-create-567aae8c-ab8c-48a5-a6-31e7bd32e6037d4e8ba695cd7530ac501f426208ff5fbb7cb733373203f7a755--interaction-7aac7eb5d744ab506319976d7d81c01f74ea92cf407817e1498cbf44684014aa--d39cd724395551564c6b459737dd16febff5c12cd429ce3fada1784d91b8eed3"></a>
+
+#### `financial-accounting.acceptance-to-receipt#draft-cost`
+
+- **执行角色** `6e29fe9b-bb3e-4df6-902c-6423c768ede3`
+- **入口操作** `createAccountingVoucher` · `POST /yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers`
+- **入口资格** 从 `financial-accounting.acceptance-to-receipt#draft-cost-discover` 提供的当前关系 `ev:create-accounting-voucher` 进入
+- **场景前置** `financial-accounting.acceptance-to-receipt#ledger` · `financial-accounting.acceptance-to-receipt#post-revenue` · `financial-accounting.acceptance-to-receipt#draft-cost-discover`
+- **资源绑定** `ledgerId` 来自 `domain_financial-accounting.acceptance-to-receipt#ledger`
+- **实例版本** 使用 `financial-accounting.acceptance-to-receipt#draft-cost-discover` 的当前版本
+- **请求示例** `basis_ref` = `"production-task-agreement.batch#finish"` · `business_at` = `"2026-06-20T10:00:00+08:00"` · `credit_account` = `"库存商品"` · `credit_fen` = `80000000` · `debit_account` = `"主营业务成本"` · `debit_fen` = `80000000` · `posting_kind` = `"sales-cost"` · `source_ref` = `"equipment-sales.accepted-delivery#accept"`
+- **响应状态** `201`
+- **响应提供的关系** `self`
+- **详情读取** `GET /yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}`
+- **可读取的响应事实** `$["basis_ref"]` = `"production-task-agreement.batch#finish"` · `$["business_at"]` = `"2026-06-20T10:00:00+08:00"` · `$["credit_account"]` = `"库存商品"` · `$["credit_fen"]` = `80000000` · `$["debit_account"]` = `"主营业务成本"` · `$["debit_fen"]` = `80000000` · `$["id"]` = `"accounting-voucher-4"` · `$["posting_kind"]` = `"sales-cost"` · `$["source_ref"]` = `"equipment-sales.accepted-delivery#accept"`
+
+<a id="cap-write-route-create-567aae8c-ab8c-48a5-a6-31e7bd32e6037d4e8ba695cd7530ac501f426208ff5fbb7cb733373203f7a755--interaction-7aac7eb5d744ab506319976d7d81c01f74ea92cf407817e1498cbf44684014aa--0bc67c56d69af2b38eba1a696da20fc033c75944411cfd0170444cb17a376dd0"></a>
+
+#### `read.financial-accounting-98ffe7aa6c95` / `financial-accounting.acceptance-to-receipt#draft-cost`
+
+- **执行角色** `6e29fe9b-bb3e-4df6-902c-6423c768ede3`
+- **入口操作** `createAccountingVoucher` · `POST /yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers`
+- **入口资格** 从 `financial-accounting.acceptance-to-receipt#draft-cost-discover` 提供的当前关系 `ev:create-accounting-voucher` 进入
+- **场景前置** `financial-accounting.acceptance-to-receipt#ledger` · `financial-accounting.acceptance-to-receipt#post-revenue` · `financial-accounting.acceptance-to-receipt#draft-cost-discover`
+- **资源绑定** `ledgerId` 来自 `financial-accounting.acceptance-to-receipt_domain_financial-accounting.acceptance-to-receipt#ledger`
+- **实例版本** 使用 `financial-accounting.acceptance-to-receipt#draft-cost-discover` 的当前版本
+- **请求示例** `basis_ref` = `"production-task-agreement.batch#finish"` · `business_at` = `"2026-06-20T10:00:00+08:00"` · `credit_account` = `"库存商品"` · `credit_fen` = `80000000` · `debit_account` = `"主营业务成本"` · `debit_fen` = `80000000` · `posting_kind` = `"sales-cost"` · `source_ref` = `"equipment-sales.accepted-delivery#accept"`
+- **响应状态** `201`
+- **响应提供的关系** `self`
+- **详情读取** `GET /yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}`
+- **可读取的响应事实** `$["basis_ref"]` = `"production-task-agreement.batch#finish"` · `$["business_at"]` = `"2026-06-20T10:00:00+08:00"` · `$["credit_account"]` = `"库存商品"` · `$["credit_fen"]` = `80000000` · `$["debit_account"]` = `"主营业务成本"` · `$["debit_fen"]` = `80000000` · `$["id"]` = `"accounting-voucher-4"` · `$["posting_kind"]` = `"sales-cost"` · `$["source_ref"]` = `"equipment-sales.accepted-delivery#accept"`
+
+<a id="cap-write-route-create-f614972d-0558-4677-98-a06c27547296238ca1215890f5dcb3ba6a480f581dd45c10913550edf09920a4"></a>
+
+## [创建记账复核入账记录](slices/cap-write-route-create-f614972d-0558-4677-98-a06c27547296238ca1215890f5dcb3ba6a480f581dd45c10913550edf09920a4.json)
+
+<a id="cap-write-route-create-f614972d-0558-4677-98-a06c27547296238ca1215890f5dcb3ba6a480f581dd45c10913550edf09920a4--interaction-8a2e5f324688777f80b398486d2bef01f3e9a03c1b5a7fcee77a9c07ef7a3888"></a>
+
+### 创建记账复核入账记录
+
+- **角色** `c2afa6cd-9daf-4204-9d96-31538163d630`
+- **业务前置** `financial-accounting.acceptance-to-receipt#draft-cost` · `financial-accounting.acceptance-to-receipt#post-cost-discover`
+- **关联任务** [服务端](tasks.md#implementation-task-efc8612d1a71990f7b74b38667f50e9434aee6cff56aa516e7edcbfe04adde7b) · [前端对接](tasks.md#implementation-task-faf6abdb892ad6a877687423db9e745e88a80b38be6c709df2cec8beeac0647b) · [HTTP 验收](tasks.md#implementation-task-086af12d96cb3c35126912a0fc210d9bee739cd92caebbf5d69fe1da757ccc5c)
+- **输入责任** `reviewed_at` · `user` · `timestamp` · 必填
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `f614972d-0558-4677-98bf-f8fdb2b09e35` · `f614972d-0558-4677-98bf-f8fdb2b09e35.id` · `f614972d-0558-4677-98bf-f8fdb2b09e35.reviewed_at`
+
+<a id="cap-write-route-create-f614972d-0558-4677-98-a06c27547296238ca1215890f5dcb3ba6a480f581dd45c10913550edf09920a4--interaction-8a2e5f324688777f80b398486d2bef01f3e9a03c1b5a7fcee77a9c07ef7a3888--9bc0f0d4e2751ff7f491b345a4d4137ea1bdcc8d1b2c248224cea85981eef30f"></a>
+
+#### `financial-accounting.acceptance-to-receipt#post-cost`
+
+- **执行角色** `c2afa6cd-9daf-4204-9d96-31538163d630`
+- **入口操作** `createAccountingPosting` · `POST /yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}/accounting-posting`
+- **入口资格** 从 `financial-accounting.acceptance-to-receipt#post-cost-discover` 提供的当前关系 `ev:create-accounting-posting` 进入
+- **场景前置** `financial-accounting.acceptance-to-receipt#draft-cost` · `financial-accounting.acceptance-to-receipt#post-cost-discover`
+- **资源绑定** `ledgerId` 来自 `domain_financial-accounting.acceptance-to-receipt#ledger` · `voucherId` 来自 `domain_financial-accounting.acceptance-to-receipt#draft-cost`
+- **实例版本** 使用 `financial-accounting.acceptance-to-receipt#post-cost-discover` 的当前版本
+- **请求示例** `reviewed_at` = `"2026-06-20T10:04:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self`
+- **详情读取** `GET /yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}/accounting-posting`
+- **可读取的响应事实** `$["id"]` = `"accounting-posting-5"` · `$["reviewed_at"]` = `"2026-06-20T10:04:00+08:00"`
+
+<a id="cap-write-route-create-f614972d-0558-4677-98-a06c27547296238ca1215890f5dcb3ba6a480f581dd45c10913550edf09920a4--interaction-8a2e5f324688777f80b398486d2bef01f3e9a03c1b5a7fcee77a9c07ef7a3888--89c3f979529d1b3ca1907b9409cb5c55144bd472ae29d71e065d721a8046c92b"></a>
+
+#### `read.financial-accounting-98ffe7aa6c95` / `financial-accounting.acceptance-to-receipt#post-cost`
+
+- **执行角色** `c2afa6cd-9daf-4204-9d96-31538163d630`
+- **入口操作** `createAccountingPosting` · `POST /yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}/accounting-posting`
+- **入口资格** 从 `financial-accounting.acceptance-to-receipt#post-cost-discover` 提供的当前关系 `ev:create-accounting-posting` 进入
+- **场景前置** `financial-accounting.acceptance-to-receipt#draft-cost` · `financial-accounting.acceptance-to-receipt#post-cost-discover`
+- **资源绑定** `ledgerId` 来自 `financial-accounting.acceptance-to-receipt_domain_financial-accounting.acceptance-to-receipt#ledger` · `voucherId` 来自 `financial-accounting.acceptance-to-receipt_domain_financial-accounting.acceptance-to-receipt#draft-cost`
+- **实例版本** 使用 `financial-accounting.acceptance-to-receipt#post-cost-discover` 的当前版本
+- **请求示例** `reviewed_at` = `"2026-06-20T10:04:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self`
+- **详情读取** `GET /yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}/accounting-posting`
+- **可读取的响应事实** `$["id"]` = `"accounting-posting-5"` · `$["reviewed_at"]` = `"2026-06-20T10:04:00+08:00"`
+
+<a id="cap-write-route-create-f614972d-0558-4677-98-a06c27547296238ca1215890f5dcb3ba6a480f581dd45c10913550edf09920a4--interaction-b5caea8a0cd200b96084d6dad60a59f7272e5688373af10019c4253c5704dac8"></a>
+
+### 创建记账复核入账记录
+
+- **角色** `c2afa6cd-9daf-4204-9d96-31538163d630`
+- **业务前置** `financial-accounting.acceptance-to-receipt#draft-receipt` · `financial-accounting.acceptance-to-receipt#post-receipt-discover`
+- **关联任务** [服务端](tasks.md#implementation-task-efc8612d1a71990f7b74b38667f50e9434aee6cff56aa516e7edcbfe04adde7b) · [前端对接](tasks.md#implementation-task-faf6abdb892ad6a877687423db9e745e88a80b38be6c709df2cec8beeac0647b) · [HTTP 验收](tasks.md#implementation-task-086af12d96cb3c35126912a0fc210d9bee739cd92caebbf5d69fe1da757ccc5c)
+- **输入责任** `reviewed_at` · `user` · `timestamp` · 必填
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `f614972d-0558-4677-98bf-f8fdb2b09e35` · `f614972d-0558-4677-98bf-f8fdb2b09e35.id` · `f614972d-0558-4677-98bf-f8fdb2b09e35.reviewed_at`
+
+<a id="cap-write-route-create-f614972d-0558-4677-98-a06c27547296238ca1215890f5dcb3ba6a480f581dd45c10913550edf09920a4--interaction-b5caea8a0cd200b96084d6dad60a59f7272e5688373af10019c4253c5704dac8--588c5e469078383de27ad5e6b99ea523bdab0fa62dbe59989ab061741a98fbe4"></a>
+
+#### `financial-accounting.acceptance-to-receipt#post-receipt`
+
+- **执行角色** `c2afa6cd-9daf-4204-9d96-31538163d630`
+- **入口操作** `createAccountingPosting` · `POST /yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}/accounting-posting`
+- **入口资格** 从 `financial-accounting.acceptance-to-receipt#post-receipt-discover` 提供的当前关系 `ev:create-accounting-posting` 进入
+- **场景前置** `financial-accounting.acceptance-to-receipt#draft-receipt` · `financial-accounting.acceptance-to-receipt#post-receipt-discover`
+- **资源绑定** `ledgerId` 来自 `domain_financial-accounting.acceptance-to-receipt#ledger` · `voucherId` 来自 `domain_financial-accounting.acceptance-to-receipt#draft-receipt`
+- **实例版本** 使用 `financial-accounting.acceptance-to-receipt#post-receipt-discover` 的当前版本
+- **请求示例** `reviewed_at` = `"2026-07-01T09:02:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self`
+- **详情读取** `GET /yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}/accounting-posting`
+- **可读取的响应事实** `$["id"]` = `"accounting-posting-7"` · `$["reviewed_at"]` = `"2026-07-01T09:02:00+08:00"`
+
+<a id="cap-write-route-create-f614972d-0558-4677-98-a06c27547296238ca1215890f5dcb3ba6a480f581dd45c10913550edf09920a4--interaction-b5caea8a0cd200b96084d6dad60a59f7272e5688373af10019c4253c5704dac8--52a0fdb9f0983e3f88332594ff2f576ad23ffa3cc5aebf541f21cbaa00487cd6"></a>
+
+#### `read.financial-accounting-98ffe7aa6c95` / `financial-accounting.acceptance-to-receipt#post-receipt`
+
+- **执行角色** `c2afa6cd-9daf-4204-9d96-31538163d630`
+- **入口操作** `createAccountingPosting` · `POST /yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}/accounting-posting`
+- **入口资格** 从 `financial-accounting.acceptance-to-receipt#post-receipt-discover` 提供的当前关系 `ev:create-accounting-posting` 进入
+- **场景前置** `financial-accounting.acceptance-to-receipt#draft-receipt` · `financial-accounting.acceptance-to-receipt#post-receipt-discover`
+- **资源绑定** `ledgerId` 来自 `financial-accounting.acceptance-to-receipt_domain_financial-accounting.acceptance-to-receipt#ledger` · `voucherId` 来自 `financial-accounting.acceptance-to-receipt_domain_financial-accounting.acceptance-to-receipt#draft-receipt`
+- **实例版本** 使用 `financial-accounting.acceptance-to-receipt#post-receipt-discover` 的当前版本
+- **请求示例** `reviewed_at` = `"2026-07-01T09:02:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self`
+- **详情读取** `GET /yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}/accounting-posting`
+- **可读取的响应事实** `$["id"]` = `"accounting-posting-7"` · `$["reviewed_at"]` = `"2026-07-01T09:02:00+08:00"`
+
+<a id="cap-write-route-create-f614972d-0558-4677-98-a06c27547296238ca1215890f5dcb3ba6a480f581dd45c10913550edf09920a4--interaction-cd2e7f56b1f643a15ded64bba4c1428047ea2b0cc6e14508629a5d2a983a74ed"></a>
+
+### 创建记账复核入账记录
+
+- **角色** `c2afa6cd-9daf-4204-9d96-31538163d630`
+- **业务前置** `financial-accounting.acceptance-to-receipt#draft-revenue` · `financial-accounting.acceptance-to-receipt#post-revenue-discover`
+- **关联任务** [服务端](tasks.md#implementation-task-efc8612d1a71990f7b74b38667f50e9434aee6cff56aa516e7edcbfe04adde7b) · [前端对接](tasks.md#implementation-task-faf6abdb892ad6a877687423db9e745e88a80b38be6c709df2cec8beeac0647b) · [HTTP 验收](tasks.md#implementation-task-086af12d96cb3c35126912a0fc210d9bee739cd92caebbf5d69fe1da757ccc5c)
+- **输入责任** `reviewed_at` · `user` · `timestamp` · 必填
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `f614972d-0558-4677-98bf-f8fdb2b09e35` · `f614972d-0558-4677-98bf-f8fdb2b09e35.id` · `f614972d-0558-4677-98bf-f8fdb2b09e35.reviewed_at`
+- **失败与恢复** request.preconditionFailed · 停止当前操作
+- **失败与恢复** request.preconditionFailed · 停止当前操作
+- **失败与恢复** state.duplicate\_singleton · 停止当前操作
+- **失败与恢复** auth.unauthenticated · 停止当前操作
+
+<a id="cap-write-route-create-f614972d-0558-4677-98-a06c27547296238ca1215890f5dcb3ba6a480f581dd45c10913550edf09920a4--interaction-cd2e7f56b1f643a15ded64bba4c1428047ea2b0cc6e14508629a5d2a983a74ed--8cf47d344ae77d96a857df5ee307c62350a200a9edaaad6fa8243e98e29e477f"></a>
+
+#### `financial-accounting.acceptance-to-receipt#post-revenue`
+
+- **执行角色** `c2afa6cd-9daf-4204-9d96-31538163d630`
+- **入口操作** `createAccountingPosting` · `POST /yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}/accounting-posting`
+- **入口资格** 从 `financial-accounting.acceptance-to-receipt#post-revenue-discover` 提供的当前关系 `ev:create-accounting-posting` 进入
+- **场景前置** `financial-accounting.acceptance-to-receipt#draft-revenue` · `financial-accounting.acceptance-to-receipt#post-revenue-discover`
+- **资源绑定** `ledgerId` 来自 `domain_financial-accounting.acceptance-to-receipt#ledger` · `voucherId` 来自 `domain_financial-accounting.acceptance-to-receipt#draft-revenue`
+- **实例版本** 使用 `financial-accounting.acceptance-to-receipt#post-revenue-discover` 的当前版本
+- **请求示例** `reviewed_at` = `"2026-06-20T10:02:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self`
+- **详情读取** `GET /yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}/accounting-posting`
+- **可读取的响应事实** `$["id"]` = `"accounting-posting-3"` · `$["reviewed_at"]` = `"2026-06-20T10:02:00+08:00"`
+- **拒绝条件** `HTTP 403` `role.forbidden` · `HTTP 404` `resource.missing` · `HTTP 422` `input.forbiddenField` · `HTTP 412` `request.preconditionFailed` · `HTTP 409` `state.conflict` · `HTTP 401` `auth.unauthenticated`
+
+<a id="cap-write-route-create-f614972d-0558-4677-98-a06c27547296238ca1215890f5dcb3ba6a480f581dd45c10913550edf09920a4--interaction-cd2e7f56b1f643a15ded64bba4c1428047ea2b0cc6e14508629a5d2a983a74ed--4da5593b17c28381c80c80194d24d5e263f1ff5f0c75f7510ce80c1eba6cb948"></a>
+
+#### `read.financial-accounting-98ffe7aa6c95` / `financial-accounting.acceptance-to-receipt#post-revenue`
+
+- **执行角色** `c2afa6cd-9daf-4204-9d96-31538163d630`
+- **入口操作** `createAccountingPosting` · `POST /yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}/accounting-posting`
+- **入口资格** 从 `financial-accounting.acceptance-to-receipt#post-revenue-discover` 提供的当前关系 `ev:create-accounting-posting` 进入
+- **场景前置** `financial-accounting.acceptance-to-receipt#draft-revenue` · `financial-accounting.acceptance-to-receipt#post-revenue-discover`
+- **资源绑定** `ledgerId` 来自 `financial-accounting.acceptance-to-receipt_domain_financial-accounting.acceptance-to-receipt#ledger` · `voucherId` 来自 `financial-accounting.acceptance-to-receipt_domain_financial-accounting.acceptance-to-receipt#draft-revenue`
+- **实例版本** 使用 `financial-accounting.acceptance-to-receipt#post-revenue-discover` 的当前版本
+- **请求示例** `reviewed_at` = `"2026-06-20T10:02:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self`
+- **详情读取** `GET /yuanshan-cny-ledgers/{ledgerId}/accounting-vouchers/{voucherId}/accounting-posting`
+- **可读取的响应事实** `$["id"]` = `"accounting-posting-3"` · `$["reviewed_at"]` = `"2026-06-20T10:02:00+08:00"`
+
 <a id="cap-write-route-request-02c4c604-107b-49a7-9-e84c980631cdc07bd39eabe722118f51039f4850e5b670864a09e27ce8324f67"></a>
 
 ## [发起直接工资核定请求，开启一个有截止时间的履约窗口](slices/cap-write-route-request-02c4c604-107b-49a7-9-e84c980631cdc07bd39eabe722118f51039f4850e5b670864a09e27ce8324f67.json)
@@ -18626,7 +21503,7 @@
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `payroll/production#task` · `payroll/production#hours` · `payroll/production#wage-request#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-460c09893f8f41629b65b8222c4fa4ebe6a0583753c53e1a05c3ff0b1150c0dc) · [前端对接](tasks.md#implementation-task-f58ee44580c460a98a6791e9ad50774c6ca678da2228dafd04a99453a3d8ddb1) · [HTTP 验收](tasks.md#implementation-task-d5575f01e2c98f5c3575a742c4f0d1598c42e73545f9e67f50f7dbc50a5219a0)
+- **关联任务** [服务端](tasks.md#implementation-task-987ab7e4446c3a62770d9cda3fd71cb247d0f44e43729de99cae56ec0d937595) · [前端对接](tasks.md#implementation-task-b7d1ec2aed5a9a1d569f0b39ff881246ec4c9b7728c8a437563e7c00481bf59c) · [HTTP 验收](tasks.md#implementation-task-9be0e86b0fbbb340fd7fae751b5cb02425ff035aac3417ba6e2892d301cdb3df)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -18938,12 +21815,131 @@
 - **状态变化** `open` → `completed` · `on_emit` · `rule.task-wage-request-completed`
 - **可读取的响应事实** `$["expired_at"]` = `"2026-06-15T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-77-61-67-65-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-15T08:30:00+08:00"`
 
+<a id="cap-write-route-request-02c4c604-107b-49a7-9-e84c980631cdc07bd39eabe722118f51039f4850e5b670864a09e27ce8324f67--interaction-1cf204219fd4a54e2a9f874fe8e8b8e5437057821a2f86b4d3b2353f58aee7eb"></a>
+
+### 生产部门凭《工时确认》申请核薪。
+
+- **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **关联任务** [服务端](tasks.md#implementation-task-987ab7e4446c3a62770d9cda3fd71cb247d0f44e43729de99cae56ec0d937595) · [前端对接](tasks.md#implementation-task-b7d1ec2aed5a9a1d569f0b39ff881246ec4c9b7728c8a437563e7c00481bf59c) · [HTTP 验收](tasks.md#implementation-task-9be0e86b0fbbb340fd7fae751b5cb02425ff035aac3417ba6e2892d301cdb3df)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `02c4c604-107b-49a7-9e6b-0a384c470c47` · `02c4c604-107b-49a7-9e6b-0a384c470c47.id` · `02c4c604-107b-49a7-9e6b-0a384c470c47.started_at` · `02c4c604-107b-49a7-9e6b-0a384c470c47.expired_at`
+
+<a id="cap-write-route-request-02c4c604-107b-49a7-9-e84c980631cdc07bd39eabe722118f51039f4850e5b670864a09e27ce8324f67--interaction-1cf204219fd4a54e2a9f874fe8e8b8e5437057821a2f86b4d3b2353f58aee7eb--33815b4e0263e0ff1ba1e96b500f88b47c05cd470f6298618ca3dff2acde7f82"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll/production#wage-request`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `requestTaskWageRequest` · `POST /production-task-termses/{contractId}/task-wage-requests`
+- **入口资格** 从 `payment/sale/payroll/production#wage-request#discover` 提供的当前关系 `ev:request-task-wage-request` 进入
+- **场景前置** `payment/sale/payroll/production#task` · `payment/sale/payroll/production#hours` · `payment/sale/payroll/production#wage-request#discover`
+- **资源绑定** `contractId` 来自 `capture_124_0`
+- **请求示例** `expired_at` = `"2026-06-15T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-wage-assessment`
+- **详情读取** `GET /task-wage-requests/{taskWageRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-wage-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-15T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-77-61-67-65-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-15T08:30:00+08:00"`
+
+<a id="cap-write-route-request-02c4c604-107b-49a7-9-e84c980631cdc07bd39eabe722118f51039f4850e5b670864a09e27ce8324f67--interaction-1cf204219fd4a54e2a9f874fe8e8b8e5437057821a2f86b4d3b2353f58aee7eb--75eca13bd1b2ac7e393fcfee889fd0dd58ab65cd7cc8aaeb4fc671297a68ce2a"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/production#wage-request`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `requestTaskWageRequest` · `POST /production-task-termses/{contractId}/task-wage-requests`
+- **入口资格** 从 `payment/sale/production#wage-request#discover` 提供的当前关系 `ev:request-task-wage-request` 进入
+- **场景前置** `payment/sale/production#task` · `payment/sale/production#hours` · `payment/sale/production#wage-request#discover`
+- **资源绑定** `contractId` 来自 `capture_143_0`
+- **请求示例** `expired_at` = `"2026-06-15T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-wage-assessment`
+- **详情读取** `GET /task-wage-requests/{taskWageRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-wage-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-15T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-77-61-67-65-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-15T08:30:00+08:00"`
+
+<a id="cap-write-route-request-02c4c604-107b-49a7-9-e84c980631cdc07bd39eabe722118f51039f4850e5b670864a09e27ce8324f67--interaction-1cf204219fd4a54e2a9f874fe8e8b8e5437057821a2f86b4d3b2353f58aee7eb--413483ed1c27d2586533b0f8406f309b1ce71baf9a83414b7828a34537642e18"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll/production#wage-request`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `requestTaskWageRequest` · `POST /production-task-termses/{contractId}/task-wage-requests`
+- **入口资格** 从 `payment/payroll/production#wage-request#discover` 提供的当前关系 `ev:request-task-wage-request` 进入
+- **场景前置** `payment/payroll/production#task` · `payment/payroll/production#hours` · `payment/payroll/production#wage-request#discover`
+- **资源绑定** `contractId` 来自 `capture_162_0`
+- **请求示例** `expired_at` = `"2026-06-15T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-wage-assessment`
+- **详情读取** `GET /task-wage-requests/{taskWageRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-wage-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-15T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-77-61-67-65-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-15T08:30:00+08:00"`
+
+<a id="cap-write-route-request-02c4c604-107b-49a7-9-e84c980631cdc07bd39eabe722118f51039f4850e5b670864a09e27ce8324f67--interaction-1cf204219fd4a54e2a9f874fe8e8b8e5437057821a2f86b4d3b2353f58aee7eb--e6c8bad6b6fbf7ff2f3109edae0af73ec009ada50ec3aa5140a25a34f6489073"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll/production#wage-request`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `requestTaskWageRequest` · `POST /production-task-termses/{contractId}/task-wage-requests`
+- **入口资格** 从 `payment/sale/payroll/production#wage-request#discover` 提供的当前关系 `ev:request-task-wage-request` 进入
+- **场景前置** `payment/sale/payroll/production#task` · `payment/sale/payroll/production#hours` · `payment/sale/payroll/production#wage-request#discover`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_124_0`
+- **请求示例** `expired_at` = `"2026-06-15T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-wage-assessment`
+- **详情读取** `GET /task-wage-requests/{taskWageRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-wage-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-15T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-77-61-67-65-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-15T08:30:00+08:00"`
+
+<a id="cap-write-route-request-02c4c604-107b-49a7-9-e84c980631cdc07bd39eabe722118f51039f4850e5b670864a09e27ce8324f67--interaction-1cf204219fd4a54e2a9f874fe8e8b8e5437057821a2f86b4d3b2353f58aee7eb--cd24c8e7cf24b4effc36df357649ddb04559ded35a5d0f546d7a73ef06115b6b"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/production#wage-request`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `requestTaskWageRequest` · `POST /production-task-termses/{contractId}/task-wage-requests`
+- **入口资格** 从 `payment/sale/production#wage-request#discover` 提供的当前关系 `ev:request-task-wage-request` 进入
+- **场景前置** `payment/sale/production#task` · `payment/sale/production#hours` · `payment/sale/production#wage-request#discover`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_143_0`
+- **请求示例** `expired_at` = `"2026-06-15T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-wage-assessment`
+- **详情读取** `GET /task-wage-requests/{taskWageRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-wage-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-15T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-77-61-67-65-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-15T08:30:00+08:00"`
+
+<a id="cap-write-route-request-02c4c604-107b-49a7-9-e84c980631cdc07bd39eabe722118f51039f4850e5b670864a09e27ce8324f67--interaction-1cf204219fd4a54e2a9f874fe8e8b8e5437057821a2f86b4d3b2353f58aee7eb--6673b1af8267d52f4264e0c71508da50915a4e0c3fbc1a6ce2ec665350226b57"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll/production#wage-request`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `requestTaskWageRequest` · `POST /production-task-termses/{contractId}/task-wage-requests`
+- **入口资格** 从 `payment/payroll/production#wage-request#discover` 提供的当前关系 `ev:request-task-wage-request` 进入
+- **场景前置** `payment/payroll/production#task` · `payment/payroll/production#hours` · `payment/payroll/production#wage-request#discover`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_162_0`
+- **请求示例** `expired_at` = `"2026-06-15T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-wage-assessment`
+- **详情读取** `GET /task-wage-requests/{taskWageRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-wage-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-15T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-77-61-67-65-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-15T08:30:00+08:00"`
+
 <a id="cap-write-route-request-02c4c604-107b-49a7-9-e84c980631cdc07bd39eabe722118f51039f4850e5b670864a09e27ce8324f67--interaction-21ef9ca6447a7626f80f2799803218cb74bc6db64440aac14ee1a2c6379a0f4d"></a>
 
 ### 生产部门凭《工时确认》申请核薪。
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
-- **关联任务** [服务端](tasks.md#implementation-task-460c09893f8f41629b65b8222c4fa4ebe6a0583753c53e1a05c3ff0b1150c0dc) · [前端对接](tasks.md#implementation-task-f58ee44580c460a98a6791e9ad50774c6ca678da2228dafd04a99453a3d8ddb1) · [HTTP 验收](tasks.md#implementation-task-d5575f01e2c98f5c3575a742c4f0d1598c42e73545f9e67f50f7dbc50a5219a0)
+- **关联任务** [服务端](tasks.md#implementation-task-987ab7e4446c3a62770d9cda3fd71cb247d0f44e43729de99cae56ec0d937595) · [前端对接](tasks.md#implementation-task-b7d1ec2aed5a9a1d569f0b39ff881246ec4c9b7728c8a437563e7c00481bf59c) · [HTTP 验收](tasks.md#implementation-task-9be0e86b0fbbb340fd7fae751b5cb02425ff035aac3417ba6e2892d301cdb3df)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -19531,7 +22527,7 @@
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `production#task` · `production#hours` · `production#wage-request#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-460c09893f8f41629b65b8222c4fa4ebe6a0583753c53e1a05c3ff0b1150c0dc) · [前端对接](tasks.md#implementation-task-f58ee44580c460a98a6791e9ad50774c6ca678da2228dafd04a99453a3d8ddb1) · [HTTP 验收](tasks.md#implementation-task-d5575f01e2c98f5c3575a742c4f0d1598c42e73545f9e67f50f7dbc50a5219a0)
+- **关联任务** [服务端](tasks.md#implementation-task-987ab7e4446c3a62770d9cda3fd71cb247d0f44e43729de99cae56ec0d937595) · [前端对接](tasks.md#implementation-task-b7d1ec2aed5a9a1d569f0b39ff881246ec4c9b7728c8a437563e7c00481bf59c) · [HTTP 验收](tasks.md#implementation-task-9be0e86b0fbbb340fd7fae751b5cb02425ff035aac3417ba6e2892d301cdb3df)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -19561,7 +22557,7 @@
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `payroll/production#task` · `payroll/production#hours` · `payroll/production#wage-request#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-460c09893f8f41629b65b8222c4fa4ebe6a0583753c53e1a05c3ff0b1150c0dc) · [前端对接](tasks.md#implementation-task-f58ee44580c460a98a6791e9ad50774c6ca678da2228dafd04a99453a3d8ddb1) · [HTTP 验收](tasks.md#implementation-task-d5575f01e2c98f5c3575a742c4f0d1598c42e73545f9e67f50f7dbc50a5219a0)
+- **关联任务** [服务端](tasks.md#implementation-task-987ab7e4446c3a62770d9cda3fd71cb247d0f44e43729de99cae56ec0d937595) · [前端对接](tasks.md#implementation-task-b7d1ec2aed5a9a1d569f0b39ff881246ec4c9b7728c8a437563e7c00481bf59c) · [HTTP 验收](tasks.md#implementation-task-9be0e86b0fbbb340fd7fae751b5cb02425ff035aac3417ba6e2892d301cdb3df)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -19627,7 +22623,7 @@
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `production#task` · `production#hours` · `production#wage-request#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-460c09893f8f41629b65b8222c4fa4ebe6a0583753c53e1a05c3ff0b1150c0dc) · [前端对接](tasks.md#implementation-task-f58ee44580c460a98a6791e9ad50774c6ca678da2228dafd04a99453a3d8ddb1) · [HTTP 验收](tasks.md#implementation-task-d5575f01e2c98f5c3575a742c4f0d1598c42e73545f9e67f50f7dbc50a5219a0)
+- **关联任务** [服务端](tasks.md#implementation-task-987ab7e4446c3a62770d9cda3fd71cb247d0f44e43729de99cae56ec0d937595) · [前端对接](tasks.md#implementation-task-b7d1ec2aed5a9a1d569f0b39ff881246ec4c9b7728c8a437563e7c00481bf59c) · [HTTP 验收](tasks.md#implementation-task-9be0e86b0fbbb340fd7fae751b5cb02425ff035aac3417ba6e2892d301cdb3df)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -19693,7 +22689,7 @@
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `production-task-agreement.batch#task` · `production-task-agreement.batch#hours` · `production-task-agreement.batch#wage-request#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-460c09893f8f41629b65b8222c4fa4ebe6a0583753c53e1a05c3ff0b1150c0dc) · [前端对接](tasks.md#implementation-task-f58ee44580c460a98a6791e9ad50774c6ca678da2228dafd04a99453a3d8ddb1) · [HTTP 验收](tasks.md#implementation-task-d5575f01e2c98f5c3575a742c4f0d1598c42e73545f9e67f50f7dbc50a5219a0)
+- **关联任务** [服务端](tasks.md#implementation-task-987ab7e4446c3a62770d9cda3fd71cb247d0f44e43729de99cae56ec0d937595) · [前端对接](tasks.md#implementation-task-b7d1ec2aed5a9a1d569f0b39ff881246ec4c9b7728c8a437563e7c00481bf59c) · [HTTP 验收](tasks.md#implementation-task-9be0e86b0fbbb340fd7fae751b5cb02425ff035aac3417ba6e2892d301cdb3df)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -19738,13 +22734,78 @@
 - **状态变化** `open` → `completed` · `on_emit` · `rule.task-wage-request-completed`
 - **可读取的响应事实** `$["expired_at"]` = `"2026-06-15T17:00:00+08:00"` · `$["id"]` = `"story-70-72-6f-64-75-63-74-69-6f-6e-2d-74-61-73-6b-2d-61-67-72-65-65-6d-65-6e-74-2e-62-61-74-63-68-23-77-61-67-65-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-15T08:30:00+08:00"`
 
+<a id="cap-write-route-request-02c4c604-107b-49a7-9-e84c980631cdc07bd39eabe722118f51039f4850e5b670864a09e27ce8324f67--interaction-ca1c29fcd28963fc40f7afbae4ce35c795920de199ce56c1e00f89e06665b4fe"></a>
+
+### 生产部门凭《工时确认》申请核薪。
+
+- **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **关联任务** [服务端](tasks.md#implementation-task-987ab7e4446c3a62770d9cda3fd71cb247d0f44e43729de99cae56ec0d937595) · [前端对接](tasks.md#implementation-task-b7d1ec2aed5a9a1d569f0b39ff881246ec4c9b7728c8a437563e7c00481bf59c) · [HTTP 验收](tasks.md#implementation-task-9be0e86b0fbbb340fd7fae751b5cb02425ff035aac3417ba6e2892d301cdb3df)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `02c4c604-107b-49a7-9e6b-0a384c470c47` · `02c4c604-107b-49a7-9e6b-0a384c470c47.id` · `02c4c604-107b-49a7-9e6b-0a384c470c47.started_at` · `02c4c604-107b-49a7-9e6b-0a384c470c47.expired_at`
+
+<a id="cap-write-route-request-02c4c604-107b-49a7-9-e84c980631cdc07bd39eabe722118f51039f4850e5b670864a09e27ce8324f67--interaction-ca1c29fcd28963fc40f7afbae4ce35c795920de199ce56c1e00f89e06665b4fe--c3ef3f10770d7bdd7f36a8276fc5dda32b4ee19467d9ef782282b905d596739b"></a>
+
+#### `financial-accounting` / `payment/sale/payroll/production#wage-request`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `requestTaskWageRequest` · `POST /production-task-termses/{contractId}/task-wage-requests`
+- **入口资格** 从 `payment/sale/payroll/production#wage-request#discover` 提供的当前关系 `ev:request-task-wage-request` 进入
+- **场景前置** `payment/sale/payroll/production#task` · `payment/sale/payroll/production#hours` · `payment/sale/payroll/production#wage-request#discover`
+- **资源绑定** `contractId` 来自 `capture_124_0`
+- **请求示例** `expired_at` = `"2026-06-15T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-wage-assessment`
+- **详情读取** `GET /task-wage-requests/{taskWageRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-wage-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-15T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-77-61-67-65-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-15T08:30:00+08:00"`
+
+<a id="cap-write-route-request-02c4c604-107b-49a7-9-e84c980631cdc07bd39eabe722118f51039f4850e5b670864a09e27ce8324f67--interaction-ca1c29fcd28963fc40f7afbae4ce35c795920de199ce56c1e00f89e06665b4fe--0dbb46e88d03453319fbdd30ffe4ff61a71d06064141970072ecce59a53816c5"></a>
+
+#### `financial-accounting` / `payment/sale/production#wage-request`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `requestTaskWageRequest` · `POST /production-task-termses/{contractId}/task-wage-requests`
+- **入口资格** 从 `payment/sale/production#wage-request#discover` 提供的当前关系 `ev:request-task-wage-request` 进入
+- **场景前置** `payment/sale/production#task` · `payment/sale/production#hours` · `payment/sale/production#wage-request#discover`
+- **资源绑定** `contractId` 来自 `capture_143_0`
+- **请求示例** `expired_at` = `"2026-06-15T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-wage-assessment`
+- **详情读取** `GET /task-wage-requests/{taskWageRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-wage-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-15T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-77-61-67-65-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-15T08:30:00+08:00"`
+
+<a id="cap-write-route-request-02c4c604-107b-49a7-9-e84c980631cdc07bd39eabe722118f51039f4850e5b670864a09e27ce8324f67--interaction-ca1c29fcd28963fc40f7afbae4ce35c795920de199ce56c1e00f89e06665b4fe--29a32ee7633e7cffcf24a044ae2dcf16ad786e29e4771d2a025a55a5b62d6eef"></a>
+
+#### `financial-accounting` / `payment/payroll/production#wage-request`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `requestTaskWageRequest` · `POST /production-task-termses/{contractId}/task-wage-requests`
+- **入口资格** 从 `payment/payroll/production#wage-request#discover` 提供的当前关系 `ev:request-task-wage-request` 进入
+- **场景前置** `payment/payroll/production#task` · `payment/payroll/production#hours` · `payment/payroll/production#wage-request#discover`
+- **资源绑定** `contractId` 来自 `capture_162_0`
+- **请求示例** `expired_at` = `"2026-06-15T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-wage-assessment`
+- **详情读取** `GET /task-wage-requests/{taskWageRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-wage-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-15T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-77-61-67-65-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-15T08:30:00+08:00"`
+
 <a id="cap-write-route-request-02c4c604-107b-49a7-9-e84c980631cdc07bd39eabe722118f51039f4850e5b670864a09e27ce8324f67--interaction-d992c067956a640646e3e22fe4394dc4613bef8135da4790af2750de56fef8df"></a>
 
 ### 生产部门凭《工时确认》申请核薪。
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `production#task` · `production#hours` · `production#wage-request#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-460c09893f8f41629b65b8222c4fa4ebe6a0583753c53e1a05c3ff0b1150c0dc) · [前端对接](tasks.md#implementation-task-f58ee44580c460a98a6791e9ad50774c6ca678da2228dafd04a99453a3d8ddb1) · [HTTP 验收](tasks.md#implementation-task-d5575f01e2c98f5c3575a742c4f0d1598c42e73545f9e67f50f7dbc50a5219a0)
+- **关联任务** [服务端](tasks.md#implementation-task-987ab7e4446c3a62770d9cda3fd71cb247d0f44e43729de99cae56ec0d937595) · [前端对接](tasks.md#implementation-task-b7d1ec2aed5a9a1d569f0b39ff881246ec4c9b7728c8a437563e7c00481bf59c) · [HTTP 验收](tasks.md#implementation-task-9be0e86b0fbbb340fd7fae751b5cb02425ff035aac3417ba6e2892d301cdb3df)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -19808,13 +22869,93 @@
 
 ## [发起销售回款请求，开启一个有截止时间的履约窗口](slices/cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a.json)
 
+<a id="cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-02ee23b071116d20b9edb7e8793702692e58708ccb5de241fecff772e1a6772a"></a>
+
+### 远山制造凭《客户合格验收确认》发出回款请求。
+
+- **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
+- **业务前置** `payment/sale#sign` · `payment/sale#accept`
+- **关联任务** [服务端](tasks.md#implementation-task-e16e8c34413c5b03f091f4fed555b3d5346fa9e4f7fd1db3fb87294f61919081) · [前端对接](tasks.md#implementation-task-5ba48635227d62a12cedfecfad720f1e25087ca8fd5c82b307fa617554b14058) · [HTTP 验收](tasks.md#implementation-task-103b56fbab64d632891eedd7eb037212917b1010ac406260966cd7bd5162acb7)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **输入责任** `receivable_fen` · `service` · `int` · 禁填 · service-value
+- **成功结果** `03ac2707-4c1d-4df9-9d5c-fad5cd1bddde` · `03ac2707-4c1d-4df9-9d5c-fad5cd1bddde.id` · `03ac2707-4c1d-4df9-9d5c-fad5cd1bddde.receivable_fen` · `03ac2707-4c1d-4df9-9d5c-fad5cd1bddde.started_at` · `03ac2707-4c1d-4df9-9d5c-fad5cd1bddde.expired_at`
+
+<a id="cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-02ee23b071116d20b9edb7e8793702692e58708ccb5de241fecff772e1a6772a--db2d346f790a66946e53ff84a1937a634896b1ca71419e3838ffe84b1ca1787b"></a>
+
+#### `financial-accounting.handoff` / `payment#request`
+
+- **执行角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
+- **入口操作** `requestSalesPaymentRequest` · `POST /equipment-sales-termses/{contractId}/sales-payment-request`
+- **入口资格** 从 `payment/sale#sign` 提供的当前关系 `ev:request-sales-payment-request` 进入
+- **场景前置** `payment/sale#sign` · `payment/sale#accept`
+- **资源绑定** `contractId` 来自 `capture_187_0`
+- **请求示例** `expired_at` = `"2026-07-08T10:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:confirmations` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-sales-payment-credit` · `ev:confirm-sales-payment-deadline-review`
+- **详情读取** `GET /sales-payment-requests/{salesPaymentRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-sales.payment-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-23-72-65-71-75-65-73-74"` · `$["receivable_fen"]` = `100000000` · `$["started_at"]` = `"2026-06-20T11:00:00+08:00"`
+
+<a id="cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-02ee23b071116d20b9edb7e8793702692e58708ccb5de241fecff772e1a6772a--3026abd0ba2ac04ca305b1954e66e474a4fdd2bc81cbf7ce784d1ff3cd441a99"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment#request`
+
+- **执行角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
+- **入口操作** `requestSalesPaymentRequest` · `POST /equipment-sales-termses/{contractId}/sales-payment-request`
+- **入口资格** 从 `payment/sale#sign` 提供的当前关系 `ev:request-sales-payment-request` 进入
+- **场景前置** `payment/sale#sign` · `payment/sale#accept`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_187_0`
+- **请求示例** `expired_at` = `"2026-07-08T10:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:confirmations` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-sales-payment-credit` · `ev:confirm-sales-payment-deadline-review`
+- **详情读取** `GET /sales-payment-requests/{salesPaymentRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-sales.payment-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-23-72-65-71-75-65-73-74"` · `$["receivable_fen"]` = `100000000` · `$["started_at"]` = `"2026-06-20T11:00:00+08:00"`
+
+<a id="cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-07b40f8a8f3e9af5a354a715b4ed3be58bade0ea4111e8c3b8bccf4f0f3e4ea2"></a>
+
+### 远山制造凭《客户合格验收确认》发出回款请求。
+
+- **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
+- **业务前置** `payment/sale#sign` · `payment/sale#accept`
+- **关联任务** [服务端](tasks.md#implementation-task-e16e8c34413c5b03f091f4fed555b3d5346fa9e4f7fd1db3fb87294f61919081) · [前端对接](tasks.md#implementation-task-5ba48635227d62a12cedfecfad720f1e25087ca8fd5c82b307fa617554b14058) · [HTTP 验收](tasks.md#implementation-task-103b56fbab64d632891eedd7eb037212917b1010ac406260966cd7bd5162acb7)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **输入责任** `receivable_fen` · `service` · `int` · 禁填 · service-value
+- **成功结果** `03ac2707-4c1d-4df9-9d5c-fad5cd1bddde` · `03ac2707-4c1d-4df9-9d5c-fad5cd1bddde.id` · `03ac2707-4c1d-4df9-9d5c-fad5cd1bddde.receivable_fen` · `03ac2707-4c1d-4df9-9d5c-fad5cd1bddde.started_at` · `03ac2707-4c1d-4df9-9d5c-fad5cd1bddde.expired_at`
+
+<a id="cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-07b40f8a8f3e9af5a354a715b4ed3be58bade0ea4111e8c3b8bccf4f0f3e4ea2--12eee825f4e84b9d99691fdc1f97a96c1b683fea5e0d9df1b4105b011c6f0d25"></a>
+
+#### `financial-accounting` / `payment#request`
+
+- **执行角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
+- **入口操作** `requestSalesPaymentRequest` · `POST /equipment-sales-termses/{contractId}/sales-payment-request`
+- **入口资格** 从 `payment/sale#sign` 提供的当前关系 `ev:request-sales-payment-request` 进入
+- **场景前置** `payment/sale#sign` · `payment/sale#accept`
+- **资源绑定** `contractId` 来自 `capture_187_0`
+- **请求示例** `expired_at` = `"2026-07-08T10:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:confirmations` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-sales-payment-credit` · `ev:confirm-sales-payment-deadline-review`
+- **详情读取** `GET /sales-payment-requests/{salesPaymentRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-sales.payment-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T10:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-23-72-65-71-75-65-73-74"` · `$["receivable_fen"]` = `100000000` · `$["started_at"]` = `"2026-06-20T11:00:00+08:00"`
+
 <a id="cap-write-route-request-03ac2707-4c1d-4df9-9-e0fc78526e102f9765c8baa3f75663b4e54309545ba7628e2686ca71336ddc6a--interaction-27fed469deb8fccb6c0845a2cc7d698e9eb2efa550ea68f3b27de165abf573d6"></a>
 
 ### 远山制造凭《客户合格验收确认》发出回款请求。
 
 - **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
 - **业务前置** `sale#sign` · `sale#accept`
-- **关联任务** [服务端](tasks.md#implementation-task-0f078d4ee44aab2560160d49d5b188e003d9edb756123914ea820a4d61774c1b) · [前端对接](tasks.md#implementation-task-14ccf9449661775098de3d44aadc3c9c2db6d4bf1a5c5712090b24f90a363639) · [HTTP 验收](tasks.md#implementation-task-0fad950805183043cf917daa7ec7d4b5f2ac1682f200ecffd15e29f248986a16)
+- **关联任务** [服务端](tasks.md#implementation-task-e16e8c34413c5b03f091f4fed555b3d5346fa9e4f7fd1db3fb87294f61919081) · [前端对接](tasks.md#implementation-task-5ba48635227d62a12cedfecfad720f1e25087ca8fd5c82b307fa617554b14058) · [HTTP 验收](tasks.md#implementation-task-103b56fbab64d632891eedd7eb037212917b1010ac406260966cd7bd5162acb7)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -19863,7 +23004,7 @@
 
 - **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
 - **业务前置** `sale#sign` · `sale#accept`
-- **关联任务** [服务端](tasks.md#implementation-task-0f078d4ee44aab2560160d49d5b188e003d9edb756123914ea820a4d61774c1b) · [前端对接](tasks.md#implementation-task-14ccf9449661775098de3d44aadc3c9c2db6d4bf1a5c5712090b24f90a363639) · [HTTP 验收](tasks.md#implementation-task-0fad950805183043cf917daa7ec7d4b5f2ac1682f200ecffd15e29f248986a16)
+- **关联任务** [服务端](tasks.md#implementation-task-e16e8c34413c5b03f091f4fed555b3d5346fa9e4f7fd1db3fb87294f61919081) · [前端对接](tasks.md#implementation-task-5ba48635227d62a12cedfecfad720f1e25087ca8fd5c82b307fa617554b14058) · [HTTP 验收](tasks.md#implementation-task-103b56fbab64d632891eedd7eb037212917b1010ac406260966cd7bd5162acb7)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -19894,7 +23035,7 @@
 
 - **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
 - **业务前置** `sale#sign` · `sale#accept`
-- **关联任务** [服务端](tasks.md#implementation-task-0f078d4ee44aab2560160d49d5b188e003d9edb756123914ea820a4d61774c1b) · [前端对接](tasks.md#implementation-task-14ccf9449661775098de3d44aadc3c9c2db6d4bf1a5c5712090b24f90a363639) · [HTTP 验收](tasks.md#implementation-task-0fad950805183043cf917daa7ec7d4b5f2ac1682f200ecffd15e29f248986a16)
+- **关联任务** [服务端](tasks.md#implementation-task-e16e8c34413c5b03f091f4fed555b3d5346fa9e4f7fd1db3fb87294f61919081) · [前端对接](tasks.md#implementation-task-5ba48635227d62a12cedfecfad720f1e25087ca8fd5c82b307fa617554b14058) · [HTTP 验收](tasks.md#implementation-task-103b56fbab64d632891eedd7eb037212917b1010ac406260966cd7bd5162acb7)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -19925,7 +23066,7 @@
 
 - **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
 - **业务前置** `sale#sign` · `sale#accept`
-- **关联任务** [服务端](tasks.md#implementation-task-0f078d4ee44aab2560160d49d5b188e003d9edb756123914ea820a4d61774c1b) · [前端对接](tasks.md#implementation-task-14ccf9449661775098de3d44aadc3c9c2db6d4bf1a5c5712090b24f90a363639) · [HTTP 验收](tasks.md#implementation-task-0fad950805183043cf917daa7ec7d4b5f2ac1682f200ecffd15e29f248986a16)
+- **关联任务** [服务端](tasks.md#implementation-task-e16e8c34413c5b03f091f4fed555b3d5346fa9e4f7fd1db3fb87294f61919081) · [前端对接](tasks.md#implementation-task-5ba48635227d62a12cedfecfad720f1e25087ca8fd5c82b307fa617554b14058) · [HTTP 验收](tasks.md#implementation-task-103b56fbab64d632891eedd7eb037212917b1010ac406260966cd7bd5162acb7)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -19978,7 +23119,7 @@
 
 - **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
 - **业务前置** `sale#sign` · `sale#accept`
-- **关联任务** [服务端](tasks.md#implementation-task-0f078d4ee44aab2560160d49d5b188e003d9edb756123914ea820a4d61774c1b) · [前端对接](tasks.md#implementation-task-14ccf9449661775098de3d44aadc3c9c2db6d4bf1a5c5712090b24f90a363639) · [HTTP 验收](tasks.md#implementation-task-0fad950805183043cf917daa7ec7d4b5f2ac1682f200ecffd15e29f248986a16)
+- **关联任务** [服务端](tasks.md#implementation-task-e16e8c34413c5b03f091f4fed555b3d5346fa9e4f7fd1db3fb87294f61919081) · [前端对接](tasks.md#implementation-task-5ba48635227d62a12cedfecfad720f1e25087ca8fd5c82b307fa617554b14058) · [HTTP 验收](tasks.md#implementation-task-103b56fbab64d632891eedd7eb037212917b1010ac406260966cd7bd5162acb7)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -20169,13 +23310,251 @@
 
 ## [发起原料采购请求，开启一个有截止时间的履约窗口](slices/cap-write-route-request-0972f75c-1ef3-493b-9-7a66c802495eae02bdfbfa1125943b69a71b03d8410a7dac42f95e13a6249341.json)
 
+<a id="cap-write-route-request-0972f75c-1ef3-493b-9-7a66c802495eae02bdfbfa1125943b69a71b03d8410a7dac42f95e13a6249341--interaction-8934081486425f23e8cebe8e3900d1d47b32ca5ec5b04ab94fce3e870d93c884"></a>
+
+### 远山制造向供应商发出《原料采购请求》。
+
+- **角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **关联任务** [服务端](tasks.md#implementation-task-7fe83060673f7fd1456b5c36c6e489a78d8126647dc74976d07bccabeb4d40c7) · [前端对接](tasks.md#implementation-task-8f5aa56651cb6fd6822530b6a0d1a82c4d22b793a2d79b3c23dbb05146488106) · [HTTP 验收](tasks.md#implementation-task-5d72d74a27874f7760dd01e72d352e58c307601e5adfdb01cdb8703a0624f0c8)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `0972f75c-1ef3-493b-9cef-975fb8916e9b` · `0972f75c-1ef3-493b-9cef-975fb8916e9b.id` · `0972f75c-1ef3-493b-9cef-975fb8916e9b.started_at` · `0972f75c-1ef3-493b-9cef-975fb8916e9b.expired_at`
+
+<a id="cap-write-route-request-0972f75c-1ef3-493b-9-7a66c802495eae02bdfbfa1125943b69a71b03d8410a7dac42f95e13a6249341--interaction-8934081486425f23e8cebe8e3900d1d47b32ca5ec5b04ab94fce3e870d93c884--c70daef91315968ed6ee968c098eb568d7b2b965b458139f6267ed43e5d732d3"></a>
+
+#### `financial-accounting` / `payment/sale/payroll/production/materials#order`
+
+- **执行角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **入口操作** `requestMaterialsPurchaseRequest` · `POST /materials-agreements/{contractId}/materials-purchase-requests`
+- **入口资格** 从 `payment/sale/payroll/production/materials#sign` 提供的当前关系 `ev:request-materials-purchase-request` 进入
+- **场景前置** `payment/sale/payroll/production/materials#sign`
+- **资源绑定** `contractId` 来自 `capture_100_0`
+- **请求示例** `expired_at` = `"2026-06-08T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-materials-receipt`
+- **详情读取** `GET /materials-purchase-requests/{materialsPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `materials-procurement.received`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-08T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-04T10:00:00+08:00"`
+
+<a id="cap-write-route-request-0972f75c-1ef3-493b-9-7a66c802495eae02bdfbfa1125943b69a71b03d8410a7dac42f95e13a6249341--interaction-8934081486425f23e8cebe8e3900d1d47b32ca5ec5b04ab94fce3e870d93c884--78bf78995165197e7534b4254f84b40d66de87a7d7f779967b3ef00ba2e06329"></a>
+
+#### `financial-accounting` / `payment/sale/production/materials#order`
+
+- **执行角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **入口操作** `requestMaterialsPurchaseRequest` · `POST /materials-agreements/{contractId}/materials-purchase-requests`
+- **入口资格** 从 `payment/sale/production/materials#sign` 提供的当前关系 `ev:request-materials-purchase-request` 进入
+- **场景前置** `payment/sale/production/materials#sign`
+- **资源绑定** `contractId` 来自 `capture_106_0`
+- **请求示例** `expired_at` = `"2026-06-08T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-materials-receipt`
+- **详情读取** `GET /materials-purchase-requests/{materialsPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `materials-procurement.received`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-08T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-04T10:00:00+08:00"`
+
+<a id="cap-write-route-request-0972f75c-1ef3-493b-9-7a66c802495eae02bdfbfa1125943b69a71b03d8410a7dac42f95e13a6249341--interaction-8934081486425f23e8cebe8e3900d1d47b32ca5ec5b04ab94fce3e870d93c884--e18085c2c88e1fa5299a8e1f992a18effb8ff156f7858dd7f87a9ec35c65fe66"></a>
+
+#### `financial-accounting` / `payment/materials#order`
+
+- **执行角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **入口操作** `requestMaterialsPurchaseRequest` · `POST /materials-agreements/{contractId}/materials-purchase-requests`
+- **入口资格** 从 `payment/materials#sign` 提供的当前关系 `ev:request-materials-purchase-request` 进入
+- **场景前置** `payment/materials#sign`
+- **资源绑定** `contractId` 来自 `capture_112_0`
+- **请求示例** `expired_at` = `"2026-06-08T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-materials-receipt`
+- **详情读取** `GET /materials-purchase-requests/{materialsPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `materials-procurement.received`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-08T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-04T10:00:00+08:00"`
+
+<a id="cap-write-route-request-0972f75c-1ef3-493b-9-7a66c802495eae02bdfbfa1125943b69a71b03d8410a7dac42f95e13a6249341--interaction-8934081486425f23e8cebe8e3900d1d47b32ca5ec5b04ab94fce3e870d93c884--0da560e03d085ceb18ad8c062850d7b04777752f43655aad7f30a6a93d2e4211"></a>
+
+#### `financial-accounting` / `payment/payroll/production/materials#order`
+
+- **执行角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **入口操作** `requestMaterialsPurchaseRequest` · `POST /materials-agreements/{contractId}/materials-purchase-requests`
+- **入口资格** 从 `payment/payroll/production/materials#sign` 提供的当前关系 `ev:request-materials-purchase-request` 进入
+- **场景前置** `payment/payroll/production/materials#sign`
+- **资源绑定** `contractId` 来自 `capture_118_0`
+- **请求示例** `expired_at` = `"2026-06-08T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-materials-receipt`
+- **详情读取** `GET /materials-purchase-requests/{materialsPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `materials-procurement.received`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-08T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-04T10:00:00+08:00"`
+
+<a id="cap-write-route-request-0972f75c-1ef3-493b-9-7a66c802495eae02bdfbfa1125943b69a71b03d8410a7dac42f95e13a6249341--interaction-8b2c01a0ab54a30ebbca4acf4950a159eba47efe59ae8adbf09b57e91386cf71"></a>
+
+### 远山制造向供应商发出《原料采购请求》。
+
+- **角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **关联任务** [服务端](tasks.md#implementation-task-7fe83060673f7fd1456b5c36c6e489a78d8126647dc74976d07bccabeb4d40c7) · [前端对接](tasks.md#implementation-task-8f5aa56651cb6fd6822530b6a0d1a82c4d22b793a2d79b3c23dbb05146488106) · [HTTP 验收](tasks.md#implementation-task-5d72d74a27874f7760dd01e72d352e58c307601e5adfdb01cdb8703a0624f0c8)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `0972f75c-1ef3-493b-9cef-975fb8916e9b` · `0972f75c-1ef3-493b-9cef-975fb8916e9b.id` · `0972f75c-1ef3-493b-9cef-975fb8916e9b.started_at` · `0972f75c-1ef3-493b-9cef-975fb8916e9b.expired_at`
+
+<a id="cap-write-route-request-0972f75c-1ef3-493b-9-7a66c802495eae02bdfbfa1125943b69a71b03d8410a7dac42f95e13a6249341--interaction-8b2c01a0ab54a30ebbca4acf4950a159eba47efe59ae8adbf09b57e91386cf71--e4358d770961247dc31c8e621c85d540bb706d76820ae22eccdd1ae7069f9f6d"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll/production/materials#order`
+
+- **执行角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **入口操作** `requestMaterialsPurchaseRequest` · `POST /materials-agreements/{contractId}/materials-purchase-requests`
+- **入口资格** 从 `payment/sale/payroll/production/materials#sign` 提供的当前关系 `ev:request-materials-purchase-request` 进入
+- **场景前置** `payment/sale/payroll/production/materials#sign`
+- **资源绑定** `contractId` 来自 `capture_100_0`
+- **请求示例** `expired_at` = `"2026-06-08T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-materials-receipt`
+- **详情读取** `GET /materials-purchase-requests/{materialsPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `materials-procurement.received`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-08T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-04T10:00:00+08:00"`
+
+<a id="cap-write-route-request-0972f75c-1ef3-493b-9-7a66c802495eae02bdfbfa1125943b69a71b03d8410a7dac42f95e13a6249341--interaction-8b2c01a0ab54a30ebbca4acf4950a159eba47efe59ae8adbf09b57e91386cf71--865a50805fe683494c87e1426fded9339ebfe8c5b63b53c2e3765538ba8c47e3"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/production/materials#order`
+
+- **执行角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **入口操作** `requestMaterialsPurchaseRequest` · `POST /materials-agreements/{contractId}/materials-purchase-requests`
+- **入口资格** 从 `payment/sale/production/materials#sign` 提供的当前关系 `ev:request-materials-purchase-request` 进入
+- **场景前置** `payment/sale/production/materials#sign`
+- **资源绑定** `contractId` 来自 `capture_106_0`
+- **请求示例** `expired_at` = `"2026-06-08T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-materials-receipt`
+- **详情读取** `GET /materials-purchase-requests/{materialsPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `materials-procurement.received`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-08T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-04T10:00:00+08:00"`
+
+<a id="cap-write-route-request-0972f75c-1ef3-493b-9-7a66c802495eae02bdfbfa1125943b69a71b03d8410a7dac42f95e13a6249341--interaction-8b2c01a0ab54a30ebbca4acf4950a159eba47efe59ae8adbf09b57e91386cf71--62a4544fde27c4b31669dee18b3e3c821fca4e8cbc4cc62924bf3e9c904f0e3c"></a>
+
+#### `financial-accounting.handoff` / `payment/materials#order`
+
+- **执行角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **入口操作** `requestMaterialsPurchaseRequest` · `POST /materials-agreements/{contractId}/materials-purchase-requests`
+- **入口资格** 从 `payment/materials#sign` 提供的当前关系 `ev:request-materials-purchase-request` 进入
+- **场景前置** `payment/materials#sign`
+- **资源绑定** `contractId` 来自 `capture_112_0`
+- **请求示例** `expired_at` = `"2026-06-08T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-materials-receipt`
+- **详情读取** `GET /materials-purchase-requests/{materialsPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `materials-procurement.received`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-08T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-04T10:00:00+08:00"`
+
+<a id="cap-write-route-request-0972f75c-1ef3-493b-9-7a66c802495eae02bdfbfa1125943b69a71b03d8410a7dac42f95e13a6249341--interaction-8b2c01a0ab54a30ebbca4acf4950a159eba47efe59ae8adbf09b57e91386cf71--d1062ad8c71e1229f8e1b1815f734ee25e0005aa44727a46771422cc18f849ad"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll/production/materials#order`
+
+- **执行角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **入口操作** `requestMaterialsPurchaseRequest` · `POST /materials-agreements/{contractId}/materials-purchase-requests`
+- **入口资格** 从 `payment/payroll/production/materials#sign` 提供的当前关系 `ev:request-materials-purchase-request` 进入
+- **场景前置** `payment/payroll/production/materials#sign`
+- **资源绑定** `contractId` 来自 `capture_118_0`
+- **请求示例** `expired_at` = `"2026-06-08T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-materials-receipt`
+- **详情读取** `GET /materials-purchase-requests/{materialsPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `materials-procurement.received`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-08T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-04T10:00:00+08:00"`
+
+<a id="cap-write-route-request-0972f75c-1ef3-493b-9-7a66c802495eae02bdfbfa1125943b69a71b03d8410a7dac42f95e13a6249341--interaction-8b2c01a0ab54a30ebbca4acf4950a159eba47efe59ae8adbf09b57e91386cf71--0d3b8bfdfee13b482e94d9b54b2628df4534e9263b6ef1b272a221589a53ab75"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll/production/materials#order`
+
+- **执行角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **入口操作** `requestMaterialsPurchaseRequest` · `POST /materials-agreements/{contractId}/materials-purchase-requests`
+- **入口资格** 从 `payment/sale/payroll/production/materials#sign` 提供的当前关系 `ev:request-materials-purchase-request` 进入
+- **场景前置** `payment/sale/payroll/production/materials#sign`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_100_0`
+- **请求示例** `expired_at` = `"2026-06-08T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-materials-receipt`
+- **详情读取** `GET /materials-purchase-requests/{materialsPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `materials-procurement.received`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-08T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-04T10:00:00+08:00"`
+
+<a id="cap-write-route-request-0972f75c-1ef3-493b-9-7a66c802495eae02bdfbfa1125943b69a71b03d8410a7dac42f95e13a6249341--interaction-8b2c01a0ab54a30ebbca4acf4950a159eba47efe59ae8adbf09b57e91386cf71--34bd88d9706f6db2707db63e30bef3dbd92ddb603867f23578b5f796c7329ea9"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/production/materials#order`
+
+- **执行角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **入口操作** `requestMaterialsPurchaseRequest` · `POST /materials-agreements/{contractId}/materials-purchase-requests`
+- **入口资格** 从 `payment/sale/production/materials#sign` 提供的当前关系 `ev:request-materials-purchase-request` 进入
+- **场景前置** `payment/sale/production/materials#sign`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_106_0`
+- **请求示例** `expired_at` = `"2026-06-08T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-materials-receipt`
+- **详情读取** `GET /materials-purchase-requests/{materialsPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `materials-procurement.received`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-08T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-04T10:00:00+08:00"`
+
+<a id="cap-write-route-request-0972f75c-1ef3-493b-9-7a66c802495eae02bdfbfa1125943b69a71b03d8410a7dac42f95e13a6249341--interaction-8b2c01a0ab54a30ebbca4acf4950a159eba47efe59ae8adbf09b57e91386cf71--f18b93f72d0b992befd95ee514b9d7530b0c4baab9d64c9f28b7896d349776b7"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/materials#order`
+
+- **执行角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **入口操作** `requestMaterialsPurchaseRequest` · `POST /materials-agreements/{contractId}/materials-purchase-requests`
+- **入口资格** 从 `payment/materials#sign` 提供的当前关系 `ev:request-materials-purchase-request` 进入
+- **场景前置** `payment/materials#sign`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_112_0`
+- **请求示例** `expired_at` = `"2026-06-08T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-materials-receipt`
+- **详情读取** `GET /materials-purchase-requests/{materialsPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `materials-procurement.received`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-08T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-04T10:00:00+08:00"`
+
+<a id="cap-write-route-request-0972f75c-1ef3-493b-9-7a66c802495eae02bdfbfa1125943b69a71b03d8410a7dac42f95e13a6249341--interaction-8b2c01a0ab54a30ebbca4acf4950a159eba47efe59ae8adbf09b57e91386cf71--330d0871069ff90d9e5ead583ef6e29371e40a848160e17fd4311c50f0f1ff4c"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll/production/materials#order`
+
+- **执行角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **入口操作** `requestMaterialsPurchaseRequest` · `POST /materials-agreements/{contractId}/materials-purchase-requests`
+- **入口资格** 从 `payment/payroll/production/materials#sign` 提供的当前关系 `ev:request-materials-purchase-request` 进入
+- **场景前置** `payment/payroll/production/materials#sign`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_118_0`
+- **请求示例** `expired_at` = `"2026-06-08T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-materials-receipt`
+- **详情读取** `GET /materials-purchase-requests/{materialsPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `materials-procurement.received`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-08T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-04T10:00:00+08:00"`
+
 <a id="cap-write-route-request-0972f75c-1ef3-493b-9-7a66c802495eae02bdfbfa1125943b69a71b03d8410a7dac42f95e13a6249341--interaction-90793a030fc0b68a2379b06ce4187f60ebf3e447ca11d5704cd3671ffdb740a1"></a>
 
 ### 远山制造向供应商发出《原料采购请求》。
 
 - **角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
 - **业务前置** `production/materials#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-d6c952efef1a971554acb6f05305dcba106744716019b51b9348b7c7b7b34248) · [前端对接](tasks.md#implementation-task-593ee5d0c1cb0e9ae1841b1f9db237bf68a5c1d475a6304747acaab93c363025) · [HTTP 验收](tasks.md#implementation-task-71baba9696235e543f28bbac42155769cfd1e2fe92e56a58d7c4ff485a2fda78)
+- **关联任务** [服务端](tasks.md#implementation-task-7fe83060673f7fd1456b5c36c6e489a78d8126647dc74976d07bccabeb4d40c7) · [前端对接](tasks.md#implementation-task-8f5aa56651cb6fd6822530b6a0d1a82c4d22b793a2d79b3c23dbb05146488106) · [HTTP 验收](tasks.md#implementation-task-5d72d74a27874f7760dd01e72d352e58c307601e5adfdb01cdb8703a0624f0c8)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -20205,7 +23584,7 @@
 
 - **角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
 - **业务前置** `materials#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-d6c952efef1a971554acb6f05305dcba106744716019b51b9348b7c7b7b34248) · [前端对接](tasks.md#implementation-task-593ee5d0c1cb0e9ae1841b1f9db237bf68a5c1d475a6304747acaab93c363025) · [HTTP 验收](tasks.md#implementation-task-71baba9696235e543f28bbac42155769cfd1e2fe92e56a58d7c4ff485a2fda78)
+- **关联任务** [服务端](tasks.md#implementation-task-7fe83060673f7fd1456b5c36c6e489a78d8126647dc74976d07bccabeb4d40c7) · [前端对接](tasks.md#implementation-task-8f5aa56651cb6fd6822530b6a0d1a82c4d22b793a2d79b3c23dbb05146488106) · [HTTP 验收](tasks.md#implementation-task-5d72d74a27874f7760dd01e72d352e58c307601e5adfdb01cdb8703a0624f0c8)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -20541,7 +23920,7 @@
 
 - **角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
 - **业务前置** `materials-procurement.credit-purchase#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-d6c952efef1a971554acb6f05305dcba106744716019b51b9348b7c7b7b34248) · [前端对接](tasks.md#implementation-task-593ee5d0c1cb0e9ae1841b1f9db237bf68a5c1d475a6304747acaab93c363025) · [HTTP 验收](tasks.md#implementation-task-71baba9696235e543f28bbac42155769cfd1e2fe92e56a58d7c4ff485a2fda78)
+- **关联任务** [服务端](tasks.md#implementation-task-7fe83060673f7fd1456b5c36c6e489a78d8126647dc74976d07bccabeb4d40c7) · [前端对接](tasks.md#implementation-task-8f5aa56651cb6fd6822530b6a0d1a82c4d22b793a2d79b3c23dbb05146488106) · [HTTP 验收](tasks.md#implementation-task-5d72d74a27874f7760dd01e72d352e58c307601e5adfdb01cdb8703a0624f0c8)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -20610,7 +23989,7 @@
 
 - **角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
 - **业务前置** `payroll/production/materials#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-d6c952efef1a971554acb6f05305dcba106744716019b51b9348b7c7b7b34248) · [前端对接](tasks.md#implementation-task-593ee5d0c1cb0e9ae1841b1f9db237bf68a5c1d475a6304747acaab93c363025) · [HTTP 验收](tasks.md#implementation-task-71baba9696235e543f28bbac42155769cfd1e2fe92e56a58d7c4ff485a2fda78)
+- **关联任务** [服务端](tasks.md#implementation-task-7fe83060673f7fd1456b5c36c6e489a78d8126647dc74976d07bccabeb4d40c7) · [前端对接](tasks.md#implementation-task-8f5aa56651cb6fd6822530b6a0d1a82c4d22b793a2d79b3c23dbb05146488106) · [HTTP 验收](tasks.md#implementation-task-5d72d74a27874f7760dd01e72d352e58c307601e5adfdb01cdb8703a0624f0c8)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -20927,7 +24306,7 @@
 ### 远山制造向供应商发出《原料采购请求》。
 
 - **角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
-- **关联任务** [服务端](tasks.md#implementation-task-d6c952efef1a971554acb6f05305dcba106744716019b51b9348b7c7b7b34248) · [前端对接](tasks.md#implementation-task-593ee5d0c1cb0e9ae1841b1f9db237bf68a5c1d475a6304747acaab93c363025) · [HTTP 验收](tasks.md#implementation-task-71baba9696235e543f28bbac42155769cfd1e2fe92e56a58d7c4ff485a2fda78)
+- **关联任务** [服务端](tasks.md#implementation-task-7fe83060673f7fd1456b5c36c6e489a78d8126647dc74976d07bccabeb4d40c7) · [前端对接](tasks.md#implementation-task-8f5aa56651cb6fd6822530b6a0d1a82c4d22b793a2d79b3c23dbb05146488106) · [HTTP 验收](tasks.md#implementation-task-5d72d74a27874f7760dd01e72d352e58c307601e5adfdb01cdb8703a0624f0c8)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -21515,7 +24894,7 @@
 
 - **角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
 - **业务前置** `payroll/production/materials#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-d6c952efef1a971554acb6f05305dcba106744716019b51b9348b7c7b7b34248) · [前端对接](tasks.md#implementation-task-593ee5d0c1cb0e9ae1841b1f9db237bf68a5c1d475a6304747acaab93c363025) · [HTTP 验收](tasks.md#implementation-task-71baba9696235e543f28bbac42155769cfd1e2fe92e56a58d7c4ff485a2fda78)
+- **关联任务** [服务端](tasks.md#implementation-task-7fe83060673f7fd1456b5c36c6e489a78d8126647dc74976d07bccabeb4d40c7) · [前端对接](tasks.md#implementation-task-8f5aa56651cb6fd6822530b6a0d1a82c4d22b793a2d79b3c23dbb05146488106) · [HTTP 验收](tasks.md#implementation-task-5d72d74a27874f7760dd01e72d352e58c307601e5adfdb01cdb8703a0624f0c8)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -21581,7 +24960,7 @@
 
 - **角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
 - **业务前置** `production/materials#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-d6c952efef1a971554acb6f05305dcba106744716019b51b9348b7c7b7b34248) · [前端对接](tasks.md#implementation-task-593ee5d0c1cb0e9ae1841b1f9db237bf68a5c1d475a6304747acaab93c363025) · [HTTP 验收](tasks.md#implementation-task-71baba9696235e543f28bbac42155769cfd1e2fe92e56a58d7c4ff485a2fda78)
+- **关联任务** [服务端](tasks.md#implementation-task-7fe83060673f7fd1456b5c36c6e489a78d8126647dc74976d07bccabeb4d40c7) · [前端对接](tasks.md#implementation-task-8f5aa56651cb6fd6822530b6a0d1a82c4d22b793a2d79b3c23dbb05146488106) · [HTTP 验收](tasks.md#implementation-task-5d72d74a27874f7760dd01e72d352e58c307601e5adfdb01cdb8703a0624f0c8)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -21647,7 +25026,7 @@
 
 - **角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
 - **业务前置** `production/materials#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-d6c952efef1a971554acb6f05305dcba106744716019b51b9348b7c7b7b34248) · [前端对接](tasks.md#implementation-task-593ee5d0c1cb0e9ae1841b1f9db237bf68a5c1d475a6304747acaab93c363025) · [HTTP 验收](tasks.md#implementation-task-71baba9696235e543f28bbac42155769cfd1e2fe92e56a58d7c4ff485a2fda78)
+- **关联任务** [服务端](tasks.md#implementation-task-7fe83060673f7fd1456b5c36c6e489a78d8126647dc74976d07bccabeb4d40c7) · [前端对接](tasks.md#implementation-task-8f5aa56651cb6fd6822530b6a0d1a82c4d22b793a2d79b3c23dbb05146488106) · [HTTP 验收](tasks.md#implementation-task-5d72d74a27874f7760dd01e72d352e58c307601e5adfdb01cdb8703a0624f0c8)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -21717,7 +25096,7 @@
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `payroll/production#task` · `payroll/production#issue` · `payroll/production#assess`
-- **关联任务** [服务端](tasks.md#implementation-task-07f087f95262039959f884ce29314645db4a2f9407e8679c5deafcb86cc61fae) · [前端对接](tasks.md#implementation-task-0c89dc5bba510177414d1e0e7364a6097bd531c606da7575dcea5e1d7b65aee4) · [HTTP 验收](tasks.md#implementation-task-de0551376666e2ef6ee409d6c82152746414fafbd9a7dc8fe803a2db4945251c)
+- **关联任务** [服务端](tasks.md#implementation-task-02080407f6fb4cc2e1064f171c1d16249c53e9c9c270c34ca13fde0857efadab) · [前端对接](tasks.md#implementation-task-2997f648c7387bee7e3ca5472f5ff040b5dbdb506461d675bfa4e1248dc4bbf9) · [HTTP 验收](tasks.md#implementation-task-2bc32daf944ec3a6c13af5b35c0d5944555dcad107d039dad612fdccb3450b42)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -22034,7 +25413,7 @@
 ### 管理层发出《完工入库请求》。
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
-- **关联任务** [服务端](tasks.md#implementation-task-07f087f95262039959f884ce29314645db4a2f9407e8679c5deafcb86cc61fae) · [前端对接](tasks.md#implementation-task-0c89dc5bba510177414d1e0e7364a6097bd531c606da7575dcea5e1d7b65aee4) · [HTTP 验收](tasks.md#implementation-task-de0551376666e2ef6ee409d6c82152746414fafbd9a7dc8fe803a2db4945251c)
+- **关联任务** [服务端](tasks.md#implementation-task-02080407f6fb4cc2e1064f171c1d16249c53e9c9c270c34ca13fde0857efadab) · [前端对接](tasks.md#implementation-task-2997f648c7387bee7e3ca5472f5ff040b5dbdb506461d675bfa4e1248dc4bbf9) · [HTTP 验收](tasks.md#implementation-task-2bc32daf944ec3a6c13af5b35c0d5944555dcad107d039dad612fdccb3450b42)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -22616,13 +25995,78 @@
 - **状态变化** `open` → `completed` · `on_emit` · `rule.task-finish-request-completed`
 - **可读取的响应事实** `$["expired_at"]` = `"2026-06-16T17:00:00+08:00"` · `$["id"]` = `"story-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-66-69-6e-69-73-68-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-16T09:00:00+08:00"`
 
+<a id="cap-write-route-request-108f34a7-ae90-41fe-a-7690a2114ca7418ef528224249074e335a2d6a8e992e5f6dbae0f2bbeb87d527--interaction-48bcee6b91ca0d4e488e8f13d9e8c4a05057cd83266e87330ae007a638063c6f"></a>
+
+### 管理层发出《完工入库请求》。
+
+- **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **关联任务** [服务端](tasks.md#implementation-task-02080407f6fb4cc2e1064f171c1d16249c53e9c9c270c34ca13fde0857efadab) · [前端对接](tasks.md#implementation-task-2997f648c7387bee7e3ca5472f5ff040b5dbdb506461d675bfa4e1248dc4bbf9) · [HTTP 验收](tasks.md#implementation-task-2bc32daf944ec3a6c13af5b35c0d5944555dcad107d039dad612fdccb3450b42)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `108f34a7-ae90-41fe-a85e-6789f193b58b` · `108f34a7-ae90-41fe-a85e-6789f193b58b.id` · `108f34a7-ae90-41fe-a85e-6789f193b58b.started_at` · `108f34a7-ae90-41fe-a85e-6789f193b58b.expired_at`
+
+<a id="cap-write-route-request-108f34a7-ae90-41fe-a-7690a2114ca7418ef528224249074e335a2d6a8e992e5f6dbae0f2bbeb87d527--interaction-48bcee6b91ca0d4e488e8f13d9e8c4a05057cd83266e87330ae007a638063c6f--27624d166e006fb3784d7e3a7f29a6efeb78e854207e113381b875aba8bf9a69"></a>
+
+#### `financial-accounting` / `payment/sale/payroll/production#finish-request`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `requestTaskFinishRequest` · `POST /production-task-termses/{contractId}/task-finish-requests`
+- **入口资格** 从 `payment/sale/payroll/production#task` 提供的当前关系 `ev:request-task-finish-request` 进入
+- **场景前置** `payment/sale/payroll/production#task` · `payment/sale/payroll/production#issue` · `payment/sale/payroll/production#assess`
+- **资源绑定** `contractId` 来自 `capture_124_0`
+- **请求示例** `expired_at` = `"2026-06-16T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-finished-receipt`
+- **详情读取** `GET /task-finish-requests/{taskFinishRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-finish-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-16T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-66-69-6e-69-73-68-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-16T09:00:00+08:00"`
+
+<a id="cap-write-route-request-108f34a7-ae90-41fe-a-7690a2114ca7418ef528224249074e335a2d6a8e992e5f6dbae0f2bbeb87d527--interaction-48bcee6b91ca0d4e488e8f13d9e8c4a05057cd83266e87330ae007a638063c6f--b85b54aa8ce1ec82935c5717d1d06b79d56bce875950eac407fa45b44ebbddec"></a>
+
+#### `financial-accounting` / `payment/sale/production#finish-request`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `requestTaskFinishRequest` · `POST /production-task-termses/{contractId}/task-finish-requests`
+- **入口资格** 从 `payment/sale/production#task` 提供的当前关系 `ev:request-task-finish-request` 进入
+- **场景前置** `payment/sale/production#task` · `payment/sale/production#issue` · `payment/sale/production#assess`
+- **资源绑定** `contractId` 来自 `capture_143_0`
+- **请求示例** `expired_at` = `"2026-06-16T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-finished-receipt`
+- **详情读取** `GET /task-finish-requests/{taskFinishRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-finish-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-16T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-66-69-6e-69-73-68-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-16T09:00:00+08:00"`
+
+<a id="cap-write-route-request-108f34a7-ae90-41fe-a-7690a2114ca7418ef528224249074e335a2d6a8e992e5f6dbae0f2bbeb87d527--interaction-48bcee6b91ca0d4e488e8f13d9e8c4a05057cd83266e87330ae007a638063c6f--b4a133da247992dc01b85827e4e952d1f9ce77a4da95b7cae608c276bab171be"></a>
+
+#### `financial-accounting` / `payment/payroll/production#finish-request`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `requestTaskFinishRequest` · `POST /production-task-termses/{contractId}/task-finish-requests`
+- **入口资格** 从 `payment/payroll/production#task` 提供的当前关系 `ev:request-task-finish-request` 进入
+- **场景前置** `payment/payroll/production#task` · `payment/payroll/production#issue` · `payment/payroll/production#assess`
+- **资源绑定** `contractId` 来自 `capture_162_0`
+- **请求示例** `expired_at` = `"2026-06-16T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-finished-receipt`
+- **详情读取** `GET /task-finish-requests/{taskFinishRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-finish-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-16T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-66-69-6e-69-73-68-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-16T09:00:00+08:00"`
+
 <a id="cap-write-route-request-108f34a7-ae90-41fe-a-7690a2114ca7418ef528224249074e335a2d6a8e992e5f6dbae0f2bbeb87d527--interaction-6b3db93fba0e0e356b10f2e20783a6f39116f873f5058664a880a26e15c6ee4d"></a>
 
 ### 管理层发出《完工入库请求》。
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `production#task` · `production#issue` · `production#assess`
-- **关联任务** [服务端](tasks.md#implementation-task-07f087f95262039959f884ce29314645db4a2f9407e8679c5deafcb86cc61fae) · [前端对接](tasks.md#implementation-task-0c89dc5bba510177414d1e0e7364a6097bd531c606da7575dcea5e1d7b65aee4) · [HTTP 验收](tasks.md#implementation-task-de0551376666e2ef6ee409d6c82152746414fafbd9a7dc8fe803a2db4945251c)
+- **关联任务** [服务端](tasks.md#implementation-task-02080407f6fb4cc2e1064f171c1d16249c53e9c9c270c34ca13fde0857efadab) · [前端对接](tasks.md#implementation-task-2997f648c7387bee7e3ca5472f5ff040b5dbdb506461d675bfa4e1248dc4bbf9) · [HTTP 验收](tasks.md#implementation-task-2bc32daf944ec3a6c13af5b35c0d5944555dcad107d039dad612fdccb3450b42)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -22688,7 +26132,7 @@
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `production#task` · `production#issue` · `production#assess`
-- **关联任务** [服务端](tasks.md#implementation-task-07f087f95262039959f884ce29314645db4a2f9407e8679c5deafcb86cc61fae) · [前端对接](tasks.md#implementation-task-0c89dc5bba510177414d1e0e7364a6097bd531c606da7575dcea5e1d7b65aee4) · [HTTP 验收](tasks.md#implementation-task-de0551376666e2ef6ee409d6c82152746414fafbd9a7dc8fe803a2db4945251c)
+- **关联任务** [服务端](tasks.md#implementation-task-02080407f6fb4cc2e1064f171c1d16249c53e9c9c270c34ca13fde0857efadab) · [前端对接](tasks.md#implementation-task-2997f648c7387bee7e3ca5472f5ff040b5dbdb506461d675bfa4e1248dc4bbf9) · [HTTP 验收](tasks.md#implementation-task-2bc32daf944ec3a6c13af5b35c0d5944555dcad107d039dad612fdccb3450b42)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -22718,7 +26162,7 @@
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `production-task-agreement.batch#task` · `production-task-agreement.batch#issue` · `production-task-agreement.batch#assess`
-- **关联任务** [服务端](tasks.md#implementation-task-07f087f95262039959f884ce29314645db4a2f9407e8679c5deafcb86cc61fae) · [前端对接](tasks.md#implementation-task-0c89dc5bba510177414d1e0e7364a6097bd531c606da7575dcea5e1d7b65aee4) · [HTTP 验收](tasks.md#implementation-task-de0551376666e2ef6ee409d6c82152746414fafbd9a7dc8fe803a2db4945251c)
+- **关联任务** [服务端](tasks.md#implementation-task-02080407f6fb4cc2e1064f171c1d16249c53e9c9c270c34ca13fde0857efadab) · [前端对接](tasks.md#implementation-task-2997f648c7387bee7e3ca5472f5ff040b5dbdb506461d675bfa4e1248dc4bbf9) · [HTTP 验收](tasks.md#implementation-task-2bc32daf944ec3a6c13af5b35c0d5944555dcad107d039dad612fdccb3450b42)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -22769,7 +26213,7 @@
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `payroll/production#task` · `payroll/production#issue` · `payroll/production#assess`
-- **关联任务** [服务端](tasks.md#implementation-task-07f087f95262039959f884ce29314645db4a2f9407e8679c5deafcb86cc61fae) · [前端对接](tasks.md#implementation-task-0c89dc5bba510177414d1e0e7364a6097bd531c606da7575dcea5e1d7b65aee4) · [HTTP 验收](tasks.md#implementation-task-de0551376666e2ef6ee409d6c82152746414fafbd9a7dc8fe803a2db4945251c)
+- **关联任务** [服务端](tasks.md#implementation-task-02080407f6fb4cc2e1064f171c1d16249c53e9c9c270c34ca13fde0857efadab) · [前端对接](tasks.md#implementation-task-2997f648c7387bee7e3ca5472f5ff040b5dbdb506461d675bfa4e1248dc4bbf9) · [HTTP 验收](tasks.md#implementation-task-2bc32daf944ec3a6c13af5b35c0d5944555dcad107d039dad612fdccb3450b42)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -22829,13 +26273,132 @@
 - **状态变化** `open` → `completed` · `on_emit` · `rule.task-finish-request-completed`
 - **可读取的响应事实** `$["expired_at"]` = `"2026-06-16T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-66-69-6e-69-73-68-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-16T09:00:00+08:00"`
 
+<a id="cap-write-route-request-108f34a7-ae90-41fe-a-7690a2114ca7418ef528224249074e335a2d6a8e992e5f6dbae0f2bbeb87d527--interaction-f15deef6c6f45fe040f928c1d82166229760913ab7106dd0ca8904e6c78917e5"></a>
+
+### 管理层发出《完工入库请求》。
+
+- **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **关联任务** [服务端](tasks.md#implementation-task-02080407f6fb4cc2e1064f171c1d16249c53e9c9c270c34ca13fde0857efadab) · [前端对接](tasks.md#implementation-task-2997f648c7387bee7e3ca5472f5ff040b5dbdb506461d675bfa4e1248dc4bbf9) · [HTTP 验收](tasks.md#implementation-task-2bc32daf944ec3a6c13af5b35c0d5944555dcad107d039dad612fdccb3450b42)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `108f34a7-ae90-41fe-a85e-6789f193b58b` · `108f34a7-ae90-41fe-a85e-6789f193b58b.id` · `108f34a7-ae90-41fe-a85e-6789f193b58b.started_at` · `108f34a7-ae90-41fe-a85e-6789f193b58b.expired_at`
+
+<a id="cap-write-route-request-108f34a7-ae90-41fe-a-7690a2114ca7418ef528224249074e335a2d6a8e992e5f6dbae0f2bbeb87d527--interaction-f15deef6c6f45fe040f928c1d82166229760913ab7106dd0ca8904e6c78917e5--c90f542ff303c121d774fd96e69a5dfaaf9a08df6320eee7ce7abed5c8418931"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll/production#finish-request`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `requestTaskFinishRequest` · `POST /production-task-termses/{contractId}/task-finish-requests`
+- **入口资格** 从 `payment/sale/payroll/production#task` 提供的当前关系 `ev:request-task-finish-request` 进入
+- **场景前置** `payment/sale/payroll/production#task` · `payment/sale/payroll/production#issue` · `payment/sale/payroll/production#assess`
+- **资源绑定** `contractId` 来自 `capture_124_0`
+- **请求示例** `expired_at` = `"2026-06-16T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-finished-receipt`
+- **详情读取** `GET /task-finish-requests/{taskFinishRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-finish-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-16T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-66-69-6e-69-73-68-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-16T09:00:00+08:00"`
+
+<a id="cap-write-route-request-108f34a7-ae90-41fe-a-7690a2114ca7418ef528224249074e335a2d6a8e992e5f6dbae0f2bbeb87d527--interaction-f15deef6c6f45fe040f928c1d82166229760913ab7106dd0ca8904e6c78917e5--66bbf558671158725418ea3998961c6fbdc36ac0dfdaea59432f1573fdff32c2"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/production#finish-request`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `requestTaskFinishRequest` · `POST /production-task-termses/{contractId}/task-finish-requests`
+- **入口资格** 从 `payment/sale/production#task` 提供的当前关系 `ev:request-task-finish-request` 进入
+- **场景前置** `payment/sale/production#task` · `payment/sale/production#issue` · `payment/sale/production#assess`
+- **资源绑定** `contractId` 来自 `capture_143_0`
+- **请求示例** `expired_at` = `"2026-06-16T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-finished-receipt`
+- **详情读取** `GET /task-finish-requests/{taskFinishRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-finish-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-16T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-66-69-6e-69-73-68-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-16T09:00:00+08:00"`
+
+<a id="cap-write-route-request-108f34a7-ae90-41fe-a-7690a2114ca7418ef528224249074e335a2d6a8e992e5f6dbae0f2bbeb87d527--interaction-f15deef6c6f45fe040f928c1d82166229760913ab7106dd0ca8904e6c78917e5--cf510fb73f99ae07144b42a32e867095c65f67c77c9cdea0ead78f02e9afff3a"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll/production#finish-request`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `requestTaskFinishRequest` · `POST /production-task-termses/{contractId}/task-finish-requests`
+- **入口资格** 从 `payment/payroll/production#task` 提供的当前关系 `ev:request-task-finish-request` 进入
+- **场景前置** `payment/payroll/production#task` · `payment/payroll/production#issue` · `payment/payroll/production#assess`
+- **资源绑定** `contractId` 来自 `capture_162_0`
+- **请求示例** `expired_at` = `"2026-06-16T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-finished-receipt`
+- **详情读取** `GET /task-finish-requests/{taskFinishRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-finish-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-16T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-66-69-6e-69-73-68-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-16T09:00:00+08:00"`
+
+<a id="cap-write-route-request-108f34a7-ae90-41fe-a-7690a2114ca7418ef528224249074e335a2d6a8e992e5f6dbae0f2bbeb87d527--interaction-f15deef6c6f45fe040f928c1d82166229760913ab7106dd0ca8904e6c78917e5--69191ab3a997c918a3b36f09df2afb8a94e98b01cd6211b919c2fa7b93a71bc4"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll/production#finish-request`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `requestTaskFinishRequest` · `POST /production-task-termses/{contractId}/task-finish-requests`
+- **入口资格** 从 `payment/sale/payroll/production#task` 提供的当前关系 `ev:request-task-finish-request` 进入
+- **场景前置** `payment/sale/payroll/production#task` · `payment/sale/payroll/production#issue` · `payment/sale/payroll/production#assess`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_124_0`
+- **请求示例** `expired_at` = `"2026-06-16T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-finished-receipt`
+- **详情读取** `GET /task-finish-requests/{taskFinishRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-finish-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-16T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-66-69-6e-69-73-68-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-16T09:00:00+08:00"`
+
+<a id="cap-write-route-request-108f34a7-ae90-41fe-a-7690a2114ca7418ef528224249074e335a2d6a8e992e5f6dbae0f2bbeb87d527--interaction-f15deef6c6f45fe040f928c1d82166229760913ab7106dd0ca8904e6c78917e5--f0e9b97ac9d9c5d5d6cb3f91285b7de75729a4e4eec957d372dcbb9ebe20debe"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/production#finish-request`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `requestTaskFinishRequest` · `POST /production-task-termses/{contractId}/task-finish-requests`
+- **入口资格** 从 `payment/sale/production#task` 提供的当前关系 `ev:request-task-finish-request` 进入
+- **场景前置** `payment/sale/production#task` · `payment/sale/production#issue` · `payment/sale/production#assess`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_143_0`
+- **请求示例** `expired_at` = `"2026-06-16T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-finished-receipt`
+- **详情读取** `GET /task-finish-requests/{taskFinishRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-finish-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-16T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-66-69-6e-69-73-68-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-16T09:00:00+08:00"`
+
+<a id="cap-write-route-request-108f34a7-ae90-41fe-a-7690a2114ca7418ef528224249074e335a2d6a8e992e5f6dbae0f2bbeb87d527--interaction-f15deef6c6f45fe040f928c1d82166229760913ab7106dd0ca8904e6c78917e5--dd27313b56994392c886c3daecd7933bc330aadcf4a65e7a9abea283f977db90"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll/production#finish-request`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `requestTaskFinishRequest` · `POST /production-task-termses/{contractId}/task-finish-requests`
+- **入口资格** 从 `payment/payroll/production#task` 提供的当前关系 `ev:request-task-finish-request` 进入
+- **场景前置** `payment/payroll/production#task` · `payment/payroll/production#issue` · `payment/payroll/production#assess`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_162_0`
+- **请求示例** `expired_at` = `"2026-06-16T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-finished-receipt`
+- **详情读取** `GET /task-finish-requests/{taskFinishRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-finish-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-16T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-66-69-6e-69-73-68-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-16T09:00:00+08:00"`
+
 <a id="cap-write-route-request-108f34a7-ae90-41fe-a-7690a2114ca7418ef528224249074e335a2d6a8e992e5f6dbae0f2bbeb87d527--interaction-fae60bb2abb114218a5c0c582ff995dce8929c1d3e5d5a13391909ccb6d79377"></a>
 
 ### 管理层发出《完工入库请求》。
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `production#task` · `production#issue` · `production#assess`
-- **关联任务** [服务端](tasks.md#implementation-task-07f087f95262039959f884ce29314645db4a2f9407e8679c5deafcb86cc61fae) · [前端对接](tasks.md#implementation-task-0c89dc5bba510177414d1e0e7364a6097bd531c606da7575dcea5e1d7b65aee4) · [HTTP 验收](tasks.md#implementation-task-de0551376666e2ef6ee409d6c82152746414fafbd9a7dc8fe803a2db4945251c)
+- **关联任务** [服务端](tasks.md#implementation-task-02080407f6fb4cc2e1064f171c1d16249c53e9c9c270c34ca13fde0857efadab) · [前端对接](tasks.md#implementation-task-2997f648c7387bee7e3ca5472f5ff040b5dbdb506461d675bfa4e1248dc4bbf9) · [HTTP 验收](tasks.md#implementation-task-2bc32daf944ec3a6c13af5b35c0d5944555dcad107d039dad612fdccb3450b42)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -22899,13 +26462,93 @@
 
 ## [发起直接工资应付请求，开启一个有截止时间的履约窗口](slices/cap-write-route-request-302bf0b7-2f56-4159-a-9573ac9f814d1351c01d7439f679e40119723d599a65e33ad382d8bc2c01d22c.json)
 
+<a id="cap-write-route-request-302bf0b7-2f56-4159-a-9573ac9f814d1351c01d7439f679e40119723d599a65e33ad382d8bc2c01d22c--interaction-0fdefe3eef27c3e6b459aa33d2ca0573596dcbc1feb37c483f1ff7fd63576079"></a>
+
+### 员工凭《工时确认》和《直接工资核定》请款。
+
+- **角色** `52e74955-c091-4203-b4d2-815b4c643c67`
+- **关联任务** [服务端](tasks.md#implementation-task-fe807769b947930835fe3e0e4bdb403fa91b53fc3c808bd855732b6933570cf3) · [前端对接](tasks.md#implementation-task-d6d022b231e95feb8b829780eb97d9421241dd6e12730b706d03f0062574bc9a) · [HTTP 验收](tasks.md#implementation-task-f23cc62a65c9fa21a797cb9624f4da31c35014fb56e15eee8c5b7354042656bd)
+- **输入责任** `expired_at` · `service` · `timestamp` · 禁填 · derived
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **输入责任** `payable_fen` · `service` · `int` · 禁填 · service-value
+- **成功结果** `302bf0b7-2f56-4159-a224-a1a3f4139269` · `302bf0b7-2f56-4159-a224-a1a3f4139269.id` · `302bf0b7-2f56-4159-a224-a1a3f4139269.payable_fen` · `302bf0b7-2f56-4159-a224-a1a3f4139269.started_at` · `302bf0b7-2f56-4159-a224-a1a3f4139269.expired_at`
+
+<a id="cap-write-route-request-302bf0b7-2f56-4159-a-9573ac9f814d1351c01d7439f679e40119723d599a65e33ad382d8bc2c01d22c--interaction-0fdefe3eef27c3e6b459aa33d2ca0573596dcbc1feb37c483f1ff7fd63576079--f209c68164df126e90c9f6f66e463438ed0ef2f166db077d4f9431bbc18e243d"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll#payable`
+
+- **执行角色** `52e74955-c091-4203-b4d2-815b4c643c67`
+- **入口操作** `requestPayrollWagePayable` · `POST /payroll-termses/{contractId}/payroll-wage-payable`
+- **入口资格** 从 `payment/sale/payroll#payable#discover` 提供的当前关系 `ev:request-payroll-wage-payable` 进入
+- **场景前置** `payment/sale/payroll#sign` · `payment/sale/payroll/production#hours` · `payment/sale/payroll/production#assess` · `payment/sale/payroll#payable#discover`
+- **资源绑定** `contractId` 来自 `capture_181_0`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-payroll-wage-payment`
+- **详情读取** `GET /payroll-wage-payables/{payrollWagePayableId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `payroll-agreement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T02:00:00Z"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-23-70-61-79-61-62-6c-65"` · `$["payable_fen"]` = `20000000` · `$["started_at"]` = `"2026-06-17T10:00:00+08:00"` · `$.payable_fen` = `20000000`
+
+<a id="cap-write-route-request-302bf0b7-2f56-4159-a-9573ac9f814d1351c01d7439f679e40119723d599a65e33ad382d8bc2c01d22c--interaction-0fdefe3eef27c3e6b459aa33d2ca0573596dcbc1feb37c483f1ff7fd63576079--f15072b7b2979ffb0695dad17ee29a51b010046bf1d7e658fb2edf27ea4dcef1"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll#payable`
+
+- **执行角色** `52e74955-c091-4203-b4d2-815b4c643c67`
+- **入口操作** `requestPayrollWagePayable` · `POST /payroll-termses/{contractId}/payroll-wage-payable`
+- **入口资格** 从 `payment/payroll#payable#discover` 提供的当前关系 `ev:request-payroll-wage-payable` 进入
+- **场景前置** `payment/payroll#sign` · `payment/payroll/production#hours` · `payment/payroll/production#assess` · `payment/payroll#payable#discover`
+- **资源绑定** `contractId` 来自 `capture_184_0`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-payroll-wage-payment`
+- **详情读取** `GET /payroll-wage-payables/{payrollWagePayableId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `payroll-agreement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T02:00:00Z"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-23-70-61-79-61-62-6c-65"` · `$["payable_fen"]` = `20000000` · `$["started_at"]` = `"2026-06-17T10:00:00+08:00"` · `$.payable_fen` = `20000000`
+
+<a id="cap-write-route-request-302bf0b7-2f56-4159-a-9573ac9f814d1351c01d7439f679e40119723d599a65e33ad382d8bc2c01d22c--interaction-0fdefe3eef27c3e6b459aa33d2ca0573596dcbc1feb37c483f1ff7fd63576079--98a3477b7f612949e4972852637084005f8f05cb9fb3de355f7f42212d3b8965"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll#payable`
+
+- **执行角色** `52e74955-c091-4203-b4d2-815b4c643c67`
+- **入口操作** `requestPayrollWagePayable` · `POST /payroll-termses/{contractId}/payroll-wage-payable`
+- **入口资格** 从 `payment/sale/payroll#payable#discover` 提供的当前关系 `ev:request-payroll-wage-payable` 进入
+- **场景前置** `payment/sale/payroll#sign` · `payment/sale/payroll/production#hours` · `payment/sale/payroll/production#assess` · `payment/sale/payroll#payable#discover`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_181_0`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-payroll-wage-payment`
+- **详情读取** `GET /payroll-wage-payables/{payrollWagePayableId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `payroll-agreement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T02:00:00Z"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-23-70-61-79-61-62-6c-65"` · `$["payable_fen"]` = `20000000` · `$["started_at"]` = `"2026-06-17T10:00:00+08:00"` · `$.payable_fen` = `20000000`
+
+<a id="cap-write-route-request-302bf0b7-2f56-4159-a-9573ac9f814d1351c01d7439f679e40119723d599a65e33ad382d8bc2c01d22c--interaction-0fdefe3eef27c3e6b459aa33d2ca0573596dcbc1feb37c483f1ff7fd63576079--31006b182cde06119f8d5f492919048ae848bd1b19dd24bddf8456011107df10"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll#payable`
+
+- **执行角色** `52e74955-c091-4203-b4d2-815b4c643c67`
+- **入口操作** `requestPayrollWagePayable` · `POST /payroll-termses/{contractId}/payroll-wage-payable`
+- **入口资格** 从 `payment/payroll#payable#discover` 提供的当前关系 `ev:request-payroll-wage-payable` 进入
+- **场景前置** `payment/payroll#sign` · `payment/payroll/production#hours` · `payment/payroll/production#assess` · `payment/payroll#payable#discover`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_184_0`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-payroll-wage-payment`
+- **详情读取** `GET /payroll-wage-payables/{payrollWagePayableId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `payroll-agreement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T02:00:00Z"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-23-70-61-79-61-62-6c-65"` · `$["payable_fen"]` = `20000000` · `$["started_at"]` = `"2026-06-17T10:00:00+08:00"` · `$.payable_fen` = `20000000`
+
 <a id="cap-write-route-request-302bf0b7-2f56-4159-a-9573ac9f814d1351c01d7439f679e40119723d599a65e33ad382d8bc2c01d22c--interaction-131ceedea49cc1f5922027e6895b5215a7372c1710a9ebf221cbc3b3d8685da8"></a>
 
 ### 员工凭《工时确认》和《直接工资核定》请款。
 
 - **角色** `52e74955-c091-4203-b4d2-815b4c643c67`
 - **业务前置** `payroll#sign` · `payroll/production#hours` · `payroll/production#assess` · `payroll#payable#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-e4cdeab06bf2f13c93c41abe47c8499489ab0bfb36111a8cd068651453c9a951) · [前端对接](tasks.md#implementation-task-a2882533c754b6594b88d3d293dfbe34e58c913b29e303e5371d667fab70b9e8) · [HTTP 验收](tasks.md#implementation-task-b87909681c8a0d3f18b4850e1514c1d1a4d8a561799e0bfd35cd6bb8d6a3e194)
+- **关联任务** [服务端](tasks.md#implementation-task-fe807769b947930835fe3e0e4bdb403fa91b53fc3c808bd855732b6933570cf3) · [前端对接](tasks.md#implementation-task-d6d022b231e95feb8b829780eb97d9421241dd6e12730b706d03f0062574bc9a) · [HTTP 验收](tasks.md#implementation-task-f23cc62a65c9fa21a797cb9624f4da31c35014fb56e15eee8c5b7354042656bd)
 - **输入责任** `expired_at` · `service` · `timestamp` · 禁填 · derived
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -22969,7 +26612,7 @@
 
 - **角色** `52e74955-c091-4203-b4d2-815b4c643c67`
 - **业务前置** `payroll-agreement.accrue#sign` · `production#hours` · `production#assess` · `payroll-agreement.accrue#payable#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-e4cdeab06bf2f13c93c41abe47c8499489ab0bfb36111a8cd068651453c9a951) · [前端对接](tasks.md#implementation-task-a2882533c754b6594b88d3d293dfbe34e58c913b29e303e5371d667fab70b9e8) · [HTTP 验收](tasks.md#implementation-task-b87909681c8a0d3f18b4850e1514c1d1a4d8a561799e0bfd35cd6bb8d6a3e194)
+- **关联任务** [服务端](tasks.md#implementation-task-fe807769b947930835fe3e0e4bdb403fa91b53fc3c808bd855732b6933570cf3) · [前端对接](tasks.md#implementation-task-d6d022b231e95feb8b829780eb97d9421241dd6e12730b706d03f0062574bc9a) · [HTTP 验收](tasks.md#implementation-task-f23cc62a65c9fa21a797cb9624f4da31c35014fb56e15eee8c5b7354042656bd)
 - **输入责任** `expired_at` · `service` · `timestamp` · 禁填 · derived
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -22999,7 +26642,7 @@
 
 - **角色** `52e74955-c091-4203-b4d2-815b4c643c67`
 - **业务前置** `payroll#sign` · `payroll/production#hours` · `payroll/production#assess` · `payroll#payable#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-e4cdeab06bf2f13c93c41abe47c8499489ab0bfb36111a8cd068651453c9a951) · [前端对接](tasks.md#implementation-task-a2882533c754b6594b88d3d293dfbe34e58c913b29e303e5371d667fab70b9e8) · [HTTP 验收](tasks.md#implementation-task-b87909681c8a0d3f18b4850e1514c1d1a4d8a561799e0bfd35cd6bb8d6a3e194)
+- **关联任务** [服务端](tasks.md#implementation-task-fe807769b947930835fe3e0e4bdb403fa91b53fc3c808bd855732b6933570cf3) · [前端对接](tasks.md#implementation-task-d6d022b231e95feb8b829780eb97d9421241dd6e12730b706d03f0062574bc9a) · [HTTP 验收](tasks.md#implementation-task-f23cc62a65c9fa21a797cb9624f4da31c35014fb56e15eee8c5b7354042656bd)
 - **输入责任** `expired_at` · `service` · `timestamp` · 禁填 · derived
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -23295,13 +26938,59 @@
 - **状态变化** `open` → `completed` · `on_emit` · `payroll-agreement.paid`
 - **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T02:00:00Z"` · `$["id"]` = `"story-70-61-79-72-6f-6c-6c-23-70-61-79-61-62-6c-65"` · `$["payable_fen"]` = `20000000` · `$["started_at"]` = `"2026-06-17T10:00:00+08:00"` · `$.payable_fen` = `20000000`
 
+<a id="cap-write-route-request-302bf0b7-2f56-4159-a-9573ac9f814d1351c01d7439f679e40119723d599a65e33ad382d8bc2c01d22c--interaction-a58a239dfe0e9bc1b45d076fed2e4b0c00854e2c38651d9d38113119618265d7"></a>
+
+### 员工凭《工时确认》和《直接工资核定》请款。
+
+- **角色** `52e74955-c091-4203-b4d2-815b4c643c67`
+- **关联任务** [服务端](tasks.md#implementation-task-fe807769b947930835fe3e0e4bdb403fa91b53fc3c808bd855732b6933570cf3) · [前端对接](tasks.md#implementation-task-d6d022b231e95feb8b829780eb97d9421241dd6e12730b706d03f0062574bc9a) · [HTTP 验收](tasks.md#implementation-task-f23cc62a65c9fa21a797cb9624f4da31c35014fb56e15eee8c5b7354042656bd)
+- **输入责任** `expired_at` · `service` · `timestamp` · 禁填 · derived
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **输入责任** `payable_fen` · `service` · `int` · 禁填 · service-value
+- **成功结果** `302bf0b7-2f56-4159-a224-a1a3f4139269` · `302bf0b7-2f56-4159-a224-a1a3f4139269.id` · `302bf0b7-2f56-4159-a224-a1a3f4139269.payable_fen` · `302bf0b7-2f56-4159-a224-a1a3f4139269.started_at` · `302bf0b7-2f56-4159-a224-a1a3f4139269.expired_at`
+
+<a id="cap-write-route-request-302bf0b7-2f56-4159-a-9573ac9f814d1351c01d7439f679e40119723d599a65e33ad382d8bc2c01d22c--interaction-a58a239dfe0e9bc1b45d076fed2e4b0c00854e2c38651d9d38113119618265d7--1509f4013d7df5b9fcc29292b1709962ed3340d4616530786b7b210492735cf7"></a>
+
+#### `financial-accounting` / `payment/sale/payroll#payable`
+
+- **执行角色** `52e74955-c091-4203-b4d2-815b4c643c67`
+- **入口操作** `requestPayrollWagePayable` · `POST /payroll-termses/{contractId}/payroll-wage-payable`
+- **入口资格** 从 `payment/sale/payroll#payable#discover` 提供的当前关系 `ev:request-payroll-wage-payable` 进入
+- **场景前置** `payment/sale/payroll#sign` · `payment/sale/payroll/production#hours` · `payment/sale/payroll/production#assess` · `payment/sale/payroll#payable#discover`
+- **资源绑定** `contractId` 来自 `capture_181_0`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-payroll-wage-payment`
+- **详情读取** `GET /payroll-wage-payables/{payrollWagePayableId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `payroll-agreement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T02:00:00Z"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-23-70-61-79-61-62-6c-65"` · `$["payable_fen"]` = `20000000` · `$["started_at"]` = `"2026-06-17T10:00:00+08:00"` · `$.payable_fen` = `20000000`
+
+<a id="cap-write-route-request-302bf0b7-2f56-4159-a-9573ac9f814d1351c01d7439f679e40119723d599a65e33ad382d8bc2c01d22c--interaction-a58a239dfe0e9bc1b45d076fed2e4b0c00854e2c38651d9d38113119618265d7--c731aa84392eb94f482c1b16818c88aeea531b2dfa2e106f250c8ff7c48bd0a1"></a>
+
+#### `financial-accounting` / `payment/payroll#payable`
+
+- **执行角色** `52e74955-c091-4203-b4d2-815b4c643c67`
+- **入口操作** `requestPayrollWagePayable` · `POST /payroll-termses/{contractId}/payroll-wage-payable`
+- **入口资格** 从 `payment/payroll#payable#discover` 提供的当前关系 `ev:request-payroll-wage-payable` 进入
+- **场景前置** `payment/payroll#sign` · `payment/payroll/production#hours` · `payment/payroll/production#assess` · `payment/payroll#payable#discover`
+- **资源绑定** `contractId` 来自 `capture_184_0`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-payroll-wage-payment`
+- **详情读取** `GET /payroll-wage-payables/{payrollWagePayableId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `payroll-agreement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T02:00:00Z"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-23-70-61-79-61-62-6c-65"` · `$["payable_fen"]` = `20000000` · `$["started_at"]` = `"2026-06-17T10:00:00+08:00"` · `$.payable_fen` = `20000000`
+
 <a id="cap-write-route-request-302bf0b7-2f56-4159-a-9573ac9f814d1351c01d7439f679e40119723d599a65e33ad382d8bc2c01d22c--interaction-bea6943569c675d983df2b72dac2d75fe84bbcda7e1718f78a25c213b98c4511"></a>
 
 ### 员工凭《工时确认》和《直接工资核定》请款。
 
 - **角色** `52e74955-c091-4203-b4d2-815b4c643c67`
 - **业务前置** `payroll-agreement.accrue#sign` · `production#hours` · `production#assess` · `payroll-agreement.accrue#payable#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-e4cdeab06bf2f13c93c41abe47c8499489ab0bfb36111a8cd068651453c9a951) · [前端对接](tasks.md#implementation-task-a2882533c754b6594b88d3d293dfbe34e58c913b29e303e5371d667fab70b9e8) · [HTTP 验收](tasks.md#implementation-task-b87909681c8a0d3f18b4850e1514c1d1a4d8a561799e0bfd35cd6bb8d6a3e194)
+- **关联任务** [服务端](tasks.md#implementation-task-fe807769b947930835fe3e0e4bdb403fa91b53fc3c808bd855732b6933570cf3) · [前端对接](tasks.md#implementation-task-d6d022b231e95feb8b829780eb97d9421241dd6e12730b706d03f0062574bc9a) · [HTTP 验收](tasks.md#implementation-task-f23cc62a65c9fa21a797cb9624f4da31c35014fb56e15eee8c5b7354042656bd)
 - **输入责任** `expired_at` · `service` · `timestamp` · 禁填 · derived
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -23351,7 +27040,7 @@
 
 - **角色** `52e74955-c091-4203-b4d2-815b4c643c67`
 - **业务前置** `sale/payroll#sign` · `sale/payroll/production#hours` · `sale/payroll/production#assess` · `sale/payroll#payable#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-e4cdeab06bf2f13c93c41abe47c8499489ab0bfb36111a8cd068651453c9a951) · [前端对接](tasks.md#implementation-task-a2882533c754b6594b88d3d293dfbe34e58c913b29e303e5371d667fab70b9e8) · [HTTP 验收](tasks.md#implementation-task-b87909681c8a0d3f18b4850e1514c1d1a4d8a561799e0bfd35cd6bb8d6a3e194)
+- **关联任务** [服务端](tasks.md#implementation-task-fe807769b947930835fe3e0e4bdb403fa91b53fc3c808bd855732b6933570cf3) · [前端对接](tasks.md#implementation-task-d6d022b231e95feb8b829780eb97d9421241dd6e12730b706d03f0062574bc9a) · [HTTP 验收](tasks.md#implementation-task-f23cc62a65c9fa21a797cb9624f4da31c35014fb56e15eee8c5b7354042656bd)
 - **输入责任** `expired_at` · `service` · `timestamp` · 禁填 · derived
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -23640,7 +27329,7 @@
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
 - **业务前置** `device#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-4643a46ca1471a8185eb2326e53559f98552da7b012780230af5f8351470017a) · [前端对接](tasks.md#implementation-task-641b9618172acc0e66071b33ccfc629c2e4cff7ef40eb99bf857dd0865bad866) · [HTTP 验收](tasks.md#implementation-task-a4e70273a54f94f489fc10fce6bb6faff8c99a644230f8c6d52dac0b6a39bd12)
+- **关联任务** [服务端](tasks.md#implementation-task-758fe684c3a40ba6038ca094466b0aee826fd7d3bcb73f8904fa67e581019867) · [前端对接](tasks.md#implementation-task-31ec3633e6019d67a049f67b937c1ea9cf128aba945c4ca224b2b40226d2988b) · [HTTP 验收](tasks.md#implementation-task-d48adbd9e6c4a4c9920298e035a08bc2e85ff4234c40ab25363c5fd5c8652aa3)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -23988,13 +27677,114 @@
 - **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.accepted`
 - **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T17:00:00+08:00"` · `$["id"]` = `"story-64-65-76-69-63-65-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-03T10:00:00+08:00"`
 
+<a id="cap-write-route-request-36365bb7-e974-4460-8-5fed288442cf2d0ee8d01fb0cc564285d02777278ac584e8a2b173b6f380e3e6--interaction-3c9255532891ad354100801e5b7c1da3b12e03c4666de24e1db75de8b1a90da7"></a>
+
+### 远山制造向供应商发出《设备采购请求》。
+
+- **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **关联任务** [服务端](tasks.md#implementation-task-758fe684c3a40ba6038ca094466b0aee826fd7d3bcb73f8904fa67e581019867) · [前端对接](tasks.md#implementation-task-31ec3633e6019d67a049f67b937c1ea9cf128aba945c4ca224b2b40226d2988b) · [HTTP 验收](tasks.md#implementation-task-d48adbd9e6c4a4c9920298e035a08bc2e85ff4234c40ab25363c5fd5c8652aa3)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `36365bb7-e974-4460-89f2-efbc1ae095f3` · `36365bb7-e974-4460-89f2-efbc1ae095f3.id` · `36365bb7-e974-4460-89f2-efbc1ae095f3.started_at` · `36365bb7-e974-4460-89f2-efbc1ae095f3.expired_at`
+
+<a id="cap-write-route-request-36365bb7-e974-4460-8-5fed288442cf2d0ee8d01fb0cc564285d02777278ac584e8a2b173b6f380e3e6--interaction-3c9255532891ad354100801e5b7c1da3b12e03c4666de24e1db75de8b1a90da7--481e749b22e7caf599825bb1e30852231b00921d124fd9d6e0578c0a3054e823"></a>
+
+#### `financial-accounting` / `payment/sale/payroll/production/materials/device#order`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `requestEquipmentPurchaseRequest` · `POST /equipment-agreements/{contractId}/equipment-purchase-requests`
+- **入口资格** 从 `payment/sale/payroll/production/materials/device#sign` 提供的当前关系 `ev:request-equipment-purchase-request` 进入
+- **场景前置** `payment/sale/payroll/production/materials/device#sign`
+- **资源绑定** `contractId` 来自 `capture_55_0`
+- **请求示例** `expired_at` = `"2026-06-05T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-acceptance`
+- **详情读取** `GET /equipment-purchase-requests/{equipmentPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.accepted`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-03T10:00:00+08:00"`
+
+<a id="cap-write-route-request-36365bb7-e974-4460-8-5fed288442cf2d0ee8d01fb0cc564285d02777278ac584e8a2b173b6f380e3e6--interaction-3c9255532891ad354100801e5b7c1da3b12e03c4666de24e1db75de8b1a90da7--0cab99af5be44e2bfec0f0128b65fec8520f8c0028e7e4f1ba1ed98fb7abdff4"></a>
+
+#### `financial-accounting` / `payment/sale/production/materials/device#order`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `requestEquipmentPurchaseRequest` · `POST /equipment-agreements/{contractId}/equipment-purchase-requests`
+- **入口资格** 从 `payment/sale/production/materials/device#sign` 提供的当前关系 `ev:request-equipment-purchase-request` 进入
+- **场景前置** `payment/sale/production/materials/device#sign`
+- **资源绑定** `contractId` 来自 `capture_64_0`
+- **请求示例** `expired_at` = `"2026-06-05T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-acceptance`
+- **详情读取** `GET /equipment-purchase-requests/{equipmentPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.accepted`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-03T10:00:00+08:00"`
+
+<a id="cap-write-route-request-36365bb7-e974-4460-8-5fed288442cf2d0ee8d01fb0cc564285d02777278ac584e8a2b173b6f380e3e6--interaction-3c9255532891ad354100801e5b7c1da3b12e03c4666de24e1db75de8b1a90da7--383cd256c7550d82229ca9869a7be757f9e822741b1d4c08e6ae9836d68268af"></a>
+
+#### `financial-accounting` / `payment/device#order`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `requestEquipmentPurchaseRequest` · `POST /equipment-agreements/{contractId}/equipment-purchase-requests`
+- **入口资格** 从 `payment/device#sign` 提供的当前关系 `ev:request-equipment-purchase-request` 进入
+- **场景前置** `payment/device#sign`
+- **资源绑定** `contractId` 来自 `capture_73_0`
+- **请求示例** `expired_at` = `"2026-06-05T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-acceptance`
+- **详情读取** `GET /equipment-purchase-requests/{equipmentPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.accepted`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-03T10:00:00+08:00"`
+
+<a id="cap-write-route-request-36365bb7-e974-4460-8-5fed288442cf2d0ee8d01fb0cc564285d02777278ac584e8a2b173b6f380e3e6--interaction-3c9255532891ad354100801e5b7c1da3b12e03c4666de24e1db75de8b1a90da7--f93562a29e13f9d97840da85fb6ab0346cd74da39f0979a7c7865c7bbb1cb749"></a>
+
+#### `financial-accounting` / `payment/materials/device#order`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `requestEquipmentPurchaseRequest` · `POST /equipment-agreements/{contractId}/equipment-purchase-requests`
+- **入口资格** 从 `payment/materials/device#sign` 提供的当前关系 `ev:request-equipment-purchase-request` 进入
+- **场景前置** `payment/materials/device#sign`
+- **资源绑定** `contractId` 来自 `capture_82_0`
+- **请求示例** `expired_at` = `"2026-06-05T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-acceptance`
+- **详情读取** `GET /equipment-purchase-requests/{equipmentPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.accepted`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-03T10:00:00+08:00"`
+
+<a id="cap-write-route-request-36365bb7-e974-4460-8-5fed288442cf2d0ee8d01fb0cc564285d02777278ac584e8a2b173b6f380e3e6--interaction-3c9255532891ad354100801e5b7c1da3b12e03c4666de24e1db75de8b1a90da7--f5762e6e7ad23a15858e54426b50959e786a80e8c5408261bd9094607301c96e"></a>
+
+#### `financial-accounting` / `payment/payroll/production/materials/device#order`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `requestEquipmentPurchaseRequest` · `POST /equipment-agreements/{contractId}/equipment-purchase-requests`
+- **入口资格** 从 `payment/payroll/production/materials/device#sign` 提供的当前关系 `ev:request-equipment-purchase-request` 进入
+- **场景前置** `payment/payroll/production/materials/device#sign`
+- **资源绑定** `contractId` 来自 `capture_91_0`
+- **请求示例** `expired_at` = `"2026-06-05T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-acceptance`
+- **详情读取** `GET /equipment-purchase-requests/{equipmentPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.accepted`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-03T10:00:00+08:00"`
+
 <a id="cap-write-route-request-36365bb7-e974-4460-8-5fed288442cf2d0ee8d01fb0cc564285d02777278ac584e8a2b173b6f380e3e6--interaction-709969aed09a43daf5ac3f12b0cf40a41f702995040fe1c4b74d8036772baaeb"></a>
 
 ### 远山制造向供应商发出《设备采购请求》。
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
 - **业务前置** `production/materials/device#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-4643a46ca1471a8185eb2326e53559f98552da7b012780230af5f8351470017a) · [前端对接](tasks.md#implementation-task-641b9618172acc0e66071b33ccfc629c2e4cff7ef40eb99bf857dd0865bad866) · [HTTP 验收](tasks.md#implementation-task-a4e70273a54f94f489fc10fce6bb6faff8c99a644230f8c6d52dac0b6a39bd12)
+- **关联任务** [服务端](tasks.md#implementation-task-758fe684c3a40ba6038ca094466b0aee826fd7d3bcb73f8904fa67e581019867) · [前端对接](tasks.md#implementation-task-31ec3633e6019d67a049f67b937c1ea9cf128aba945c4ca224b2b40226d2988b) · [HTTP 验收](tasks.md#implementation-task-d48adbd9e6c4a4c9920298e035a08bc2e85ff4234c40ab25363c5fd5c8652aa3)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -24060,7 +27850,7 @@
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
 - **业务前置** `payroll/production/materials/device#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-4643a46ca1471a8185eb2326e53559f98552da7b012780230af5f8351470017a) · [前端对接](tasks.md#implementation-task-641b9618172acc0e66071b33ccfc629c2e4cff7ef40eb99bf857dd0865bad866) · [HTTP 验收](tasks.md#implementation-task-a4e70273a54f94f489fc10fce6bb6faff8c99a644230f8c6d52dac0b6a39bd12)
+- **关联任务** [服务端](tasks.md#implementation-task-758fe684c3a40ba6038ca094466b0aee826fd7d3bcb73f8904fa67e581019867) · [前端对接](tasks.md#implementation-task-31ec3633e6019d67a049f67b937c1ea9cf128aba945c4ca224b2b40226d2988b) · [HTTP 验收](tasks.md#implementation-task-d48adbd9e6c4a4c9920298e035a08bc2e85ff4234c40ab25363c5fd5c8652aa3)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -24126,7 +27916,7 @@
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
 - **业务前置** `production/materials/device#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-4643a46ca1471a8185eb2326e53559f98552da7b012780230af5f8351470017a) · [前端对接](tasks.md#implementation-task-641b9618172acc0e66071b33ccfc629c2e4cff7ef40eb99bf857dd0865bad866) · [HTTP 验收](tasks.md#implementation-task-a4e70273a54f94f489fc10fce6bb6faff8c99a644230f8c6d52dac0b6a39bd12)
+- **关联任务** [服务端](tasks.md#implementation-task-758fe684c3a40ba6038ca094466b0aee826fd7d3bcb73f8904fa67e581019867) · [前端对接](tasks.md#implementation-task-31ec3633e6019d67a049f67b937c1ea9cf128aba945c4ca224b2b40226d2988b) · [HTTP 验收](tasks.md#implementation-task-d48adbd9e6c4a4c9920298e035a08bc2e85ff4234c40ab25363c5fd5c8652aa3)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -24156,7 +27946,7 @@
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
 - **业务前置** `materials/device#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-4643a46ca1471a8185eb2326e53559f98552da7b012780230af5f8351470017a) · [前端对接](tasks.md#implementation-task-641b9618172acc0e66071b33ccfc629c2e4cff7ef40eb99bf857dd0865bad866) · [HTTP 验收](tasks.md#implementation-task-a4e70273a54f94f489fc10fce6bb6faff8c99a644230f8c6d52dac0b6a39bd12)
+- **关联任务** [服务端](tasks.md#implementation-task-758fe684c3a40ba6038ca094466b0aee826fd7d3bcb73f8904fa67e581019867) · [前端对接](tasks.md#implementation-task-31ec3633e6019d67a049f67b937c1ea9cf128aba945c4ca224b2b40226d2988b) · [HTTP 验收](tasks.md#implementation-task-d48adbd9e6c4a4c9920298e035a08bc2e85ff4234c40ab25363c5fd5c8652aa3)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -24492,7 +28282,7 @@
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
 - **业务前置** `equipment-procurement.cash-purchase#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-4643a46ca1471a8185eb2326e53559f98552da7b012780230af5f8351470017a) · [前端对接](tasks.md#implementation-task-641b9618172acc0e66071b33ccfc629c2e4cff7ef40eb99bf857dd0865bad866) · [HTTP 验收](tasks.md#implementation-task-a4e70273a54f94f489fc10fce6bb6faff8c99a644230f8c6d52dac0b6a39bd12)
+- **关联任务** [服务端](tasks.md#implementation-task-758fe684c3a40ba6038ca094466b0aee826fd7d3bcb73f8904fa67e581019867) · [前端对接](tasks.md#implementation-task-31ec3633e6019d67a049f67b937c1ea9cf128aba945c4ca224b2b40226d2988b) · [HTTP 验收](tasks.md#implementation-task-d48adbd9e6c4a4c9920298e035a08bc2e85ff4234c40ab25363c5fd5c8652aa3)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -24555,12 +28345,203 @@
 - **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.accepted`
 - **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T17:00:00+08:00"` · `$["id"]` = `"story-65-71-75-69-70-6d-65-6e-74-2d-70-72-6f-63-75-72-65-6d-65-6e-74-2e-63-61-73-68-2d-70-75-72-63-68-61-73-65-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-03T10:00:00+08:00"`
 
+<a id="cap-write-route-request-36365bb7-e974-4460-8-5fed288442cf2d0ee8d01fb0cc564285d02777278ac584e8a2b173b6f380e3e6--interaction-acab4179f564ac3828d26238f69309433b322fafd154e1dd5745d3ffc587acf2"></a>
+
+### 远山制造向供应商发出《设备采购请求》。
+
+- **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **关联任务** [服务端](tasks.md#implementation-task-758fe684c3a40ba6038ca094466b0aee826fd7d3bcb73f8904fa67e581019867) · [前端对接](tasks.md#implementation-task-31ec3633e6019d67a049f67b937c1ea9cf128aba945c4ca224b2b40226d2988b) · [HTTP 验收](tasks.md#implementation-task-d48adbd9e6c4a4c9920298e035a08bc2e85ff4234c40ab25363c5fd5c8652aa3)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `36365bb7-e974-4460-89f2-efbc1ae095f3` · `36365bb7-e974-4460-89f2-efbc1ae095f3.id` · `36365bb7-e974-4460-89f2-efbc1ae095f3.started_at` · `36365bb7-e974-4460-89f2-efbc1ae095f3.expired_at`
+
+<a id="cap-write-route-request-36365bb7-e974-4460-8-5fed288442cf2d0ee8d01fb0cc564285d02777278ac584e8a2b173b6f380e3e6--interaction-acab4179f564ac3828d26238f69309433b322fafd154e1dd5745d3ffc587acf2--d6c56f0c2bb16131dc30e2e8d804dd1816a2a060410ac0e7a3e43eef753e0f91"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll/production/materials/device#order`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `requestEquipmentPurchaseRequest` · `POST /equipment-agreements/{contractId}/equipment-purchase-requests`
+- **入口资格** 从 `payment/sale/payroll/production/materials/device#sign` 提供的当前关系 `ev:request-equipment-purchase-request` 进入
+- **场景前置** `payment/sale/payroll/production/materials/device#sign`
+- **资源绑定** `contractId` 来自 `capture_55_0`
+- **请求示例** `expired_at` = `"2026-06-05T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-acceptance`
+- **详情读取** `GET /equipment-purchase-requests/{equipmentPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.accepted`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-03T10:00:00+08:00"`
+
+<a id="cap-write-route-request-36365bb7-e974-4460-8-5fed288442cf2d0ee8d01fb0cc564285d02777278ac584e8a2b173b6f380e3e6--interaction-acab4179f564ac3828d26238f69309433b322fafd154e1dd5745d3ffc587acf2--5733ea8b05e7e9e3e2e95308b36571928f4197ba962ab4681abc6370c1615b78"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/production/materials/device#order`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `requestEquipmentPurchaseRequest` · `POST /equipment-agreements/{contractId}/equipment-purchase-requests`
+- **入口资格** 从 `payment/sale/production/materials/device#sign` 提供的当前关系 `ev:request-equipment-purchase-request` 进入
+- **场景前置** `payment/sale/production/materials/device#sign`
+- **资源绑定** `contractId` 来自 `capture_64_0`
+- **请求示例** `expired_at` = `"2026-06-05T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-acceptance`
+- **详情读取** `GET /equipment-purchase-requests/{equipmentPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.accepted`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-03T10:00:00+08:00"`
+
+<a id="cap-write-route-request-36365bb7-e974-4460-8-5fed288442cf2d0ee8d01fb0cc564285d02777278ac584e8a2b173b6f380e3e6--interaction-acab4179f564ac3828d26238f69309433b322fafd154e1dd5745d3ffc587acf2--612097d8bf245e633e776c33ca155f049a847368f89d7c68e166abfc0c29a246"></a>
+
+#### `financial-accounting.handoff` / `payment/device#order`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `requestEquipmentPurchaseRequest` · `POST /equipment-agreements/{contractId}/equipment-purchase-requests`
+- **入口资格** 从 `payment/device#sign` 提供的当前关系 `ev:request-equipment-purchase-request` 进入
+- **场景前置** `payment/device#sign`
+- **资源绑定** `contractId` 来自 `capture_73_0`
+- **请求示例** `expired_at` = `"2026-06-05T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-acceptance`
+- **详情读取** `GET /equipment-purchase-requests/{equipmentPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.accepted`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-03T10:00:00+08:00"`
+
+<a id="cap-write-route-request-36365bb7-e974-4460-8-5fed288442cf2d0ee8d01fb0cc564285d02777278ac584e8a2b173b6f380e3e6--interaction-acab4179f564ac3828d26238f69309433b322fafd154e1dd5745d3ffc587acf2--eba4c545dc7f7a0b9c61d73b36f91097c01a479f2a22e80c1de1f7a469744229"></a>
+
+#### `financial-accounting.handoff` / `payment/materials/device#order`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `requestEquipmentPurchaseRequest` · `POST /equipment-agreements/{contractId}/equipment-purchase-requests`
+- **入口资格** 从 `payment/materials/device#sign` 提供的当前关系 `ev:request-equipment-purchase-request` 进入
+- **场景前置** `payment/materials/device#sign`
+- **资源绑定** `contractId` 来自 `capture_82_0`
+- **请求示例** `expired_at` = `"2026-06-05T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-acceptance`
+- **详情读取** `GET /equipment-purchase-requests/{equipmentPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.accepted`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-03T10:00:00+08:00"`
+
+<a id="cap-write-route-request-36365bb7-e974-4460-8-5fed288442cf2d0ee8d01fb0cc564285d02777278ac584e8a2b173b6f380e3e6--interaction-acab4179f564ac3828d26238f69309433b322fafd154e1dd5745d3ffc587acf2--1140b68d382b79ee34f3e67d05facb205ad2286986febc5ef98fd17c1ab6fe59"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll/production/materials/device#order`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `requestEquipmentPurchaseRequest` · `POST /equipment-agreements/{contractId}/equipment-purchase-requests`
+- **入口资格** 从 `payment/payroll/production/materials/device#sign` 提供的当前关系 `ev:request-equipment-purchase-request` 进入
+- **场景前置** `payment/payroll/production/materials/device#sign`
+- **资源绑定** `contractId` 来自 `capture_91_0`
+- **请求示例** `expired_at` = `"2026-06-05T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-acceptance`
+- **详情读取** `GET /equipment-purchase-requests/{equipmentPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.accepted`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-03T10:00:00+08:00"`
+
+<a id="cap-write-route-request-36365bb7-e974-4460-8-5fed288442cf2d0ee8d01fb0cc564285d02777278ac584e8a2b173b6f380e3e6--interaction-acab4179f564ac3828d26238f69309433b322fafd154e1dd5745d3ffc587acf2--3fc2c9a3bec90f3fdad3783e1abe3a1f63f0020ba8786573f9d86abeedb64a94"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll/production/materials/device#order`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `requestEquipmentPurchaseRequest` · `POST /equipment-agreements/{contractId}/equipment-purchase-requests`
+- **入口资格** 从 `payment/sale/payroll/production/materials/device#sign` 提供的当前关系 `ev:request-equipment-purchase-request` 进入
+- **场景前置** `payment/sale/payroll/production/materials/device#sign`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_55_0`
+- **请求示例** `expired_at` = `"2026-06-05T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-acceptance`
+- **详情读取** `GET /equipment-purchase-requests/{equipmentPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.accepted`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-03T10:00:00+08:00"`
+
+<a id="cap-write-route-request-36365bb7-e974-4460-8-5fed288442cf2d0ee8d01fb0cc564285d02777278ac584e8a2b173b6f380e3e6--interaction-acab4179f564ac3828d26238f69309433b322fafd154e1dd5745d3ffc587acf2--b37d5356fc7718bd3e3b1c047c4556d59a6458875dfe336e045116bf6b1f2ac8"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/production/materials/device#order`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `requestEquipmentPurchaseRequest` · `POST /equipment-agreements/{contractId}/equipment-purchase-requests`
+- **入口资格** 从 `payment/sale/production/materials/device#sign` 提供的当前关系 `ev:request-equipment-purchase-request` 进入
+- **场景前置** `payment/sale/production/materials/device#sign`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_64_0`
+- **请求示例** `expired_at` = `"2026-06-05T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-acceptance`
+- **详情读取** `GET /equipment-purchase-requests/{equipmentPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.accepted`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-03T10:00:00+08:00"`
+
+<a id="cap-write-route-request-36365bb7-e974-4460-8-5fed288442cf2d0ee8d01fb0cc564285d02777278ac584e8a2b173b6f380e3e6--interaction-acab4179f564ac3828d26238f69309433b322fafd154e1dd5745d3ffc587acf2--de62c9c3f26be5bb36a903613fb6b0f26524a1efb6b0e0aef4f9775f3426b1e3"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/device#order`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `requestEquipmentPurchaseRequest` · `POST /equipment-agreements/{contractId}/equipment-purchase-requests`
+- **入口资格** 从 `payment/device#sign` 提供的当前关系 `ev:request-equipment-purchase-request` 进入
+- **场景前置** `payment/device#sign`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_73_0`
+- **请求示例** `expired_at` = `"2026-06-05T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-acceptance`
+- **详情读取** `GET /equipment-purchase-requests/{equipmentPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.accepted`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-03T10:00:00+08:00"`
+
+<a id="cap-write-route-request-36365bb7-e974-4460-8-5fed288442cf2d0ee8d01fb0cc564285d02777278ac584e8a2b173b6f380e3e6--interaction-acab4179f564ac3828d26238f69309433b322fafd154e1dd5745d3ffc587acf2--3791881868badf236a34d60dfe90ebc9dce12d96c7918bde3e57fb008f96ec40"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/materials/device#order`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `requestEquipmentPurchaseRequest` · `POST /equipment-agreements/{contractId}/equipment-purchase-requests`
+- **入口资格** 从 `payment/materials/device#sign` 提供的当前关系 `ev:request-equipment-purchase-request` 进入
+- **场景前置** `payment/materials/device#sign`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_82_0`
+- **请求示例** `expired_at` = `"2026-06-05T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-acceptance`
+- **详情读取** `GET /equipment-purchase-requests/{equipmentPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.accepted`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-03T10:00:00+08:00"`
+
+<a id="cap-write-route-request-36365bb7-e974-4460-8-5fed288442cf2d0ee8d01fb0cc564285d02777278ac584e8a2b173b6f380e3e6--interaction-acab4179f564ac3828d26238f69309433b322fafd154e1dd5745d3ffc587acf2--65ada7eede81daaa1bd74a970f34ccf9567215fd7564d624207eb4aa79da8d85"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll/production/materials/device#order`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `requestEquipmentPurchaseRequest` · `POST /equipment-agreements/{contractId}/equipment-purchase-requests`
+- **入口资格** 从 `payment/payroll/production/materials/device#sign` 提供的当前关系 `ev:request-equipment-purchase-request` 进入
+- **场景前置** `payment/payroll/production/materials/device#sign`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_91_0`
+- **请求示例** `expired_at` = `"2026-06-05T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-acceptance`
+- **详情读取** `GET /equipment-purchase-requests/{equipmentPurchaseRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.accepted`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-6f-72-64-65-72"` · `$["started_at"]` = `"2026-06-03T10:00:00+08:00"`
+
 <a id="cap-write-route-request-36365bb7-e974-4460-8-5fed288442cf2d0ee8d01fb0cc564285d02777278ac584e8a2b173b6f380e3e6--interaction-b09c1e2fea8707bda9bf71c267a4ba4f6270ee2542cd41fd06f694972a3de963"></a>
 
 ### 远山制造向供应商发出《设备采购请求》。
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
-- **关联任务** [服务端](tasks.md#implementation-task-4643a46ca1471a8185eb2326e53559f98552da7b012780230af5f8351470017a) · [前端对接](tasks.md#implementation-task-641b9618172acc0e66071b33ccfc629c2e4cff7ef40eb99bf857dd0865bad866) · [HTTP 验收](tasks.md#implementation-task-a4e70273a54f94f489fc10fce6bb6faff8c99a644230f8c6d52dac0b6a39bd12)
+- **关联任务** [服务端](tasks.md#implementation-task-758fe684c3a40ba6038ca094466b0aee826fd7d3bcb73f8904fa67e581019867) · [前端对接](tasks.md#implementation-task-31ec3633e6019d67a049f67b937c1ea9cf128aba945c4ca224b2b40226d2988b) · [HTTP 验收](tasks.md#implementation-task-d48adbd9e6c4a4c9920298e035a08bc2e85ff4234c40ab25363c5fd5c8652aa3)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -25148,7 +29129,7 @@
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
 - **业务前置** `payroll/production/materials/device#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-4643a46ca1471a8185eb2326e53559f98552da7b012780230af5f8351470017a) · [前端对接](tasks.md#implementation-task-641b9618172acc0e66071b33ccfc629c2e4cff7ef40eb99bf857dd0865bad866) · [HTTP 验收](tasks.md#implementation-task-a4e70273a54f94f489fc10fce6bb6faff8c99a644230f8c6d52dac0b6a39bd12)
+- **关联任务** [服务端](tasks.md#implementation-task-758fe684c3a40ba6038ca094466b0aee826fd7d3bcb73f8904fa67e581019867) · [前端对接](tasks.md#implementation-task-31ec3633e6019d67a049f67b937c1ea9cf128aba945c4ca224b2b40226d2988b) · [HTTP 验收](tasks.md#implementation-task-d48adbd9e6c4a4c9920298e035a08bc2e85ff4234c40ab25363c5fd5c8652aa3)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -25466,7 +29447,7 @@
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
 - **业务前置** `production/materials/device#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-4643a46ca1471a8185eb2326e53559f98552da7b012780230af5f8351470017a) · [前端对接](tasks.md#implementation-task-641b9618172acc0e66071b33ccfc629c2e4cff7ef40eb99bf857dd0865bad866) · [HTTP 验收](tasks.md#implementation-task-a4e70273a54f94f489fc10fce6bb6faff8c99a644230f8c6d52dac0b6a39bd12)
+- **关联任务** [服务端](tasks.md#implementation-task-758fe684c3a40ba6038ca094466b0aee826fd7d3bcb73f8904fa67e581019867) · [前端对接](tasks.md#implementation-task-31ec3633e6019d67a049f67b937c1ea9cf128aba945c4ca224b2b40226d2988b) · [HTTP 验收](tasks.md#implementation-task-d48adbd9e6c4a4c9920298e035a08bc2e85ff4234c40ab25363c5fd5c8652aa3)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -25891,13 +29872,43 @@
 
 ## [发起整批设备交付请求，开启一个有截止时间的履约窗口](slices/cap-write-route-request-571e4161-6c21-488e-b-9c4dcb9da2b1c03e66e394c32caeac6c82d8def6669deb5abf80d66ef1cddb1f.json)
 
+<a id="cap-write-route-request-571e4161-6c21-488e-b-9c4dcb9da2b1c03e66e394c32caeac6c82d8def6669deb5abf80d66ef1cddb1f--interaction-06ecc10d88473cc0bf40f50217a9f1a019495f14deb56ca5c66f21a81bd7d42f"></a>
+
+### 客户按销售协议请求交付整批设备。
+
+- **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
+- **业务前置** `payment/sale#sign` · `payment/sale#request-delivery#discover`
+- **关联任务** [服务端](tasks.md#implementation-task-c63e8c1739cd49828e337d97208819dd0072d04ef3a1aef6a10c7672d5fe6beb) · [前端对接](tasks.md#implementation-task-9e5dca1475a382c5a76e955569a4e3dd1db539a1af1d25e01a103b408d3146a1) · [HTTP 验收](tasks.md#implementation-task-dd9da75f03842fe14d7e45d74f1e379d37ed8efc7053bc7d884144b2a55ccca0)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `571e4161-6c21-488e-b247-e3d8e7bdacdf` · `571e4161-6c21-488e-b247-e3d8e7bdacdf.id` · `571e4161-6c21-488e-b247-e3d8e7bdacdf.started_at` · `571e4161-6c21-488e-b247-e3d8e7bdacdf.expired_at`
+
+<a id="cap-write-route-request-571e4161-6c21-488e-b-9c4dcb9da2b1c03e66e394c32caeac6c82d8def6669deb5abf80d66ef1cddb1f--interaction-06ecc10d88473cc0bf40f50217a9f1a019495f14deb56ca5c66f21a81bd7d42f--a4ff0cc4003696889a08437be3e611d52805b6cba9034ab8628e68804f6000a8"></a>
+
+#### `financial-accounting` / `payment/sale#request-delivery`
+
+- **执行角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
+- **入口操作** `requestEquipmentSalesDeliveryRequest` · `POST /equipment-sales-termses/{contractId}/equipment-sales-delivery-request`
+- **入口资格** 从 `payment/sale#request-delivery#discover` 提供的当前关系 `ev:request-equipment-sales-delivery-request` 进入
+- **场景前置** `payment/sale#sign` · `payment/sale#request-delivery#discover`
+- **资源绑定** `contractId` 来自 `capture_187_0`
+- **请求示例** `expired_at` = `"2026-06-20T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-sales-delivery`
+- **详情读取** `GET /equipment-sales-delivery-requests/{equipmentSalesDeliveryRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.equipment-sales-delivery-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-20T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-23-72-65-71-75-65-73-74-2d-64-65-6c-69-76-65-72-79"` · `$["started_at"]` = `"2026-06-20T08:30:00+08:00"`
+
 <a id="cap-write-route-request-571e4161-6c21-488e-b-9c4dcb9da2b1c03e66e394c32caeac6c82d8def6669deb5abf80d66ef1cddb1f--interaction-074d4a5f9c84e505822a3695611d6c01d5424b55b6223a147e187115c13a5052"></a>
 
 ### 客户按销售协议请求交付整批设备。
 
 - **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
 - **业务前置** `equipment-sales.accepted-delivery#sign` · `equipment-sales.accepted-delivery#request-delivery#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-03073d7ca3c9521540b60582fd3108a0f9233e681b952b1c86025401f3f7230c) · [前端对接](tasks.md#implementation-task-e8051f6631fd17263c883a4d2526ea11cd56f1ad83ebd51ece9977f050c43f0c) · [HTTP 验收](tasks.md#implementation-task-cddb0c90287a0cf67a7631f7ea31d33a627e5fb06bf4c8753fb91ebf4e3e4876)
+- **关联任务** [服务端](tasks.md#implementation-task-c63e8c1739cd49828e337d97208819dd0072d04ef3a1aef6a10c7672d5fe6beb) · [前端对接](tasks.md#implementation-task-9e5dca1475a382c5a76e955569a4e3dd1db539a1af1d25e01a103b408d3146a1) · [HTTP 验收](tasks.md#implementation-task-dd9da75f03842fe14d7e45d74f1e379d37ed8efc7053bc7d884144b2a55ccca0)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -25931,7 +29942,7 @@
 
 - **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
 - **业务前置** `equipment-sales.accepted-delivery#sign` · `equipment-sales.accepted-delivery#request-delivery#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-03073d7ca3c9521540b60582fd3108a0f9233e681b952b1c86025401f3f7230c) · [前端对接](tasks.md#implementation-task-e8051f6631fd17263c883a4d2526ea11cd56f1ad83ebd51ece9977f050c43f0c) · [HTTP 验收](tasks.md#implementation-task-cddb0c90287a0cf67a7631f7ea31d33a627e5fb06bf4c8753fb91ebf4e3e4876)
+- **关联任务** [服务端](tasks.md#implementation-task-c63e8c1739cd49828e337d97208819dd0072d04ef3a1aef6a10c7672d5fe6beb) · [前端对接](tasks.md#implementation-task-9e5dca1475a382c5a76e955569a4e3dd1db539a1af1d25e01a103b408d3146a1) · [HTTP 验收](tasks.md#implementation-task-dd9da75f03842fe14d7e45d74f1e379d37ed8efc7053bc7d884144b2a55ccca0)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -25991,13 +30002,61 @@
 - **状态变化** `open` → `completed` · `on_emit` · `rule.equipment-sales-delivery-request-completed`
 - **可读取的响应事实** `$["expired_at"]` = `"2026-06-20T17:00:00+08:00"` · `$["id"]` = `"story-65-71-75-69-70-6d-65-6e-74-2d-73-61-6c-65-73-2e-61-63-63-65-70-74-65-64-2d-64-65-6c-69-76-65-72-79-23-72-65-71-75-65-73-74-2d-64-65-6c-69-76-65-72-79"` · `$["started_at"]` = `"2026-06-20T08:30:00+08:00"`
 
+<a id="cap-write-route-request-571e4161-6c21-488e-b-9c4dcb9da2b1c03e66e394c32caeac6c82d8def6669deb5abf80d66ef1cddb1f--interaction-e16d9fb85b8e6105b36659079b84536730f330a954ffcea4c7bc9d54f3525883"></a>
+
+### 客户按销售协议请求交付整批设备。
+
+- **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
+- **业务前置** `payment/sale#sign` · `payment/sale#request-delivery#discover`
+- **关联任务** [服务端](tasks.md#implementation-task-c63e8c1739cd49828e337d97208819dd0072d04ef3a1aef6a10c7672d5fe6beb) · [前端对接](tasks.md#implementation-task-9e5dca1475a382c5a76e955569a4e3dd1db539a1af1d25e01a103b408d3146a1) · [HTTP 验收](tasks.md#implementation-task-dd9da75f03842fe14d7e45d74f1e379d37ed8efc7053bc7d884144b2a55ccca0)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `571e4161-6c21-488e-b247-e3d8e7bdacdf` · `571e4161-6c21-488e-b247-e3d8e7bdacdf.id` · `571e4161-6c21-488e-b247-e3d8e7bdacdf.started_at` · `571e4161-6c21-488e-b247-e3d8e7bdacdf.expired_at`
+
+<a id="cap-write-route-request-571e4161-6c21-488e-b-9c4dcb9da2b1c03e66e394c32caeac6c82d8def6669deb5abf80d66ef1cddb1f--interaction-e16d9fb85b8e6105b36659079b84536730f330a954ffcea4c7bc9d54f3525883--a24241189a9e42c43c97dd1244abcdc95914c2186c7b2226272643f0961119df"></a>
+
+#### `financial-accounting.handoff` / `payment/sale#request-delivery`
+
+- **执行角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
+- **入口操作** `requestEquipmentSalesDeliveryRequest` · `POST /equipment-sales-termses/{contractId}/equipment-sales-delivery-request`
+- **入口资格** 从 `payment/sale#request-delivery#discover` 提供的当前关系 `ev:request-equipment-sales-delivery-request` 进入
+- **场景前置** `payment/sale#sign` · `payment/sale#request-delivery#discover`
+- **资源绑定** `contractId` 来自 `capture_187_0`
+- **请求示例** `expired_at` = `"2026-06-20T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-sales-delivery`
+- **详情读取** `GET /equipment-sales-delivery-requests/{equipmentSalesDeliveryRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.equipment-sales-delivery-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-20T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-23-72-65-71-75-65-73-74-2d-64-65-6c-69-76-65-72-79"` · `$["started_at"]` = `"2026-06-20T08:30:00+08:00"`
+
+<a id="cap-write-route-request-571e4161-6c21-488e-b-9c4dcb9da2b1c03e66e394c32caeac6c82d8def6669deb5abf80d66ef1cddb1f--interaction-e16d9fb85b8e6105b36659079b84536730f330a954ffcea4c7bc9d54f3525883--56f5ceb634d2a9f1c68158dde41a84cd1778237d3e862342aea43818637212d5"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale#request-delivery`
+
+- **执行角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
+- **入口操作** `requestEquipmentSalesDeliveryRequest` · `POST /equipment-sales-termses/{contractId}/equipment-sales-delivery-request`
+- **入口资格** 从 `payment/sale#request-delivery#discover` 提供的当前关系 `ev:request-equipment-sales-delivery-request` 进入
+- **场景前置** `payment/sale#sign` · `payment/sale#request-delivery#discover`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_187_0`
+- **请求示例** `expired_at` = `"2026-06-20T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-sales-delivery`
+- **详情读取** `GET /equipment-sales-delivery-requests/{equipmentSalesDeliveryRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.equipment-sales-delivery-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-20T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-23-72-65-71-75-65-73-74-2d-64-65-6c-69-76-65-72-79"` · `$["started_at"]` = `"2026-06-20T08:30:00+08:00"`
+
 <a id="cap-write-route-request-571e4161-6c21-488e-b-9c4dcb9da2b1c03e66e394c32caeac6c82d8def6669deb5abf80d66ef1cddb1f--interaction-e787865b5f1da6ae0429f4390753599a4cf2f29bd00fc1cd1f6f947ac50bd242"></a>
 
 ### 客户按销售协议请求交付整批设备。
 
 - **角色** `5100af53-f0fd-4854-8d43-2374fc8b6906`
 - **业务前置** `sale#sign` · `sale#request-delivery#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-03073d7ca3c9521540b60582fd3108a0f9233e681b952b1c86025401f3f7230c) · [前端对接](tasks.md#implementation-task-e8051f6631fd17263c883a4d2526ea11cd56f1ad83ebd51ece9977f050c43f0c) · [HTTP 验收](tasks.md#implementation-task-cddb0c90287a0cf67a7631f7ea31d33a627e5fb06bf4c8753fb91ebf4e3e4876)
+- **关联任务** [服务端](tasks.md#implementation-task-c63e8c1739cd49828e337d97208819dd0072d04ef3a1aef6a10c7672d5fe6beb) · [前端对接](tasks.md#implementation-task-9e5dca1475a382c5a76e955569a4e3dd1db539a1af1d25e01a103b408d3146a1) · [HTTP 验收](tasks.md#implementation-task-dd9da75f03842fe14d7e45d74f1e379d37ed8efc7053bc7d884144b2a55ccca0)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -26295,13 +30354,43 @@
 
 ## [发起客户验收请求，开启一个有截止时间的履约窗口](slices/cap-write-route-request-5bc32b62-298d-42d7-8-080c193ae4052a520b21ecd438694e689ea8d46ecd070ddc32f63457a6ad7360.json)
 
+<a id="cap-write-route-request-5bc32b62-298d-42d7-8-080c193ae4052a520b21ecd438694e689ea8d46ecd070ddc32f63457a6ad7360--interaction-13a342ed2a54d82ea56c96338b6e9d9dc862b7ce153d8f069aa9d1b0ad4a443e"></a>
+
+### 远山制造凭《整批设备交付确认》请客户验收。
+
+- **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
+- **业务前置** `payment/sale#sign` · `payment/sale#deliver`
+- **关联任务** [服务端](tasks.md#implementation-task-e3b7ec2acd565369f6796a810464ade4a1f0794361b1949a38218705b83b2436) · [前端对接](tasks.md#implementation-task-9035fee3c7abda6986ef494c169214015a0fea42288ceef99f0c7437b3ceb122) · [HTTP 验收](tasks.md#implementation-task-e00f73dc4e5a8e14c65ea723205f9e4c72eaa46073e6c1318951848ad862c320)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c` · `5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c.id` · `5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c.started_at` · `5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c.expired_at`
+
+<a id="cap-write-route-request-5bc32b62-298d-42d7-8-080c193ae4052a520b21ecd438694e689ea8d46ecd070ddc32f63457a6ad7360--interaction-13a342ed2a54d82ea56c96338b6e9d9dc862b7ce153d8f069aa9d1b0ad4a443e--59ed183970272a359e618b9e8317545ba37811134809ee41945f9d0ad68ffafb"></a>
+
+#### `financial-accounting` / `payment/sale#request-acceptance`
+
+- **执行角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
+- **入口操作** `requestEquipmentSalesAcceptanceRequest` · `POST /equipment-sales-termses/{contractId}/equipment-sales-acceptance-request`
+- **入口资格** 从 `payment/sale#sign` 提供的当前关系 `ev:request-equipment-sales-acceptance-request` 进入
+- **场景前置** `payment/sale#sign` · `payment/sale#deliver`
+- **资源绑定** `contractId` 来自 `capture_187_0`
+- **请求示例** `expired_at` = `"2026-06-20T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-sales-acceptance`
+- **详情读取** `GET /equipment-sales-acceptance-requests/{equipmentSalesAcceptanceRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-sales.acceptance-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-20T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-23-72-65-71-75-65-73-74-2d-61-63-63-65-70-74-61-6e-63-65"` · `$["started_at"]` = `"2026-06-20T09:15:00+08:00"`
+
 <a id="cap-write-route-request-5bc32b62-298d-42d7-8-080c193ae4052a520b21ecd438694e689ea8d46ecd070ddc32f63457a6ad7360--interaction-2f2bb2c6933ea9acb0c2f9e7354aed66dd11dbd523f21d9256d49d889726558a"></a>
 
 ### 远山制造凭《整批设备交付确认》请客户验收。
 
 - **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
 - **业务前置** `equipment-sales.accepted-delivery#sign` · `equipment-sales.accepted-delivery#deliver`
-- **关联任务** [服务端](tasks.md#implementation-task-b656128e70cf8402d2008f9afe4669faf35e406dcf94dd52da4f81a3c414cc92) · [前端对接](tasks.md#implementation-task-b7c4332c10febbc1f4e849732e62fb63653fce25c2b3fdf24f22fed0f96da777) · [HTTP 验收](tasks.md#implementation-task-6de50c7fd1fe54e2a1fb117162662449cb5f9fd8d71cc3695020ce63436af040)
+- **关联任务** [服务端](tasks.md#implementation-task-e3b7ec2acd565369f6796a810464ade4a1f0794361b1949a38218705b83b2436) · [前端对接](tasks.md#implementation-task-9035fee3c7abda6986ef494c169214015a0fea42288ceef99f0c7437b3ceb122) · [HTTP 验收](tasks.md#implementation-task-e00f73dc4e5a8e14c65ea723205f9e4c72eaa46073e6c1318951848ad862c320)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -26335,7 +30424,7 @@
 
 - **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
 - **业务前置** `sale#sign` · `sale#deliver`
-- **关联任务** [服务端](tasks.md#implementation-task-b656128e70cf8402d2008f9afe4669faf35e406dcf94dd52da4f81a3c414cc92) · [前端对接](tasks.md#implementation-task-b7c4332c10febbc1f4e849732e62fb63653fce25c2b3fdf24f22fed0f96da777) · [HTTP 验收](tasks.md#implementation-task-6de50c7fd1fe54e2a1fb117162662449cb5f9fd8d71cc3695020ce63436af040)
+- **关联任务** [服务端](tasks.md#implementation-task-e3b7ec2acd565369f6796a810464ade4a1f0794361b1949a38218705b83b2436) · [前端对接](tasks.md#implementation-task-9035fee3c7abda6986ef494c169214015a0fea42288ceef99f0c7437b3ceb122) · [HTTP 验收](tasks.md#implementation-task-e00f73dc4e5a8e14c65ea723205f9e4c72eaa46073e6c1318951848ad862c320)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -26629,13 +30718,61 @@
 - **状态变化** `open` → `completed` · `on_emit` · `equipment-sales.acceptance-completed`
 - **可读取的响应事实** `$["expired_at"]` = `"2026-06-20T17:00:00+08:00"` · `$["id"]` = `"story-73-61-6c-65-23-72-65-71-75-65-73-74-2d-61-63-63-65-70-74-61-6e-63-65"` · `$["started_at"]` = `"2026-06-20T09:15:00+08:00"`
 
+<a id="cap-write-route-request-5bc32b62-298d-42d7-8-080c193ae4052a520b21ecd438694e689ea8d46ecd070ddc32f63457a6ad7360--interaction-acc7fa89d4512bb422c6e3f1edb5f5d44450939b04165eecf6b3e749c4a59391"></a>
+
+### 远山制造凭《整批设备交付确认》请客户验收。
+
+- **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
+- **业务前置** `payment/sale#sign` · `payment/sale#deliver`
+- **关联任务** [服务端](tasks.md#implementation-task-e3b7ec2acd565369f6796a810464ade4a1f0794361b1949a38218705b83b2436) · [前端对接](tasks.md#implementation-task-9035fee3c7abda6986ef494c169214015a0fea42288ceef99f0c7437b3ceb122) · [HTTP 验收](tasks.md#implementation-task-e00f73dc4e5a8e14c65ea723205f9e4c72eaa46073e6c1318951848ad862c320)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c` · `5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c.id` · `5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c.started_at` · `5bc32b62-298d-42d7-8e2b-d0a20ff7bb0c.expired_at`
+
+<a id="cap-write-route-request-5bc32b62-298d-42d7-8-080c193ae4052a520b21ecd438694e689ea8d46ecd070ddc32f63457a6ad7360--interaction-acc7fa89d4512bb422c6e3f1edb5f5d44450939b04165eecf6b3e749c4a59391--5c2c50112faa418e512653012a08dc4a58265bf3071026f275e67ac988c45629"></a>
+
+#### `financial-accounting.handoff` / `payment/sale#request-acceptance`
+
+- **执行角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
+- **入口操作** `requestEquipmentSalesAcceptanceRequest` · `POST /equipment-sales-termses/{contractId}/equipment-sales-acceptance-request`
+- **入口资格** 从 `payment/sale#sign` 提供的当前关系 `ev:request-equipment-sales-acceptance-request` 进入
+- **场景前置** `payment/sale#sign` · `payment/sale#deliver`
+- **资源绑定** `contractId` 来自 `capture_187_0`
+- **请求示例** `expired_at` = `"2026-06-20T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-sales-acceptance`
+- **详情读取** `GET /equipment-sales-acceptance-requests/{equipmentSalesAcceptanceRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-sales.acceptance-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-20T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-23-72-65-71-75-65-73-74-2d-61-63-63-65-70-74-61-6e-63-65"` · `$["started_at"]` = `"2026-06-20T09:15:00+08:00"`
+
+<a id="cap-write-route-request-5bc32b62-298d-42d7-8-080c193ae4052a520b21ecd438694e689ea8d46ecd070ddc32f63457a6ad7360--interaction-acc7fa89d4512bb422c6e3f1edb5f5d44450939b04165eecf6b3e749c4a59391--0422f4dcff767e0bccf8e52d2a744f7d31b8e54f22be3e76cca11318d8df64a0"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale#request-acceptance`
+
+- **执行角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
+- **入口操作** `requestEquipmentSalesAcceptanceRequest` · `POST /equipment-sales-termses/{contractId}/equipment-sales-acceptance-request`
+- **入口资格** 从 `payment/sale#sign` 提供的当前关系 `ev:request-equipment-sales-acceptance-request` 进入
+- **场景前置** `payment/sale#sign` · `payment/sale#deliver`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_187_0`
+- **请求示例** `expired_at` = `"2026-06-20T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-sales-acceptance`
+- **详情读取** `GET /equipment-sales-acceptance-requests/{equipmentSalesAcceptanceRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-sales.acceptance-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-20T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-23-72-65-71-75-65-73-74-2d-61-63-63-65-70-74-61-6e-63-65"` · `$["started_at"]` = `"2026-06-20T09:15:00+08:00"`
+
 <a id="cap-write-route-request-5bc32b62-298d-42d7-8-080c193ae4052a520b21ecd438694e689ea8d46ecd070ddc32f63457a6ad7360--interaction-ca075f6378afa57d2f44ec06fef25aa892cf0b8ad2b149d88113fa6109c4718f"></a>
 
 ### 远山制造凭《整批设备交付确认》请客户验收。
 
 - **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
 - **业务前置** `equipment-sales.accepted-delivery#sign` · `equipment-sales.accepted-delivery#deliver`
-- **关联任务** [服务端](tasks.md#implementation-task-b656128e70cf8402d2008f9afe4669faf35e406dcf94dd52da4f81a3c414cc92) · [前端对接](tasks.md#implementation-task-b7c4332c10febbc1f4e849732e62fb63653fce25c2b3fdf24f22fed0f96da777) · [HTTP 验收](tasks.md#implementation-task-6de50c7fd1fe54e2a1fb117162662449cb5f9fd8d71cc3695020ce63436af040)
+- **关联任务** [服务端](tasks.md#implementation-task-e3b7ec2acd565369f6796a810464ade4a1f0794361b1949a38218705b83b2436) · [前端对接](tasks.md#implementation-task-9035fee3c7abda6986ef494c169214015a0fea42288ceef99f0c7437b3ceb122) · [HTTP 验收](tasks.md#implementation-task-e00f73dc4e5a8e14c65ea723205f9e4c72eaa46073e6c1318951848ad862c320)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -26705,7 +30842,7 @@
 
 - **角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
 - **业务前置** `production/materials/device#sign` · `production/materials/device#accept`
-- **关联任务** [服务端](tasks.md#implementation-task-ff5ca25349d4d493e68283937b37a97635a24c6200039acee0fb1929d346f78e) · [前端对接](tasks.md#implementation-task-df98eee9eed22fef8f537241be85a71b827a31a3ec3c0dd8b894dc4bad5a83fa) · [HTTP 验收](tasks.md#implementation-task-7147d0d9c498cd7c3fd9ac06d6041073f026177b140a99814b50cdc167ff0b98)
+- **关联任务** [服务端](tasks.md#implementation-task-39c92cd35c0e6ca90d740bf9aa4df058b21e5cd932be9321311b392dd16f5346) · [前端对接](tasks.md#implementation-task-34cfaba722e36409e7fee801014f9136ffba2f8f73fbefacdc89015491c5005c) · [HTTP 验收](tasks.md#implementation-task-e5be4604d62185e7d5be5921ee874172b3a071db5ea0fb0ddabf073ecdfe942c)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -26766,13 +30903,115 @@
 - **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.paid`
 - **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["id"]` = `"story-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-72-65-71-75-65-73-74-2d-70-61-79-6d-65-6e-74"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-05T10:05:00+08:00"`
 
+<a id="cap-write-route-request-63ba4fcf-fe7b-4398-a-aac2b22835eeeed146cb48de44f6de697b8951bed789057f21a9196bb40212d2--interaction-1986afea51932b6c5cd9b313fe39d30a075f906dd525bc66fa1dd207b7c61f66"></a>
+
+### 供应商凭《设备验收确认》向远山制造请款。
+
+- **角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **关联任务** [服务端](tasks.md#implementation-task-39c92cd35c0e6ca90d740bf9aa4df058b21e5cd932be9321311b392dd16f5346) · [前端对接](tasks.md#implementation-task-34cfaba722e36409e7fee801014f9136ffba2f8f73fbefacdc89015491c5005c) · [HTTP 验收](tasks.md#implementation-task-e5be4604d62185e7d5be5921ee874172b3a071db5ea0fb0ddabf073ecdfe942c)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **输入责任** `payable_fen` · `service` · `int` · 禁填 · service-value
+- **成功结果** `63ba4fcf-fe7b-4398-a299-f3440eade48f` · `63ba4fcf-fe7b-4398-a299-f3440eade48f.id` · `63ba4fcf-fe7b-4398-a299-f3440eade48f.payable_fen` · `63ba4fcf-fe7b-4398-a299-f3440eade48f.started_at` · `63ba4fcf-fe7b-4398-a299-f3440eade48f.expired_at`
+
+<a id="cap-write-route-request-63ba4fcf-fe7b-4398-a-aac2b22835eeeed146cb48de44f6de697b8951bed789057f21a9196bb40212d2--interaction-1986afea51932b6c5cd9b313fe39d30a075f906dd525bc66fa1dd207b7c61f66--b6015c1e32ea46b8fbadbfe89d3e771801cc24781df452010f4166cbd32d259b"></a>
+
+#### `financial-accounting` / `payment/sale/payroll/production/materials/device#request-payment`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `requestEquipmentPaymentRequest` · `POST /equipment-agreements/{contractId}/equipment-payment-requests`
+- **入口资格** 从 `payment/sale/payroll/production/materials/device#accept` 提供的当前关系 `ev:request-equipment-payment-request` 进入
+- **场景前置** `payment/sale/payroll/production/materials/device#sign` · `payment/sale/payroll/production/materials/device#accept`
+- **资源绑定** `contractId` 来自 `capture_55_0`
+- **请求示例** `expired_at` = `"2026-06-05T10:05:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-payment`
+- **详情读取** `GET /equipment-payment-requests/{equipmentPaymentRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-72-65-71-75-65-73-74-2d-70-61-79-6d-65-6e-74"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-05T10:05:00+08:00"`
+
+<a id="cap-write-route-request-63ba4fcf-fe7b-4398-a-aac2b22835eeeed146cb48de44f6de697b8951bed789057f21a9196bb40212d2--interaction-1986afea51932b6c5cd9b313fe39d30a075f906dd525bc66fa1dd207b7c61f66--7b1f8342e6b7016edc306d612c442bc990bc7511fe3fd8fc05840067e195551a"></a>
+
+#### `financial-accounting` / `payment/sale/production/materials/device#request-payment`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `requestEquipmentPaymentRequest` · `POST /equipment-agreements/{contractId}/equipment-payment-requests`
+- **入口资格** 从 `payment/sale/production/materials/device#accept` 提供的当前关系 `ev:request-equipment-payment-request` 进入
+- **场景前置** `payment/sale/production/materials/device#sign` · `payment/sale/production/materials/device#accept`
+- **资源绑定** `contractId` 来自 `capture_64_0`
+- **请求示例** `expired_at` = `"2026-06-05T10:05:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-payment`
+- **详情读取** `GET /equipment-payment-requests/{equipmentPaymentRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-72-65-71-75-65-73-74-2d-70-61-79-6d-65-6e-74"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-05T10:05:00+08:00"`
+
+<a id="cap-write-route-request-63ba4fcf-fe7b-4398-a-aac2b22835eeeed146cb48de44f6de697b8951bed789057f21a9196bb40212d2--interaction-1986afea51932b6c5cd9b313fe39d30a075f906dd525bc66fa1dd207b7c61f66--02de9bc7a191d4ebc8c51d9df8203651925ad60ec1e8f7a5ace3aa3bb4549a72"></a>
+
+#### `financial-accounting` / `payment/device#request-payment`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `requestEquipmentPaymentRequest` · `POST /equipment-agreements/{contractId}/equipment-payment-requests`
+- **入口资格** 从 `payment/device#accept` 提供的当前关系 `ev:request-equipment-payment-request` 进入
+- **场景前置** `payment/device#sign` · `payment/device#accept`
+- **资源绑定** `contractId` 来自 `capture_73_0`
+- **请求示例** `expired_at` = `"2026-06-05T10:05:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-payment`
+- **详情读取** `GET /equipment-payment-requests/{equipmentPaymentRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-23-72-65-71-75-65-73-74-2d-70-61-79-6d-65-6e-74"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-05T10:05:00+08:00"`
+
+<a id="cap-write-route-request-63ba4fcf-fe7b-4398-a-aac2b22835eeeed146cb48de44f6de697b8951bed789057f21a9196bb40212d2--interaction-1986afea51932b6c5cd9b313fe39d30a075f906dd525bc66fa1dd207b7c61f66--8ad75e370f43f61b282826b6d59d27d6ae03e095aea2ee2beda533a3b5f245f2"></a>
+
+#### `financial-accounting` / `payment/materials/device#request-payment`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `requestEquipmentPaymentRequest` · `POST /equipment-agreements/{contractId}/equipment-payment-requests`
+- **入口资格** 从 `payment/materials/device#accept` 提供的当前关系 `ev:request-equipment-payment-request` 进入
+- **场景前置** `payment/materials/device#sign` · `payment/materials/device#accept`
+- **资源绑定** `contractId` 来自 `capture_82_0`
+- **请求示例** `expired_at` = `"2026-06-05T10:05:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-payment`
+- **详情读取** `GET /equipment-payment-requests/{equipmentPaymentRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-72-65-71-75-65-73-74-2d-70-61-79-6d-65-6e-74"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-05T10:05:00+08:00"`
+
+<a id="cap-write-route-request-63ba4fcf-fe7b-4398-a-aac2b22835eeeed146cb48de44f6de697b8951bed789057f21a9196bb40212d2--interaction-1986afea51932b6c5cd9b313fe39d30a075f906dd525bc66fa1dd207b7c61f66--d06f9c66a27382c6e7b4b4ae0ecd213f0b5671ab07396d0c384ef8b6cba22561"></a>
+
+#### `financial-accounting` / `payment/payroll/production/materials/device#request-payment`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `requestEquipmentPaymentRequest` · `POST /equipment-agreements/{contractId}/equipment-payment-requests`
+- **入口资格** 从 `payment/payroll/production/materials/device#accept` 提供的当前关系 `ev:request-equipment-payment-request` 进入
+- **场景前置** `payment/payroll/production/materials/device#sign` · `payment/payroll/production/materials/device#accept`
+- **资源绑定** `contractId` 来自 `capture_91_0`
+- **请求示例** `expired_at` = `"2026-06-05T10:05:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-payment`
+- **详情读取** `GET /equipment-payment-requests/{equipmentPaymentRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-72-65-71-75-65-73-74-2d-70-61-79-6d-65-6e-74"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-05T10:05:00+08:00"`
+
 <a id="cap-write-route-request-63ba4fcf-fe7b-4398-a-aac2b22835eeeed146cb48de44f6de697b8951bed789057f21a9196bb40212d2--interaction-2d8e5a1aec28856f39f21dd13aa81acfdf70ae82e9ea5388144ae2b1b3375a7f"></a>
 
 ### 供应商凭《设备验收确认》向远山制造请款。
 
 - **角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
 - **业务前置** `payroll/production/materials/device#sign` · `payroll/production/materials/device#accept`
-- **关联任务** [服务端](tasks.md#implementation-task-ff5ca25349d4d493e68283937b37a97635a24c6200039acee0fb1929d346f78e) · [前端对接](tasks.md#implementation-task-df98eee9eed22fef8f537241be85a71b827a31a3ec3c0dd8b894dc4bad5a83fa) · [HTTP 验收](tasks.md#implementation-task-7147d0d9c498cd7c3fd9ac06d6041073f026177b140a99814b50cdc167ff0b98)
+- **关联任务** [服务端](tasks.md#implementation-task-39c92cd35c0e6ca90d740bf9aa4df058b21e5cd932be9321311b392dd16f5346) · [前端对接](tasks.md#implementation-task-34cfaba722e36409e7fee801014f9136ffba2f8f73fbefacdc89015491c5005c) · [HTTP 验收](tasks.md#implementation-task-e5be4604d62185e7d5be5921ee874172b3a071db5ea0fb0ddabf073ecdfe942c)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -26833,13 +31072,205 @@
 - **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.paid`
 - **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["id"]` = `"story-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-72-65-71-75-65-73-74-2d-70-61-79-6d-65-6e-74"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-05T10:05:00+08:00"`
 
+<a id="cap-write-route-request-63ba4fcf-fe7b-4398-a-aac2b22835eeeed146cb48de44f6de697b8951bed789057f21a9196bb40212d2--interaction-7c71bea1b5ae3e8c3aa149ed632b657997eaf5d81e2cc2770d8b263a8cf9ebaf"></a>
+
+### 供应商凭《设备验收确认》向远山制造请款。
+
+- **角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **关联任务** [服务端](tasks.md#implementation-task-39c92cd35c0e6ca90d740bf9aa4df058b21e5cd932be9321311b392dd16f5346) · [前端对接](tasks.md#implementation-task-34cfaba722e36409e7fee801014f9136ffba2f8f73fbefacdc89015491c5005c) · [HTTP 验收](tasks.md#implementation-task-e5be4604d62185e7d5be5921ee874172b3a071db5ea0fb0ddabf073ecdfe942c)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **输入责任** `payable_fen` · `service` · `int` · 禁填 · service-value
+- **成功结果** `63ba4fcf-fe7b-4398-a299-f3440eade48f` · `63ba4fcf-fe7b-4398-a299-f3440eade48f.id` · `63ba4fcf-fe7b-4398-a299-f3440eade48f.payable_fen` · `63ba4fcf-fe7b-4398-a299-f3440eade48f.started_at` · `63ba4fcf-fe7b-4398-a299-f3440eade48f.expired_at`
+
+<a id="cap-write-route-request-63ba4fcf-fe7b-4398-a-aac2b22835eeeed146cb48de44f6de697b8951bed789057f21a9196bb40212d2--interaction-7c71bea1b5ae3e8c3aa149ed632b657997eaf5d81e2cc2770d8b263a8cf9ebaf--6918df387b74dc6bc9ea296c5c4bf63cbd63c59869d3b25aaca268ea7aff97b0"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll/production/materials/device#request-payment`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `requestEquipmentPaymentRequest` · `POST /equipment-agreements/{contractId}/equipment-payment-requests`
+- **入口资格** 从 `payment/sale/payroll/production/materials/device#accept` 提供的当前关系 `ev:request-equipment-payment-request` 进入
+- **场景前置** `payment/sale/payroll/production/materials/device#sign` · `payment/sale/payroll/production/materials/device#accept`
+- **资源绑定** `contractId` 来自 `capture_55_0`
+- **请求示例** `expired_at` = `"2026-06-05T10:05:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-payment`
+- **详情读取** `GET /equipment-payment-requests/{equipmentPaymentRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-72-65-71-75-65-73-74-2d-70-61-79-6d-65-6e-74"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-05T10:05:00+08:00"`
+
+<a id="cap-write-route-request-63ba4fcf-fe7b-4398-a-aac2b22835eeeed146cb48de44f6de697b8951bed789057f21a9196bb40212d2--interaction-7c71bea1b5ae3e8c3aa149ed632b657997eaf5d81e2cc2770d8b263a8cf9ebaf--7b68d5fe5e11a26338c140a444fee647c4555cbe484a41322fa1ba5d14443020"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/production/materials/device#request-payment`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `requestEquipmentPaymentRequest` · `POST /equipment-agreements/{contractId}/equipment-payment-requests`
+- **入口资格** 从 `payment/sale/production/materials/device#accept` 提供的当前关系 `ev:request-equipment-payment-request` 进入
+- **场景前置** `payment/sale/production/materials/device#sign` · `payment/sale/production/materials/device#accept`
+- **资源绑定** `contractId` 来自 `capture_64_0`
+- **请求示例** `expired_at` = `"2026-06-05T10:05:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-payment`
+- **详情读取** `GET /equipment-payment-requests/{equipmentPaymentRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-72-65-71-75-65-73-74-2d-70-61-79-6d-65-6e-74"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-05T10:05:00+08:00"`
+
+<a id="cap-write-route-request-63ba4fcf-fe7b-4398-a-aac2b22835eeeed146cb48de44f6de697b8951bed789057f21a9196bb40212d2--interaction-7c71bea1b5ae3e8c3aa149ed632b657997eaf5d81e2cc2770d8b263a8cf9ebaf--9ad9ed9a12cecea39c83185d34e8aba3279427e66e859e4eed66f02a067b75c4"></a>
+
+#### `financial-accounting.handoff` / `payment/device#request-payment`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `requestEquipmentPaymentRequest` · `POST /equipment-agreements/{contractId}/equipment-payment-requests`
+- **入口资格** 从 `payment/device#accept` 提供的当前关系 `ev:request-equipment-payment-request` 进入
+- **场景前置** `payment/device#sign` · `payment/device#accept`
+- **资源绑定** `contractId` 来自 `capture_73_0`
+- **请求示例** `expired_at` = `"2026-06-05T10:05:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-payment`
+- **详情读取** `GET /equipment-payment-requests/{equipmentPaymentRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-23-72-65-71-75-65-73-74-2d-70-61-79-6d-65-6e-74"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-05T10:05:00+08:00"`
+
+<a id="cap-write-route-request-63ba4fcf-fe7b-4398-a-aac2b22835eeeed146cb48de44f6de697b8951bed789057f21a9196bb40212d2--interaction-7c71bea1b5ae3e8c3aa149ed632b657997eaf5d81e2cc2770d8b263a8cf9ebaf--e1e68b7925b84e695b09c03b69dd8e42d3ee2771fdd62e3ed0c144cc6cf658a9"></a>
+
+#### `financial-accounting.handoff` / `payment/materials/device#request-payment`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `requestEquipmentPaymentRequest` · `POST /equipment-agreements/{contractId}/equipment-payment-requests`
+- **入口资格** 从 `payment/materials/device#accept` 提供的当前关系 `ev:request-equipment-payment-request` 进入
+- **场景前置** `payment/materials/device#sign` · `payment/materials/device#accept`
+- **资源绑定** `contractId` 来自 `capture_82_0`
+- **请求示例** `expired_at` = `"2026-06-05T10:05:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-payment`
+- **详情读取** `GET /equipment-payment-requests/{equipmentPaymentRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-72-65-71-75-65-73-74-2d-70-61-79-6d-65-6e-74"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-05T10:05:00+08:00"`
+
+<a id="cap-write-route-request-63ba4fcf-fe7b-4398-a-aac2b22835eeeed146cb48de44f6de697b8951bed789057f21a9196bb40212d2--interaction-7c71bea1b5ae3e8c3aa149ed632b657997eaf5d81e2cc2770d8b263a8cf9ebaf--6a08f4645fbf9d40bb2071988bb79e286d8cea58f6ace2385a209d9288a6129b"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll/production/materials/device#request-payment`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `requestEquipmentPaymentRequest` · `POST /equipment-agreements/{contractId}/equipment-payment-requests`
+- **入口资格** 从 `payment/payroll/production/materials/device#accept` 提供的当前关系 `ev:request-equipment-payment-request` 进入
+- **场景前置** `payment/payroll/production/materials/device#sign` · `payment/payroll/production/materials/device#accept`
+- **资源绑定** `contractId` 来自 `capture_91_0`
+- **请求示例** `expired_at` = `"2026-06-05T10:05:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-payment`
+- **详情读取** `GET /equipment-payment-requests/{equipmentPaymentRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-72-65-71-75-65-73-74-2d-70-61-79-6d-65-6e-74"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-05T10:05:00+08:00"`
+
+<a id="cap-write-route-request-63ba4fcf-fe7b-4398-a-aac2b22835eeeed146cb48de44f6de697b8951bed789057f21a9196bb40212d2--interaction-7c71bea1b5ae3e8c3aa149ed632b657997eaf5d81e2cc2770d8b263a8cf9ebaf--38e1c4692e844a5ab98fbadb573ce25f4bafb0153bdd1daaf6cf3b7c3bc09a5e"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll/production/materials/device#request-payment`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `requestEquipmentPaymentRequest` · `POST /equipment-agreements/{contractId}/equipment-payment-requests`
+- **入口资格** 从 `payment/sale/payroll/production/materials/device#accept` 提供的当前关系 `ev:request-equipment-payment-request` 进入
+- **场景前置** `payment/sale/payroll/production/materials/device#sign` · `payment/sale/payroll/production/materials/device#accept`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_55_0`
+- **请求示例** `expired_at` = `"2026-06-05T10:05:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-payment`
+- **详情读取** `GET /equipment-payment-requests/{equipmentPaymentRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-72-65-71-75-65-73-74-2d-70-61-79-6d-65-6e-74"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-05T10:05:00+08:00"`
+
+<a id="cap-write-route-request-63ba4fcf-fe7b-4398-a-aac2b22835eeeed146cb48de44f6de697b8951bed789057f21a9196bb40212d2--interaction-7c71bea1b5ae3e8c3aa149ed632b657997eaf5d81e2cc2770d8b263a8cf9ebaf--6d54cc8adc86de11ac88430bf869f649e7ad12bef45a8278744900d122d00c39"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/production/materials/device#request-payment`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `requestEquipmentPaymentRequest` · `POST /equipment-agreements/{contractId}/equipment-payment-requests`
+- **入口资格** 从 `payment/sale/production/materials/device#accept` 提供的当前关系 `ev:request-equipment-payment-request` 进入
+- **场景前置** `payment/sale/production/materials/device#sign` · `payment/sale/production/materials/device#accept`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_64_0`
+- **请求示例** `expired_at` = `"2026-06-05T10:05:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-payment`
+- **详情读取** `GET /equipment-payment-requests/{equipmentPaymentRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-72-65-71-75-65-73-74-2d-70-61-79-6d-65-6e-74"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-05T10:05:00+08:00"`
+
+<a id="cap-write-route-request-63ba4fcf-fe7b-4398-a-aac2b22835eeeed146cb48de44f6de697b8951bed789057f21a9196bb40212d2--interaction-7c71bea1b5ae3e8c3aa149ed632b657997eaf5d81e2cc2770d8b263a8cf9ebaf--408cce06b8dfbb97be369f26a2cc8d913d94c77d4fabd09977bb7ea12b2dc832"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/device#request-payment`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `requestEquipmentPaymentRequest` · `POST /equipment-agreements/{contractId}/equipment-payment-requests`
+- **入口资格** 从 `payment/device#accept` 提供的当前关系 `ev:request-equipment-payment-request` 进入
+- **场景前置** `payment/device#sign` · `payment/device#accept`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_73_0`
+- **请求示例** `expired_at` = `"2026-06-05T10:05:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-payment`
+- **详情读取** `GET /equipment-payment-requests/{equipmentPaymentRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-23-72-65-71-75-65-73-74-2d-70-61-79-6d-65-6e-74"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-05T10:05:00+08:00"`
+
+<a id="cap-write-route-request-63ba4fcf-fe7b-4398-a-aac2b22835eeeed146cb48de44f6de697b8951bed789057f21a9196bb40212d2--interaction-7c71bea1b5ae3e8c3aa149ed632b657997eaf5d81e2cc2770d8b263a8cf9ebaf--7b7d03e73a1a0bd3ad6b745381067b510ad28499ad31502dd1d2307c9c9b412f"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/materials/device#request-payment`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `requestEquipmentPaymentRequest` · `POST /equipment-agreements/{contractId}/equipment-payment-requests`
+- **入口资格** 从 `payment/materials/device#accept` 提供的当前关系 `ev:request-equipment-payment-request` 进入
+- **场景前置** `payment/materials/device#sign` · `payment/materials/device#accept`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_82_0`
+- **请求示例** `expired_at` = `"2026-06-05T10:05:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-payment`
+- **详情读取** `GET /equipment-payment-requests/{equipmentPaymentRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-72-65-71-75-65-73-74-2d-70-61-79-6d-65-6e-74"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-05T10:05:00+08:00"`
+
+<a id="cap-write-route-request-63ba4fcf-fe7b-4398-a-aac2b22835eeeed146cb48de44f6de697b8951bed789057f21a9196bb40212d2--interaction-7c71bea1b5ae3e8c3aa149ed632b657997eaf5d81e2cc2770d8b263a8cf9ebaf--a3695fbe170ed4779439e9b7e3bb2d919ffd6270085024f5cd39b127e8363c13"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll/production/materials/device#request-payment`
+
+- **执行角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
+- **入口操作** `requestEquipmentPaymentRequest` · `POST /equipment-agreements/{contractId}/equipment-payment-requests`
+- **入口资格** 从 `payment/payroll/production/materials/device#accept` 提供的当前关系 `ev:request-equipment-payment-request` 进入
+- **场景前置** `payment/payroll/production/materials/device#sign` · `payment/payroll/production/materials/device#accept`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_91_0`
+- **请求示例** `expired_at` = `"2026-06-05T10:05:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-equipment-payment`
+- **详情读取** `GET /equipment-payment-requests/{equipmentPaymentRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equipment-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-05T10:05:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-72-65-71-75-65-73-74-2d-70-61-79-6d-65-6e-74"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-05T10:05:00+08:00"`
+
 <a id="cap-write-route-request-63ba4fcf-fe7b-4398-a-aac2b22835eeeed146cb48de44f6de697b8951bed789057f21a9196bb40212d2--interaction-7d1ed6c305159c69853f9814ccd0545f8e8feedcd686d1d4d7a971ba2925a2b9"></a>
 
 ### 供应商凭《设备验收确认》向远山制造请款。
 
 - **角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
 - **业务前置** `production/materials/device#sign` · `production/materials/device#accept`
-- **关联任务** [服务端](tasks.md#implementation-task-ff5ca25349d4d493e68283937b37a97635a24c6200039acee0fb1929d346f78e) · [前端对接](tasks.md#implementation-task-df98eee9eed22fef8f537241be85a71b827a31a3ec3c0dd8b894dc4bad5a83fa) · [HTTP 验收](tasks.md#implementation-task-7147d0d9c498cd7c3fd9ac06d6041073f026177b140a99814b50cdc167ff0b98)
+- **关联任务** [服务端](tasks.md#implementation-task-39c92cd35c0e6ca90d740bf9aa4df058b21e5cd932be9321311b392dd16f5346) · [前端对接](tasks.md#implementation-task-34cfaba722e36409e7fee801014f9136ffba2f8f73fbefacdc89015491c5005c) · [HTTP 验收](tasks.md#implementation-task-e5be4604d62185e7d5be5921ee874172b3a071db5ea0fb0ddabf073ecdfe942c)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -26906,7 +31337,7 @@
 
 - **角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
 - **业务前置** `device#sign` · `device#accept`
-- **关联任务** [服务端](tasks.md#implementation-task-ff5ca25349d4d493e68283937b37a97635a24c6200039acee0fb1929d346f78e) · [前端对接](tasks.md#implementation-task-df98eee9eed22fef8f537241be85a71b827a31a3ec3c0dd8b894dc4bad5a83fa) · [HTTP 验收](tasks.md#implementation-task-7147d0d9c498cd7c3fd9ac06d6041073f026177b140a99814b50cdc167ff0b98)
+- **关联任务** [服务端](tasks.md#implementation-task-39c92cd35c0e6ca90d740bf9aa4df058b21e5cd932be9321311b392dd16f5346) · [前端对接](tasks.md#implementation-task-34cfaba722e36409e7fee801014f9136ffba2f8f73fbefacdc89015491c5005c) · [HTTP 验收](tasks.md#implementation-task-e5be4604d62185e7d5be5921ee874172b3a071db5ea0fb0ddabf073ecdfe942c)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -27261,7 +31692,7 @@
 
 - **角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
 - **业务前置** `equipment-procurement.cash-purchase#sign` · `equipment-procurement.cash-purchase#accept`
-- **关联任务** [服务端](tasks.md#implementation-task-ff5ca25349d4d493e68283937b37a97635a24c6200039acee0fb1929d346f78e) · [前端对接](tasks.md#implementation-task-df98eee9eed22fef8f537241be85a71b827a31a3ec3c0dd8b894dc4bad5a83fa) · [HTTP 验收](tasks.md#implementation-task-7147d0d9c498cd7c3fd9ac06d6041073f026177b140a99814b50cdc167ff0b98)
+- **关联任务** [服务端](tasks.md#implementation-task-39c92cd35c0e6ca90d740bf9aa4df058b21e5cd932be9321311b392dd16f5346) · [前端对接](tasks.md#implementation-task-34cfaba722e36409e7fee801014f9136ffba2f8f73fbefacdc89015491c5005c) · [HTTP 验收](tasks.md#implementation-task-e5be4604d62185e7d5be5921ee874172b3a071db5ea0fb0ddabf073ecdfe942c)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -27331,7 +31762,7 @@
 
 - **角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
 - **业务前置** `payroll/production/materials/device#sign` · `payroll/production/materials/device#accept`
-- **关联任务** [服务端](tasks.md#implementation-task-ff5ca25349d4d493e68283937b37a97635a24c6200039acee0fb1929d346f78e) · [前端对接](tasks.md#implementation-task-df98eee9eed22fef8f537241be85a71b827a31a3ec3c0dd8b894dc4bad5a83fa) · [HTTP 验收](tasks.md#implementation-task-7147d0d9c498cd7c3fd9ac06d6041073f026177b140a99814b50cdc167ff0b98)
+- **关联任务** [服务端](tasks.md#implementation-task-39c92cd35c0e6ca90d740bf9aa4df058b21e5cd932be9321311b392dd16f5346) · [前端对接](tasks.md#implementation-task-34cfaba722e36409e7fee801014f9136ffba2f8f73fbefacdc89015491c5005c) · [HTTP 验收](tasks.md#implementation-task-e5be4604d62185e7d5be5921ee874172b3a071db5ea0fb0ddabf073ecdfe942c)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -27650,7 +32081,7 @@
 
 - **角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
 - **业务前置** `materials/device#sign` · `materials/device#accept`
-- **关联任务** [服务端](tasks.md#implementation-task-ff5ca25349d4d493e68283937b37a97635a24c6200039acee0fb1929d346f78e) · [前端对接](tasks.md#implementation-task-df98eee9eed22fef8f537241be85a71b827a31a3ec3c0dd8b894dc4bad5a83fa) · [HTTP 验收](tasks.md#implementation-task-7147d0d9c498cd7c3fd9ac06d6041073f026177b140a99814b50cdc167ff0b98)
+- **关联任务** [服务端](tasks.md#implementation-task-39c92cd35c0e6ca90d740bf9aa4df058b21e5cd932be9321311b392dd16f5346) · [前端对接](tasks.md#implementation-task-34cfaba722e36409e7fee801014f9136ffba2f8f73fbefacdc89015491c5005c) · [HTTP 验收](tasks.md#implementation-task-e5be4604d62185e7d5be5921ee874172b3a071db5ea0fb0ddabf073ecdfe942c)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -27987,7 +32418,7 @@
 
 - **角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
 - **业务前置** `production/materials/device#sign` · `production/materials/device#accept`
-- **关联任务** [服务端](tasks.md#implementation-task-ff5ca25349d4d493e68283937b37a97635a24c6200039acee0fb1929d346f78e) · [前端对接](tasks.md#implementation-task-df98eee9eed22fef8f537241be85a71b827a31a3ec3c0dd8b894dc4bad5a83fa) · [HTTP 验收](tasks.md#implementation-task-7147d0d9c498cd7c3fd9ac06d6041073f026177b140a99814b50cdc167ff0b98)
+- **关联任务** [服务端](tasks.md#implementation-task-39c92cd35c0e6ca90d740bf9aa4df058b21e5cd932be9321311b392dd16f5346) · [前端对接](tasks.md#implementation-task-34cfaba722e36409e7fee801014f9136ffba2f8f73fbefacdc89015491c5005c) · [HTTP 验收](tasks.md#implementation-task-e5be4604d62185e7d5be5921ee874172b3a071db5ea0fb0ddabf073ecdfe942c)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -28017,7 +32448,7 @@
 ### 供应商凭《设备验收确认》向远山制造请款。
 
 - **角色** `8f129bb0-ed58-45c1-8bd3-c864f5603322`
-- **关联任务** [服务端](tasks.md#implementation-task-ff5ca25349d4d493e68283937b37a97635a24c6200039acee0fb1929d346f78e) · [前端对接](tasks.md#implementation-task-df98eee9eed22fef8f537241be85a71b827a31a3ec3c0dd8b894dc4bad5a83fa) · [HTTP 验收](tasks.md#implementation-task-7147d0d9c498cd7c3fd9ac06d6041073f026177b140a99814b50cdc167ff0b98)
+- **关联任务** [服务端](tasks.md#implementation-task-39c92cd35c0e6ca90d740bf9aa4df058b21e5cd932be9321311b392dd16f5346) · [前端对接](tasks.md#implementation-task-34cfaba722e36409e7fee801014f9136ffba2f8f73fbefacdc89015491c5005c) · [HTTP 验收](tasks.md#implementation-task-e5be4604d62185e7d5be5921ee874172b3a071db5ea0fb0ddabf073ecdfe942c)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -28656,16 +33087,166 @@
 - **状态变化** `open` → `completed` · `on_emit` · `dividend.paid`
 - **可读取的响应事实** `$["expired_at"]` = `"2026-07-24T17:00:00+08:00"` · `$["id"]` = `"story-64-65-62-74-2d-61-6e-64-2d-64-69-76-69-64-65-6e-64-23-72-65-71-75-65-73-74-2d-70-61-79-6d-65-6e-74"` · `$["payable_fen"]` = `5000000` · `$["started_at"]` = `"2026-07-24T11:05:00+08:00"` · `$.payable_fen` = `5000000`
 
+<a id="cap-write-route-request-a258153d-79ba-4010-9-c3e3ae0d769809e08ddb2609c54c5f2cf61fafaa6c5bbd0000319478c87c4a61"></a>
+
+## [发起财务明细交接单，开启一个有截止时间的履约窗口](slices/cap-write-route-request-a258153d-79ba-4010-9-c3e3ae0d769809e08ddb2609c54c5f2cf61fafaa6c5bbd0000319478c87c4a61.json)
+
+<a id="cap-write-route-request-a258153d-79ba-4010-9-c3e3ae0d769809e08ddb2609c54c5f2cf61fafaa6c5bbd0000319478c87c4a61--interaction-173d25999927e0219affaf6b57338c0f3798074a6390e1e2dd5a872d807d39b1"></a>
+
+### 财务人员凭同一套验收、银行回单及到期核对资料提交三笔明细。
+
+- **角色** `778ab266-6df6-456c-b41c-b64b4eae5aae`
+- **业务前置** `financial-accounting.handoff#sign` · `payment#credit` · `payment#review`
+- **关联任务** [服务端](tasks.md#implementation-task-1ad7627940a03d231400db3bd2df7f94281e98c61e2b1e373b61d08e5a728afb) · [前端对接](tasks.md#implementation-task-2bd2220d62efd3cffc5cb3979eabb519ddd5423c3f71179c96a477dbd50d2a66) · [HTTP 验收](tasks.md#implementation-task-b904317449543d607eca3625176197a32c11238cb6bbee4609aa4fe0894b4601)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `a258153d-79ba-4010-9598-ef5090dfd98d` · `a258153d-79ba-4010-9598-ef5090dfd98d.id` · `a258153d-79ba-4010-9598-ef5090dfd98d.started_at` · `a258153d-79ba-4010-9598-ef5090dfd98d.expired_at`
+- **失败与恢复** auth.unauthenticated · 停止当前操作
+- **失败与恢复** input.missing\_required · 字段 `/expired_at` · 停止当前操作
+
+<a id="cap-write-route-request-a258153d-79ba-4010-9-c3e3ae0d769809e08ddb2609c54c5f2cf61fafaa6c5bbd0000319478c87c4a61--interaction-173d25999927e0219affaf6b57338c0f3798074a6390e1e2dd5a872d807d39b1--6c25ffc5bd1336e61715bb4597370c14470f978bfa72a0d371929c3823f2affd"></a>
+
+#### `financial-accounting.handoff#handoff`
+
+- **执行角色** `778ab266-6df6-456c-b41c-b64b4eae5aae`
+- **入口操作** `requestFinancialHandoffRequest` · `POST /financial-handoff-termses/{contractId}/financial-handoff-requests`
+- **入口资格** 从 `financial-accounting.handoff#sign` 提供的当前关系 `ev:request-financial-handoff-request` 进入
+- **场景前置** `financial-accounting.handoff#sign` · `payment#credit` · `payment#review`
+- **资源绑定** `contractId` 来自 `capture_202_0`
+- **请求示例** `expired_at` = `"2026-07-08T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-financial-handoff-result`
+- **详情读取** `GET /financial-handoff-requests/{financialHandoffRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.financial-handoff-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T17:00:00+08:00"` · `$["id"]` = `"story-66-69-6e-61-6e-63-69-61-6c-2d-61-63-63-6f-75-6e-74-69-6e-67-2e-68-61-6e-64-6f-66-66-23-68-61-6e-64-6f-66-66"` · `$["started_at"]` = `"2026-07-08T10:00:00+08:00"`
+- **拒绝条件** `HTTP 401` `auth.unauthenticated` · `HTTP 403` `role.forbidden` · `HTTP 422` `input.forbiddenField` `/started_at` · `HTTP 422` `input.invalid` `/expired_at`
+
+<a id="cap-write-route-request-a258153d-79ba-4010-9-c3e3ae0d769809e08ddb2609c54c5f2cf61fafaa6c5bbd0000319478c87c4a61--interaction-173d25999927e0219affaf6b57338c0f3798074a6390e1e2dd5a872d807d39b1--ae1337071d27865e9c36590f3f33e8b535f5be5a0565ddbd0442a5439c9116b8"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `financial-accounting.handoff#handoff`
+
+- **执行角色** `778ab266-6df6-456c-b41c-b64b4eae5aae`
+- **入口操作** `requestFinancialHandoffRequest` · `POST /financial-handoff-termses/{contractId}/financial-handoff-requests`
+- **入口资格** 从 `financial-accounting.handoff#sign` 提供的当前关系 `ev:request-financial-handoff-request` 进入
+- **场景前置** `financial-accounting.handoff#sign` · `payment#credit` · `payment#review`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_202_0`
+- **请求示例** `expired_at` = `"2026-07-08T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-financial-handoff-result`
+- **详情读取** `GET /financial-handoff-requests/{financialHandoffRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.financial-handoff-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T17:00:00+08:00"` · `$["id"]` = `"story-66-69-6e-61-6e-63-69-61-6c-2d-61-63-63-6f-75-6e-74-69-6e-67-2e-68-61-6e-64-6f-66-66-23-68-61-6e-64-6f-66-66"` · `$["started_at"]` = `"2026-07-08T10:00:00+08:00"`
+
+<a id="cap-write-route-request-a258153d-79ba-4010-9-c3e3ae0d769809e08ddb2609c54c5f2cf61fafaa6c5bbd0000319478c87c4a61--interaction-203cebc87532856a43127b4917310edae0cc01b85ce5f5ac98db7848e5469688"></a>
+
+### 财务人员凭同一套验收、银行回单及到期核对资料提交三笔明细。
+
+- **角色** `778ab266-6df6-456c-b41c-b64b4eae5aae`
+- **业务前置** `financial-accounting.handoff#sign` · `payment#credit` · `payment#review`
+- **关联任务** [服务端](tasks.md#implementation-task-1ad7627940a03d231400db3bd2df7f94281e98c61e2b1e373b61d08e5a728afb) · [前端对接](tasks.md#implementation-task-2bd2220d62efd3cffc5cb3979eabb519ddd5423c3f71179c96a477dbd50d2a66) · [HTTP 验收](tasks.md#implementation-task-b904317449543d607eca3625176197a32c11238cb6bbee4609aa4fe0894b4601)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `a258153d-79ba-4010-9598-ef5090dfd98d` · `a258153d-79ba-4010-9598-ef5090dfd98d.id` · `a258153d-79ba-4010-9598-ef5090dfd98d.started_at` · `a258153d-79ba-4010-9598-ef5090dfd98d.expired_at`
+
+<a id="cap-write-route-request-a258153d-79ba-4010-9-c3e3ae0d769809e08ddb2609c54c5f2cf61fafaa6c5bbd0000319478c87c4a61--interaction-203cebc87532856a43127b4917310edae0cc01b85ce5f5ac98db7848e5469688--aec6882f5ef122b77bd50c4ccfff5b8b80c81c485709673c64331473a36fcab4"></a>
+
+#### `financial-accounting` / `financial-accounting.handoff#handoff`
+
+- **执行角色** `778ab266-6df6-456c-b41c-b64b4eae5aae`
+- **入口操作** `requestFinancialHandoffRequest` · `POST /financial-handoff-termses/{contractId}/financial-handoff-requests`
+- **入口资格** 从 `financial-accounting.handoff#sign` 提供的当前关系 `ev:request-financial-handoff-request` 进入
+- **场景前置** `financial-accounting.handoff#sign` · `payment#credit` · `payment#review`
+- **资源绑定** `contractId` 来自 `capture_202_0`
+- **请求示例** `expired_at` = `"2026-07-08T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-financial-handoff-result`
+- **详情读取** `GET /financial-handoff-requests/{financialHandoffRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.financial-handoff-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T17:00:00+08:00"` · `$["id"]` = `"story-66-69-6e-61-6e-63-69-61-6c-2d-61-63-63-6f-75-6e-74-69-6e-67-2e-68-61-6e-64-6f-66-66-23-68-61-6e-64-6f-66-66"` · `$["started_at"]` = `"2026-07-08T10:00:00+08:00"`
+
 <a id="cap-write-route-request-a2bc1222-f4f1-4a78-b-933f6109a102f02fc6692c3f523b1a2af11ef0b997e661fcd7f8ce2e3a8fd548"></a>
 
 ## [发起报工核实请求，开启一个有截止时间的履约窗口](slices/cap-write-route-request-a2bc1222-f4f1-4a78-b-933f6109a102f02fc6692c3f523b1a2af11ef0b997e661fcd7f8ce2e3a8fd548.json)
+
+<a id="cap-write-route-request-a2bc1222-f4f1-4a78-b-933f6109a102f02fc6692c3f523b1a2af11ef0b997e661fcd7f8ce2e3a8fd548--interaction-12edc80aebf8d4935dcfafa132bb1f9927da592222879ba0eb0660aa20d0fd1e"></a>
+
+### 生产部门提交《报工核实请求》。
+
+- **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **关联任务** [服务端](tasks.md#implementation-task-dbd866301b3544804803db7f39b2e261f7a538bd7f2b334f86b9d178b819b444) · [前端对接](tasks.md#implementation-task-df33fdda9d4721881f3cf14387fdd711a3eb6128b5f8de042c3f4ba59b2ecbec) · [HTTP 验收](tasks.md#implementation-task-4fcf7868588422792026d6189e1e758ac2211fdacc98a01ce888cd551cd3e357)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `a2bc1222-f4f1-4a78-b204-38b88ca2f2b1` · `a2bc1222-f4f1-4a78-b204-38b88ca2f2b1.id` · `a2bc1222-f4f1-4a78-b204-38b88ca2f2b1.started_at` · `a2bc1222-f4f1-4a78-b204-38b88ca2f2b1.expired_at`
+
+<a id="cap-write-route-request-a2bc1222-f4f1-4a78-b-933f6109a102f02fc6692c3f523b1a2af11ef0b997e661fcd7f8ce2e3a8fd548--interaction-12edc80aebf8d4935dcfafa132bb1f9927da592222879ba0eb0660aa20d0fd1e--c3baaa8260e19fbc3cfd703fcdca5d451e2b666930dc09d78ad3f1b0b8fc83c4"></a>
+
+#### `financial-accounting` / `payment/sale/payroll/production#hours-request`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `requestTaskHoursRequest` · `POST /production-task-termses/{contractId}/task-hours-requests`
+- **入口资格** 从 `payment/sale/payroll/production#hours-request#discover` 提供的当前关系 `ev:request-task-hours-request` 进入
+- **场景前置** `payment/sale/payroll/production#task` · `payment/sale/payroll/production#issue` · `payment/sale/payroll/production#hours-request#discover`
+- **资源绑定** `contractId` 来自 `capture_124_0`
+- **请求示例** `expired_at` = `"2026-06-14T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-hours-confirmation`
+- **详情读取** `GET /task-hours-requests/{taskHoursRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-hours-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-14T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-68-6f-75-72-73-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-14T15:00:00+08:00"`
+
+<a id="cap-write-route-request-a2bc1222-f4f1-4a78-b-933f6109a102f02fc6692c3f523b1a2af11ef0b997e661fcd7f8ce2e3a8fd548--interaction-12edc80aebf8d4935dcfafa132bb1f9927da592222879ba0eb0660aa20d0fd1e--de9b481796d0aa5483279cd1f093764b1ec2367ae559c89eea7ad386a8021a99"></a>
+
+#### `financial-accounting` / `payment/sale/production#hours-request`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `requestTaskHoursRequest` · `POST /production-task-termses/{contractId}/task-hours-requests`
+- **入口资格** 从 `payment/sale/production#hours-request#discover` 提供的当前关系 `ev:request-task-hours-request` 进入
+- **场景前置** `payment/sale/production#task` · `payment/sale/production#issue` · `payment/sale/production#hours-request#discover`
+- **资源绑定** `contractId` 来自 `capture_143_0`
+- **请求示例** `expired_at` = `"2026-06-14T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-hours-confirmation`
+- **详情读取** `GET /task-hours-requests/{taskHoursRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-hours-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-14T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-68-6f-75-72-73-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-14T15:00:00+08:00"`
+
+<a id="cap-write-route-request-a2bc1222-f4f1-4a78-b-933f6109a102f02fc6692c3f523b1a2af11ef0b997e661fcd7f8ce2e3a8fd548--interaction-12edc80aebf8d4935dcfafa132bb1f9927da592222879ba0eb0660aa20d0fd1e--e7a392893e64f3ac69317ab6cd2f3e93bb4036ee270dadea16c88ea56403c10d"></a>
+
+#### `financial-accounting` / `payment/payroll/production#hours-request`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `requestTaskHoursRequest` · `POST /production-task-termses/{contractId}/task-hours-requests`
+- **入口资格** 从 `payment/payroll/production#hours-request#discover` 提供的当前关系 `ev:request-task-hours-request` 进入
+- **场景前置** `payment/payroll/production#task` · `payment/payroll/production#issue` · `payment/payroll/production#hours-request#discover`
+- **资源绑定** `contractId` 来自 `capture_162_0`
+- **请求示例** `expired_at` = `"2026-06-14T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-hours-confirmation`
+- **详情读取** `GET /task-hours-requests/{taskHoursRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-hours-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-14T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-68-6f-75-72-73-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-14T15:00:00+08:00"`
 
 <a id="cap-write-route-request-a2bc1222-f4f1-4a78-b-933f6109a102f02fc6692c3f523b1a2af11ef0b997e661fcd7f8ce2e3a8fd548--interaction-171007f1d1c8d6dd83e1fd11c10cdb4733a4dfa5f82aca9ba8295c67d5a6be4d"></a>
 
 ### 生产部门提交《报工核实请求》。
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
-- **关联任务** [服务端](tasks.md#implementation-task-96a3f5f7114d193acf60b6974dab9994d4ff8fe71aec1b2e22f4f6b188fe2de2) · [前端对接](tasks.md#implementation-task-742742d1d08753301c617f6b8b6b26e14589f1db88a7d32ea59cac1331154973) · [HTTP 验收](tasks.md#implementation-task-627e390c60a613f98f3675b9b583aefbe67acd5d80842c8aa2a17110197dfed3)
+- **关联任务** [服务端](tasks.md#implementation-task-dbd866301b3544804803db7f39b2e261f7a538bd7f2b334f86b9d178b819b444) · [前端对接](tasks.md#implementation-task-df33fdda9d4721881f3cf14387fdd711a3eb6128b5f8de042c3f4ba59b2ecbec) · [HTTP 验收](tasks.md#implementation-task-4fcf7868588422792026d6189e1e758ac2211fdacc98a01ce888cd551cd3e357)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -29253,7 +33834,7 @@
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `payroll/production#task` · `payroll/production#issue` · `payroll/production#hours-request#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-96a3f5f7114d193acf60b6974dab9994d4ff8fe71aec1b2e22f4f6b188fe2de2) · [前端对接](tasks.md#implementation-task-742742d1d08753301c617f6b8b6b26e14589f1db88a7d32ea59cac1331154973) · [HTTP 验收](tasks.md#implementation-task-627e390c60a613f98f3675b9b583aefbe67acd5d80842c8aa2a17110197dfed3)
+- **关联任务** [服务端](tasks.md#implementation-task-dbd866301b3544804803db7f39b2e261f7a538bd7f2b334f86b9d178b819b444) · [前端对接](tasks.md#implementation-task-df33fdda9d4721881f3cf14387fdd711a3eb6128b5f8de042c3f4ba59b2ecbec) · [HTTP 验收](tasks.md#implementation-task-4fcf7868588422792026d6189e1e758ac2211fdacc98a01ce888cd551cd3e357)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -29319,7 +33900,7 @@
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `production#task` · `production#issue` · `production#hours-request#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-96a3f5f7114d193acf60b6974dab9994d4ff8fe71aec1b2e22f4f6b188fe2de2) · [前端对接](tasks.md#implementation-task-742742d1d08753301c617f6b8b6b26e14589f1db88a7d32ea59cac1331154973) · [HTTP 验收](tasks.md#implementation-task-627e390c60a613f98f3675b9b583aefbe67acd5d80842c8aa2a17110197dfed3)
+- **关联任务** [服务端](tasks.md#implementation-task-dbd866301b3544804803db7f39b2e261f7a538bd7f2b334f86b9d178b819b444) · [前端对接](tasks.md#implementation-task-df33fdda9d4721881f3cf14387fdd711a3eb6128b5f8de042c3f4ba59b2ecbec) · [HTTP 验收](tasks.md#implementation-task-4fcf7868588422792026d6189e1e758ac2211fdacc98a01ce888cd551cd3e357)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -29385,7 +33966,7 @@
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `production-task-agreement.batch#task` · `production-task-agreement.batch#issue` · `production-task-agreement.batch#hours-request#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-96a3f5f7114d193acf60b6974dab9994d4ff8fe71aec1b2e22f4f6b188fe2de2) · [前端对接](tasks.md#implementation-task-742742d1d08753301c617f6b8b6b26e14589f1db88a7d32ea59cac1331154973) · [HTTP 验收](tasks.md#implementation-task-627e390c60a613f98f3675b9b583aefbe67acd5d80842c8aa2a17110197dfed3)
+- **关联任务** [服务端](tasks.md#implementation-task-dbd866301b3544804803db7f39b2e261f7a538bd7f2b334f86b9d178b819b444) · [前端对接](tasks.md#implementation-task-df33fdda9d4721881f3cf14387fdd711a3eb6128b5f8de042c3f4ba59b2ecbec) · [HTTP 验收](tasks.md#implementation-task-4fcf7868588422792026d6189e1e758ac2211fdacc98a01ce888cd551cd3e357)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -29436,7 +34017,7 @@
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `production#task` · `production#issue` · `production#hours-request#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-96a3f5f7114d193acf60b6974dab9994d4ff8fe71aec1b2e22f4f6b188fe2de2) · [前端对接](tasks.md#implementation-task-742742d1d08753301c617f6b8b6b26e14589f1db88a7d32ea59cac1331154973) · [HTTP 验收](tasks.md#implementation-task-627e390c60a613f98f3675b9b583aefbe67acd5d80842c8aa2a17110197dfed3)
+- **关联任务** [服务端](tasks.md#implementation-task-dbd866301b3544804803db7f39b2e261f7a538bd7f2b334f86b9d178b819b444) · [前端对接](tasks.md#implementation-task-df33fdda9d4721881f3cf14387fdd711a3eb6128b5f8de042c3f4ba59b2ecbec) · [HTTP 验收](tasks.md#implementation-task-4fcf7868588422792026d6189e1e758ac2211fdacc98a01ce888cd551cd3e357)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -29502,7 +34083,7 @@
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `payroll/production#task` · `payroll/production#issue` · `payroll/production#hours-request#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-96a3f5f7114d193acf60b6974dab9994d4ff8fe71aec1b2e22f4f6b188fe2de2) · [前端对接](tasks.md#implementation-task-742742d1d08753301c617f6b8b6b26e14589f1db88a7d32ea59cac1331154973) · [HTTP 验收](tasks.md#implementation-task-627e390c60a613f98f3675b9b583aefbe67acd5d80842c8aa2a17110197dfed3)
+- **关联任务** [服务端](tasks.md#implementation-task-dbd866301b3544804803db7f39b2e261f7a538bd7f2b334f86b9d178b819b444) · [前端对接](tasks.md#implementation-task-df33fdda9d4721881f3cf14387fdd711a3eb6128b5f8de042c3f4ba59b2ecbec) · [HTTP 验收](tasks.md#implementation-task-4fcf7868588422792026d6189e1e758ac2211fdacc98a01ce888cd551cd3e357)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -29814,13 +34395,132 @@
 - **状态变化** `open` → `completed` · `on_emit` · `rule.task-hours-request-completed`
 - **可读取的响应事实** `$["expired_at"]` = `"2026-06-14T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-68-6f-75-72-73-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-14T15:00:00+08:00"`
 
+<a id="cap-write-route-request-a2bc1222-f4f1-4a78-b-933f6109a102f02fc6692c3f523b1a2af11ef0b997e661fcd7f8ce2e3a8fd548--interaction-cd9d07b3638b52d86e97dfbd11bff8169b2fba485d7953da887195cbfcd67982"></a>
+
+### 生产部门提交《报工核实请求》。
+
+- **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **关联任务** [服务端](tasks.md#implementation-task-dbd866301b3544804803db7f39b2e261f7a538bd7f2b334f86b9d178b819b444) · [前端对接](tasks.md#implementation-task-df33fdda9d4721881f3cf14387fdd711a3eb6128b5f8de042c3f4ba59b2ecbec) · [HTTP 验收](tasks.md#implementation-task-4fcf7868588422792026d6189e1e758ac2211fdacc98a01ce888cd551cd3e357)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `a2bc1222-f4f1-4a78-b204-38b88ca2f2b1` · `a2bc1222-f4f1-4a78-b204-38b88ca2f2b1.id` · `a2bc1222-f4f1-4a78-b204-38b88ca2f2b1.started_at` · `a2bc1222-f4f1-4a78-b204-38b88ca2f2b1.expired_at`
+
+<a id="cap-write-route-request-a2bc1222-f4f1-4a78-b-933f6109a102f02fc6692c3f523b1a2af11ef0b997e661fcd7f8ce2e3a8fd548--interaction-cd9d07b3638b52d86e97dfbd11bff8169b2fba485d7953da887195cbfcd67982--71f6232677a8eb5f2b60020f793310ffdb30d55fc45e27e1105b580383cb9306"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll/production#hours-request`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `requestTaskHoursRequest` · `POST /production-task-termses/{contractId}/task-hours-requests`
+- **入口资格** 从 `payment/sale/payroll/production#hours-request#discover` 提供的当前关系 `ev:request-task-hours-request` 进入
+- **场景前置** `payment/sale/payroll/production#task` · `payment/sale/payroll/production#issue` · `payment/sale/payroll/production#hours-request#discover`
+- **资源绑定** `contractId` 来自 `capture_124_0`
+- **请求示例** `expired_at` = `"2026-06-14T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-hours-confirmation`
+- **详情读取** `GET /task-hours-requests/{taskHoursRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-hours-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-14T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-68-6f-75-72-73-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-14T15:00:00+08:00"`
+
+<a id="cap-write-route-request-a2bc1222-f4f1-4a78-b-933f6109a102f02fc6692c3f523b1a2af11ef0b997e661fcd7f8ce2e3a8fd548--interaction-cd9d07b3638b52d86e97dfbd11bff8169b2fba485d7953da887195cbfcd67982--ae4de1ee590dbcf3c060409a6b667a4da066ece03cd3a9d4797d6aedfd1f9b31"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/production#hours-request`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `requestTaskHoursRequest` · `POST /production-task-termses/{contractId}/task-hours-requests`
+- **入口资格** 从 `payment/sale/production#hours-request#discover` 提供的当前关系 `ev:request-task-hours-request` 进入
+- **场景前置** `payment/sale/production#task` · `payment/sale/production#issue` · `payment/sale/production#hours-request#discover`
+- **资源绑定** `contractId` 来自 `capture_143_0`
+- **请求示例** `expired_at` = `"2026-06-14T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-hours-confirmation`
+- **详情读取** `GET /task-hours-requests/{taskHoursRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-hours-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-14T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-68-6f-75-72-73-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-14T15:00:00+08:00"`
+
+<a id="cap-write-route-request-a2bc1222-f4f1-4a78-b-933f6109a102f02fc6692c3f523b1a2af11ef0b997e661fcd7f8ce2e3a8fd548--interaction-cd9d07b3638b52d86e97dfbd11bff8169b2fba485d7953da887195cbfcd67982--1e922b23f07240752e8911a8bb22050949d9224b67cabf08fc3225a5873be668"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll/production#hours-request`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `requestTaskHoursRequest` · `POST /production-task-termses/{contractId}/task-hours-requests`
+- **入口资格** 从 `payment/payroll/production#hours-request#discover` 提供的当前关系 `ev:request-task-hours-request` 进入
+- **场景前置** `payment/payroll/production#task` · `payment/payroll/production#issue` · `payment/payroll/production#hours-request#discover`
+- **资源绑定** `contractId` 来自 `capture_162_0`
+- **请求示例** `expired_at` = `"2026-06-14T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-hours-confirmation`
+- **详情读取** `GET /task-hours-requests/{taskHoursRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-hours-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-14T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-68-6f-75-72-73-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-14T15:00:00+08:00"`
+
+<a id="cap-write-route-request-a2bc1222-f4f1-4a78-b-933f6109a102f02fc6692c3f523b1a2af11ef0b997e661fcd7f8ce2e3a8fd548--interaction-cd9d07b3638b52d86e97dfbd11bff8169b2fba485d7953da887195cbfcd67982--88d0823fd05954bc91575d7c3fc1c8b24c63b0f826590436d97f0bcd00c4c814"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll/production#hours-request`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `requestTaskHoursRequest` · `POST /production-task-termses/{contractId}/task-hours-requests`
+- **入口资格** 从 `payment/sale/payroll/production#hours-request#discover` 提供的当前关系 `ev:request-task-hours-request` 进入
+- **场景前置** `payment/sale/payroll/production#task` · `payment/sale/payroll/production#issue` · `payment/sale/payroll/production#hours-request#discover`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_124_0`
+- **请求示例** `expired_at` = `"2026-06-14T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-hours-confirmation`
+- **详情读取** `GET /task-hours-requests/{taskHoursRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-hours-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-14T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-68-6f-75-72-73-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-14T15:00:00+08:00"`
+
+<a id="cap-write-route-request-a2bc1222-f4f1-4a78-b-933f6109a102f02fc6692c3f523b1a2af11ef0b997e661fcd7f8ce2e3a8fd548--interaction-cd9d07b3638b52d86e97dfbd11bff8169b2fba485d7953da887195cbfcd67982--6d57318171ac758cd37c4acfc1221a9083fec331a7981c4dd03207e4d0aaa13e"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/production#hours-request`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `requestTaskHoursRequest` · `POST /production-task-termses/{contractId}/task-hours-requests`
+- **入口资格** 从 `payment/sale/production#hours-request#discover` 提供的当前关系 `ev:request-task-hours-request` 进入
+- **场景前置** `payment/sale/production#task` · `payment/sale/production#issue` · `payment/sale/production#hours-request#discover`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_143_0`
+- **请求示例** `expired_at` = `"2026-06-14T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-hours-confirmation`
+- **详情读取** `GET /task-hours-requests/{taskHoursRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-hours-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-14T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-68-6f-75-72-73-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-14T15:00:00+08:00"`
+
+<a id="cap-write-route-request-a2bc1222-f4f1-4a78-b-933f6109a102f02fc6692c3f523b1a2af11ef0b997e661fcd7f8ce2e3a8fd548--interaction-cd9d07b3638b52d86e97dfbd11bff8169b2fba485d7953da887195cbfcd67982--36b8756eeb89f56135aa2331ce542785aa4f8e15e2009e7b6297f93cc660a051"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll/production#hours-request`
+
+- **执行角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
+- **入口操作** `requestTaskHoursRequest` · `POST /production-task-termses/{contractId}/task-hours-requests`
+- **入口资格** 从 `payment/payroll/production#hours-request#discover` 提供的当前关系 `ev:request-task-hours-request` 进入
+- **场景前置** `payment/payroll/production#task` · `payment/payroll/production#issue` · `payment/payroll/production#hours-request#discover`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_162_0`
+- **请求示例** `expired_at` = `"2026-06-14T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-hours-confirmation`
+- **详情读取** `GET /task-hours-requests/{taskHoursRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-hours-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-14T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-68-6f-75-72-73-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-14T15:00:00+08:00"`
+
 <a id="cap-write-route-request-a2bc1222-f4f1-4a78-b-933f6109a102f02fc6692c3f523b1a2af11ef0b997e661fcd7f8ce2e3a8fd548--interaction-eac04e6fd7c16f6a48f953256f67755b0c593824a03e36fbfabcdd7a6e5a9b9d"></a>
 
 ### 生产部门提交《报工核实请求》。
 
 - **角色** `6220e4e1-2a61-45be-8935-aa889a6fed1b`
 - **业务前置** `production#task` · `production#issue` · `production#hours-request#discover`
-- **关联任务** [服务端](tasks.md#implementation-task-96a3f5f7114d193acf60b6974dab9994d4ff8fe71aec1b2e22f4f6b188fe2de2) · [前端对接](tasks.md#implementation-task-742742d1d08753301c617f6b8b6b26e14589f1db88a7d32ea59cac1331154973) · [HTTP 验收](tasks.md#implementation-task-627e390c60a613f98f3675b9b583aefbe67acd5d80842c8aa2a17110197dfed3)
+- **关联任务** [服务端](tasks.md#implementation-task-dbd866301b3544804803db7f39b2e261f7a538bd7f2b334f86b9d178b819b444) · [前端对接](tasks.md#implementation-task-df33fdda9d4721881f3cf14387fdd711a3eb6128b5f8de042c3f4ba59b2ecbec) · [HTTP 验收](tasks.md#implementation-task-4fcf7868588422792026d6189e1e758ac2211fdacc98a01ce888cd551cd3e357)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -29953,12 +34653,204 @@
 
 ## [发起出资缴付请求，开启一个有截止时间的履约窗口](slices/cap-write-route-request-ae554522-b1aa-42aa-a-50a96d84b323a9a0610b5f2f46a6dc5d5ba9dbe3e9ac3bd7d1f7ad8ebc1076a7.json)
 
+<a id="cap-write-route-request-ae554522-b1aa-42aa-a-50a96d84b323a9a0610b5f2f46a6dc5d5ba9dbe3e9ac3bd7d1f7ad8ebc1076a7--interaction-0c3b09fbd88e61644f78fc3a05f76d1bb0e9f7c89c21895dfa37f7a9ae4067c7"></a>
+
+### 远山制造向股东发出《出资缴付请求》。
+
+- **角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **关联任务** [服务端](tasks.md#implementation-task-33887b28b897de7b743b831ca3885c0694313f8a7ca1df49ab55aaf6679307de) · [前端对接](tasks.md#implementation-task-841c52c04b3e4c53ac23a06269f6be05b51cb60ba4043ee465a432ff606e7f46) · [HTTP 验收](tasks.md#implementation-task-b70838c7fb5d24d44ae0663edfb972bbbef9dd1c3d420b3717b2b4ae8c3c17bb)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **输入责任** `requested_fen` · `service` · `int` · 禁填 · service-value
+- **成功结果** `ae554522-b1aa-42aa-a5cf-57c2d44d06c8` · `ae554522-b1aa-42aa-a5cf-57c2d44d06c8.id` · `ae554522-b1aa-42aa-a5cf-57c2d44d06c8.requested_fen` · `ae554522-b1aa-42aa-a5cf-57c2d44d06c8.started_at` · `ae554522-b1aa-42aa-a5cf-57c2d44d06c8.expired_at`
+
+<a id="cap-write-route-request-ae554522-b1aa-42aa-a-50a96d84b323a9a0610b5f2f46a6dc5d5ba9dbe3e9ac3bd7d1f7ad8ebc1076a7--interaction-0c3b09fbd88e61644f78fc3a05f76d1bb0e9f7c89c21895dfa37f7a9ae4067c7--c7d0b6248351ddf183cf8114bdf9318fa330f73bc8b534f8c4d497f2261fbb1a"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll/production/materials/device/equity#request`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `requestContributionRequest` · `POST /equity-agreements/{contractId}/contribution-request`
+- **入口资格** 从 `payment/sale/payroll/production/materials/device/equity#sign` 提供的当前关系 `ev:request-contribution-request` 进入
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#sign`
+- **资源绑定** `contractId` 来自 `capture_5_0`
+- **请求示例** `expired_at` = `"2026-06-01T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-contribution-credit`
+- **详情读取** `GET /contribution-requests/{contributionRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equity-funding.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-01T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `30000000` · `$["started_at"]` = `"2026-06-01T09:30:00+08:00"`
+
+<a id="cap-write-route-request-ae554522-b1aa-42aa-a-50a96d84b323a9a0610b5f2f46a6dc5d5ba9dbe3e9ac3bd7d1f7ad8ebc1076a7--interaction-0c3b09fbd88e61644f78fc3a05f76d1bb0e9f7c89c21895dfa37f7a9ae4067c7--20c26845c5bc707f7dd405cfefa9bbc1bd8b4a59bc74872c64eac8bca588aaf0"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/production/materials/device/equity#request`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `requestContributionRequest` · `POST /equity-agreements/{contractId}/contribution-request`
+- **入口资格** 从 `payment/sale/production/materials/device/equity#sign` 提供的当前关系 `ev:request-contribution-request` 进入
+- **场景前置** `payment/sale/production/materials/device/equity#sign`
+- **资源绑定** `contractId` 来自 `capture_15_0`
+- **请求示例** `expired_at` = `"2026-06-01T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-contribution-credit`
+- **详情读取** `GET /contribution-requests/{contributionRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equity-funding.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-01T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `30000000` · `$["started_at"]` = `"2026-06-01T09:30:00+08:00"`
+
+<a id="cap-write-route-request-ae554522-b1aa-42aa-a-50a96d84b323a9a0610b5f2f46a6dc5d5ba9dbe3e9ac3bd7d1f7ad8ebc1076a7--interaction-0c3b09fbd88e61644f78fc3a05f76d1bb0e9f7c89c21895dfa37f7a9ae4067c7--cfdcc9a79c4a80f4f0144d18a1f8a772db543886aad91bf6976da3d6a260cbfe"></a>
+
+#### `financial-accounting.handoff` / `payment/device/equity#request`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `requestContributionRequest` · `POST /equity-agreements/{contractId}/contribution-request`
+- **入口资格** 从 `payment/device/equity#sign` 提供的当前关系 `ev:request-contribution-request` 进入
+- **场景前置** `payment/device/equity#sign`
+- **资源绑定** `contractId` 来自 `capture_25_0`
+- **请求示例** `expired_at` = `"2026-06-01T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-contribution-credit`
+- **详情读取** `GET /contribution-requests/{contributionRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equity-funding.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-01T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `30000000` · `$["started_at"]` = `"2026-06-01T09:30:00+08:00"`
+
+<a id="cap-write-route-request-ae554522-b1aa-42aa-a-50a96d84b323a9a0610b5f2f46a6dc5d5ba9dbe3e9ac3bd7d1f7ad8ebc1076a7--interaction-0c3b09fbd88e61644f78fc3a05f76d1bb0e9f7c89c21895dfa37f7a9ae4067c7--d70e4a628ebd5d537fb22ea367767df40a6021507f98e08fc7a5de1e8a4a028b"></a>
+
+#### `financial-accounting.handoff` / `payment/materials/device/equity#request`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `requestContributionRequest` · `POST /equity-agreements/{contractId}/contribution-request`
+- **入口资格** 从 `payment/materials/device/equity#sign` 提供的当前关系 `ev:request-contribution-request` 进入
+- **场景前置** `payment/materials/device/equity#sign`
+- **资源绑定** `contractId` 来自 `capture_35_0`
+- **请求示例** `expired_at` = `"2026-06-01T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-contribution-credit`
+- **详情读取** `GET /contribution-requests/{contributionRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equity-funding.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-01T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `30000000` · `$["started_at"]` = `"2026-06-01T09:30:00+08:00"`
+
+<a id="cap-write-route-request-ae554522-b1aa-42aa-a-50a96d84b323a9a0610b5f2f46a6dc5d5ba9dbe3e9ac3bd7d1f7ad8ebc1076a7--interaction-0c3b09fbd88e61644f78fc3a05f76d1bb0e9f7c89c21895dfa37f7a9ae4067c7--be450def4bcb0df4222a8c6424c2b083eded6fdc49a8bcb5b1bd6fe65123e275"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll/production/materials/device/equity#request`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `requestContributionRequest` · `POST /equity-agreements/{contractId}/contribution-request`
+- **入口资格** 从 `payment/payroll/production/materials/device/equity#sign` 提供的当前关系 `ev:request-contribution-request` 进入
+- **场景前置** `payment/payroll/production/materials/device/equity#sign`
+- **资源绑定** `contractId` 来自 `capture_45_0`
+- **请求示例** `expired_at` = `"2026-06-01T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-contribution-credit`
+- **详情读取** `GET /contribution-requests/{contributionRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equity-funding.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-01T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `30000000` · `$["started_at"]` = `"2026-06-01T09:30:00+08:00"`
+
+<a id="cap-write-route-request-ae554522-b1aa-42aa-a-50a96d84b323a9a0610b5f2f46a6dc5d5ba9dbe3e9ac3bd7d1f7ad8ebc1076a7--interaction-0c3b09fbd88e61644f78fc3a05f76d1bb0e9f7c89c21895dfa37f7a9ae4067c7--0b071008ba55cc4c901c6cfddd8ce13926b85d8aba7917560e1639618c76dc84"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll/production/materials/device/equity#request`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `requestContributionRequest` · `POST /equity-agreements/{contractId}/contribution-request`
+- **入口资格** 从 `payment/sale/payroll/production/materials/device/equity#sign` 提供的当前关系 `ev:request-contribution-request` 进入
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#sign`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_5_0`
+- **请求示例** `expired_at` = `"2026-06-01T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-contribution-credit`
+- **详情读取** `GET /contribution-requests/{contributionRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equity-funding.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-01T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `30000000` · `$["started_at"]` = `"2026-06-01T09:30:00+08:00"`
+
+<a id="cap-write-route-request-ae554522-b1aa-42aa-a-50a96d84b323a9a0610b5f2f46a6dc5d5ba9dbe3e9ac3bd7d1f7ad8ebc1076a7--interaction-0c3b09fbd88e61644f78fc3a05f76d1bb0e9f7c89c21895dfa37f7a9ae4067c7--6dcac3b9a6061bbb727977b380b84bb4546fedee6e75e31e61681ea7a8b28b8a"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/production/materials/device/equity#request`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `requestContributionRequest` · `POST /equity-agreements/{contractId}/contribution-request`
+- **入口资格** 从 `payment/sale/production/materials/device/equity#sign` 提供的当前关系 `ev:request-contribution-request` 进入
+- **场景前置** `payment/sale/production/materials/device/equity#sign`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_15_0`
+- **请求示例** `expired_at` = `"2026-06-01T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-contribution-credit`
+- **详情读取** `GET /contribution-requests/{contributionRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equity-funding.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-01T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `30000000` · `$["started_at"]` = `"2026-06-01T09:30:00+08:00"`
+
+<a id="cap-write-route-request-ae554522-b1aa-42aa-a-50a96d84b323a9a0610b5f2f46a6dc5d5ba9dbe3e9ac3bd7d1f7ad8ebc1076a7--interaction-0c3b09fbd88e61644f78fc3a05f76d1bb0e9f7c89c21895dfa37f7a9ae4067c7--48bd7427ca3eb55580bf75ad132cff5a006d2e3f8443a0df76ded35256fe1f13"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/device/equity#request`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `requestContributionRequest` · `POST /equity-agreements/{contractId}/contribution-request`
+- **入口资格** 从 `payment/device/equity#sign` 提供的当前关系 `ev:request-contribution-request` 进入
+- **场景前置** `payment/device/equity#sign`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_25_0`
+- **请求示例** `expired_at` = `"2026-06-01T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-contribution-credit`
+- **详情读取** `GET /contribution-requests/{contributionRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equity-funding.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-01T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `30000000` · `$["started_at"]` = `"2026-06-01T09:30:00+08:00"`
+
+<a id="cap-write-route-request-ae554522-b1aa-42aa-a-50a96d84b323a9a0610b5f2f46a6dc5d5ba9dbe3e9ac3bd7d1f7ad8ebc1076a7--interaction-0c3b09fbd88e61644f78fc3a05f76d1bb0e9f7c89c21895dfa37f7a9ae4067c7--baa53f537b72162c04b061cff0e5c51c1c18425f864cec90e8e4a4b5c119566a"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/materials/device/equity#request`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `requestContributionRequest` · `POST /equity-agreements/{contractId}/contribution-request`
+- **入口资格** 从 `payment/materials/device/equity#sign` 提供的当前关系 `ev:request-contribution-request` 进入
+- **场景前置** `payment/materials/device/equity#sign`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_35_0`
+- **请求示例** `expired_at` = `"2026-06-01T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-contribution-credit`
+- **详情读取** `GET /contribution-requests/{contributionRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equity-funding.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-01T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `30000000` · `$["started_at"]` = `"2026-06-01T09:30:00+08:00"`
+
+<a id="cap-write-route-request-ae554522-b1aa-42aa-a-50a96d84b323a9a0610b5f2f46a6dc5d5ba9dbe3e9ac3bd7d1f7ad8ebc1076a7--interaction-0c3b09fbd88e61644f78fc3a05f76d1bb0e9f7c89c21895dfa37f7a9ae4067c7--46a33c11842b0b829c1e34fd53830f23725ea045705f12a853b884da037ac906"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll/production/materials/device/equity#request`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `requestContributionRequest` · `POST /equity-agreements/{contractId}/contribution-request`
+- **入口资格** 从 `payment/payroll/production/materials/device/equity#sign` 提供的当前关系 `ev:request-contribution-request` 进入
+- **场景前置** `payment/payroll/production/materials/device/equity#sign`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_45_0`
+- **请求示例** `expired_at` = `"2026-06-01T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-contribution-credit`
+- **详情读取** `GET /contribution-requests/{contributionRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equity-funding.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-01T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `30000000` · `$["started_at"]` = `"2026-06-01T09:30:00+08:00"`
+
 <a id="cap-write-route-request-ae554522-b1aa-42aa-a-50a96d84b323a9a0610b5f2f46a6dc5d5ba9dbe3e9ac3bd7d1f7ad8ebc1076a7--interaction-113df137e8fa73b06d0aacb03f28f6a5c6da60803587aa4f178441350c19bc3a"></a>
 
 ### 远山制造向股东发出《出资缴付请求》。
 
 - **角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
-- **关联任务** [服务端](tasks.md#implementation-task-39a368f4ff460578260a61688f2e85eb87f84896316b441c95fe3dca3868cde2) · [前端对接](tasks.md#implementation-task-c41f3c5db40bcef984ffad818a9a2b3978455ce0545649616489d82a73c75f79) · [HTTP 验收](tasks.md#implementation-task-0ff143268ecbf194fd93207884835b22b3d839fcae4c5348e1f319890f468e96)
+- **关联任务** [服务端](tasks.md#implementation-task-33887b28b897de7b743b831ca3885c0694313f8a7ca1df49ab55aaf6679307de) · [前端对接](tasks.md#implementation-task-841c52c04b3e4c53ac23a06269f6be05b51cb60ba4043ee465a432ff606e7f46) · [HTTP 验收](tasks.md#implementation-task-b70838c7fb5d24d44ae0663edfb972bbbef9dd1c3d420b3717b2b4ae8c3c17bb)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -30547,7 +35439,7 @@
 
 - **角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
 - **业务前置** `device/equity#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-39a368f4ff460578260a61688f2e85eb87f84896316b441c95fe3dca3868cde2) · [前端对接](tasks.md#implementation-task-c41f3c5db40bcef984ffad818a9a2b3978455ce0545649616489d82a73c75f79) · [HTTP 验收](tasks.md#implementation-task-0ff143268ecbf194fd93207884835b22b3d839fcae4c5348e1f319890f468e96)
+- **关联任务** [服务端](tasks.md#implementation-task-33887b28b897de7b743b831ca3885c0694313f8a7ca1df49ab55aaf6679307de) · [前端对接](tasks.md#implementation-task-841c52c04b3e4c53ac23a06269f6be05b51cb60ba4043ee465a432ff606e7f46) · [HTTP 验收](tasks.md#implementation-task-b70838c7fb5d24d44ae0663edfb972bbbef9dd1c3d420b3717b2b4ae8c3c17bb)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -30902,7 +35794,7 @@
 
 - **角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
 - **业务前置** `payroll/production/materials/device/equity#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-39a368f4ff460578260a61688f2e85eb87f84896316b441c95fe3dca3868cde2) · [前端对接](tasks.md#implementation-task-c41f3c5db40bcef984ffad818a9a2b3978455ce0545649616489d82a73c75f79) · [HTTP 验收](tasks.md#implementation-task-0ff143268ecbf194fd93207884835b22b3d839fcae4c5348e1f319890f468e96)
+- **关联任务** [服务端](tasks.md#implementation-task-33887b28b897de7b743b831ca3885c0694313f8a7ca1df49ab55aaf6679307de) · [前端对接](tasks.md#implementation-task-841c52c04b3e4c53ac23a06269f6be05b51cb60ba4043ee465a432ff606e7f46) · [HTTP 验收](tasks.md#implementation-task-b70838c7fb5d24d44ae0663edfb972bbbef9dd1c3d420b3717b2b4ae8c3c17bb)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -31221,7 +36113,7 @@
 
 - **角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
 - **业务前置** `production/materials/device/equity#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-39a368f4ff460578260a61688f2e85eb87f84896316b441c95fe3dca3868cde2) · [前端对接](tasks.md#implementation-task-c41f3c5db40bcef984ffad818a9a2b3978455ce0545649616489d82a73c75f79) · [HTTP 验收](tasks.md#implementation-task-0ff143268ecbf194fd93207884835b22b3d839fcae4c5348e1f319890f468e96)
+- **关联任务** [服务端](tasks.md#implementation-task-33887b28b897de7b743b831ca3885c0694313f8a7ca1df49ab55aaf6679307de) · [前端对接](tasks.md#implementation-task-841c52c04b3e4c53ac23a06269f6be05b51cb60ba4043ee465a432ff606e7f46) · [HTTP 验收](tasks.md#implementation-task-b70838c7fb5d24d44ae0663edfb972bbbef9dd1c3d420b3717b2b4ae8c3c17bb)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -31288,7 +36180,7 @@
 
 - **角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
 - **业务前置** `production/materials/device/equity#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-39a368f4ff460578260a61688f2e85eb87f84896316b441c95fe3dca3868cde2) · [前端对接](tasks.md#implementation-task-c41f3c5db40bcef984ffad818a9a2b3978455ce0545649616489d82a73c75f79) · [HTTP 验收](tasks.md#implementation-task-0ff143268ecbf194fd93207884835b22b3d839fcae4c5348e1f319890f468e96)
+- **关联任务** [服务端](tasks.md#implementation-task-33887b28b897de7b743b831ca3885c0694313f8a7ca1df49ab55aaf6679307de) · [前端对接](tasks.md#implementation-task-841c52c04b3e4c53ac23a06269f6be05b51cb60ba4043ee465a432ff606e7f46) · [HTTP 验收](tasks.md#implementation-task-b70838c7fb5d24d44ae0663edfb972bbbef9dd1c3d420b3717b2b4ae8c3c17bb)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -31355,7 +36247,7 @@
 
 - **角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
 - **业务前置** `equity#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-39a368f4ff460578260a61688f2e85eb87f84896316b441c95fe3dca3868cde2) · [前端对接](tasks.md#implementation-task-c41f3c5db40bcef984ffad818a9a2b3978455ce0545649616489d82a73c75f79) · [HTTP 验收](tasks.md#implementation-task-0ff143268ecbf194fd93207884835b22b3d839fcae4c5348e1f319890f468e96)
+- **关联任务** [服务端](tasks.md#implementation-task-33887b28b897de7b743b831ca3885c0694313f8a7ca1df49ab55aaf6679307de) · [前端对接](tasks.md#implementation-task-841c52c04b3e4c53ac23a06269f6be05b51cb60ba4043ee465a432ff606e7f46) · [HTTP 验收](tasks.md#implementation-task-b70838c7fb5d24d44ae0663edfb972bbbef9dd1c3d420b3717b2b4ae8c3c17bb)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -31422,7 +36314,7 @@
 
 - **角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
 - **业务前置** `materials/device/equity#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-39a368f4ff460578260a61688f2e85eb87f84896316b441c95fe3dca3868cde2) · [前端对接](tasks.md#implementation-task-c41f3c5db40bcef984ffad818a9a2b3978455ce0545649616489d82a73c75f79) · [HTTP 验收](tasks.md#implementation-task-0ff143268ecbf194fd93207884835b22b3d839fcae4c5348e1f319890f468e96)
+- **关联任务** [服务端](tasks.md#implementation-task-33887b28b897de7b743b831ca3885c0694313f8a7ca1df49ab55aaf6679307de) · [前端对接](tasks.md#implementation-task-841c52c04b3e4c53ac23a06269f6be05b51cb60ba4043ee465a432ff606e7f46) · [HTTP 验收](tasks.md#implementation-task-b70838c7fb5d24d44ae0663edfb972bbbef9dd1c3d420b3717b2b4ae8c3c17bb)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -31759,7 +36651,7 @@
 
 - **角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
 - **业务前置** `production/materials/device/equity#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-39a368f4ff460578260a61688f2e85eb87f84896316b441c95fe3dca3868cde2) · [前端对接](tasks.md#implementation-task-c41f3c5db40bcef984ffad818a9a2b3978455ce0545649616489d82a73c75f79) · [HTTP 验收](tasks.md#implementation-task-0ff143268ecbf194fd93207884835b22b3d839fcae4c5348e1f319890f468e96)
+- **关联任务** [服务端](tasks.md#implementation-task-33887b28b897de7b743b831ca3885c0694313f8a7ca1df49ab55aaf6679307de) · [前端对接](tasks.md#implementation-task-841c52c04b3e4c53ac23a06269f6be05b51cb60ba4043ee465a432ff606e7f46) · [HTTP 验收](tasks.md#implementation-task-b70838c7fb5d24d44ae0663edfb972bbbef9dd1c3d420b3717b2b4ae8c3c17bb)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -31784,13 +36676,115 @@
 - **状态变化** `open` → `completed` · `on_emit` · `equity-funding.credit-matches`
 - **可读取的响应事实** `$["expired_at"]` = `"2026-06-01T17:00:00+08:00"` · `$["id"]` = `"story-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `30000000` · `$["started_at"]` = `"2026-06-01T09:30:00+08:00"`
 
+<a id="cap-write-route-request-ae554522-b1aa-42aa-a-50a96d84b323a9a0610b5f2f46a6dc5d5ba9dbe3e9ac3bd7d1f7ad8ebc1076a7--interaction-a05b2a8bb90940e42f96990e173cc6d8edf503ad08c009e24b4c04f5b3a70040"></a>
+
+### 远山制造向股东发出《出资缴付请求》。
+
+- **角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **关联任务** [服务端](tasks.md#implementation-task-33887b28b897de7b743b831ca3885c0694313f8a7ca1df49ab55aaf6679307de) · [前端对接](tasks.md#implementation-task-841c52c04b3e4c53ac23a06269f6be05b51cb60ba4043ee465a432ff606e7f46) · [HTTP 验收](tasks.md#implementation-task-b70838c7fb5d24d44ae0663edfb972bbbef9dd1c3d420b3717b2b4ae8c3c17bb)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **输入责任** `requested_fen` · `service` · `int` · 禁填 · service-value
+- **成功结果** `ae554522-b1aa-42aa-a5cf-57c2d44d06c8` · `ae554522-b1aa-42aa-a5cf-57c2d44d06c8.id` · `ae554522-b1aa-42aa-a5cf-57c2d44d06c8.requested_fen` · `ae554522-b1aa-42aa-a5cf-57c2d44d06c8.started_at` · `ae554522-b1aa-42aa-a5cf-57c2d44d06c8.expired_at`
+
+<a id="cap-write-route-request-ae554522-b1aa-42aa-a-50a96d84b323a9a0610b5f2f46a6dc5d5ba9dbe3e9ac3bd7d1f7ad8ebc1076a7--interaction-a05b2a8bb90940e42f96990e173cc6d8edf503ad08c009e24b4c04f5b3a70040--207a54d5ac49ef1f1bb54ca91093aa3db4691c990bd454381b7a73dc459c552f"></a>
+
+#### `financial-accounting` / `payment/sale/payroll/production/materials/device/equity#request`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `requestContributionRequest` · `POST /equity-agreements/{contractId}/contribution-request`
+- **入口资格** 从 `payment/sale/payroll/production/materials/device/equity#sign` 提供的当前关系 `ev:request-contribution-request` 进入
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#sign`
+- **资源绑定** `contractId` 来自 `capture_5_0`
+- **请求示例** `expired_at` = `"2026-06-01T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-contribution-credit`
+- **详情读取** `GET /contribution-requests/{contributionRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equity-funding.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-01T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `30000000` · `$["started_at"]` = `"2026-06-01T09:30:00+08:00"`
+
+<a id="cap-write-route-request-ae554522-b1aa-42aa-a-50a96d84b323a9a0610b5f2f46a6dc5d5ba9dbe3e9ac3bd7d1f7ad8ebc1076a7--interaction-a05b2a8bb90940e42f96990e173cc6d8edf503ad08c009e24b4c04f5b3a70040--7fab99dd7a2a927de8e138b61838ef6793c174dc75c0d9e06fc8d450d979a6c5"></a>
+
+#### `financial-accounting` / `payment/sale/production/materials/device/equity#request`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `requestContributionRequest` · `POST /equity-agreements/{contractId}/contribution-request`
+- **入口资格** 从 `payment/sale/production/materials/device/equity#sign` 提供的当前关系 `ev:request-contribution-request` 进入
+- **场景前置** `payment/sale/production/materials/device/equity#sign`
+- **资源绑定** `contractId` 来自 `capture_15_0`
+- **请求示例** `expired_at` = `"2026-06-01T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-contribution-credit`
+- **详情读取** `GET /contribution-requests/{contributionRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equity-funding.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-01T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `30000000` · `$["started_at"]` = `"2026-06-01T09:30:00+08:00"`
+
+<a id="cap-write-route-request-ae554522-b1aa-42aa-a-50a96d84b323a9a0610b5f2f46a6dc5d5ba9dbe3e9ac3bd7d1f7ad8ebc1076a7--interaction-a05b2a8bb90940e42f96990e173cc6d8edf503ad08c009e24b4c04f5b3a70040--4877c0192c26ebfc0251e2ad83325df2f0d1e86378c01c9eff3869f9933185fc"></a>
+
+#### `financial-accounting` / `payment/device/equity#request`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `requestContributionRequest` · `POST /equity-agreements/{contractId}/contribution-request`
+- **入口资格** 从 `payment/device/equity#sign` 提供的当前关系 `ev:request-contribution-request` 进入
+- **场景前置** `payment/device/equity#sign`
+- **资源绑定** `contractId` 来自 `capture_25_0`
+- **请求示例** `expired_at` = `"2026-06-01T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-contribution-credit`
+- **详情读取** `GET /contribution-requests/{contributionRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equity-funding.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-01T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `30000000` · `$["started_at"]` = `"2026-06-01T09:30:00+08:00"`
+
+<a id="cap-write-route-request-ae554522-b1aa-42aa-a-50a96d84b323a9a0610b5f2f46a6dc5d5ba9dbe3e9ac3bd7d1f7ad8ebc1076a7--interaction-a05b2a8bb90940e42f96990e173cc6d8edf503ad08c009e24b4c04f5b3a70040--2684cc7575b9c2ea86bf5ab7e72a1347fe5279cf309b65e426678912cb3fc810"></a>
+
+#### `financial-accounting` / `payment/materials/device/equity#request`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `requestContributionRequest` · `POST /equity-agreements/{contractId}/contribution-request`
+- **入口资格** 从 `payment/materials/device/equity#sign` 提供的当前关系 `ev:request-contribution-request` 进入
+- **场景前置** `payment/materials/device/equity#sign`
+- **资源绑定** `contractId` 来自 `capture_35_0`
+- **请求示例** `expired_at` = `"2026-06-01T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-contribution-credit`
+- **详情读取** `GET /contribution-requests/{contributionRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equity-funding.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-01T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `30000000` · `$["started_at"]` = `"2026-06-01T09:30:00+08:00"`
+
+<a id="cap-write-route-request-ae554522-b1aa-42aa-a-50a96d84b323a9a0610b5f2f46a6dc5d5ba9dbe3e9ac3bd7d1f7ad8ebc1076a7--interaction-a05b2a8bb90940e42f96990e173cc6d8edf503ad08c009e24b4c04f5b3a70040--923d7b20751029eb1970aa2aba90f5f51080dab9a0027ad4f835fea38ce0be7b"></a>
+
+#### `financial-accounting` / `payment/payroll/production/materials/device/equity#request`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `requestContributionRequest` · `POST /equity-agreements/{contractId}/contribution-request`
+- **入口资格** 从 `payment/payroll/production/materials/device/equity#sign` 提供的当前关系 `ev:request-contribution-request` 进入
+- **场景前置** `payment/payroll/production/materials/device/equity#sign`
+- **资源绑定** `contractId` 来自 `capture_45_0`
+- **请求示例** `expired_at` = `"2026-06-01T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-contribution-credit`
+- **详情读取** `GET /contribution-requests/{contributionRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `equity-funding.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-01T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `30000000` · `$["started_at"]` = `"2026-06-01T09:30:00+08:00"`
+
 <a id="cap-write-route-request-ae554522-b1aa-42aa-a-50a96d84b323a9a0610b5f2f46a6dc5d5ba9dbe3e9ac3bd7d1f7ad8ebc1076a7--interaction-b6070cb192e33f422810e72a7130c5fb3dd6c322472fad25e853c026bd031e41"></a>
 
 ### 远山制造向股东发出《出资缴付请求》。
 
 - **角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
 - **业务前置** `equity-funding.receipt#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-39a368f4ff460578260a61688f2e85eb87f84896316b441c95fe3dca3868cde2) · [前端对接](tasks.md#implementation-task-c41f3c5db40bcef984ffad818a9a2b3978455ce0545649616489d82a73c75f79) · [HTTP 验收](tasks.md#implementation-task-0ff143268ecbf194fd93207884835b22b3d839fcae4c5348e1f319890f468e96)
+- **关联任务** [服务端](tasks.md#implementation-task-33887b28b897de7b743b831ca3885c0694313f8a7ca1df49ab55aaf6679307de) · [前端对接](tasks.md#implementation-task-841c52c04b3e4c53ac23a06269f6be05b51cb60ba4043ee465a432ff606e7f46) · [HTTP 验收](tasks.md#implementation-task-b70838c7fb5d24d44ae0663edfb972bbbef9dd1c3d420b3717b2b4ae8c3c17bb)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -31843,7 +36837,7 @@
 
 - **角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
 - **业务前置** `payroll/production/materials/device/equity#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-39a368f4ff460578260a61688f2e85eb87f84896316b441c95fe3dca3868cde2) · [前端对接](tasks.md#implementation-task-c41f3c5db40bcef984ffad818a9a2b3978455ce0545649616489d82a73c75f79) · [HTTP 验收](tasks.md#implementation-task-0ff143268ecbf194fd93207884835b22b3d839fcae4c5348e1f319890f468e96)
+- **关联任务** [服务端](tasks.md#implementation-task-33887b28b897de7b743b831ca3885c0694313f8a7ca1df49ab55aaf6679307de) · [前端对接](tasks.md#implementation-task-841c52c04b3e4c53ac23a06269f6be05b51cb60ba4043ee465a432ff606e7f46) · [HTTP 验收](tasks.md#implementation-task-b70838c7fb5d24d44ae0663edfb972bbbef9dd1c3d420b3717b2b4ae8c3c17bb)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -31914,7 +36908,7 @@
 
 - **角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
 - **业务前置** `production/materials/device/loan#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-4a8a4e56f2c37eb7faf099c330199483a2016766dc96aef16115ca4bd4f1aa15) · [前端对接](tasks.md#implementation-task-7337a61c1ffcc335b729409c1ff915efa548fd37b86b7d05150e5bbc6c5afbbd) · [HTTP 验收](tasks.md#implementation-task-93eca7b6a5576faac0a42faded1ce3ec0dc000d785558e18137dc63d39d7e374)
+- **关联任务** [服务端](tasks.md#implementation-task-003789869fba7bfda86decc68645ba39fa7b5247251c40ba607717b47fdda90f) · [前端对接](tasks.md#implementation-task-7ef8529f6f404089d945d22ea4f66d4b3fd7af255bba3b0e49a6d0e75cde0772) · [HTTP 验收](tasks.md#implementation-task-76c373c11dcef44d45114630f795f2c183905e8bf33af53fd9aa50cd0015508b)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -31981,7 +36975,7 @@
 
 - **角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
 - **业务前置** `loan#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-4a8a4e56f2c37eb7faf099c330199483a2016766dc96aef16115ca4bd4f1aa15) · [前端对接](tasks.md#implementation-task-7337a61c1ffcc335b729409c1ff915efa548fd37b86b7d05150e5bbc6c5afbbd) · [HTTP 验收](tasks.md#implementation-task-93eca7b6a5576faac0a42faded1ce3ec0dc000d785558e18137dc63d39d7e374)
+- **关联任务** [服务端](tasks.md#implementation-task-003789869fba7bfda86decc68645ba39fa7b5247251c40ba607717b47fdda90f) · [前端对接](tasks.md#implementation-task-7ef8529f6f404089d945d22ea4f66d4b3fd7af255bba3b0e49a6d0e75cde0772) · [HTTP 验收](tasks.md#implementation-task-76c373c11dcef44d45114630f795f2c183905e8bf33af53fd9aa50cd0015508b)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -32048,7 +37042,7 @@
 
 - **角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
 - **业务前置** `bank-borrowing.receipt#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-4a8a4e56f2c37eb7faf099c330199483a2016766dc96aef16115ca4bd4f1aa15) · [前端对接](tasks.md#implementation-task-7337a61c1ffcc335b729409c1ff915efa548fd37b86b7d05150e5bbc6c5afbbd) · [HTTP 验收](tasks.md#implementation-task-93eca7b6a5576faac0a42faded1ce3ec0dc000d785558e18137dc63d39d7e374)
+- **关联任务** [服务端](tasks.md#implementation-task-003789869fba7bfda86decc68645ba39fa7b5247251c40ba607717b47fdda90f) · [前端对接](tasks.md#implementation-task-7ef8529f6f404089d945d22ea4f66d4b3fd7af255bba3b0e49a6d0e75cde0772) · [HTTP 验收](tasks.md#implementation-task-76c373c11dcef44d45114630f795f2c183905e8bf33af53fd9aa50cd0015508b)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -32119,7 +37113,7 @@
 
 - **角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
 - **业务前置** `production/materials/device/loan#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-4a8a4e56f2c37eb7faf099c330199483a2016766dc96aef16115ca4bd4f1aa15) · [前端对接](tasks.md#implementation-task-7337a61c1ffcc335b729409c1ff915efa548fd37b86b7d05150e5bbc6c5afbbd) · [HTTP 验收](tasks.md#implementation-task-93eca7b6a5576faac0a42faded1ce3ec0dc000d785558e18137dc63d39d7e374)
+- **关联任务** [服务端](tasks.md#implementation-task-003789869fba7bfda86decc68645ba39fa7b5247251c40ba607717b47fdda90f) · [前端对接](tasks.md#implementation-task-7ef8529f6f404089d945d22ea4f66d4b3fd7af255bba3b0e49a6d0e75cde0772) · [HTTP 验收](tasks.md#implementation-task-76c373c11dcef44d45114630f795f2c183905e8bf33af53fd9aa50cd0015508b)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -32149,7 +37143,7 @@
 ### 远山制造向银行发出《银行放款请求》。
 
 - **角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
-- **关联任务** [服务端](tasks.md#implementation-task-4a8a4e56f2c37eb7faf099c330199483a2016766dc96aef16115ca4bd4f1aa15) · [前端对接](tasks.md#implementation-task-7337a61c1ffcc335b729409c1ff915efa548fd37b86b7d05150e5bbc6c5afbbd) · [HTTP 验收](tasks.md#implementation-task-93eca7b6a5576faac0a42faded1ce3ec0dc000d785558e18137dc63d39d7e374)
+- **关联任务** [服务端](tasks.md#implementation-task-003789869fba7bfda86decc68645ba39fa7b5247251c40ba607717b47fdda90f) · [前端对接](tasks.md#implementation-task-7ef8529f6f404089d945d22ea4f66d4b3fd7af255bba3b0e49a6d0e75cde0772) · [HTTP 验收](tasks.md#implementation-task-76c373c11dcef44d45114630f795f2c183905e8bf33af53fd9aa50cd0015508b)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -32732,13 +37726,307 @@
 - **状态变化** `open` → `completed` · `on_emit` · `bank-borrowing.credit-matches`
 - **可读取的响应事实** `$["expired_at"]` = `"2026-06-02T17:00:00+08:00"` · `$["id"]` = `"story-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `50000000` · `$["started_at"]` = `"2026-06-02T09:30:00+08:00"`
 
+<a id="cap-write-route-request-c3648bc8-9634-418c-9-f672b1c69c1b05eaa16ab8af8ecd76cfa7f27076530d7baed721c7958828ee53--interaction-bccbdffa125d0d249a4e73c5a2c4ef0c39a49000e992763b64dd493134a43020"></a>
+
+### 远山制造向银行发出《银行放款请求》。
+
+- **角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **关联任务** [服务端](tasks.md#implementation-task-003789869fba7bfda86decc68645ba39fa7b5247251c40ba607717b47fdda90f) · [前端对接](tasks.md#implementation-task-7ef8529f6f404089d945d22ea4f66d4b3fd7af255bba3b0e49a6d0e75cde0772) · [HTTP 验收](tasks.md#implementation-task-76c373c11dcef44d45114630f795f2c183905e8bf33af53fd9aa50cd0015508b)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **输入责任** `requested_fen` · `service` · `int` · 禁填 · service-value
+- **成功结果** `c3648bc8-9634-418c-949f-132373609470` · `c3648bc8-9634-418c-949f-132373609470.id` · `c3648bc8-9634-418c-949f-132373609470.requested_fen` · `c3648bc8-9634-418c-949f-132373609470.started_at` · `c3648bc8-9634-418c-949f-132373609470.expired_at`
+
+<a id="cap-write-route-request-c3648bc8-9634-418c-9-f672b1c69c1b05eaa16ab8af8ecd76cfa7f27076530d7baed721c7958828ee53--interaction-bccbdffa125d0d249a4e73c5a2c4ef0c39a49000e992763b64dd493134a43020--25db1e39630d50642caa50d105bdac0da60ee01e73662175f11f70570a92140d"></a>
+
+#### `financial-accounting` / `payment/sale/payroll/production/materials/device/loan#request`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `requestDrawdownRequest` · `POST /loan-agreements/{contractId}/drawdown-request`
+- **入口资格** 从 `payment/sale/payroll/production/materials/device/loan#sign` 提供的当前关系 `ev:request-drawdown-request` 进入
+- **场景前置** `payment/sale/payroll/production/materials/device/loan#sign`
+- **资源绑定** `contractId` 来自 `capture_10_0`
+- **请求示例** `expired_at` = `"2026-06-02T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-loan-credit`
+- **详情读取** `GET /drawdown-requests/{drawdownRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `bank-borrowing.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-02T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `50000000` · `$["started_at"]` = `"2026-06-02T09:30:00+08:00"`
+
+<a id="cap-write-route-request-c3648bc8-9634-418c-9-f672b1c69c1b05eaa16ab8af8ecd76cfa7f27076530d7baed721c7958828ee53--interaction-bccbdffa125d0d249a4e73c5a2c4ef0c39a49000e992763b64dd493134a43020--5fcbe1a29debac2565115b1dfae36c0a177effdab75f0875302f33ec653d9d22"></a>
+
+#### `financial-accounting` / `payment/sale/production/materials/device/loan#request`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `requestDrawdownRequest` · `POST /loan-agreements/{contractId}/drawdown-request`
+- **入口资格** 从 `payment/sale/production/materials/device/loan#sign` 提供的当前关系 `ev:request-drawdown-request` 进入
+- **场景前置** `payment/sale/production/materials/device/loan#sign`
+- **资源绑定** `contractId` 来自 `capture_20_0`
+- **请求示例** `expired_at` = `"2026-06-02T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-loan-credit`
+- **详情读取** `GET /drawdown-requests/{drawdownRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `bank-borrowing.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-02T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `50000000` · `$["started_at"]` = `"2026-06-02T09:30:00+08:00"`
+
+<a id="cap-write-route-request-c3648bc8-9634-418c-9-f672b1c69c1b05eaa16ab8af8ecd76cfa7f27076530d7baed721c7958828ee53--interaction-bccbdffa125d0d249a4e73c5a2c4ef0c39a49000e992763b64dd493134a43020--37b2cc69262e908b65d7d3a29ad43e20a4f75e6e79d354fe6d4e54fb8bd3f319"></a>
+
+#### `financial-accounting` / `payment/device/loan#request`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `requestDrawdownRequest` · `POST /loan-agreements/{contractId}/drawdown-request`
+- **入口资格** 从 `payment/device/loan#sign` 提供的当前关系 `ev:request-drawdown-request` 进入
+- **场景前置** `payment/device/loan#sign`
+- **资源绑定** `contractId` 来自 `capture_30_0`
+- **请求示例** `expired_at` = `"2026-06-02T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-loan-credit`
+- **详情读取** `GET /drawdown-requests/{drawdownRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `bank-borrowing.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-02T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `50000000` · `$["started_at"]` = `"2026-06-02T09:30:00+08:00"`
+
+<a id="cap-write-route-request-c3648bc8-9634-418c-9-f672b1c69c1b05eaa16ab8af8ecd76cfa7f27076530d7baed721c7958828ee53--interaction-bccbdffa125d0d249a4e73c5a2c4ef0c39a49000e992763b64dd493134a43020--a92192d09e5370342a0d64bc605ced849402870e9a665dcd7c58223c29c5d042"></a>
+
+#### `financial-accounting` / `payment/materials/device/loan#request`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `requestDrawdownRequest` · `POST /loan-agreements/{contractId}/drawdown-request`
+- **入口资格** 从 `payment/materials/device/loan#sign` 提供的当前关系 `ev:request-drawdown-request` 进入
+- **场景前置** `payment/materials/device/loan#sign`
+- **资源绑定** `contractId` 来自 `capture_40_0`
+- **请求示例** `expired_at` = `"2026-06-02T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-loan-credit`
+- **详情读取** `GET /drawdown-requests/{drawdownRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `bank-borrowing.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-02T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `50000000` · `$["started_at"]` = `"2026-06-02T09:30:00+08:00"`
+
+<a id="cap-write-route-request-c3648bc8-9634-418c-9-f672b1c69c1b05eaa16ab8af8ecd76cfa7f27076530d7baed721c7958828ee53--interaction-bccbdffa125d0d249a4e73c5a2c4ef0c39a49000e992763b64dd493134a43020--097a73c7d49af4aa5e9c2e03e14ccffdad4463dfb0755dcacc583bc827ebe7dc"></a>
+
+#### `financial-accounting` / `payment/payroll/production/materials/device/loan#request`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `requestDrawdownRequest` · `POST /loan-agreements/{contractId}/drawdown-request`
+- **入口资格** 从 `payment/payroll/production/materials/device/loan#sign` 提供的当前关系 `ev:request-drawdown-request` 进入
+- **场景前置** `payment/payroll/production/materials/device/loan#sign`
+- **资源绑定** `contractId` 来自 `capture_50_0`
+- **请求示例** `expired_at` = `"2026-06-02T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-loan-credit`
+- **详情读取** `GET /drawdown-requests/{drawdownRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `bank-borrowing.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-02T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `50000000` · `$["started_at"]` = `"2026-06-02T09:30:00+08:00"`
+
+<a id="cap-write-route-request-c3648bc8-9634-418c-9-f672b1c69c1b05eaa16ab8af8ecd76cfa7f27076530d7baed721c7958828ee53--interaction-e194429b298e4822f83609bffb7d08ba09a095a9b1c4faefadefa14237dd85e5"></a>
+
+### 远山制造向银行发出《银行放款请求》。
+
+- **角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **关联任务** [服务端](tasks.md#implementation-task-003789869fba7bfda86decc68645ba39fa7b5247251c40ba607717b47fdda90f) · [前端对接](tasks.md#implementation-task-7ef8529f6f404089d945d22ea4f66d4b3fd7af255bba3b0e49a6d0e75cde0772) · [HTTP 验收](tasks.md#implementation-task-76c373c11dcef44d45114630f795f2c183905e8bf33af53fd9aa50cd0015508b)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **输入责任** `requested_fen` · `service` · `int` · 禁填 · service-value
+- **成功结果** `c3648bc8-9634-418c-949f-132373609470` · `c3648bc8-9634-418c-949f-132373609470.id` · `c3648bc8-9634-418c-949f-132373609470.requested_fen` · `c3648bc8-9634-418c-949f-132373609470.started_at` · `c3648bc8-9634-418c-949f-132373609470.expired_at`
+
+<a id="cap-write-route-request-c3648bc8-9634-418c-9-f672b1c69c1b05eaa16ab8af8ecd76cfa7f27076530d7baed721c7958828ee53--interaction-e194429b298e4822f83609bffb7d08ba09a095a9b1c4faefadefa14237dd85e5--05fbb2c97563669afe58efe9026b1a91b406d0754720bb8a148e942639e18d48"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll/production/materials/device/loan#request`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `requestDrawdownRequest` · `POST /loan-agreements/{contractId}/drawdown-request`
+- **入口资格** 从 `payment/sale/payroll/production/materials/device/loan#sign` 提供的当前关系 `ev:request-drawdown-request` 进入
+- **场景前置** `payment/sale/payroll/production/materials/device/loan#sign`
+- **资源绑定** `contractId` 来自 `capture_10_0`
+- **请求示例** `expired_at` = `"2026-06-02T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-loan-credit`
+- **详情读取** `GET /drawdown-requests/{drawdownRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `bank-borrowing.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-02T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `50000000` · `$["started_at"]` = `"2026-06-02T09:30:00+08:00"`
+
+<a id="cap-write-route-request-c3648bc8-9634-418c-9-f672b1c69c1b05eaa16ab8af8ecd76cfa7f27076530d7baed721c7958828ee53--interaction-e194429b298e4822f83609bffb7d08ba09a095a9b1c4faefadefa14237dd85e5--00a357ec71db7c3d7d3959a181b08026313ad25625be97a03c0a6f263104fdcd"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/production/materials/device/loan#request`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `requestDrawdownRequest` · `POST /loan-agreements/{contractId}/drawdown-request`
+- **入口资格** 从 `payment/sale/production/materials/device/loan#sign` 提供的当前关系 `ev:request-drawdown-request` 进入
+- **场景前置** `payment/sale/production/materials/device/loan#sign`
+- **资源绑定** `contractId` 来自 `capture_20_0`
+- **请求示例** `expired_at` = `"2026-06-02T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-loan-credit`
+- **详情读取** `GET /drawdown-requests/{drawdownRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `bank-borrowing.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-02T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `50000000` · `$["started_at"]` = `"2026-06-02T09:30:00+08:00"`
+
+<a id="cap-write-route-request-c3648bc8-9634-418c-9-f672b1c69c1b05eaa16ab8af8ecd76cfa7f27076530d7baed721c7958828ee53--interaction-e194429b298e4822f83609bffb7d08ba09a095a9b1c4faefadefa14237dd85e5--42be2a3520ae36aae44902db7dc32628eabb5465da42d92d02059a8d2c78c884"></a>
+
+#### `financial-accounting.handoff` / `payment/device/loan#request`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `requestDrawdownRequest` · `POST /loan-agreements/{contractId}/drawdown-request`
+- **入口资格** 从 `payment/device/loan#sign` 提供的当前关系 `ev:request-drawdown-request` 进入
+- **场景前置** `payment/device/loan#sign`
+- **资源绑定** `contractId` 来自 `capture_30_0`
+- **请求示例** `expired_at` = `"2026-06-02T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-loan-credit`
+- **详情读取** `GET /drawdown-requests/{drawdownRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `bank-borrowing.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-02T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `50000000` · `$["started_at"]` = `"2026-06-02T09:30:00+08:00"`
+
+<a id="cap-write-route-request-c3648bc8-9634-418c-9-f672b1c69c1b05eaa16ab8af8ecd76cfa7f27076530d7baed721c7958828ee53--interaction-e194429b298e4822f83609bffb7d08ba09a095a9b1c4faefadefa14237dd85e5--de94573885bc89bc2e3e39e19b4a62c320940ce70312a107e4404173fae34d83"></a>
+
+#### `financial-accounting.handoff` / `payment/materials/device/loan#request`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `requestDrawdownRequest` · `POST /loan-agreements/{contractId}/drawdown-request`
+- **入口资格** 从 `payment/materials/device/loan#sign` 提供的当前关系 `ev:request-drawdown-request` 进入
+- **场景前置** `payment/materials/device/loan#sign`
+- **资源绑定** `contractId` 来自 `capture_40_0`
+- **请求示例** `expired_at` = `"2026-06-02T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-loan-credit`
+- **详情读取** `GET /drawdown-requests/{drawdownRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `bank-borrowing.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-02T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `50000000` · `$["started_at"]` = `"2026-06-02T09:30:00+08:00"`
+
+<a id="cap-write-route-request-c3648bc8-9634-418c-9-f672b1c69c1b05eaa16ab8af8ecd76cfa7f27076530d7baed721c7958828ee53--interaction-e194429b298e4822f83609bffb7d08ba09a095a9b1c4faefadefa14237dd85e5--bc38f32dd5cdead458eac41cc729ab5708e1ac04ad36bfab7570c635cf59e017"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll/production/materials/device/loan#request`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `requestDrawdownRequest` · `POST /loan-agreements/{contractId}/drawdown-request`
+- **入口资格** 从 `payment/payroll/production/materials/device/loan#sign` 提供的当前关系 `ev:request-drawdown-request` 进入
+- **场景前置** `payment/payroll/production/materials/device/loan#sign`
+- **资源绑定** `contractId` 来自 `capture_50_0`
+- **请求示例** `expired_at` = `"2026-06-02T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-loan-credit`
+- **详情读取** `GET /drawdown-requests/{drawdownRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `bank-borrowing.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-02T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `50000000` · `$["started_at"]` = `"2026-06-02T09:30:00+08:00"`
+
+<a id="cap-write-route-request-c3648bc8-9634-418c-9-f672b1c69c1b05eaa16ab8af8ecd76cfa7f27076530d7baed721c7958828ee53--interaction-e194429b298e4822f83609bffb7d08ba09a095a9b1c4faefadefa14237dd85e5--02fe1a118d74f36cb28ebaaa45a9b521869ee6be3d103f8b1cf03b0ed7d804df"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll/production/materials/device/loan#request`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `requestDrawdownRequest` · `POST /loan-agreements/{contractId}/drawdown-request`
+- **入口资格** 从 `payment/sale/payroll/production/materials/device/loan#sign` 提供的当前关系 `ev:request-drawdown-request` 进入
+- **场景前置** `payment/sale/payroll/production/materials/device/loan#sign`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_10_0`
+- **请求示例** `expired_at` = `"2026-06-02T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-loan-credit`
+- **详情读取** `GET /drawdown-requests/{drawdownRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `bank-borrowing.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-02T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `50000000` · `$["started_at"]` = `"2026-06-02T09:30:00+08:00"`
+
+<a id="cap-write-route-request-c3648bc8-9634-418c-9-f672b1c69c1b05eaa16ab8af8ecd76cfa7f27076530d7baed721c7958828ee53--interaction-e194429b298e4822f83609bffb7d08ba09a095a9b1c4faefadefa14237dd85e5--c467c1ff99b1ada7fd7c6c55920cc5a5c0b80120045b7db6c45ea2edd001e470"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/production/materials/device/loan#request`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `requestDrawdownRequest` · `POST /loan-agreements/{contractId}/drawdown-request`
+- **入口资格** 从 `payment/sale/production/materials/device/loan#sign` 提供的当前关系 `ev:request-drawdown-request` 进入
+- **场景前置** `payment/sale/production/materials/device/loan#sign`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_20_0`
+- **请求示例** `expired_at` = `"2026-06-02T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-loan-credit`
+- **详情读取** `GET /drawdown-requests/{drawdownRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `bank-borrowing.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-02T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `50000000` · `$["started_at"]` = `"2026-06-02T09:30:00+08:00"`
+
+<a id="cap-write-route-request-c3648bc8-9634-418c-9-f672b1c69c1b05eaa16ab8af8ecd76cfa7f27076530d7baed721c7958828ee53--interaction-e194429b298e4822f83609bffb7d08ba09a095a9b1c4faefadefa14237dd85e5--fb0d189bb9aaccdb336f45707dbbacea8d7da1076bdcefea55899022b34049d2"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/device/loan#request`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `requestDrawdownRequest` · `POST /loan-agreements/{contractId}/drawdown-request`
+- **入口资格** 从 `payment/device/loan#sign` 提供的当前关系 `ev:request-drawdown-request` 进入
+- **场景前置** `payment/device/loan#sign`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_30_0`
+- **请求示例** `expired_at` = `"2026-06-02T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-loan-credit`
+- **详情读取** `GET /drawdown-requests/{drawdownRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `bank-borrowing.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-02T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `50000000` · `$["started_at"]` = `"2026-06-02T09:30:00+08:00"`
+
+<a id="cap-write-route-request-c3648bc8-9634-418c-9-f672b1c69c1b05eaa16ab8af8ecd76cfa7f27076530d7baed721c7958828ee53--interaction-e194429b298e4822f83609bffb7d08ba09a095a9b1c4faefadefa14237dd85e5--5ab90b4cb205e25055e51503c18443b7552f39a9f0b66abd7a9f36c0945b6ef6"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/materials/device/loan#request`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `requestDrawdownRequest` · `POST /loan-agreements/{contractId}/drawdown-request`
+- **入口资格** 从 `payment/materials/device/loan#sign` 提供的当前关系 `ev:request-drawdown-request` 进入
+- **场景前置** `payment/materials/device/loan#sign`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_40_0`
+- **请求示例** `expired_at` = `"2026-06-02T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-loan-credit`
+- **详情读取** `GET /drawdown-requests/{drawdownRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `bank-borrowing.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-02T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `50000000` · `$["started_at"]` = `"2026-06-02T09:30:00+08:00"`
+
+<a id="cap-write-route-request-c3648bc8-9634-418c-9-f672b1c69c1b05eaa16ab8af8ecd76cfa7f27076530d7baed721c7958828ee53--interaction-e194429b298e4822f83609bffb7d08ba09a095a9b1c4faefadefa14237dd85e5--1f533ed14168694f35e0d855e6daf626bd9ee81279d45b685e911257c9f71530"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll/production/materials/device/loan#request`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `requestDrawdownRequest` · `POST /loan-agreements/{contractId}/drawdown-request`
+- **入口资格** 从 `payment/payroll/production/materials/device/loan#sign` 提供的当前关系 `ev:request-drawdown-request` 进入
+- **场景前置** `payment/payroll/production/materials/device/loan#sign`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_50_0`
+- **请求示例** `expired_at` = `"2026-06-02T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-loan-credit`
+- **详情读取** `GET /drawdown-requests/{drawdownRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `bank-borrowing.credit-matches`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-02T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-72-65-71-75-65-73-74"` · `$["requested_fen"]` = `50000000` · `$["started_at"]` = `"2026-06-02T09:30:00+08:00"`
+
 <a id="cap-write-route-request-c3648bc8-9634-418c-9-f672b1c69c1b05eaa16ab8af8ecd76cfa7f27076530d7baed721c7958828ee53--interaction-e4d0c5004a94cbd5ff61c406196ce38531ba5f764cdb3a5f7682c0708768d81b"></a>
 
 ### 远山制造向银行发出《银行放款请求》。
 
 - **角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
 - **业务前置** `device/loan#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-4a8a4e56f2c37eb7faf099c330199483a2016766dc96aef16115ca4bd4f1aa15) · [前端对接](tasks.md#implementation-task-7337a61c1ffcc335b729409c1ff915efa548fd37b86b7d05150e5bbc6c5afbbd) · [HTTP 验收](tasks.md#implementation-task-93eca7b6a5576faac0a42faded1ce3ec0dc000d785558e18137dc63d39d7e374)
+- **关联任务** [服务端](tasks.md#implementation-task-003789869fba7bfda86decc68645ba39fa7b5247251c40ba607717b47fdda90f) · [前端对接](tasks.md#implementation-task-7ef8529f6f404089d945d22ea4f66d4b3fd7af255bba3b0e49a6d0e75cde0772) · [HTTP 验收](tasks.md#implementation-task-76c373c11dcef44d45114630f795f2c183905e8bf33af53fd9aa50cd0015508b)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -33093,7 +38381,7 @@
 
 - **角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
 - **业务前置** `materials/device/loan#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-4a8a4e56f2c37eb7faf099c330199483a2016766dc96aef16115ca4bd4f1aa15) · [前端对接](tasks.md#implementation-task-7337a61c1ffcc335b729409c1ff915efa548fd37b86b7d05150e5bbc6c5afbbd) · [HTTP 验收](tasks.md#implementation-task-93eca7b6a5576faac0a42faded1ce3ec0dc000d785558e18137dc63d39d7e374)
+- **关联任务** [服务端](tasks.md#implementation-task-003789869fba7bfda86decc68645ba39fa7b5247251c40ba607717b47fdda90f) · [前端对接](tasks.md#implementation-task-7ef8529f6f404089d945d22ea4f66d4b3fd7af255bba3b0e49a6d0e75cde0772) · [HTTP 验收](tasks.md#implementation-task-76c373c11dcef44d45114630f795f2c183905e8bf33af53fd9aa50cd0015508b)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -33430,7 +38718,7 @@
 
 - **角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
 - **业务前置** `payroll/production/materials/device/loan#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-4a8a4e56f2c37eb7faf099c330199483a2016766dc96aef16115ca4bd4f1aa15) · [前端对接](tasks.md#implementation-task-7337a61c1ffcc335b729409c1ff915efa548fd37b86b7d05150e5bbc6c5afbbd) · [HTTP 验收](tasks.md#implementation-task-93eca7b6a5576faac0a42faded1ce3ec0dc000d785558e18137dc63d39d7e374)
+- **关联任务** [服务端](tasks.md#implementation-task-003789869fba7bfda86decc68645ba39fa7b5247251c40ba607717b47fdda90f) · [前端对接](tasks.md#implementation-task-7ef8529f6f404089d945d22ea4f66d4b3fd7af255bba3b0e49a6d0e75cde0772) · [HTTP 验收](tasks.md#implementation-task-76c373c11dcef44d45114630f795f2c183905e8bf33af53fd9aa50cd0015508b)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -33749,7 +39037,7 @@
 
 - **角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
 - **业务前置** `production/materials/device/loan#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-4a8a4e56f2c37eb7faf099c330199483a2016766dc96aef16115ca4bd4f1aa15) · [前端对接](tasks.md#implementation-task-7337a61c1ffcc335b729409c1ff915efa548fd37b86b7d05150e5bbc6c5afbbd) · [HTTP 验收](tasks.md#implementation-task-93eca7b6a5576faac0a42faded1ce3ec0dc000d785558e18137dc63d39d7e374)
+- **关联任务** [服务端](tasks.md#implementation-task-003789869fba7bfda86decc68645ba39fa7b5247251c40ba607717b47fdda90f) · [前端对接](tasks.md#implementation-task-7ef8529f6f404089d945d22ea4f66d4b3fd7af255bba3b0e49a6d0e75cde0772) · [HTTP 验收](tasks.md#implementation-task-76c373c11dcef44d45114630f795f2c183905e8bf33af53fd9aa50cd0015508b)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -33816,7 +39104,7 @@
 
 - **角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
 - **业务前置** `payroll/production/materials/device/loan#sign`
-- **关联任务** [服务端](tasks.md#implementation-task-4a8a4e56f2c37eb7faf099c330199483a2016766dc96aef16115ca4bd4f1aa15) · [前端对接](tasks.md#implementation-task-7337a61c1ffcc335b729409c1ff915efa548fd37b86b7d05150e5bbc6c5afbbd) · [HTTP 验收](tasks.md#implementation-task-93eca7b6a5576faac0a42faded1ce3ec0dc000d785558e18137dc63d39d7e374)
+- **关联任务** [服务端](tasks.md#implementation-task-003789869fba7bfda86decc68645ba39fa7b5247251c40ba607717b47fdda90f) · [前端对接](tasks.md#implementation-task-7ef8529f6f404089d945d22ea4f66d4b3fd7af255bba3b0e49a6d0e75cde0772) · [HTTP 验收](tasks.md#implementation-task-76c373c11dcef44d45114630f795f2c183905e8bf33af53fd9aa50cd0015508b)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -33881,13 +39169,132 @@
 
 ## [发起整批领料请求，开启一个有截止时间的履约窗口](slices/cap-write-route-request-eb8c09b1-4b01-4b77-9-494afe48e76cf4566bf782efd3b7c38a1481f52358227fea986d70afe7645aa2.json)
 
+<a id="cap-write-route-request-eb8c09b1-4b01-4b77-9-494afe48e76cf4566bf782efd3b7c38a1481f52358227fea986d70afe7645aa2--interaction-2e402b14a05c97a85ea34395af7fb7a84b414bf0e2a20a228beb4afb55e51565"></a>
+
+### 管理层凭《原料验收入库确认》下达领料请求。
+
+- **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **关联任务** [服务端](tasks.md#implementation-task-8e06535518ff87736202f89f92a108f3fd5a1582456356c115aa3ea8f92d45db) · [前端对接](tasks.md#implementation-task-d2a6797baa95b0d8af46a5b3ee32364d2d2393d0192fcc44c83dc48739c5c014) · [HTTP 验收](tasks.md#implementation-task-d75885c1cb2698db01a0e0c68f6beb20aa0cae990b71f70dd3d0ba16acca667b)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `eb8c09b1-4b01-4b77-9d60-4ff99f8bec44` · `eb8c09b1-4b01-4b77-9d60-4ff99f8bec44.id` · `eb8c09b1-4b01-4b77-9d60-4ff99f8bec44.started_at` · `eb8c09b1-4b01-4b77-9d60-4ff99f8bec44.expired_at`
+
+<a id="cap-write-route-request-eb8c09b1-4b01-4b77-9-494afe48e76cf4566bf782efd3b7c38a1481f52358227fea986d70afe7645aa2--interaction-2e402b14a05c97a85ea34395af7fb7a84b414bf0e2a20a228beb4afb55e51565--30400f9481682ed4172c9173d5946aa1dba49b82c714d88db0e1e15e372dadda"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll/production#issue-request`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `requestTaskMaterialRequest` · `POST /production-task-termses/{contractId}/task-material-requests`
+- **入口资格** 从 `payment/sale/payroll/production#task` 提供的当前关系 `ev:request-task-material-request` 进入
+- **场景前置** `payment/sale/payroll/production#task` · `payment/sale/payroll/production/materials#receive`
+- **资源绑定** `contractId` 来自 `capture_124_0`
+- **请求示例** `expired_at` = `"2026-06-09T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-material-issue`
+- **详情读取** `GET /task-material-requests/{taskMaterialRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-material-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-09T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-69-73-73-75-65-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-09T08:45:00+08:00"`
+
+<a id="cap-write-route-request-eb8c09b1-4b01-4b77-9-494afe48e76cf4566bf782efd3b7c38a1481f52358227fea986d70afe7645aa2--interaction-2e402b14a05c97a85ea34395af7fb7a84b414bf0e2a20a228beb4afb55e51565--6b33f747e7dd4fc92f9e428608d48217cf5f1f6aceb3cf2499d6f000e330df6d"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/production#issue-request`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `requestTaskMaterialRequest` · `POST /production-task-termses/{contractId}/task-material-requests`
+- **入口资格** 从 `payment/sale/production#task` 提供的当前关系 `ev:request-task-material-request` 进入
+- **场景前置** `payment/sale/production#task` · `payment/sale/production/materials#receive`
+- **资源绑定** `contractId` 来自 `capture_143_0`
+- **请求示例** `expired_at` = `"2026-06-09T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-material-issue`
+- **详情读取** `GET /task-material-requests/{taskMaterialRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-material-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-09T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-69-73-73-75-65-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-09T08:45:00+08:00"`
+
+<a id="cap-write-route-request-eb8c09b1-4b01-4b77-9-494afe48e76cf4566bf782efd3b7c38a1481f52358227fea986d70afe7645aa2--interaction-2e402b14a05c97a85ea34395af7fb7a84b414bf0e2a20a228beb4afb55e51565--78329244f76479b9c574bc6d62fc4de81f421fe057e8695af0640573a2501c32"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll/production#issue-request`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `requestTaskMaterialRequest` · `POST /production-task-termses/{contractId}/task-material-requests`
+- **入口资格** 从 `payment/payroll/production#task` 提供的当前关系 `ev:request-task-material-request` 进入
+- **场景前置** `payment/payroll/production#task` · `payment/payroll/production/materials#receive`
+- **资源绑定** `contractId` 来自 `capture_162_0`
+- **请求示例** `expired_at` = `"2026-06-09T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-material-issue`
+- **详情读取** `GET /task-material-requests/{taskMaterialRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-material-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-09T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-69-73-73-75-65-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-09T08:45:00+08:00"`
+
+<a id="cap-write-route-request-eb8c09b1-4b01-4b77-9-494afe48e76cf4566bf782efd3b7c38a1481f52358227fea986d70afe7645aa2--interaction-2e402b14a05c97a85ea34395af7fb7a84b414bf0e2a20a228beb4afb55e51565--3a77d3016ce4d04e25f87698fdaf87c7e341330cd299775c491eb9f32193515c"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll/production#issue-request`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `requestTaskMaterialRequest` · `POST /production-task-termses/{contractId}/task-material-requests`
+- **入口资格** 从 `payment/sale/payroll/production#task` 提供的当前关系 `ev:request-task-material-request` 进入
+- **场景前置** `payment/sale/payroll/production#task` · `payment/sale/payroll/production/materials#receive`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_124_0`
+- **请求示例** `expired_at` = `"2026-06-09T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-material-issue`
+- **详情读取** `GET /task-material-requests/{taskMaterialRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-material-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-09T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-69-73-73-75-65-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-09T08:45:00+08:00"`
+
+<a id="cap-write-route-request-eb8c09b1-4b01-4b77-9-494afe48e76cf4566bf782efd3b7c38a1481f52358227fea986d70afe7645aa2--interaction-2e402b14a05c97a85ea34395af7fb7a84b414bf0e2a20a228beb4afb55e51565--1597139bec73b0d011fabc15613580ec723281bb341fc4a321a99a2e3eff4773"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/production#issue-request`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `requestTaskMaterialRequest` · `POST /production-task-termses/{contractId}/task-material-requests`
+- **入口资格** 从 `payment/sale/production#task` 提供的当前关系 `ev:request-task-material-request` 进入
+- **场景前置** `payment/sale/production#task` · `payment/sale/production/materials#receive`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_143_0`
+- **请求示例** `expired_at` = `"2026-06-09T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-material-issue`
+- **详情读取** `GET /task-material-requests/{taskMaterialRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-material-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-09T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-69-73-73-75-65-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-09T08:45:00+08:00"`
+
+<a id="cap-write-route-request-eb8c09b1-4b01-4b77-9-494afe48e76cf4566bf782efd3b7c38a1481f52358227fea986d70afe7645aa2--interaction-2e402b14a05c97a85ea34395af7fb7a84b414bf0e2a20a228beb4afb55e51565--c08ea12d64d37acd02fb4c8eff164f61fb13a399658656ee10b5b8033f5e2591"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll/production#issue-request`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `requestTaskMaterialRequest` · `POST /production-task-termses/{contractId}/task-material-requests`
+- **入口资格** 从 `payment/payroll/production#task` 提供的当前关系 `ev:request-task-material-request` 进入
+- **场景前置** `payment/payroll/production#task` · `payment/payroll/production/materials#receive`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_162_0`
+- **请求示例** `expired_at` = `"2026-06-09T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-material-issue`
+- **详情读取** `GET /task-material-requests/{taskMaterialRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-material-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-09T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-69-73-73-75-65-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-09T08:45:00+08:00"`
+
 <a id="cap-write-route-request-eb8c09b1-4b01-4b77-9-494afe48e76cf4566bf782efd3b7c38a1481f52358227fea986d70afe7645aa2--interaction-39d11c2f570e90a17ef7c4ea475720c1161ef2a09c1de12791720829b6f7ed92"></a>
 
 ### 管理层凭《原料验收入库确认》下达领料请求。
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `payroll/production#task` · `payroll/production/materials#receive`
-- **关联任务** [服务端](tasks.md#implementation-task-ee120b3a3d6c8158930963995e54e4aca0338f1f810c0ad99fd0dbc330b767a5) · [前端对接](tasks.md#implementation-task-630c7ff1e243e77aa3d7bf7717583e423d2eb1b7370f08c025f01ffa3003213f) · [HTTP 验收](tasks.md#implementation-task-badc74bbfa2f5069c4d7b387c216f8dc79ef85431d115052a39dfd5e1b3a6953)
+- **关联任务** [服务端](tasks.md#implementation-task-8e06535518ff87736202f89f92a108f3fd5a1582456356c115aa3ea8f92d45db) · [前端对接](tasks.md#implementation-task-d2a6797baa95b0d8af46a5b3ee32364d2d2393d0192fcc44c83dc48739c5c014) · [HTTP 验收](tasks.md#implementation-task-d75885c1cb2698db01a0e0c68f6beb20aa0cae990b71f70dd3d0ba16acca667b)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -33947,13 +39354,78 @@
 - **状态变化** `open` → `completed` · `on_emit` · `rule.task-material-request-completed`
 - **可读取的响应事实** `$["expired_at"]` = `"2026-06-09T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-69-73-73-75-65-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-09T08:45:00+08:00"`
 
+<a id="cap-write-route-request-eb8c09b1-4b01-4b77-9-494afe48e76cf4566bf782efd3b7c38a1481f52358227fea986d70afe7645aa2--interaction-501540a0a8596019b64d00d2e8220047b071347d8f3c922229ee69881e6922e5"></a>
+
+### 管理层凭《原料验收入库确认》下达领料请求。
+
+- **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **关联任务** [服务端](tasks.md#implementation-task-8e06535518ff87736202f89f92a108f3fd5a1582456356c115aa3ea8f92d45db) · [前端对接](tasks.md#implementation-task-d2a6797baa95b0d8af46a5b3ee32364d2d2393d0192fcc44c83dc48739c5c014) · [HTTP 验收](tasks.md#implementation-task-d75885c1cb2698db01a0e0c68f6beb20aa0cae990b71f70dd3d0ba16acca667b)
+- **输入责任** `expired_at` · `user` · `timestamp` · 必填
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `eb8c09b1-4b01-4b77-9d60-4ff99f8bec44` · `eb8c09b1-4b01-4b77-9d60-4ff99f8bec44.id` · `eb8c09b1-4b01-4b77-9d60-4ff99f8bec44.started_at` · `eb8c09b1-4b01-4b77-9d60-4ff99f8bec44.expired_at`
+
+<a id="cap-write-route-request-eb8c09b1-4b01-4b77-9-494afe48e76cf4566bf782efd3b7c38a1481f52358227fea986d70afe7645aa2--interaction-501540a0a8596019b64d00d2e8220047b071347d8f3c922229ee69881e6922e5--7344f05ce6bb616c51062c711abbb839c6ff4b742b896ff8adfa3e2e616c0037"></a>
+
+#### `financial-accounting` / `payment/sale/payroll/production#issue-request`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `requestTaskMaterialRequest` · `POST /production-task-termses/{contractId}/task-material-requests`
+- **入口资格** 从 `payment/sale/payroll/production#task` 提供的当前关系 `ev:request-task-material-request` 进入
+- **场景前置** `payment/sale/payroll/production#task` · `payment/sale/payroll/production/materials#receive`
+- **资源绑定** `contractId` 来自 `capture_124_0`
+- **请求示例** `expired_at` = `"2026-06-09T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-material-issue`
+- **详情读取** `GET /task-material-requests/{taskMaterialRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-material-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-09T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-69-73-73-75-65-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-09T08:45:00+08:00"`
+
+<a id="cap-write-route-request-eb8c09b1-4b01-4b77-9-494afe48e76cf4566bf782efd3b7c38a1481f52358227fea986d70afe7645aa2--interaction-501540a0a8596019b64d00d2e8220047b071347d8f3c922229ee69881e6922e5--b6372c390abcb12572ef5c47ef9e3c2ef40b0abfe631ae4f669f4a6b565ec5d0"></a>
+
+#### `financial-accounting` / `payment/sale/production#issue-request`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `requestTaskMaterialRequest` · `POST /production-task-termses/{contractId}/task-material-requests`
+- **入口资格** 从 `payment/sale/production#task` 提供的当前关系 `ev:request-task-material-request` 进入
+- **场景前置** `payment/sale/production#task` · `payment/sale/production/materials#receive`
+- **资源绑定** `contractId` 来自 `capture_143_0`
+- **请求示例** `expired_at` = `"2026-06-09T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-material-issue`
+- **详情读取** `GET /task-material-requests/{taskMaterialRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-material-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-09T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-69-73-73-75-65-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-09T08:45:00+08:00"`
+
+<a id="cap-write-route-request-eb8c09b1-4b01-4b77-9-494afe48e76cf4566bf782efd3b7c38a1481f52358227fea986d70afe7645aa2--interaction-501540a0a8596019b64d00d2e8220047b071347d8f3c922229ee69881e6922e5--e74d6e6ee764b0b846a3b938e977ec6f3292896158640b083af63f676b0c0a70"></a>
+
+#### `financial-accounting` / `payment/payroll/production#issue-request`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `requestTaskMaterialRequest` · `POST /production-task-termses/{contractId}/task-material-requests`
+- **入口资格** 从 `payment/payroll/production#task` 提供的当前关系 `ev:request-task-material-request` 进入
+- **场景前置** `payment/payroll/production#task` · `payment/payroll/production/materials#receive`
+- **资源绑定** `contractId` 来自 `capture_162_0`
+- **请求示例** `expired_at` = `"2026-06-09T17:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-task-material-issue`
+- **详情读取** `GET /task-material-requests/{taskMaterialRequestId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `rule.task-material-request-completed`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-06-09T17:00:00+08:00"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-69-73-73-75-65-2d-72-65-71-75-65-73-74"` · `$["started_at"]` = `"2026-06-09T08:45:00+08:00"`
+
 <a id="cap-write-route-request-eb8c09b1-4b01-4b77-9-494afe48e76cf4566bf782efd3b7c38a1481f52358227fea986d70afe7645aa2--interaction-53fa77c7d2e2a616695d0fcc3f56934a2b887116ddd3f217b7452387b8e8e832"></a>
 
 ### 管理层凭《原料验收入库确认》下达领料请求。
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `production#task` · `production/materials#receive`
-- **关联任务** [服务端](tasks.md#implementation-task-ee120b3a3d6c8158930963995e54e4aca0338f1f810c0ad99fd0dbc330b767a5) · [前端对接](tasks.md#implementation-task-630c7ff1e243e77aa3d7bf7717583e423d2eb1b7370f08c025f01ffa3003213f) · [HTTP 验收](tasks.md#implementation-task-badc74bbfa2f5069c4d7b387c216f8dc79ef85431d115052a39dfd5e1b3a6953)
+- **关联任务** [服务端](tasks.md#implementation-task-8e06535518ff87736202f89f92a108f3fd5a1582456356c115aa3ea8f92d45db) · [前端对接](tasks.md#implementation-task-d2a6797baa95b0d8af46a5b3ee32364d2d2393d0192fcc44c83dc48739c5c014) · [HTTP 验收](tasks.md#implementation-task-d75885c1cb2698db01a0e0c68f6beb20aa0cae990b71f70dd3d0ba16acca667b)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -33983,7 +39455,7 @@
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `production#task` · `production/materials#receive`
-- **关联任务** [服务端](tasks.md#implementation-task-ee120b3a3d6c8158930963995e54e4aca0338f1f810c0ad99fd0dbc330b767a5) · [前端对接](tasks.md#implementation-task-630c7ff1e243e77aa3d7bf7717583e423d2eb1b7370f08c025f01ffa3003213f) · [HTTP 验收](tasks.md#implementation-task-badc74bbfa2f5069c4d7b387c216f8dc79ef85431d115052a39dfd5e1b3a6953)
+- **关联任务** [服务端](tasks.md#implementation-task-8e06535518ff87736202f89f92a108f3fd5a1582456356c115aa3ea8f92d45db) · [前端对接](tasks.md#implementation-task-d2a6797baa95b0d8af46a5b3ee32364d2d2393d0192fcc44c83dc48739c5c014) · [HTTP 验收](tasks.md#implementation-task-d75885c1cb2698db01a0e0c68f6beb20aa0cae990b71f70dd3d0ba16acca667b)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -34048,7 +39520,7 @@
 ### 管理层凭《原料验收入库确认》下达领料请求。
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
-- **关联任务** [服务端](tasks.md#implementation-task-ee120b3a3d6c8158930963995e54e4aca0338f1f810c0ad99fd0dbc330b767a5) · [前端对接](tasks.md#implementation-task-630c7ff1e243e77aa3d7bf7717583e423d2eb1b7370f08c025f01ffa3003213f) · [HTTP 验收](tasks.md#implementation-task-badc74bbfa2f5069c4d7b387c216f8dc79ef85431d115052a39dfd5e1b3a6953)
+- **关联任务** [服务端](tasks.md#implementation-task-8e06535518ff87736202f89f92a108f3fd5a1582456356c115aa3ea8f92d45db) · [前端对接](tasks.md#implementation-task-d2a6797baa95b0d8af46a5b3ee32364d2d2393d0192fcc44c83dc48739c5c014) · [HTTP 验收](tasks.md#implementation-task-d75885c1cb2698db01a0e0c68f6beb20aa0cae990b71f70dd3d0ba16acca667b)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -34636,7 +40108,7 @@
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `payroll/production#task` · `payroll/production/materials#receive`
-- **关联任务** [服务端](tasks.md#implementation-task-ee120b3a3d6c8158930963995e54e4aca0338f1f810c0ad99fd0dbc330b767a5) · [前端对接](tasks.md#implementation-task-630c7ff1e243e77aa3d7bf7717583e423d2eb1b7370f08c025f01ffa3003213f) · [HTTP 验收](tasks.md#implementation-task-badc74bbfa2f5069c4d7b387c216f8dc79ef85431d115052a39dfd5e1b3a6953)
+- **关联任务** [服务端](tasks.md#implementation-task-8e06535518ff87736202f89f92a108f3fd5a1582456356c115aa3ea8f92d45db) · [前端对接](tasks.md#implementation-task-d2a6797baa95b0d8af46a5b3ee32364d2d2393d0192fcc44c83dc48739c5c014) · [HTTP 验收](tasks.md#implementation-task-d75885c1cb2698db01a0e0c68f6beb20aa0cae990b71f70dd3d0ba16acca667b)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -34954,7 +40426,7 @@
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `production-task-agreement.batch#task` · `materials#receive`
-- **关联任务** [服务端](tasks.md#implementation-task-ee120b3a3d6c8158930963995e54e4aca0338f1f810c0ad99fd0dbc330b767a5) · [前端对接](tasks.md#implementation-task-630c7ff1e243e77aa3d7bf7717583e423d2eb1b7370f08c025f01ffa3003213f) · [HTTP 验收](tasks.md#implementation-task-badc74bbfa2f5069c4d7b387c216f8dc79ef85431d115052a39dfd5e1b3a6953)
+- **关联任务** [服务端](tasks.md#implementation-task-8e06535518ff87736202f89f92a108f3fd5a1582456356c115aa3ea8f92d45db) · [前端对接](tasks.md#implementation-task-d2a6797baa95b0d8af46a5b3ee32364d2d2393d0192fcc44c83dc48739c5c014) · [HTTP 验收](tasks.md#implementation-task-d75885c1cb2698db01a0e0c68f6beb20aa0cae990b71f70dd3d0ba16acca667b)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -35005,7 +40477,7 @@
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
 - **业务前置** `production#task` · `production/materials#receive`
-- **关联任务** [服务端](tasks.md#implementation-task-ee120b3a3d6c8158930963995e54e4aca0338f1f810c0ad99fd0dbc330b767a5) · [前端对接](tasks.md#implementation-task-630c7ff1e243e77aa3d7bf7717583e423d2eb1b7370f08c025f01ffa3003213f) · [HTTP 验收](tasks.md#implementation-task-badc74bbfa2f5069c4d7b387c216f8dc79ef85431d115052a39dfd5e1b3a6953)
+- **关联任务** [服务端](tasks.md#implementation-task-8e06535518ff87736202f89f92a108f3fd5a1582456356c115aa3ea8f92d45db) · [前端对接](tasks.md#implementation-task-d2a6797baa95b0d8af46a5b3ee32364d2d2393d0192fcc44c83dc48739c5c014) · [HTTP 验收](tasks.md#implementation-task-d75885c1cb2698db01a0e0c68f6beb20aa0cae990b71f70dd3d0ba16acca667b)
 - **输入责任** `expired_at` · `user` · `timestamp` · 必填
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -35131,7 +40603,7 @@
 
 - **角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
 - **业务前置** `production/materials#sign` · `production/materials#receive`
-- **关联任务** [服务端](tasks.md#implementation-task-657bccab13c1c129e9256f4366d2be8b5b18fd425e4d97067fb52fff2762ad35) · [前端对接](tasks.md#implementation-task-bdb2de9577824b4c08abbfb68c99582b8290ea9bf0cf385b5dbd8bbc3e97716e) · [HTTP 验收](tasks.md#implementation-task-d42c9c648bd16ff6282ad227a58d84b5e47b286acaae49ad702e63dd0dd50bc6)
+- **关联任务** [服务端](tasks.md#implementation-task-489584d1dc59cc0851eaffc972c1d00669395a28bc13bec219278b14898f5448) · [前端对接](tasks.md#implementation-task-a09bb7df1cf746f5c7d0f29c5553a0d4957b2ddef26105b685e18ed466bc1fca) · [HTTP 验收](tasks.md#implementation-task-4f694cd85f8bec4415de6db541c974b0d963e4bc044e548848f40760f4a8b5d9)
 - **输入责任** `expired_at` · `service` · `timestamp` · 禁填 · derived
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -35161,7 +40633,7 @@
 
 - **角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
 - **业务前置** `payroll/production/materials#sign` · `payroll/production/materials#receive`
-- **关联任务** [服务端](tasks.md#implementation-task-657bccab13c1c129e9256f4366d2be8b5b18fd425e4d97067fb52fff2762ad35) · [前端对接](tasks.md#implementation-task-bdb2de9577824b4c08abbfb68c99582b8290ea9bf0cf385b5dbd8bbc3e97716e) · [HTTP 验收](tasks.md#implementation-task-d42c9c648bd16ff6282ad227a58d84b5e47b286acaae49ad702e63dd0dd50bc6)
+- **关联任务** [服务端](tasks.md#implementation-task-489584d1dc59cc0851eaffc972c1d00669395a28bc13bec219278b14898f5448) · [前端对接](tasks.md#implementation-task-a09bb7df1cf746f5c7d0f29c5553a0d4957b2ddef26105b685e18ed466bc1fca) · [HTTP 验收](tasks.md#implementation-task-4f694cd85f8bec4415de6db541c974b0d963e4bc044e548848f40760f4a8b5d9)
 - **输入责任** `expired_at` · `service` · `timestamp` · 禁填 · derived
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -35224,7 +40696,7 @@
 ### 供应商凭《原料验收入库确认》向远山制造请款。
 
 - **角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
-- **关联任务** [服务端](tasks.md#implementation-task-657bccab13c1c129e9256f4366d2be8b5b18fd425e4d97067fb52fff2762ad35) · [前端对接](tasks.md#implementation-task-bdb2de9577824b4c08abbfb68c99582b8290ea9bf0cf385b5dbd8bbc3e97716e) · [HTTP 验收](tasks.md#implementation-task-d42c9c648bd16ff6282ad227a58d84b5e47b286acaae49ad702e63dd0dd50bc6)
+- **关联任务** [服务端](tasks.md#implementation-task-489584d1dc59cc0851eaffc972c1d00669395a28bc13bec219278b14898f5448) · [前端对接](tasks.md#implementation-task-a09bb7df1cf746f5c7d0f29c5553a0d4957b2ddef26105b685e18ed466bc1fca) · [HTTP 验收](tasks.md#implementation-task-4f694cd85f8bec4415de6db541c974b0d963e4bc044e548848f40760f4a8b5d9)
 - **输入责任** `expired_at` · `service` · `timestamp` · 禁填 · derived
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -35781,7 +41253,7 @@
 
 - **角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
 - **业务前置** `materials#sign` · `materials#receive`
-- **关联任务** [服务端](tasks.md#implementation-task-657bccab13c1c129e9256f4366d2be8b5b18fd425e4d97067fb52fff2762ad35) · [前端对接](tasks.md#implementation-task-bdb2de9577824b4c08abbfb68c99582b8290ea9bf0cf385b5dbd8bbc3e97716e) · [HTTP 验收](tasks.md#implementation-task-d42c9c648bd16ff6282ad227a58d84b5e47b286acaae49ad702e63dd0dd50bc6)
+- **关联任务** [服务端](tasks.md#implementation-task-489584d1dc59cc0851eaffc972c1d00669395a28bc13bec219278b14898f5448) · [前端对接](tasks.md#implementation-task-a09bb7df1cf746f5c7d0f29c5553a0d4957b2ddef26105b685e18ed466bc1fca) · [HTTP 验收](tasks.md#implementation-task-4f694cd85f8bec4415de6db541c974b0d963e4bc044e548848f40760f4a8b5d9)
 - **输入责任** `expired_at` · `service` · `timestamp` · 禁填 · derived
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -36100,7 +41572,7 @@
 
 - **角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
 - **业务前置** `production/materials#sign` · `production/materials#receive`
-- **关联任务** [服务端](tasks.md#implementation-task-657bccab13c1c129e9256f4366d2be8b5b18fd425e4d97067fb52fff2762ad35) · [前端对接](tasks.md#implementation-task-bdb2de9577824b4c08abbfb68c99582b8290ea9bf0cf385b5dbd8bbc3e97716e) · [HTTP 验收](tasks.md#implementation-task-d42c9c648bd16ff6282ad227a58d84b5e47b286acaae49ad702e63dd0dd50bc6)
+- **关联任务** [服务端](tasks.md#implementation-task-489584d1dc59cc0851eaffc972c1d00669395a28bc13bec219278b14898f5448) · [前端对接](tasks.md#implementation-task-a09bb7df1cf746f5c7d0f29c5553a0d4957b2ddef26105b685e18ed466bc1fca) · [HTTP 验收](tasks.md#implementation-task-4f694cd85f8bec4415de6db541c974b0d963e4bc044e548848f40760f4a8b5d9)
 - **输入责任** `expired_at` · `service` · `timestamp` · 禁填 · derived
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -36164,7 +41636,7 @@
 
 - **角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
 - **业务前置** `production/materials#sign` · `production/materials#receive`
-- **关联任务** [服务端](tasks.md#implementation-task-657bccab13c1c129e9256f4366d2be8b5b18fd425e4d97067fb52fff2762ad35) · [前端对接](tasks.md#implementation-task-bdb2de9577824b4c08abbfb68c99582b8290ea9bf0cf385b5dbd8bbc3e97716e) · [HTTP 验收](tasks.md#implementation-task-d42c9c648bd16ff6282ad227a58d84b5e47b286acaae49ad702e63dd0dd50bc6)
+- **关联任务** [服务端](tasks.md#implementation-task-489584d1dc59cc0851eaffc972c1d00669395a28bc13bec219278b14898f5448) · [前端对接](tasks.md#implementation-task-a09bb7df1cf746f5c7d0f29c5553a0d4957b2ddef26105b685e18ed466bc1fca) · [HTTP 验收](tasks.md#implementation-task-4f694cd85f8bec4415de6db541c974b0d963e4bc044e548848f40760f4a8b5d9)
 - **输入责任** `expired_at` · `service` · `timestamp` · 禁填 · derived
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -36222,13 +41694,241 @@
 - **状态变化** `open` → `completed` · `on_emit` · `materials-procurement.paid`
 - **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T02:00:00Z"` · `$["id"]` = `"story-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-70-61-79-61-62-6c-65"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-08T10:05:00+08:00"`
 
+<a id="cap-write-route-request-f962d915-8e86-4b54-b-2863e8af8178ff15f14dbdee7f022d90072ed92200f4f4e76263ba710b24f546--interaction-58d55beb134348063c072cb6db0de91f149778c823eea782581918c82967c3a2"></a>
+
+### 供应商凭《原料验收入库确认》向远山制造请款。
+
+- **角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **关联任务** [服务端](tasks.md#implementation-task-489584d1dc59cc0851eaffc972c1d00669395a28bc13bec219278b14898f5448) · [前端对接](tasks.md#implementation-task-a09bb7df1cf746f5c7d0f29c5553a0d4957b2ddef26105b685e18ed466bc1fca) · [HTTP 验收](tasks.md#implementation-task-4f694cd85f8bec4415de6db541c974b0d963e4bc044e548848f40760f4a8b5d9)
+- **输入责任** `expired_at` · `service` · `timestamp` · 禁填 · derived
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **输入责任** `payable_fen` · `service` · `int` · 禁填 · service-value
+- **成功结果** `f962d915-8e86-4b54-beeb-8bcd55b2de96` · `f962d915-8e86-4b54-beeb-8bcd55b2de96.id` · `f962d915-8e86-4b54-beeb-8bcd55b2de96.payable_fen` · `f962d915-8e86-4b54-beeb-8bcd55b2de96.started_at` · `f962d915-8e86-4b54-beeb-8bcd55b2de96.expired_at`
+
+<a id="cap-write-route-request-f962d915-8e86-4b54-b-2863e8af8178ff15f14dbdee7f022d90072ed92200f4f4e76263ba710b24f546--interaction-58d55beb134348063c072cb6db0de91f149778c823eea782581918c82967c3a2--fbbf907227ac72fbcdf3f9fc324123d22ace02b40a44d6aa24ee86f48d21ac96"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll/production/materials#payable`
+
+- **执行角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **入口操作** `requestMaterialsPayable` · `POST /materials-agreements/{contractId}/materials-payables`
+- **入口资格** 从 `payment/sale/payroll/production/materials#receive` 提供的当前关系 `ev:request-materials-payable` 进入
+- **场景前置** `payment/sale/payroll/production/materials#sign` · `payment/sale/payroll/production/materials#receive`
+- **资源绑定** `contractId` 来自 `capture_100_0`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-materials-payment`
+- **详情读取** `GET /materials-payables/{materialsPayableId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `materials-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T02:00:00Z"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-70-61-79-61-62-6c-65"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-08T10:05:00+08:00"`
+
+<a id="cap-write-route-request-f962d915-8e86-4b54-b-2863e8af8178ff15f14dbdee7f022d90072ed92200f4f4e76263ba710b24f546--interaction-58d55beb134348063c072cb6db0de91f149778c823eea782581918c82967c3a2--19695f44e17c4a6385dead06ef5bc61bb213e08d5d1022f20275adf2da2f1263"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/production/materials#payable`
+
+- **执行角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **入口操作** `requestMaterialsPayable` · `POST /materials-agreements/{contractId}/materials-payables`
+- **入口资格** 从 `payment/sale/production/materials#receive` 提供的当前关系 `ev:request-materials-payable` 进入
+- **场景前置** `payment/sale/production/materials#sign` · `payment/sale/production/materials#receive`
+- **资源绑定** `contractId` 来自 `capture_106_0`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-materials-payment`
+- **详情读取** `GET /materials-payables/{materialsPayableId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `materials-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T02:00:00Z"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-70-61-79-61-62-6c-65"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-08T10:05:00+08:00"`
+
+<a id="cap-write-route-request-f962d915-8e86-4b54-b-2863e8af8178ff15f14dbdee7f022d90072ed92200f4f4e76263ba710b24f546--interaction-58d55beb134348063c072cb6db0de91f149778c823eea782581918c82967c3a2--229e84f3f5637bce340e16a30b6ff6a95f88903d842437fec2ce4b5f4167406b"></a>
+
+#### `financial-accounting.handoff` / `payment/materials#payable`
+
+- **执行角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **入口操作** `requestMaterialsPayable` · `POST /materials-agreements/{contractId}/materials-payables`
+- **入口资格** 从 `payment/materials#receive` 提供的当前关系 `ev:request-materials-payable` 进入
+- **场景前置** `payment/materials#sign` · `payment/materials#receive`
+- **资源绑定** `contractId` 来自 `capture_112_0`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-materials-payment`
+- **详情读取** `GET /materials-payables/{materialsPayableId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `materials-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T02:00:00Z"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-23-70-61-79-61-62-6c-65"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-08T10:05:00+08:00"`
+
+<a id="cap-write-route-request-f962d915-8e86-4b54-b-2863e8af8178ff15f14dbdee7f022d90072ed92200f4f4e76263ba710b24f546--interaction-58d55beb134348063c072cb6db0de91f149778c823eea782581918c82967c3a2--dcb9499c956b736d2c287f5464732e0cd11a0c8b1921b8890a0d3e47cd7f5192"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll/production/materials#payable`
+
+- **执行角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **入口操作** `requestMaterialsPayable` · `POST /materials-agreements/{contractId}/materials-payables`
+- **入口资格** 从 `payment/payroll/production/materials#receive` 提供的当前关系 `ev:request-materials-payable` 进入
+- **场景前置** `payment/payroll/production/materials#sign` · `payment/payroll/production/materials#receive`
+- **资源绑定** `contractId` 来自 `capture_118_0`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-materials-payment`
+- **详情读取** `GET /materials-payables/{materialsPayableId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `materials-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T02:00:00Z"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-70-61-79-61-62-6c-65"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-08T10:05:00+08:00"`
+
+<a id="cap-write-route-request-f962d915-8e86-4b54-b-2863e8af8178ff15f14dbdee7f022d90072ed92200f4f4e76263ba710b24f546--interaction-58d55beb134348063c072cb6db0de91f149778c823eea782581918c82967c3a2--8463984f87ad5b6f6edf64e5fc27a3fe3d7dcaf8637d86d5062c1ad4732395ec"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll/production/materials#payable`
+
+- **执行角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **入口操作** `requestMaterialsPayable` · `POST /materials-agreements/{contractId}/materials-payables`
+- **入口资格** 从 `payment/sale/payroll/production/materials#receive` 提供的当前关系 `ev:request-materials-payable` 进入
+- **场景前置** `payment/sale/payroll/production/materials#sign` · `payment/sale/payroll/production/materials#receive`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_100_0`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-materials-payment`
+- **详情读取** `GET /materials-payables/{materialsPayableId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `materials-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T02:00:00Z"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-70-61-79-61-62-6c-65"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-08T10:05:00+08:00"`
+
+<a id="cap-write-route-request-f962d915-8e86-4b54-b-2863e8af8178ff15f14dbdee7f022d90072ed92200f4f4e76263ba710b24f546--interaction-58d55beb134348063c072cb6db0de91f149778c823eea782581918c82967c3a2--28d0ae25239a93980ba6f6265b10569c99d3eb2fe42ea67e6acfda59d4af7299"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/production/materials#payable`
+
+- **执行角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **入口操作** `requestMaterialsPayable` · `POST /materials-agreements/{contractId}/materials-payables`
+- **入口资格** 从 `payment/sale/production/materials#receive` 提供的当前关系 `ev:request-materials-payable` 进入
+- **场景前置** `payment/sale/production/materials#sign` · `payment/sale/production/materials#receive`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_106_0`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-materials-payment`
+- **详情读取** `GET /materials-payables/{materialsPayableId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `materials-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T02:00:00Z"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-70-61-79-61-62-6c-65"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-08T10:05:00+08:00"`
+
+<a id="cap-write-route-request-f962d915-8e86-4b54-b-2863e8af8178ff15f14dbdee7f022d90072ed92200f4f4e76263ba710b24f546--interaction-58d55beb134348063c072cb6db0de91f149778c823eea782581918c82967c3a2--6029d7987ec25cac77aa074e619af72d81c64b08f7308c9c6c45856d819300a4"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/materials#payable`
+
+- **执行角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **入口操作** `requestMaterialsPayable` · `POST /materials-agreements/{contractId}/materials-payables`
+- **入口资格** 从 `payment/materials#receive` 提供的当前关系 `ev:request-materials-payable` 进入
+- **场景前置** `payment/materials#sign` · `payment/materials#receive`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_112_0`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-materials-payment`
+- **详情读取** `GET /materials-payables/{materialsPayableId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `materials-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T02:00:00Z"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-23-70-61-79-61-62-6c-65"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-08T10:05:00+08:00"`
+
+<a id="cap-write-route-request-f962d915-8e86-4b54-b-2863e8af8178ff15f14dbdee7f022d90072ed92200f4f4e76263ba710b24f546--interaction-58d55beb134348063c072cb6db0de91f149778c823eea782581918c82967c3a2--0299f979297176e016472919b5b33cca0d1c25a6bf5ae9409500bcdccc9b8f0d"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll/production/materials#payable`
+
+- **执行角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **入口操作** `requestMaterialsPayable` · `POST /materials-agreements/{contractId}/materials-payables`
+- **入口资格** 从 `payment/payroll/production/materials#receive` 提供的当前关系 `ev:request-materials-payable` 进入
+- **场景前置** `payment/payroll/production/materials#sign` · `payment/payroll/production/materials#receive`
+- **资源绑定** `contractId` 来自 `financial-accounting.handoff_capture_118_0`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-materials-payment`
+- **详情读取** `GET /materials-payables/{materialsPayableId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `materials-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T02:00:00Z"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-70-61-79-61-62-6c-65"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-08T10:05:00+08:00"`
+
+<a id="cap-write-route-request-f962d915-8e86-4b54-b-2863e8af8178ff15f14dbdee7f022d90072ed92200f4f4e76263ba710b24f546--interaction-7285b3add48cb3ad700671734b878057ee39eb207ed65df868126af31f1c75a0"></a>
+
+### 供应商凭《原料验收入库确认》向远山制造请款。
+
+- **角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **关联任务** [服务端](tasks.md#implementation-task-489584d1dc59cc0851eaffc972c1d00669395a28bc13bec219278b14898f5448) · [前端对接](tasks.md#implementation-task-a09bb7df1cf746f5c7d0f29c5553a0d4957b2ddef26105b685e18ed466bc1fca) · [HTTP 验收](tasks.md#implementation-task-4f694cd85f8bec4415de6db541c974b0d963e4bc044e548848f40760f4a8b5d9)
+- **输入责任** `expired_at` · `service` · `timestamp` · 禁填 · derived
+- **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **输入责任** `payable_fen` · `service` · `int` · 禁填 · service-value
+- **成功结果** `f962d915-8e86-4b54-beeb-8bcd55b2de96` · `f962d915-8e86-4b54-beeb-8bcd55b2de96.id` · `f962d915-8e86-4b54-beeb-8bcd55b2de96.payable_fen` · `f962d915-8e86-4b54-beeb-8bcd55b2de96.started_at` · `f962d915-8e86-4b54-beeb-8bcd55b2de96.expired_at`
+
+<a id="cap-write-route-request-f962d915-8e86-4b54-b-2863e8af8178ff15f14dbdee7f022d90072ed92200f4f4e76263ba710b24f546--interaction-7285b3add48cb3ad700671734b878057ee39eb207ed65df868126af31f1c75a0--ac2e030237ed7aedd3626d9b4ed5ff834a76d1e9a73ada01c5989d90c8f46317"></a>
+
+#### `financial-accounting` / `payment/sale/payroll/production/materials#payable`
+
+- **执行角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **入口操作** `requestMaterialsPayable` · `POST /materials-agreements/{contractId}/materials-payables`
+- **入口资格** 从 `payment/sale/payroll/production/materials#receive` 提供的当前关系 `ev:request-materials-payable` 进入
+- **场景前置** `payment/sale/payroll/production/materials#sign` · `payment/sale/payroll/production/materials#receive`
+- **资源绑定** `contractId` 来自 `capture_100_0`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-materials-payment`
+- **详情读取** `GET /materials-payables/{materialsPayableId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `materials-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T02:00:00Z"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-70-61-79-61-62-6c-65"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-08T10:05:00+08:00"`
+
+<a id="cap-write-route-request-f962d915-8e86-4b54-b-2863e8af8178ff15f14dbdee7f022d90072ed92200f4f4e76263ba710b24f546--interaction-7285b3add48cb3ad700671734b878057ee39eb207ed65df868126af31f1c75a0--2eef2c7b7e4a045753b0ee2ff86d40737323b10198e960e20456371f1132d527"></a>
+
+#### `financial-accounting` / `payment/sale/production/materials#payable`
+
+- **执行角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **入口操作** `requestMaterialsPayable` · `POST /materials-agreements/{contractId}/materials-payables`
+- **入口资格** 从 `payment/sale/production/materials#receive` 提供的当前关系 `ev:request-materials-payable` 进入
+- **场景前置** `payment/sale/production/materials#sign` · `payment/sale/production/materials#receive`
+- **资源绑定** `contractId` 来自 `capture_106_0`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-materials-payment`
+- **详情读取** `GET /materials-payables/{materialsPayableId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `materials-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T02:00:00Z"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-70-61-79-61-62-6c-65"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-08T10:05:00+08:00"`
+
+<a id="cap-write-route-request-f962d915-8e86-4b54-b-2863e8af8178ff15f14dbdee7f022d90072ed92200f4f4e76263ba710b24f546--interaction-7285b3add48cb3ad700671734b878057ee39eb207ed65df868126af31f1c75a0--f6c89ed9e201625cad990e5ddd9e464b7d77aa43ad7cf5c5b3e37be9ce1dc9bd"></a>
+
+#### `financial-accounting` / `payment/materials#payable`
+
+- **执行角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **入口操作** `requestMaterialsPayable` · `POST /materials-agreements/{contractId}/materials-payables`
+- **入口资格** 从 `payment/materials#receive` 提供的当前关系 `ev:request-materials-payable` 进入
+- **场景前置** `payment/materials#sign` · `payment/materials#receive`
+- **资源绑定** `contractId` 来自 `capture_112_0`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-materials-payment`
+- **详情读取** `GET /materials-payables/{materialsPayableId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `materials-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T02:00:00Z"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-23-70-61-79-61-62-6c-65"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-08T10:05:00+08:00"`
+
+<a id="cap-write-route-request-f962d915-8e86-4b54-b-2863e8af8178ff15f14dbdee7f022d90072ed92200f4f4e76263ba710b24f546--interaction-7285b3add48cb3ad700671734b878057ee39eb207ed65df868126af31f1c75a0--c276e4a1cc1f53d02397e7180c7a59286960192eecd62371c4d4a967945fcf73"></a>
+
+#### `financial-accounting` / `payment/payroll/production/materials#payable`
+
+- **执行角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
+- **入口操作** `requestMaterialsPayable` · `POST /materials-agreements/{contractId}/materials-payables`
+- **入口资格** 从 `payment/payroll/production/materials#receive` 提供的当前关系 `ev:request-materials-payable` 进入
+- **场景前置** `payment/payroll/production/materials#sign` · `payment/payroll/production/materials#receive`
+- **资源绑定** `contractId` 来自 `capture_118_0`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `ev:contract`
+- **响应中不可用的关系** `ev:confirm-materials-payment`
+- **详情读取** `GET /materials-payables/{materialsPayableId}`
+- **初始及终止状态** `requestState` · `open` · `completed` · `breached`
+- **状态变化** `open` → `completed` · `on_emit` · `materials-procurement.paid`
+- **可读取的响应事实** `$["expired_at"]` = `"2026-07-08T02:00:00Z"` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-70-61-79-61-62-6c-65"` · `$["payable_fen"]` = `60000000` · `$["started_at"]` = `"2026-06-08T10:05:00+08:00"`
+
 <a id="cap-write-route-request-f962d915-8e86-4b54-b-2863e8af8178ff15f14dbdee7f022d90072ed92200f4f4e76263ba710b24f546--interaction-b8c3e8f5b2a07c5c8960bc367502fecdf94d9aa9252a2f66076b9db1973541c4"></a>
 
 ### 供应商凭《原料验收入库确认》向远山制造请款。
 
 - **角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
 - **业务前置** `materials-procurement.credit-purchase#sign` · `materials-procurement.credit-purchase#receive`
-- **关联任务** [服务端](tasks.md#implementation-task-657bccab13c1c129e9256f4366d2be8b5b18fd425e4d97067fb52fff2762ad35) · [前端对接](tasks.md#implementation-task-bdb2de9577824b4c08abbfb68c99582b8290ea9bf0cf385b5dbd8bbc3e97716e) · [HTTP 验收](tasks.md#implementation-task-d42c9c648bd16ff6282ad227a58d84b5e47b286acaae49ad702e63dd0dd50bc6)
+- **关联任务** [服务端](tasks.md#implementation-task-489584d1dc59cc0851eaffc972c1d00669395a28bc13bec219278b14898f5448) · [前端对接](tasks.md#implementation-task-a09bb7df1cf746f5c7d0f29c5553a0d4957b2ddef26105b685e18ed466bc1fca) · [HTTP 验收](tasks.md#implementation-task-4f694cd85f8bec4415de6db541c974b0d963e4bc044e548848f40760f4a8b5d9)
 - **输入责任** `expired_at` · `service` · `timestamp` · 禁填 · derived
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -36294,7 +41994,7 @@
 
 - **角色** `051ebf10-a0dc-4b8d-91a5-b184699ed8a3`
 - **业务前置** `payroll/production/materials#sign` · `payroll/production/materials#receive`
-- **关联任务** [服务端](tasks.md#implementation-task-657bccab13c1c129e9256f4366d2be8b5b18fd425e4d97067fb52fff2762ad35) · [前端对接](tasks.md#implementation-task-bdb2de9577824b4c08abbfb68c99582b8290ea9bf0cf385b5dbd8bbc3e97716e) · [HTTP 验收](tasks.md#implementation-task-d42c9c648bd16ff6282ad227a58d84b5e47b286acaae49ad702e63dd0dd50bc6)
+- **关联任务** [服务端](tasks.md#implementation-task-489584d1dc59cc0851eaffc972c1d00669395a28bc13bec219278b14898f5448) · [前端对接](tasks.md#implementation-task-a09bb7df1cf746f5c7d0f29c5553a0d4957b2ddef26105b685e18ed466bc1fca) · [HTTP 验收](tasks.md#implementation-task-4f694cd85f8bec4415de6db541c974b0d963e4bc044e548848f40760f4a8b5d9)
 - **输入责任** `expired_at` · `service` · `timestamp` · 禁填 · derived
 - **输入责任** `started_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -36600,7 +42300,7 @@
 
 - **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
 - **业务前置** `equipment-sales.accepted-delivery#sales-batch`
-- **关联任务** [服务端](tasks.md#implementation-task-b6096d99b46770916bc3aabbe3122a04bfaaa7c8ae5dea80f01cdc9e3758aa93) · [前端对接](tasks.md#implementation-task-6bb460d7bcb664c03a132ed8748a17246292fc1e3126ea4e8e7ec06001f80bd0) · [HTTP 验收](tasks.md#implementation-task-3e21e553241ef2876a3462ef0e74db27b98a13e07a24989f53f35321d50ca1df)
+- **关联任务** [服务端](tasks.md#implementation-task-a8c34cc8a0ef5ec99ca4aeeb9331d3b7ff27bc19dc666559c2fd3a6c367a58a6) · [前端对接](tasks.md#implementation-task-84f27ba13561f34ca9e491dd82964b6a2562b4a4929a74585896c721faea5300) · [HTTP 验收](tasks.md#implementation-task-e414447b9ade8babcff2e58ee30259fa7d9c2e6c7c31a4dbbf4b4b6f73ce72cf)
 - **输入责任** `price_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -36623,13 +42323,53 @@
 - **可读取的响应事实** `$["id"]` = `"story-65-71-75-69-70-6d-65-6e-74-2d-73-61-6c-65-73-2e-61-63-63-65-70-74-65-64-2d-64-65-6c-69-76-65-72-79-23-73-69-67-6e"` · `$["price_fen"]` = `100000000` · `$["signed_at"]` = `"2026-06-18T09:00:00+08:00"`
 - **拒绝条件** `HTTP 401` `auth.unauthenticated` · `HTTP 403` `role.forbidden` · `HTTP 422` `input.forbiddenField` `/signed_at` · `HTTP 422` `input.invalid` `/price_fen`
 
+<a id="cap-write-sign-149562a2-f52c-4721-92d7-c77f5-3c4355d9738405cb33bc46b915b1450873ee3a7a94aa558ed13b2bdfa2fe5b0e--interaction-3fc62a00ef3ea6f27083899815a83ed453d36ebc3b0e2e8c30b062a1faccd303"></a>
+
+### 远山制造与客户签署《整批设备销售协议》。
+
+- **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
+- **业务前置** `payment/sale#sales-batch`
+- **关联任务** [服务端](tasks.md#implementation-task-a8c34cc8a0ef5ec99ca4aeeb9331d3b7ff27bc19dc666559c2fd3a6c367a58a6) · [前端对接](tasks.md#implementation-task-84f27ba13561f34ca9e491dd82964b6a2562b4a4929a74585896c721faea5300) · [HTTP 验收](tasks.md#implementation-task-e414447b9ade8babcff2e58ee30259fa7d9c2e6c7c31a4dbbf4b4b6f73ce72cf)
+- **输入责任** `price_fen` · `user` · `int` · 必填
+- **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `149562a2-f52c-4721-92d7-c77f54cdedda` · `149562a2-f52c-4721-92d7-c77f54cdedda.id` · `149562a2-f52c-4721-92d7-c77f54cdedda.price_fen` · `149562a2-f52c-4721-92d7-c77f54cdedda.signed_at`
+
+<a id="cap-write-sign-149562a2-f52c-4721-92d7-c77f5-3c4355d9738405cb33bc46b915b1450873ee3a7a94aa558ed13b2bdfa2fe5b0e--interaction-3fc62a00ef3ea6f27083899815a83ed453d36ebc3b0e2e8c30b062a1faccd303--d465ef90e51187d4251fe539ec70a5cc0ae22f7e2562ea0b1b5b08e2670ad386"></a>
+
+#### `financial-accounting.handoff` / `payment/sale#sign`
+
+- **执行角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
+- **入口操作** `signEquipmentSalesTerms` · `POST /equipment-sales-termses`
+- **场景前置** `payment/sale#sales-batch`
+- **请求示例** `price_fen` = `100000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-sales-arrears-requests` · `ev:subject` · `ev:request-equipment-sales-acceptance-request` · `ev:request-sales-arrears-request` · `ev:request-sales-payment-request`
+- **响应中不可用的关系** `ev:request-equipment-sales-delivery-request`
+- **详情读取** `GET /equipment-sales-termses/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-23-73-69-67-6e"` · `$["price_fen"]` = `100000000` · `$["signed_at"]` = `"2026-06-18T09:00:00+08:00"`
+
+<a id="cap-write-sign-149562a2-f52c-4721-92d7-c77f5-3c4355d9738405cb33bc46b915b1450873ee3a7a94aa558ed13b2bdfa2fe5b0e--interaction-3fc62a00ef3ea6f27083899815a83ed453d36ebc3b0e2e8c30b062a1faccd303--6310374cce62aa051ee2043170ad5e26ae515a5a5677cfa37a5b1ab28001b7fe"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale#sign`
+
+- **执行角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
+- **入口操作** `signEquipmentSalesTerms` · `POST /equipment-sales-termses`
+- **场景前置** `payment/sale#sales-batch`
+- **请求示例** `price_fen` = `100000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-sales-arrears-requests` · `ev:subject` · `ev:request-equipment-sales-acceptance-request` · `ev:request-sales-arrears-request` · `ev:request-sales-payment-request`
+- **响应中不可用的关系** `ev:request-equipment-sales-delivery-request`
+- **详情读取** `GET /equipment-sales-termses/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-23-73-69-67-6e"` · `$["price_fen"]` = `100000000` · `$["signed_at"]` = `"2026-06-18T09:00:00+08:00"`
+
 <a id="cap-write-sign-149562a2-f52c-4721-92d7-c77f5-3c4355d9738405cb33bc46b915b1450873ee3a7a94aa558ed13b2bdfa2fe5b0e--interaction-7d65252016873c68c6c243de0d3fbebb1613dee77de6af054fca76d41af5ee19"></a>
 
 ### 远山制造与客户签署《整批设备销售协议》。
 
 - **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
 - **业务前置** `equipment-sales.accepted-delivery#sales-batch`
-- **关联任务** [服务端](tasks.md#implementation-task-b6096d99b46770916bc3aabbe3122a04bfaaa7c8ae5dea80f01cdc9e3758aa93) · [前端对接](tasks.md#implementation-task-6bb460d7bcb664c03a132ed8748a17246292fc1e3126ea4e8e7ec06001f80bd0) · [HTTP 验收](tasks.md#implementation-task-3e21e553241ef2876a3462ef0e74db27b98a13e07a24989f53f35321d50ca1df)
+- **关联任务** [服务端](tasks.md#implementation-task-a8c34cc8a0ef5ec99ca4aeeb9331d3b7ff27bc19dc666559c2fd3a6c367a58a6) · [前端对接](tasks.md#implementation-task-84f27ba13561f34ca9e491dd82964b6a2562b4a4929a74585896c721faea5300) · [HTTP 验收](tasks.md#implementation-task-e414447b9ade8babcff2e58ee30259fa7d9c2e6c7c31a4dbbf4b4b6f73ce72cf)
 - **输入责任** `price_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -36677,13 +42417,39 @@
 - **详情读取** `GET /equipment-sales-termses/{contractId}`
 - **可读取的响应事实** `$["id"]` = `"story-65-71-75-69-70-6d-65-6e-74-2d-73-61-6c-65-73-2e-61-63-63-65-70-74-65-64-2d-64-65-6c-69-76-65-72-79-23-73-69-67-6e"` · `$["price_fen"]` = `100000000` · `$["signed_at"]` = `"2026-06-18T09:00:00+08:00"`
 
+<a id="cap-write-sign-149562a2-f52c-4721-92d7-c77f5-3c4355d9738405cb33bc46b915b1450873ee3a7a94aa558ed13b2bdfa2fe5b0e--interaction-7e5efe2b25231d66bd36f613be7e286a771d2ffae6baf8338ffce695518dcf6d"></a>
+
+### 远山制造与客户签署《整批设备销售协议》。
+
+- **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
+- **业务前置** `payment/sale#sales-batch`
+- **关联任务** [服务端](tasks.md#implementation-task-a8c34cc8a0ef5ec99ca4aeeb9331d3b7ff27bc19dc666559c2fd3a6c367a58a6) · [前端对接](tasks.md#implementation-task-84f27ba13561f34ca9e491dd82964b6a2562b4a4929a74585896c721faea5300) · [HTTP 验收](tasks.md#implementation-task-e414447b9ade8babcff2e58ee30259fa7d9c2e6c7c31a4dbbf4b4b6f73ce72cf)
+- **输入责任** `price_fen` · `user` · `int` · 必填
+- **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `149562a2-f52c-4721-92d7-c77f54cdedda` · `149562a2-f52c-4721-92d7-c77f54cdedda.id` · `149562a2-f52c-4721-92d7-c77f54cdedda.price_fen` · `149562a2-f52c-4721-92d7-c77f54cdedda.signed_at`
+
+<a id="cap-write-sign-149562a2-f52c-4721-92d7-c77f5-3c4355d9738405cb33bc46b915b1450873ee3a7a94aa558ed13b2bdfa2fe5b0e--interaction-7e5efe2b25231d66bd36f613be7e286a771d2ffae6baf8338ffce695518dcf6d--d6dae33612e4a9f45a63fafedeb667f64a934c2f5a071540c6b00464858467fe"></a>
+
+#### `financial-accounting` / `payment/sale#sign`
+
+- **执行角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
+- **入口操作** `signEquipmentSalesTerms` · `POST /equipment-sales-termses`
+- **场景前置** `payment/sale#sales-batch`
+- **请求示例** `price_fen` = `100000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-sales-arrears-requests` · `ev:subject` · `ev:request-equipment-sales-acceptance-request` · `ev:request-sales-arrears-request` · `ev:request-sales-payment-request`
+- **响应中不可用的关系** `ev:request-equipment-sales-delivery-request`
+- **详情读取** `GET /equipment-sales-termses/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-23-73-69-67-6e"` · `$["price_fen"]` = `100000000` · `$["signed_at"]` = `"2026-06-18T09:00:00+08:00"`
+
 <a id="cap-write-sign-149562a2-f52c-4721-92d7-c77f5-3c4355d9738405cb33bc46b915b1450873ee3a7a94aa558ed13b2bdfa2fe5b0e--interaction-aeb2f19f96bc2219321859a13d52fbe5b879188eebc1150f4c05a9ff231f7caa"></a>
 
 ### 远山制造与客户签署《整批设备销售协议》。
 
 - **角色** `a1fc65c5-d95b-464f-8bd8-8d9d51a6b616`
 - **业务前置** `sale#sales-batch`
-- **关联任务** [服务端](tasks.md#implementation-task-b6096d99b46770916bc3aabbe3122a04bfaaa7c8ae5dea80f01cdc9e3758aa93) · [前端对接](tasks.md#implementation-task-6bb460d7bcb664c03a132ed8748a17246292fc1e3126ea4e8e7ec06001f80bd0) · [HTTP 验收](tasks.md#implementation-task-3e21e553241ef2876a3462ef0e74db27b98a13e07a24989f53f35321d50ca1df)
+- **关联任务** [服务端](tasks.md#implementation-task-a8c34cc8a0ef5ec99ca4aeeb9331d3b7ff27bc19dc666559c2fd3a6c367a58a6) · [前端对接](tasks.md#implementation-task-84f27ba13561f34ca9e491dd82964b6a2562b4a4929a74585896c721faea5300) · [HTTP 验收](tasks.md#implementation-task-e414447b9ade8babcff2e58ee30259fa7d9c2e6c7c31a4dbbf4b4b6f73ce72cf)
 - **输入责任** `price_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -37094,7 +42860,7 @@
 
 - **角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
 - **业务前置** `payroll/production/materials#materials`
-- **关联任务** [服务端](tasks.md#implementation-task-8175e6a76c2e72c77f5ff59a009cf297d5e308621b7b23d7ed26ab245a807cea) · [前端对接](tasks.md#implementation-task-d1f6c7a38f5f492739ef0b3e045e760535d6709f91c718d01cdc8e87ddc7a07f) · [HTTP 验收](tasks.md#implementation-task-e44ea99322f2cbac1da5abbb3dcb364d058b201f557daaedf2534088a17504d5)
+- **关联任务** [服务端](tasks.md#implementation-task-045ceef5a31f6e694031870709e15bb97c2639387f004e16bccb569a21b9394c) · [前端对接](tasks.md#implementation-task-ca5a14e7dfd85aa5667d91faa22065125135cde0be63e3d8bd04980508864c60) · [HTTP 验收](tasks.md#implementation-task-6026b090c8602bf06fa3a0c6a5fe4254a0a063eca6fd58e61dab000a84307810)
 - **输入责任** `price_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -37147,7 +42913,7 @@
 ### 远山制造与供应商签署《原料赊购协议》。
 
 - **角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
-- **关联任务** [服务端](tasks.md#implementation-task-8175e6a76c2e72c77f5ff59a009cf297d5e308621b7b23d7ed26ab245a807cea) · [前端对接](tasks.md#implementation-task-d1f6c7a38f5f492739ef0b3e045e760535d6709f91c718d01cdc8e87ddc7a07f) · [HTTP 验收](tasks.md#implementation-task-e44ea99322f2cbac1da5abbb3dcb364d058b201f557daaedf2534088a17504d5)
+- **关联任务** [服务端](tasks.md#implementation-task-045ceef5a31f6e694031870709e15bb97c2639387f004e16bccb569a21b9394c) · [前端对接](tasks.md#implementation-task-ca5a14e7dfd85aa5667d91faa22065125135cde0be63e3d8bd04980508864c60) · [HTTP 验收](tasks.md#implementation-task-6026b090c8602bf06fa3a0c6a5fe4254a0a063eca6fd58e61dab000a84307810)
 - **输入责任** `price_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -37410,7 +43176,7 @@
 ### 远山制造与供应商签署《原料赊购协议》。
 
 - **角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
-- **关联任务** [服务端](tasks.md#implementation-task-8175e6a76c2e72c77f5ff59a009cf297d5e308621b7b23d7ed26ab245a807cea) · [前端对接](tasks.md#implementation-task-d1f6c7a38f5f492739ef0b3e045e760535d6709f91c718d01cdc8e87ddc7a07f) · [HTTP 验收](tasks.md#implementation-task-e44ea99322f2cbac1da5abbb3dcb364d058b201f557daaedf2534088a17504d5)
+- **关联任务** [服务端](tasks.md#implementation-task-045ceef5a31f6e694031870709e15bb97c2639387f004e16bccb569a21b9394c) · [前端对接](tasks.md#implementation-task-ca5a14e7dfd85aa5667d91faa22065125135cde0be63e3d8bd04980508864c60) · [HTTP 验收](tasks.md#implementation-task-6026b090c8602bf06fa3a0c6a5fe4254a0a063eca6fd58e61dab000a84307810)
 - **输入责任** `price_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -37660,7 +43426,7 @@
 
 - **角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
 - **业务前置** `sale/payroll/production/materials#materials`
-- **关联任务** [服务端](tasks.md#implementation-task-8175e6a76c2e72c77f5ff59a009cf297d5e308621b7b23d7ed26ab245a807cea) · [前端对接](tasks.md#implementation-task-d1f6c7a38f5f492739ef0b3e045e760535d6709f91c718d01cdc8e87ddc7a07f) · [HTTP 验收](tasks.md#implementation-task-e44ea99322f2cbac1da5abbb3dcb364d058b201f557daaedf2534088a17504d5)
+- **关联任务** [服务端](tasks.md#implementation-task-045ceef5a31f6e694031870709e15bb97c2639387f004e16bccb569a21b9394c) · [前端对接](tasks.md#implementation-task-ca5a14e7dfd85aa5667d91faa22065125135cde0be63e3d8bd04980508864c60) · [HTTP 验收](tasks.md#implementation-task-6026b090c8602bf06fa3a0c6a5fe4254a0a063eca6fd58e61dab000a84307810)
 - **输入责任** `price_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -38119,7 +43885,7 @@
 ### 远山制造与供应商签署《原料赊购协议》。
 
 - **角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
-- **关联任务** [服务端](tasks.md#implementation-task-8175e6a76c2e72c77f5ff59a009cf297d5e308621b7b23d7ed26ab245a807cea) · [前端对接](tasks.md#implementation-task-d1f6c7a38f5f492739ef0b3e045e760535d6709f91c718d01cdc8e87ddc7a07f) · [HTTP 验收](tasks.md#implementation-task-e44ea99322f2cbac1da5abbb3dcb364d058b201f557daaedf2534088a17504d5)
+- **关联任务** [服务端](tasks.md#implementation-task-045ceef5a31f6e694031870709e15bb97c2639387f004e16bccb569a21b9394c) · [前端对接](tasks.md#implementation-task-ca5a14e7dfd85aa5667d91faa22065125135cde0be63e3d8bd04980508864c60) · [HTTP 验收](tasks.md#implementation-task-6026b090c8602bf06fa3a0c6a5fe4254a0a063eca6fd58e61dab000a84307810)
 - **输入责任** `price_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -38167,13 +43933,205 @@
 - **详情读取** `GET /materials-agreements/{contractId}`
 - **可读取的响应事实** `$["id"]` = `"story-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-04T09:00:00+08:00"`
 
+<a id="cap-write-sign-1b03c229-d8fc-45aa-8430-dee3f-8840471f8df44a9c08fe7284bc99089432558cacaddbd37272e3ebabf127bfcd--interaction-9fd4d4b9111144c81f969254be0426377b9c80b713195931ad06bb16b6f69d05"></a>
+
+### 远山制造与供应商签署《原料赊购协议》。
+
+- **角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **业务前置** `payment/sale/payroll/production/materials#materials`
+- **关联任务** [服务端](tasks.md#implementation-task-045ceef5a31f6e694031870709e15bb97c2639387f004e16bccb569a21b9394c) · [前端对接](tasks.md#implementation-task-ca5a14e7dfd85aa5667d91faa22065125135cde0be63e3d8bd04980508864c60) · [HTTP 验收](tasks.md#implementation-task-6026b090c8602bf06fa3a0c6a5fe4254a0a063eca6fd58e61dab000a84307810)
+- **输入责任** `price_fen` · `user` · `int` · 必填
+- **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `1b03c229-d8fc-45aa-8430-dee3f261cacc` · `1b03c229-d8fc-45aa-8430-dee3f261cacc.id` · `1b03c229-d8fc-45aa-8430-dee3f261cacc.price_fen` · `1b03c229-d8fc-45aa-8430-dee3f261cacc.signed_at`
+
+<a id="cap-write-sign-1b03c229-d8fc-45aa-8430-dee3f-8840471f8df44a9c08fe7284bc99089432558cacaddbd37272e3ebabf127bfcd--interaction-9fd4d4b9111144c81f969254be0426377b9c80b713195931ad06bb16b6f69d05--f39cd7f016e446206dece4687c2ed1dcef55ce6aadecb986ae24125fa35a59a9"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll/production/materials#sign`
+
+- **执行角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **入口操作** `signMaterialsAgreement` · `POST /materials-agreements`
+- **场景前置** `payment/sale/payroll/production/materials#materials`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-materials-payables` · `ev:child-materials-purchase-requests` · `ev:subject` · `ev:request-materials-purchase-request`
+- **响应中不可用的关系** `ev:request-materials-payable`
+- **详情读取** `GET /materials-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-04T09:00:00+08:00"`
+
+<a id="cap-write-sign-1b03c229-d8fc-45aa-8430-dee3f-8840471f8df44a9c08fe7284bc99089432558cacaddbd37272e3ebabf127bfcd--interaction-9fd4d4b9111144c81f969254be0426377b9c80b713195931ad06bb16b6f69d05--dd8024f9eac44d0392cdd1a1a3230afc271c3018606eeac082d5850d401057bc"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/production/materials#sign`
+
+- **执行角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **入口操作** `signMaterialsAgreement` · `POST /materials-agreements`
+- **场景前置** `payment/sale/payroll/production/materials#materials`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-materials-payables` · `ev:child-materials-purchase-requests` · `ev:subject` · `ev:request-materials-purchase-request`
+- **响应中不可用的关系** `ev:request-materials-payable`
+- **详情读取** `GET /materials-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-04T09:00:00+08:00"`
+
+<a id="cap-write-sign-1b03c229-d8fc-45aa-8430-dee3f-8840471f8df44a9c08fe7284bc99089432558cacaddbd37272e3ebabf127bfcd--interaction-9fd4d4b9111144c81f969254be0426377b9c80b713195931ad06bb16b6f69d05--82723d2d6ba64cddafb994fa66c11a74fbf22549ffac9236586cc542b6d84ed7"></a>
+
+#### `financial-accounting.handoff` / `payment/materials#sign`
+
+- **执行角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **入口操作** `signMaterialsAgreement` · `POST /materials-agreements`
+- **场景前置** `payment/sale/payroll/production/materials#materials`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-materials-payables` · `ev:child-materials-purchase-requests` · `ev:subject` · `ev:request-materials-purchase-request`
+- **响应中不可用的关系** `ev:request-materials-payable`
+- **详情读取** `GET /materials-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-04T09:00:00+08:00"`
+
+<a id="cap-write-sign-1b03c229-d8fc-45aa-8430-dee3f-8840471f8df44a9c08fe7284bc99089432558cacaddbd37272e3ebabf127bfcd--interaction-9fd4d4b9111144c81f969254be0426377b9c80b713195931ad06bb16b6f69d05--a910931f573f9c917ded543f5971652027651f3e1d3b7851b45d20b283fb0058"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll/production/materials#sign`
+
+- **执行角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **入口操作** `signMaterialsAgreement` · `POST /materials-agreements`
+- **场景前置** `payment/sale/payroll/production/materials#materials`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-materials-payables` · `ev:child-materials-purchase-requests` · `ev:subject` · `ev:request-materials-purchase-request`
+- **响应中不可用的关系** `ev:request-materials-payable`
+- **详情读取** `GET /materials-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-04T09:00:00+08:00"`
+
+<a id="cap-write-sign-1b03c229-d8fc-45aa-8430-dee3f-8840471f8df44a9c08fe7284bc99089432558cacaddbd37272e3ebabf127bfcd--interaction-9fd4d4b9111144c81f969254be0426377b9c80b713195931ad06bb16b6f69d05--55b281bc3bb3d8e6982a41053367f75f0f7d005fdc406b56e8bdd891fda05fbb"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll/production/materials#sign`
+
+- **执行角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **入口操作** `signMaterialsAgreement` · `POST /materials-agreements`
+- **场景前置** `payment/sale/payroll/production/materials#materials`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-materials-payables` · `ev:child-materials-purchase-requests` · `ev:subject` · `ev:request-materials-purchase-request`
+- **响应中不可用的关系** `ev:request-materials-payable`
+- **详情读取** `GET /materials-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-04T09:00:00+08:00"`
+
+<a id="cap-write-sign-1b03c229-d8fc-45aa-8430-dee3f-8840471f8df44a9c08fe7284bc99089432558cacaddbd37272e3ebabf127bfcd--interaction-9fd4d4b9111144c81f969254be0426377b9c80b713195931ad06bb16b6f69d05--bb987fc668f0b19a98cdbbb1ac374eaae082aebcc1f2a05d1a616694109ec706"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/production/materials#sign`
+
+- **执行角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **入口操作** `signMaterialsAgreement` · `POST /materials-agreements`
+- **场景前置** `payment/sale/payroll/production/materials#materials`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-materials-payables` · `ev:child-materials-purchase-requests` · `ev:subject` · `ev:request-materials-purchase-request`
+- **响应中不可用的关系** `ev:request-materials-payable`
+- **详情读取** `GET /materials-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-04T09:00:00+08:00"`
+
+<a id="cap-write-sign-1b03c229-d8fc-45aa-8430-dee3f-8840471f8df44a9c08fe7284bc99089432558cacaddbd37272e3ebabf127bfcd--interaction-9fd4d4b9111144c81f969254be0426377b9c80b713195931ad06bb16b6f69d05--5c28b55c760fc43265c3a4f32d7982aa9a65ed0c23fc8d3830b4d45a65a92cc9"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/materials#sign`
+
+- **执行角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **入口操作** `signMaterialsAgreement` · `POST /materials-agreements`
+- **场景前置** `payment/sale/payroll/production/materials#materials`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-materials-payables` · `ev:child-materials-purchase-requests` · `ev:subject` · `ev:request-materials-purchase-request`
+- **响应中不可用的关系** `ev:request-materials-payable`
+- **详情读取** `GET /materials-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-04T09:00:00+08:00"`
+
+<a id="cap-write-sign-1b03c229-d8fc-45aa-8430-dee3f-8840471f8df44a9c08fe7284bc99089432558cacaddbd37272e3ebabf127bfcd--interaction-9fd4d4b9111144c81f969254be0426377b9c80b713195931ad06bb16b6f69d05--358a96cd395b70673056611145c3431cb6a75352f117ec8d3cb1cc8f06ec0723"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll/production/materials#sign`
+
+- **执行角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **入口操作** `signMaterialsAgreement` · `POST /materials-agreements`
+- **场景前置** `payment/sale/payroll/production/materials#materials`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-materials-payables` · `ev:child-materials-purchase-requests` · `ev:subject` · `ev:request-materials-purchase-request`
+- **响应中不可用的关系** `ev:request-materials-payable`
+- **详情读取** `GET /materials-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-04T09:00:00+08:00"`
+
+<a id="cap-write-sign-1b03c229-d8fc-45aa-8430-dee3f-8840471f8df44a9c08fe7284bc99089432558cacaddbd37272e3ebabf127bfcd--interaction-d3bb3113d94d79e46766c82bd0a66054ff9daebc7d1a9310d6f2c12d6d0639b2"></a>
+
+### 远山制造与供应商签署《原料赊购协议》。
+
+- **角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **业务前置** `payment/sale/payroll/production/materials#materials`
+- **关联任务** [服务端](tasks.md#implementation-task-045ceef5a31f6e694031870709e15bb97c2639387f004e16bccb569a21b9394c) · [前端对接](tasks.md#implementation-task-ca5a14e7dfd85aa5667d91faa22065125135cde0be63e3d8bd04980508864c60) · [HTTP 验收](tasks.md#implementation-task-6026b090c8602bf06fa3a0c6a5fe4254a0a063eca6fd58e61dab000a84307810)
+- **输入责任** `price_fen` · `user` · `int` · 必填
+- **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `1b03c229-d8fc-45aa-8430-dee3f261cacc` · `1b03c229-d8fc-45aa-8430-dee3f261cacc.id` · `1b03c229-d8fc-45aa-8430-dee3f261cacc.price_fen` · `1b03c229-d8fc-45aa-8430-dee3f261cacc.signed_at`
+
+<a id="cap-write-sign-1b03c229-d8fc-45aa-8430-dee3f-8840471f8df44a9c08fe7284bc99089432558cacaddbd37272e3ebabf127bfcd--interaction-d3bb3113d94d79e46766c82bd0a66054ff9daebc7d1a9310d6f2c12d6d0639b2--252437dc3e6ff694defd51f52fa057d07c9bd9abb78411e110b5f6744cf59fbd"></a>
+
+#### `financial-accounting` / `payment/sale/payroll/production/materials#sign`
+
+- **执行角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **入口操作** `signMaterialsAgreement` · `POST /materials-agreements`
+- **场景前置** `payment/sale/payroll/production/materials#materials`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-materials-payables` · `ev:child-materials-purchase-requests` · `ev:subject` · `ev:request-materials-purchase-request`
+- **响应中不可用的关系** `ev:request-materials-payable`
+- **详情读取** `GET /materials-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-04T09:00:00+08:00"`
+
+<a id="cap-write-sign-1b03c229-d8fc-45aa-8430-dee3f-8840471f8df44a9c08fe7284bc99089432558cacaddbd37272e3ebabf127bfcd--interaction-d3bb3113d94d79e46766c82bd0a66054ff9daebc7d1a9310d6f2c12d6d0639b2--703c969aa8f925c2dc06b63559187021039a70abd90f903892b8583f22bc784a"></a>
+
+#### `financial-accounting` / `payment/sale/production/materials#sign`
+
+- **执行角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **入口操作** `signMaterialsAgreement` · `POST /materials-agreements`
+- **场景前置** `payment/sale/payroll/production/materials#materials`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-materials-payables` · `ev:child-materials-purchase-requests` · `ev:subject` · `ev:request-materials-purchase-request`
+- **响应中不可用的关系** `ev:request-materials-payable`
+- **详情读取** `GET /materials-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-04T09:00:00+08:00"`
+
+<a id="cap-write-sign-1b03c229-d8fc-45aa-8430-dee3f-8840471f8df44a9c08fe7284bc99089432558cacaddbd37272e3ebabf127bfcd--interaction-d3bb3113d94d79e46766c82bd0a66054ff9daebc7d1a9310d6f2c12d6d0639b2--54385295f996271bd6dd1ded0d03587fc34b5066a14801c499b567b675b3c8ad"></a>
+
+#### `financial-accounting` / `payment/materials#sign`
+
+- **执行角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **入口操作** `signMaterialsAgreement` · `POST /materials-agreements`
+- **场景前置** `payment/sale/payroll/production/materials#materials`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-materials-payables` · `ev:child-materials-purchase-requests` · `ev:subject` · `ev:request-materials-purchase-request`
+- **响应中不可用的关系** `ev:request-materials-payable`
+- **详情读取** `GET /materials-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-04T09:00:00+08:00"`
+
+<a id="cap-write-sign-1b03c229-d8fc-45aa-8430-dee3f-8840471f8df44a9c08fe7284bc99089432558cacaddbd37272e3ebabf127bfcd--interaction-d3bb3113d94d79e46766c82bd0a66054ff9daebc7d1a9310d6f2c12d6d0639b2--bab998955a1a9b1ec2c62d57e288b191b54caf64174cf1de9251305616bc0028"></a>
+
+#### `financial-accounting` / `payment/payroll/production/materials#sign`
+
+- **执行角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
+- **入口操作** `signMaterialsAgreement` · `POST /materials-agreements`
+- **场景前置** `payment/sale/payroll/production/materials#materials`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-materials-payables` · `ev:child-materials-purchase-requests` · `ev:subject` · `ev:request-materials-purchase-request`
+- **响应中不可用的关系** `ev:request-materials-payable`
+- **详情读取** `GET /materials-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-04T09:00:00+08:00"`
+
 <a id="cap-write-sign-1b03c229-d8fc-45aa-8430-dee3f-8840471f8df44a9c08fe7284bc99089432558cacaddbd37272e3ebabf127bfcd--interaction-deb849905899cacb33af2c24bab28f50b88136036a51d23fc53770c44f6847e3"></a>
 
 ### 远山制造与供应商签署《原料赊购协议》。
 
 - **角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
 - **业务前置** `payroll/production/materials#materials`
-- **关联任务** [服务端](tasks.md#implementation-task-8175e6a76c2e72c77f5ff59a009cf297d5e308621b7b23d7ed26ab245a807cea) · [前端对接](tasks.md#implementation-task-d1f6c7a38f5f492739ef0b3e045e760535d6709f91c718d01cdc8e87ddc7a07f) · [HTTP 验收](tasks.md#implementation-task-e44ea99322f2cbac1da5abbb3dcb364d058b201f557daaedf2534088a17504d5)
+- **关联任务** [服务端](tasks.md#implementation-task-045ceef5a31f6e694031870709e15bb97c2639387f004e16bccb569a21b9394c) · [前端对接](tasks.md#implementation-task-ca5a14e7dfd85aa5667d91faa22065125135cde0be63e3d8bd04980508864c60) · [HTTP 验收](tasks.md#implementation-task-6026b090c8602bf06fa3a0c6a5fe4254a0a063eca6fd58e61dab000a84307810)
 - **输入责任** `price_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -38227,7 +44185,7 @@
 
 - **角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
 - **业务前置** `materials-procurement.credit-purchase#materials`
-- **关联任务** [服务端](tasks.md#implementation-task-8175e6a76c2e72c77f5ff59a009cf297d5e308621b7b23d7ed26ab245a807cea) · [前端对接](tasks.md#implementation-task-d1f6c7a38f5f492739ef0b3e045e760535d6709f91c718d01cdc8e87ddc7a07f) · [HTTP 验收](tasks.md#implementation-task-e44ea99322f2cbac1da5abbb3dcb364d058b201f557daaedf2534088a17504d5)
+- **关联任务** [服务端](tasks.md#implementation-task-045ceef5a31f6e694031870709e15bb97c2639387f004e16bccb569a21b9394c) · [前端对接](tasks.md#implementation-task-ca5a14e7dfd85aa5667d91faa22065125135cde0be63e3d8bd04980508864c60) · [HTTP 验收](tasks.md#implementation-task-6026b090c8602bf06fa3a0c6a5fe4254a0a063eca6fd58e61dab000a84307810)
 - **输入责任** `price_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -38284,7 +44242,7 @@
 
 - **角色** `ba6dec36-43a2-4703-975e-d4e276e0395c`
 - **业务前置** `production/materials#materials`
-- **关联任务** [服务端](tasks.md#implementation-task-8175e6a76c2e72c77f5ff59a009cf297d5e308621b7b23d7ed26ab245a807cea) · [前端对接](tasks.md#implementation-task-d1f6c7a38f5f492739ef0b3e045e760535d6709f91c718d01cdc8e87ddc7a07f) · [HTTP 验收](tasks.md#implementation-task-e44ea99322f2cbac1da5abbb3dcb364d058b201f557daaedf2534088a17504d5)
+- **关联任务** [服务端](tasks.md#implementation-task-045ceef5a31f6e694031870709e15bb97c2639387f004e16bccb569a21b9394c) · [前端对接](tasks.md#implementation-task-ca5a14e7dfd85aa5667d91faa22065125135cde0be63e3d8bd04980508864c60) · [HTTP 验收](tasks.md#implementation-task-6026b090c8602bf06fa3a0c6a5fe4254a0a063eca6fd58e61dab000a84307810)
 - **输入责任** `price_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -38308,12 +44266,246 @@
 
 ## [签署设备采购协议，双方权责自此成立](slices/cap-write-sign-20269861-66ce-472b-a8c9-84980-64051cb565896d8ad92889722744127f5b3a6fb2164036fd3372eae3ba502d59.json)
 
+<a id="cap-write-sign-20269861-66ce-472b-a8c9-84980-64051cb565896d8ad92889722744127f5b3a6fb2164036fd3372eae3ba502d59--interaction-0dbf0a78a449498aa3deebbc0df23ca316f9f17b064dc72742a05cadc10e42eb"></a>
+
+### 远山制造与供应商签署《设备采购协议》。
+
+- **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **业务前置** `payment/sale/payroll/production/materials/device#equipment`
+- **关联任务** [服务端](tasks.md#implementation-task-c8d882f44a0ca7d368bc580ab075ad0f2922ca578557946538d0e8d3d4e44834) · [前端对接](tasks.md#implementation-task-19dba9abd2b3e255069ee7f310f100bde3d0d58749f42eb637a64db19023afca) · [HTTP 验收](tasks.md#implementation-task-33b2b351c698338ef35b1f325fa4f289c923f006cf24f6aa13a07f7a312510b4)
+- **输入责任** `price_fen` · `user` · `int` · 必填
+- **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `20269861-66ce-472b-a8c9-84980aa7ff9a` · `20269861-66ce-472b-a8c9-84980aa7ff9a.id` · `20269861-66ce-472b-a8c9-84980aa7ff9a.price_fen` · `20269861-66ce-472b-a8c9-84980aa7ff9a.signed_at`
+
+<a id="cap-write-sign-20269861-66ce-472b-a8c9-84980-64051cb565896d8ad92889722744127f5b3a6fb2164036fd3372eae3ba502d59--interaction-0dbf0a78a449498aa3deebbc0df23ca316f9f17b064dc72742a05cadc10e42eb--225bf7c023d8d9d7d0bb4d1470313b1bf40cf8c92e3533d6c2543bb4669f22f6"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll/production/materials/device#sign`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `signEquipmentAgreement` · `POST /equipment-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device#equipment`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-equipment-payment-requests` · `ev:child-equipment-purchase-requests` · `ev:subject` · `ev:request-equipment-purchase-request`
+- **响应中不可用的关系** `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-03T09:00:00+08:00"`
+
+<a id="cap-write-sign-20269861-66ce-472b-a8c9-84980-64051cb565896d8ad92889722744127f5b3a6fb2164036fd3372eae3ba502d59--interaction-0dbf0a78a449498aa3deebbc0df23ca316f9f17b064dc72742a05cadc10e42eb--65885ec5bf7c8d18778f9853084b403b5ed90550720673b59a3b7e5a42f2da4b"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/production/materials/device#sign`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `signEquipmentAgreement` · `POST /equipment-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device#equipment`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-equipment-payment-requests` · `ev:child-equipment-purchase-requests` · `ev:subject` · `ev:request-equipment-purchase-request`
+- **响应中不可用的关系** `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-03T09:00:00+08:00"`
+
+<a id="cap-write-sign-20269861-66ce-472b-a8c9-84980-64051cb565896d8ad92889722744127f5b3a6fb2164036fd3372eae3ba502d59--interaction-0dbf0a78a449498aa3deebbc0df23ca316f9f17b064dc72742a05cadc10e42eb--90e4fb6f51d9316d09f86801dcd39a32f1e6ff71109866513c2c288070ee6097"></a>
+
+#### `financial-accounting.handoff` / `payment/device#sign`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `signEquipmentAgreement` · `POST /equipment-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device#equipment`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-equipment-payment-requests` · `ev:child-equipment-purchase-requests` · `ev:subject` · `ev:request-equipment-purchase-request`
+- **响应中不可用的关系** `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-03T09:00:00+08:00"`
+
+<a id="cap-write-sign-20269861-66ce-472b-a8c9-84980-64051cb565896d8ad92889722744127f5b3a6fb2164036fd3372eae3ba502d59--interaction-0dbf0a78a449498aa3deebbc0df23ca316f9f17b064dc72742a05cadc10e42eb--9d2bfee4b2d8eb1b7b13742c0e57d97e10541271b54adad9c8504f48e5d85f41"></a>
+
+#### `financial-accounting.handoff` / `payment/materials/device#sign`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `signEquipmentAgreement` · `POST /equipment-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device#equipment`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-equipment-payment-requests` · `ev:child-equipment-purchase-requests` · `ev:subject` · `ev:request-equipment-purchase-request`
+- **响应中不可用的关系** `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-03T09:00:00+08:00"`
+
+<a id="cap-write-sign-20269861-66ce-472b-a8c9-84980-64051cb565896d8ad92889722744127f5b3a6fb2164036fd3372eae3ba502d59--interaction-0dbf0a78a449498aa3deebbc0df23ca316f9f17b064dc72742a05cadc10e42eb--b4c029e2596b2ac1e64e0910defcd0c6d5fd072e16e46f6c0713748a8dbe6f3f"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll/production/materials/device#sign`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `signEquipmentAgreement` · `POST /equipment-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device#equipment`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-equipment-payment-requests` · `ev:child-equipment-purchase-requests` · `ev:subject` · `ev:request-equipment-purchase-request`
+- **响应中不可用的关系** `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-03T09:00:00+08:00"`
+
+<a id="cap-write-sign-20269861-66ce-472b-a8c9-84980-64051cb565896d8ad92889722744127f5b3a6fb2164036fd3372eae3ba502d59--interaction-0dbf0a78a449498aa3deebbc0df23ca316f9f17b064dc72742a05cadc10e42eb--1992ffc6e4158e9044418d424d5344cde3e3cbc4fa40060ab021ff231b5ddd0c"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll/production/materials/device#sign`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `signEquipmentAgreement` · `POST /equipment-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device#equipment`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-equipment-payment-requests` · `ev:child-equipment-purchase-requests` · `ev:subject` · `ev:request-equipment-purchase-request`
+- **响应中不可用的关系** `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-03T09:00:00+08:00"`
+
+<a id="cap-write-sign-20269861-66ce-472b-a8c9-84980-64051cb565896d8ad92889722744127f5b3a6fb2164036fd3372eae3ba502d59--interaction-0dbf0a78a449498aa3deebbc0df23ca316f9f17b064dc72742a05cadc10e42eb--961e16d3beb243e0f4a1797b2f99b5efca58b9a72a21259c3ccb77303b252de4"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/production/materials/device#sign`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `signEquipmentAgreement` · `POST /equipment-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device#equipment`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-equipment-payment-requests` · `ev:child-equipment-purchase-requests` · `ev:subject` · `ev:request-equipment-purchase-request`
+- **响应中不可用的关系** `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-03T09:00:00+08:00"`
+
+<a id="cap-write-sign-20269861-66ce-472b-a8c9-84980-64051cb565896d8ad92889722744127f5b3a6fb2164036fd3372eae3ba502d59--interaction-0dbf0a78a449498aa3deebbc0df23ca316f9f17b064dc72742a05cadc10e42eb--fa4fa88c666a4fa9e7a389958124441fda7550e315e79fc9b8abe5f6ed8b33ff"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/device#sign`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `signEquipmentAgreement` · `POST /equipment-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device#equipment`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-equipment-payment-requests` · `ev:child-equipment-purchase-requests` · `ev:subject` · `ev:request-equipment-purchase-request`
+- **响应中不可用的关系** `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-03T09:00:00+08:00"`
+
+<a id="cap-write-sign-20269861-66ce-472b-a8c9-84980-64051cb565896d8ad92889722744127f5b3a6fb2164036fd3372eae3ba502d59--interaction-0dbf0a78a449498aa3deebbc0df23ca316f9f17b064dc72742a05cadc10e42eb--f07386f063843025cc4f96f886a117d421dd6fb231b635cb3385f77c15d3176f"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/materials/device#sign`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `signEquipmentAgreement` · `POST /equipment-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device#equipment`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-equipment-payment-requests` · `ev:child-equipment-purchase-requests` · `ev:subject` · `ev:request-equipment-purchase-request`
+- **响应中不可用的关系** `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-03T09:00:00+08:00"`
+
+<a id="cap-write-sign-20269861-66ce-472b-a8c9-84980-64051cb565896d8ad92889722744127f5b3a6fb2164036fd3372eae3ba502d59--interaction-0dbf0a78a449498aa3deebbc0df23ca316f9f17b064dc72742a05cadc10e42eb--3cc82d1128ba27171ae44d138ab4c9065d3980e71b667f1aa6e5e0ffbbaa70be"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll/production/materials/device#sign`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `signEquipmentAgreement` · `POST /equipment-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device#equipment`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-equipment-payment-requests` · `ev:child-equipment-purchase-requests` · `ev:subject` · `ev:request-equipment-purchase-request`
+- **响应中不可用的关系** `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-03T09:00:00+08:00"`
+
+<a id="cap-write-sign-20269861-66ce-472b-a8c9-84980-64051cb565896d8ad92889722744127f5b3a6fb2164036fd3372eae3ba502d59--interaction-192695f648c9f17883d7b3c71bf441e0ffb9182627611ef8e4f17709646a31e6"></a>
+
+### 远山制造与供应商签署《设备采购协议》。
+
+- **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **业务前置** `payment/sale/payroll/production/materials/device#equipment`
+- **关联任务** [服务端](tasks.md#implementation-task-c8d882f44a0ca7d368bc580ab075ad0f2922ca578557946538d0e8d3d4e44834) · [前端对接](tasks.md#implementation-task-19dba9abd2b3e255069ee7f310f100bde3d0d58749f42eb637a64db19023afca) · [HTTP 验收](tasks.md#implementation-task-33b2b351c698338ef35b1f325fa4f289c923f006cf24f6aa13a07f7a312510b4)
+- **输入责任** `price_fen` · `user` · `int` · 必填
+- **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `20269861-66ce-472b-a8c9-84980aa7ff9a` · `20269861-66ce-472b-a8c9-84980aa7ff9a.id` · `20269861-66ce-472b-a8c9-84980aa7ff9a.price_fen` · `20269861-66ce-472b-a8c9-84980aa7ff9a.signed_at`
+
+<a id="cap-write-sign-20269861-66ce-472b-a8c9-84980-64051cb565896d8ad92889722744127f5b3a6fb2164036fd3372eae3ba502d59--interaction-192695f648c9f17883d7b3c71bf441e0ffb9182627611ef8e4f17709646a31e6--ce8c808bfd9d4565a8b4fd15bfa17905b4f3753aea0ed6dcbfe41440eb6ba82e"></a>
+
+#### `financial-accounting` / `payment/sale/payroll/production/materials/device#sign`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `signEquipmentAgreement` · `POST /equipment-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device#equipment`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-equipment-payment-requests` · `ev:child-equipment-purchase-requests` · `ev:subject` · `ev:request-equipment-purchase-request`
+- **响应中不可用的关系** `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-03T09:00:00+08:00"`
+
+<a id="cap-write-sign-20269861-66ce-472b-a8c9-84980-64051cb565896d8ad92889722744127f5b3a6fb2164036fd3372eae3ba502d59--interaction-192695f648c9f17883d7b3c71bf441e0ffb9182627611ef8e4f17709646a31e6--b083d90beae46b502102db87dcc9068495d860f9d435fd0e36101e9a12e7ef3f"></a>
+
+#### `financial-accounting` / `payment/sale/production/materials/device#sign`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `signEquipmentAgreement` · `POST /equipment-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device#equipment`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-equipment-payment-requests` · `ev:child-equipment-purchase-requests` · `ev:subject` · `ev:request-equipment-purchase-request`
+- **响应中不可用的关系** `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-03T09:00:00+08:00"`
+
+<a id="cap-write-sign-20269861-66ce-472b-a8c9-84980-64051cb565896d8ad92889722744127f5b3a6fb2164036fd3372eae3ba502d59--interaction-192695f648c9f17883d7b3c71bf441e0ffb9182627611ef8e4f17709646a31e6--65d2ba7ff3e6886273932257adff5be58d97b10d55be294c2df1fe3fca078477"></a>
+
+#### `financial-accounting` / `payment/device#sign`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `signEquipmentAgreement` · `POST /equipment-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device#equipment`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-equipment-payment-requests` · `ev:child-equipment-purchase-requests` · `ev:subject` · `ev:request-equipment-purchase-request`
+- **响应中不可用的关系** `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-03T09:00:00+08:00"`
+
+<a id="cap-write-sign-20269861-66ce-472b-a8c9-84980-64051cb565896d8ad92889722744127f5b3a6fb2164036fd3372eae3ba502d59--interaction-192695f648c9f17883d7b3c71bf441e0ffb9182627611ef8e4f17709646a31e6--8d7dc88e6b13612a24fbe438a428f70b1ed7c1256b07365522080721b3d2643b"></a>
+
+#### `financial-accounting` / `payment/materials/device#sign`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `signEquipmentAgreement` · `POST /equipment-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device#equipment`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-equipment-payment-requests` · `ev:child-equipment-purchase-requests` · `ev:subject` · `ev:request-equipment-purchase-request`
+- **响应中不可用的关系** `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-03T09:00:00+08:00"`
+
+<a id="cap-write-sign-20269861-66ce-472b-a8c9-84980-64051cb565896d8ad92889722744127f5b3a6fb2164036fd3372eae3ba502d59--interaction-192695f648c9f17883d7b3c71bf441e0ffb9182627611ef8e4f17709646a31e6--6fdc8581a1d6c23fcbabf41f15163c1e42d9a4e27c0e908ef5cf3d2a9d31d74f"></a>
+
+#### `financial-accounting` / `payment/payroll/production/materials/device#sign`
+
+- **执行角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
+- **入口操作** `signEquipmentAgreement` · `POST /equipment-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device#equipment`
+- **请求示例** `price_fen` = `60000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-equipment-payment-requests` · `ev:child-equipment-purchase-requests` · `ev:subject` · `ev:request-equipment-purchase-request`
+- **响应中不可用的关系** `ev:request-equipment-payment-request`
+- **详情读取** `GET /equipment-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-23-73-69-67-6e"` · `$["price_fen"]` = `60000000` · `$["signed_at"]` = `"2026-06-03T09:00:00+08:00"`
+
 <a id="cap-write-sign-20269861-66ce-472b-a8c9-84980-64051cb565896d8ad92889722744127f5b3a6fb2164036fd3372eae3ba502d59--interaction-20d3c0cc707178a56703fb9a6f4cadab27409bb78f5249030651f0d49ceaaf05"></a>
 
 ### 远山制造与供应商签署《设备采购协议》。
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
-- **关联任务** [服务端](tasks.md#implementation-task-140d589d3fb1c496e16a2f31745976dd8306a017dc2f31350382e6eb3ac6ac01) · [前端对接](tasks.md#implementation-task-79efede4718d636116fb2a1d9725b8ebeacbef0473faecd685772d2a5ac55aa4) · [HTTP 验收](tasks.md#implementation-task-5244dbc7866b450dc8b98f1382ee22b0511ae19898525795404878ba0e156a14)
+- **关联任务** [服务端](tasks.md#implementation-task-c8d882f44a0ca7d368bc580ab075ad0f2922ca578557946538d0e8d3d4e44834) · [前端对接](tasks.md#implementation-task-19dba9abd2b3e255069ee7f310f100bde3d0d58749f42eb637a64db19023afca) · [HTTP 验收](tasks.md#implementation-task-33b2b351c698338ef35b1f325fa4f289c923f006cf24f6aa13a07f7a312510b4)
 - **输入责任** `price_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -38562,7 +44754,7 @@
 ### 远山制造与供应商签署《设备采购协议》。
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
-- **关联任务** [服务端](tasks.md#implementation-task-140d589d3fb1c496e16a2f31745976dd8306a017dc2f31350382e6eb3ac6ac01) · [前端对接](tasks.md#implementation-task-79efede4718d636116fb2a1d9725b8ebeacbef0473faecd685772d2a5ac55aa4) · [HTTP 验收](tasks.md#implementation-task-5244dbc7866b450dc8b98f1382ee22b0511ae19898525795404878ba0e156a14)
+- **关联任务** [服务端](tasks.md#implementation-task-c8d882f44a0ca7d368bc580ab075ad0f2922ca578557946538d0e8d3d4e44834) · [前端对接](tasks.md#implementation-task-19dba9abd2b3e255069ee7f310f100bde3d0d58749f42eb637a64db19023afca) · [HTTP 验收](tasks.md#implementation-task-33b2b351c698338ef35b1f325fa4f289c923f006cf24f6aa13a07f7a312510b4)
 - **输入责任** `price_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -38840,7 +45032,7 @@
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
 - **业务前置** `sale/payroll/production/materials/device#equipment`
-- **关联任务** [服务端](tasks.md#implementation-task-140d589d3fb1c496e16a2f31745976dd8306a017dc2f31350382e6eb3ac6ac01) · [前端对接](tasks.md#implementation-task-79efede4718d636116fb2a1d9725b8ebeacbef0473faecd685772d2a5ac55aa4) · [HTTP 验收](tasks.md#implementation-task-5244dbc7866b450dc8b98f1382ee22b0511ae19898525795404878ba0e156a14)
+- **关联任务** [服务端](tasks.md#implementation-task-c8d882f44a0ca7d368bc580ab075ad0f2922ca578557946538d0e8d3d4e44834) · [前端对接](tasks.md#implementation-task-19dba9abd2b3e255069ee7f310f100bde3d0d58749f42eb637a64db19023afca) · [HTTP 验收](tasks.md#implementation-task-33b2b351c698338ef35b1f325fa4f289c923f006cf24f6aa13a07f7a312510b4)
 - **输入责任** `price_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -39299,7 +45491,7 @@
 ### 远山制造与供应商签署《设备采购协议》。
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
-- **关联任务** [服务端](tasks.md#implementation-task-140d589d3fb1c496e16a2f31745976dd8306a017dc2f31350382e6eb3ac6ac01) · [前端对接](tasks.md#implementation-task-79efede4718d636116fb2a1d9725b8ebeacbef0473faecd685772d2a5ac55aa4) · [HTTP 验收](tasks.md#implementation-task-5244dbc7866b450dc8b98f1382ee22b0511ae19898525795404878ba0e156a14)
+- **关联任务** [服务端](tasks.md#implementation-task-c8d882f44a0ca7d368bc580ab075ad0f2922ca578557946538d0e8d3d4e44834) · [前端对接](tasks.md#implementation-task-19dba9abd2b3e255069ee7f310f100bde3d0d58749f42eb637a64db19023afca) · [HTTP 验收](tasks.md#implementation-task-33b2b351c698338ef35b1f325fa4f289c923f006cf24f6aa13a07f7a312510b4)
 - **输入责任** `price_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -39563,7 +45755,7 @@
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
 - **业务前置** `payroll/production/materials/device#equipment`
-- **关联任务** [服务端](tasks.md#implementation-task-140d589d3fb1c496e16a2f31745976dd8306a017dc2f31350382e6eb3ac6ac01) · [前端对接](tasks.md#implementation-task-79efede4718d636116fb2a1d9725b8ebeacbef0473faecd685772d2a5ac55aa4) · [HTTP 验收](tasks.md#implementation-task-5244dbc7866b450dc8b98f1382ee22b0511ae19898525795404878ba0e156a14)
+- **关联任务** [服务端](tasks.md#implementation-task-c8d882f44a0ca7d368bc580ab075ad0f2922ca578557946538d0e8d3d4e44834) · [前端对接](tasks.md#implementation-task-19dba9abd2b3e255069ee7f310f100bde3d0d58749f42eb637a64db19023afca) · [HTTP 验收](tasks.md#implementation-task-33b2b351c698338ef35b1f325fa4f289c923f006cf24f6aa13a07f7a312510b4)
 - **输入责任** `price_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -39617,7 +45809,7 @@
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
 - **业务前置** `production/materials/device#equipment`
-- **关联任务** [服务端](tasks.md#implementation-task-140d589d3fb1c496e16a2f31745976dd8306a017dc2f31350382e6eb3ac6ac01) · [前端对接](tasks.md#implementation-task-79efede4718d636116fb2a1d9725b8ebeacbef0473faecd685772d2a5ac55aa4) · [HTTP 验收](tasks.md#implementation-task-5244dbc7866b450dc8b98f1382ee22b0511ae19898525795404878ba0e156a14)
+- **关联任务** [服务端](tasks.md#implementation-task-c8d882f44a0ca7d368bc580ab075ad0f2922ca578557946538d0e8d3d4e44834) · [前端对接](tasks.md#implementation-task-19dba9abd2b3e255069ee7f310f100bde3d0d58749f42eb637a64db19023afca) · [HTTP 验收](tasks.md#implementation-task-33b2b351c698338ef35b1f325fa4f289c923f006cf24f6aa13a07f7a312510b4)
 - **输入责任** `price_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -39642,7 +45834,7 @@
 ### 远山制造与供应商签署《设备采购协议》。
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
-- **关联任务** [服务端](tasks.md#implementation-task-140d589d3fb1c496e16a2f31745976dd8306a017dc2f31350382e6eb3ac6ac01) · [前端对接](tasks.md#implementation-task-79efede4718d636116fb2a1d9725b8ebeacbef0473faecd685772d2a5ac55aa4) · [HTTP 验收](tasks.md#implementation-task-5244dbc7866b450dc8b98f1382ee22b0511ae19898525795404878ba0e156a14)
+- **关联任务** [服务端](tasks.md#implementation-task-c8d882f44a0ca7d368bc580ab075ad0f2922ca578557946538d0e8d3d4e44834) · [前端对接](tasks.md#implementation-task-19dba9abd2b3e255069ee7f310f100bde3d0d58749f42eb637a64db19023afca) · [HTTP 验收](tasks.md#implementation-task-33b2b351c698338ef35b1f325fa4f289c923f006cf24f6aa13a07f7a312510b4)
 - **输入责任** `price_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -39696,7 +45888,7 @@
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
 - **业务前置** `payroll/production/materials/device#equipment`
-- **关联任务** [服务端](tasks.md#implementation-task-140d589d3fb1c496e16a2f31745976dd8306a017dc2f31350382e6eb3ac6ac01) · [前端对接](tasks.md#implementation-task-79efede4718d636116fb2a1d9725b8ebeacbef0473faecd685772d2a5ac55aa4) · [HTTP 验收](tasks.md#implementation-task-5244dbc7866b450dc8b98f1382ee22b0511ae19898525795404878ba0e156a14)
+- **关联任务** [服务端](tasks.md#implementation-task-c8d882f44a0ca7d368bc580ab075ad0f2922ca578557946538d0e8d3d4e44834) · [前端对接](tasks.md#implementation-task-19dba9abd2b3e255069ee7f310f100bde3d0d58749f42eb637a64db19023afca) · [HTTP 验收](tasks.md#implementation-task-33b2b351c698338ef35b1f325fa4f289c923f006cf24f6aa13a07f7a312510b4)
 - **输入责任** `price_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -39750,7 +45942,7 @@
 
 - **角色** `94a1e292-d17d-4c02-a53e-fb94a3652ac2`
 - **业务前置** `equipment-procurement.cash-purchase#equipment`
-- **关联任务** [服务端](tasks.md#implementation-task-140d589d3fb1c496e16a2f31745976dd8306a017dc2f31350382e6eb3ac6ac01) · [前端对接](tasks.md#implementation-task-79efede4718d636116fb2a1d9725b8ebeacbef0473faecd685772d2a5ac55aa4) · [HTTP 验收](tasks.md#implementation-task-5244dbc7866b450dc8b98f1382ee22b0511ae19898525795404878ba0e156a14)
+- **关联任务** [服务端](tasks.md#implementation-task-c8d882f44a0ca7d368bc580ab075ad0f2922ca578557946538d0e8d3d4e44834) · [前端对接](tasks.md#implementation-task-19dba9abd2b3e255069ee7f310f100bde3d0d58749f42eb637a64db19023afca) · [HTTP 验收](tasks.md#implementation-task-33b2b351c698338ef35b1f325fa4f289c923f006cf24f6aa13a07f7a312510b4)
 - **输入责任** `price_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -39811,7 +46003,7 @@
 
 - **角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
 - **业务前置** `sale/payroll/production/materials/device/equity#shared-account`
-- **关联任务** [服务端](tasks.md#implementation-task-1f4bb9f8dbece74401b5c449307312d3d2be9f61cc2242cd97f7002e8cbf6a21) · [前端对接](tasks.md#implementation-task-ffe7142833dc1a6dc3ef1d273da634cb45fd5d558e59925589f3a17270bc3ba0) · [HTTP 验收](tasks.md#implementation-task-9126084e151b0646228984f4111133c88e17cab41f3f25aa82eb05153d83e82c)
+- **关联任务** [服务端](tasks.md#implementation-task-fac7c7eb50580a2f738a4b33342ec1574ad6cbb69bfda01a63ef4fa49604f726) · [前端对接](tasks.md#implementation-task-a6a2c22e6a561523b82765efaadd78f6557d15b89ab91d094db26a7d6a8a1444) · [HTTP 验收](tasks.md#implementation-task-573c4f42f288114817d87cb0c60b56653facfc5876e552984e645b216945fbaf)
 - **输入责任** `principal_fen` · `user` · `int` · 必填
 - **输入责任** `interest_bearing` · `user` · `bool` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -40239,7 +46431,7 @@
 ### 远山制造与银行签署《借款约定》。
 
 - **角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
-- **关联任务** [服务端](tasks.md#implementation-task-1f4bb9f8dbece74401b5c449307312d3d2be9f61cc2242cd97f7002e8cbf6a21) · [前端对接](tasks.md#implementation-task-ffe7142833dc1a6dc3ef1d273da634cb45fd5d558e59925589f3a17270bc3ba0) · [HTTP 验收](tasks.md#implementation-task-9126084e151b0646228984f4111133c88e17cab41f3f25aa82eb05153d83e82c)
+- **关联任务** [服务端](tasks.md#implementation-task-fac7c7eb50580a2f738a4b33342ec1574ad6cbb69bfda01a63ef4fa49604f726) · [前端对接](tasks.md#implementation-task-a6a2c22e6a561523b82765efaadd78f6557d15b89ab91d094db26a7d6a8a1444) · [HTTP 验收](tasks.md#implementation-task-573c4f42f288114817d87cb0c60b56653facfc5876e552984e645b216945fbaf)
 - **输入责任** `principal_fen` · `user` · `int` · 必填
 - **输入责任** `interest_bearing` · `user` · `bool` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -40473,7 +46665,7 @@
 
 - **角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
 - **业务前置** `payroll/production/materials/device/equity#shared-account`
-- **关联任务** [服务端](tasks.md#implementation-task-1f4bb9f8dbece74401b5c449307312d3d2be9f61cc2242cd97f7002e8cbf6a21) · [前端对接](tasks.md#implementation-task-ffe7142833dc1a6dc3ef1d273da634cb45fd5d558e59925589f3a17270bc3ba0) · [HTTP 验收](tasks.md#implementation-task-9126084e151b0646228984f4111133c88e17cab41f3f25aa82eb05153d83e82c)
+- **关联任务** [服务端](tasks.md#implementation-task-fac7c7eb50580a2f738a4b33342ec1574ad6cbb69bfda01a63ef4fa49604f726) · [前端对接](tasks.md#implementation-task-a6a2c22e6a561523b82765efaadd78f6557d15b89ab91d094db26a7d6a8a1444) · [HTTP 验收](tasks.md#implementation-task-573c4f42f288114817d87cb0c60b56653facfc5876e552984e645b216945fbaf)
 - **输入责任** `principal_fen` · `user` · `int` · 必填
 - **输入责任** `interest_bearing` · `user` · `bool` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -40524,7 +46716,7 @@
 ### 远山制造与银行签署《借款约定》。
 
 - **角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
-- **关联任务** [服务端](tasks.md#implementation-task-1f4bb9f8dbece74401b5c449307312d3d2be9f61cc2242cd97f7002e8cbf6a21) · [前端对接](tasks.md#implementation-task-ffe7142833dc1a6dc3ef1d273da634cb45fd5d558e59925589f3a17270bc3ba0) · [HTTP 验收](tasks.md#implementation-task-9126084e151b0646228984f4111133c88e17cab41f3f25aa82eb05153d83e82c)
+- **关联任务** [服务端](tasks.md#implementation-task-fac7c7eb50580a2f738a4b33342ec1574ad6cbb69bfda01a63ef4fa49604f726) · [前端对接](tasks.md#implementation-task-a6a2c22e6a561523b82765efaadd78f6557d15b89ab91d094db26a7d6a8a1444) · [HTTP 验收](tasks.md#implementation-task-573c4f42f288114817d87cb0c60b56653facfc5876e552984e645b216945fbaf)
 - **输入责任** `principal_fen` · `user` · `int` · 必填
 - **输入责任** `interest_bearing` · `user` · `bool` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -40784,7 +46976,7 @@
 
 - **角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
 - **业务前置** `bank-borrowing.receipt#shared-account`
-- **关联任务** [服务端](tasks.md#implementation-task-1f4bb9f8dbece74401b5c449307312d3d2be9f61cc2242cd97f7002e8cbf6a21) · [前端对接](tasks.md#implementation-task-ffe7142833dc1a6dc3ef1d273da634cb45fd5d558e59925589f3a17270bc3ba0) · [HTTP 验收](tasks.md#implementation-task-9126084e151b0646228984f4111133c88e17cab41f3f25aa82eb05153d83e82c)
+- **关联任务** [服务端](tasks.md#implementation-task-fac7c7eb50580a2f738a4b33342ec1574ad6cbb69bfda01a63ef4fa49604f726) · [前端对接](tasks.md#implementation-task-a6a2c22e6a561523b82765efaadd78f6557d15b89ab91d094db26a7d6a8a1444) · [HTTP 验收](tasks.md#implementation-task-573c4f42f288114817d87cb0c60b56653facfc5876e552984e645b216945fbaf)
 - **输入责任** `principal_fen` · `user` · `int` · 必填
 - **输入责任** `interest_bearing` · `user` · `bool` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -40839,7 +47031,7 @@
 
 - **角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
 - **业务前置** `production/materials/device/equity#shared-account`
-- **关联任务** [服务端](tasks.md#implementation-task-1f4bb9f8dbece74401b5c449307312d3d2be9f61cc2242cd97f7002e8cbf6a21) · [前端对接](tasks.md#implementation-task-ffe7142833dc1a6dc3ef1d273da634cb45fd5d558e59925589f3a17270bc3ba0) · [HTTP 验收](tasks.md#implementation-task-9126084e151b0646228984f4111133c88e17cab41f3f25aa82eb05153d83e82c)
+- **关联任务** [服务端](tasks.md#implementation-task-fac7c7eb50580a2f738a4b33342ec1574ad6cbb69bfda01a63ef4fa49604f726) · [前端对接](tasks.md#implementation-task-a6a2c22e6a561523b82765efaadd78f6557d15b89ab91d094db26a7d6a8a1444) · [HTTP 验收](tasks.md#implementation-task-573c4f42f288114817d87cb0c60b56653facfc5876e552984e645b216945fbaf)
 - **输入责任** `principal_fen` · `user` · `int` · 必填
 - **输入责任** `interest_bearing` · `user` · `bool` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -40865,7 +47057,7 @@
 
 - **角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
 - **业务前置** `equity#shared-account`
-- **关联任务** [服务端](tasks.md#implementation-task-1f4bb9f8dbece74401b5c449307312d3d2be9f61cc2242cd97f7002e8cbf6a21) · [前端对接](tasks.md#implementation-task-ffe7142833dc1a6dc3ef1d273da634cb45fd5d558e59925589f3a17270bc3ba0) · [HTTP 验收](tasks.md#implementation-task-9126084e151b0646228984f4111133c88e17cab41f3f25aa82eb05153d83e82c)
+- **关联任务** [服务端](tasks.md#implementation-task-fac7c7eb50580a2f738a4b33342ec1574ad6cbb69bfda01a63ef4fa49604f726) · [前端对接](tasks.md#implementation-task-a6a2c22e6a561523b82765efaadd78f6557d15b89ab91d094db26a7d6a8a1444) · [HTTP 验收](tasks.md#implementation-task-573c4f42f288114817d87cb0c60b56653facfc5876e552984e645b216945fbaf)
 - **输入责任** `principal_fen` · `user` · `int` · 必填
 - **输入责任** `interest_bearing` · `user` · `bool` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -40916,7 +47108,7 @@
 ### 远山制造与银行签署《借款约定》。
 
 - **角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
-- **关联任务** [服务端](tasks.md#implementation-task-1f4bb9f8dbece74401b5c449307312d3d2be9f61cc2242cd97f7002e8cbf6a21) · [前端对接](tasks.md#implementation-task-ffe7142833dc1a6dc3ef1d273da634cb45fd5d558e59925589f3a17270bc3ba0) · [HTTP 验收](tasks.md#implementation-task-9126084e151b0646228984f4111133c88e17cab41f3f25aa82eb05153d83e82c)
+- **关联任务** [服务端](tasks.md#implementation-task-fac7c7eb50580a2f738a4b33342ec1574ad6cbb69bfda01a63ef4fa49604f726) · [前端对接](tasks.md#implementation-task-a6a2c22e6a561523b82765efaadd78f6557d15b89ab91d094db26a7d6a8a1444) · [HTTP 验收](tasks.md#implementation-task-573c4f42f288114817d87cb0c60b56653facfc5876e552984e645b216945fbaf)
 - **输入责任** `principal_fen` · `user` · `int` · 必填
 - **输入责任** `interest_bearing` · `user` · `bool` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -40968,7 +47160,7 @@
 
 - **角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
 - **业务前置** `payroll/production/materials/device/equity#shared-account`
-- **关联任务** [服务端](tasks.md#implementation-task-1f4bb9f8dbece74401b5c449307312d3d2be9f61cc2242cd97f7002e8cbf6a21) · [前端对接](tasks.md#implementation-task-ffe7142833dc1a6dc3ef1d273da634cb45fd5d558e59925589f3a17270bc3ba0) · [HTTP 验收](tasks.md#implementation-task-9126084e151b0646228984f4111133c88e17cab41f3f25aa82eb05153d83e82c)
+- **关联任务** [服务端](tasks.md#implementation-task-fac7c7eb50580a2f738a4b33342ec1574ad6cbb69bfda01a63ef4fa49604f726) · [前端对接](tasks.md#implementation-task-a6a2c22e6a561523b82765efaadd78f6557d15b89ab91d094db26a7d6a8a1444) · [HTTP 验收](tasks.md#implementation-task-573c4f42f288114817d87cb0c60b56653facfc5876e552984e645b216945fbaf)
 - **输入责任** `principal_fen` · `user` · `int` · 必填
 - **输入责任** `interest_bearing` · `user` · `bool` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -41019,7 +47211,7 @@
 ### 远山制造与银行签署《借款约定》。
 
 - **角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
-- **关联任务** [服务端](tasks.md#implementation-task-1f4bb9f8dbece74401b5c449307312d3d2be9f61cc2242cd97f7002e8cbf6a21) · [前端对接](tasks.md#implementation-task-ffe7142833dc1a6dc3ef1d273da634cb45fd5d558e59925589f3a17270bc3ba0) · [HTTP 验收](tasks.md#implementation-task-9126084e151b0646228984f4111133c88e17cab41f3f25aa82eb05153d83e82c)
+- **关联任务** [服务端](tasks.md#implementation-task-fac7c7eb50580a2f738a4b33342ec1574ad6cbb69bfda01a63ef4fa49604f726) · [前端对接](tasks.md#implementation-task-a6a2c22e6a561523b82765efaadd78f6557d15b89ab91d094db26a7d6a8a1444) · [HTTP 验收](tasks.md#implementation-task-573c4f42f288114817d87cb0c60b56653facfc5876e552984e645b216945fbaf)
 - **输入责任** `principal_fen` · `user` · `int` · 必填
 - **输入责任** `interest_bearing` · `user` · `bool` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
@@ -41260,16 +47452,365 @@
 - **详情读取** `GET /loan-agreements/{contractId}`
 - **可读取的响应事实** `$["id"]` = `"story-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-73-69-67-6e"` · `$["interest_bearing"]` = `false` · `$["principal_fen"]` = `50000000` · `$["signed_at"]` = `"2026-06-02T09:00:00+08:00"`
 
+<a id="cap-write-sign-205550e3-9f9b-43e5-8216-2a66f-a07504520df5af6898d4c1549753c64a3cd2a2420070956960c8990bebcaea42--interaction-d030c7de8aa224320c1c0503b6a3d05afcaf0dda5e308219e67757226560f0ae"></a>
+
+### 远山制造与银行签署《借款约定》。
+
+- **角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **业务前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **关联任务** [服务端](tasks.md#implementation-task-fac7c7eb50580a2f738a4b33342ec1574ad6cbb69bfda01a63ef4fa49604f726) · [前端对接](tasks.md#implementation-task-a6a2c22e6a561523b82765efaadd78f6557d15b89ab91d094db26a7d6a8a1444) · [HTTP 验收](tasks.md#implementation-task-573c4f42f288114817d87cb0c60b56653facfc5876e552984e645b216945fbaf)
+- **输入责任** `principal_fen` · `user` · `int` · 必填
+- **输入责任** `interest_bearing` · `user` · `bool` · 必填
+- **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `205550e3-9f9b-43e5-8216-2a66fb814a61` · `205550e3-9f9b-43e5-8216-2a66fb814a61.id` · `205550e3-9f9b-43e5-8216-2a66fb814a61.principal_fen` · `205550e3-9f9b-43e5-8216-2a66fb814a61.interest_bearing` · `205550e3-9f9b-43e5-8216-2a66fb814a61.signed_at`
+
+<a id="cap-write-sign-205550e3-9f9b-43e5-8216-2a66f-a07504520df5af6898d4c1549753c64a3cd2a2420070956960c8990bebcaea42--interaction-d030c7de8aa224320c1c0503b6a3d05afcaf0dda5e308219e67757226560f0ae--2c1daccc11679a3f3c842429809f00d6a6487302e8a3cd4592a8b5baf8bc1860"></a>
+
+#### `financial-accounting` / `payment/sale/payroll/production/materials/device/loan#sign`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `signLoanAgreement` · `POST /loan-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `interest_bearing` = `false` · `principal_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-drawdown-request`
+- **详情读取** `GET /loan-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-73-69-67-6e"` · `$["interest_bearing"]` = `false` · `$["principal_fen"]` = `50000000` · `$["signed_at"]` = `"2026-06-02T09:00:00+08:00"`
+
+<a id="cap-write-sign-205550e3-9f9b-43e5-8216-2a66f-a07504520df5af6898d4c1549753c64a3cd2a2420070956960c8990bebcaea42--interaction-d030c7de8aa224320c1c0503b6a3d05afcaf0dda5e308219e67757226560f0ae--77e6e8b7d173897db9f808952c3c859fa5e8e8b2e11e97e7e35a3fd03960f3a6"></a>
+
+#### `financial-accounting` / `payment/sale/production/materials/device/loan#sign`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `signLoanAgreement` · `POST /loan-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `interest_bearing` = `false` · `principal_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-drawdown-request`
+- **详情读取** `GET /loan-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-73-69-67-6e"` · `$["interest_bearing"]` = `false` · `$["principal_fen"]` = `50000000` · `$["signed_at"]` = `"2026-06-02T09:00:00+08:00"`
+
+<a id="cap-write-sign-205550e3-9f9b-43e5-8216-2a66f-a07504520df5af6898d4c1549753c64a3cd2a2420070956960c8990bebcaea42--interaction-d030c7de8aa224320c1c0503b6a3d05afcaf0dda5e308219e67757226560f0ae--b51d7cbff064f077d085848791be79ba313f1fc759f7ef40d75fe2642b41fed7"></a>
+
+#### `financial-accounting` / `payment/device/loan#sign`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `signLoanAgreement` · `POST /loan-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `interest_bearing` = `false` · `principal_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-drawdown-request`
+- **详情读取** `GET /loan-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-73-69-67-6e"` · `$["interest_bearing"]` = `false` · `$["principal_fen"]` = `50000000` · `$["signed_at"]` = `"2026-06-02T09:00:00+08:00"`
+
+<a id="cap-write-sign-205550e3-9f9b-43e5-8216-2a66f-a07504520df5af6898d4c1549753c64a3cd2a2420070956960c8990bebcaea42--interaction-d030c7de8aa224320c1c0503b6a3d05afcaf0dda5e308219e67757226560f0ae--30ff07263db7f47a9573873a0a0404a00b0502f76fc06f2853318447a47e4dc9"></a>
+
+#### `financial-accounting` / `payment/materials/device/loan#sign`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `signLoanAgreement` · `POST /loan-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `interest_bearing` = `false` · `principal_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-drawdown-request`
+- **详情读取** `GET /loan-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-73-69-67-6e"` · `$["interest_bearing"]` = `false` · `$["principal_fen"]` = `50000000` · `$["signed_at"]` = `"2026-06-02T09:00:00+08:00"`
+
+<a id="cap-write-sign-205550e3-9f9b-43e5-8216-2a66f-a07504520df5af6898d4c1549753c64a3cd2a2420070956960c8990bebcaea42--interaction-d030c7de8aa224320c1c0503b6a3d05afcaf0dda5e308219e67757226560f0ae--770400c99ff4b5435c853846b938dc0d1b48070e3cedb7957d72520d8fe673db"></a>
+
+#### `financial-accounting` / `payment/payroll/production/materials/device/loan#sign`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `signLoanAgreement` · `POST /loan-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `interest_bearing` = `false` · `principal_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-drawdown-request`
+- **详情读取** `GET /loan-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-73-69-67-6e"` · `$["interest_bearing"]` = `false` · `$["principal_fen"]` = `50000000` · `$["signed_at"]` = `"2026-06-02T09:00:00+08:00"`
+
+<a id="cap-write-sign-205550e3-9f9b-43e5-8216-2a66f-a07504520df5af6898d4c1549753c64a3cd2a2420070956960c8990bebcaea42--interaction-f3e90f56f2c8d26b227454d87a7a831b9fe4805307fbb5ac2596486bd320cd90"></a>
+
+### 远山制造与银行签署《借款约定》。
+
+- **角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **业务前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **关联任务** [服务端](tasks.md#implementation-task-fac7c7eb50580a2f738a4b33342ec1574ad6cbb69bfda01a63ef4fa49604f726) · [前端对接](tasks.md#implementation-task-a6a2c22e6a561523b82765efaadd78f6557d15b89ab91d094db26a7d6a8a1444) · [HTTP 验收](tasks.md#implementation-task-573c4f42f288114817d87cb0c60b56653facfc5876e552984e645b216945fbaf)
+- **输入责任** `principal_fen` · `user` · `int` · 必填
+- **输入责任** `interest_bearing` · `user` · `bool` · 必填
+- **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `205550e3-9f9b-43e5-8216-2a66fb814a61` · `205550e3-9f9b-43e5-8216-2a66fb814a61.id` · `205550e3-9f9b-43e5-8216-2a66fb814a61.principal_fen` · `205550e3-9f9b-43e5-8216-2a66fb814a61.interest_bearing` · `205550e3-9f9b-43e5-8216-2a66fb814a61.signed_at`
+
+<a id="cap-write-sign-205550e3-9f9b-43e5-8216-2a66f-a07504520df5af6898d4c1549753c64a3cd2a2420070956960c8990bebcaea42--interaction-f3e90f56f2c8d26b227454d87a7a831b9fe4805307fbb5ac2596486bd320cd90--523d223f6beb57e9b69771ef92817e05365a898a862802f40200c765883c6f02"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll/production/materials/device/loan#sign`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `signLoanAgreement` · `POST /loan-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `interest_bearing` = `false` · `principal_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-drawdown-request`
+- **详情读取** `GET /loan-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-73-69-67-6e"` · `$["interest_bearing"]` = `false` · `$["principal_fen"]` = `50000000` · `$["signed_at"]` = `"2026-06-02T09:00:00+08:00"`
+
+<a id="cap-write-sign-205550e3-9f9b-43e5-8216-2a66f-a07504520df5af6898d4c1549753c64a3cd2a2420070956960c8990bebcaea42--interaction-f3e90f56f2c8d26b227454d87a7a831b9fe4805307fbb5ac2596486bd320cd90--a981eb1e44ad5b03f86e7ec0fc1b0b7114b386b81325d4170063b9116d5b7fdf"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/production/materials/device/loan#sign`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `signLoanAgreement` · `POST /loan-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `interest_bearing` = `false` · `principal_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-drawdown-request`
+- **详情读取** `GET /loan-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-73-69-67-6e"` · `$["interest_bearing"]` = `false` · `$["principal_fen"]` = `50000000` · `$["signed_at"]` = `"2026-06-02T09:00:00+08:00"`
+
+<a id="cap-write-sign-205550e3-9f9b-43e5-8216-2a66f-a07504520df5af6898d4c1549753c64a3cd2a2420070956960c8990bebcaea42--interaction-f3e90f56f2c8d26b227454d87a7a831b9fe4805307fbb5ac2596486bd320cd90--4ed89d94306d6fe740fdfd357ddcbedc2f530cbe3fc785c60af45e7b8d6895be"></a>
+
+#### `financial-accounting.handoff` / `payment/device/loan#sign`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `signLoanAgreement` · `POST /loan-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `interest_bearing` = `false` · `principal_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-drawdown-request`
+- **详情读取** `GET /loan-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-73-69-67-6e"` · `$["interest_bearing"]` = `false` · `$["principal_fen"]` = `50000000` · `$["signed_at"]` = `"2026-06-02T09:00:00+08:00"`
+
+<a id="cap-write-sign-205550e3-9f9b-43e5-8216-2a66f-a07504520df5af6898d4c1549753c64a3cd2a2420070956960c8990bebcaea42--interaction-f3e90f56f2c8d26b227454d87a7a831b9fe4805307fbb5ac2596486bd320cd90--87ad7d2f46136e90f2c73c6541f32446148b2321558ce87619a8a84af1190dde"></a>
+
+#### `financial-accounting.handoff` / `payment/materials/device/loan#sign`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `signLoanAgreement` · `POST /loan-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `interest_bearing` = `false` · `principal_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-drawdown-request`
+- **详情读取** `GET /loan-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-73-69-67-6e"` · `$["interest_bearing"]` = `false` · `$["principal_fen"]` = `50000000` · `$["signed_at"]` = `"2026-06-02T09:00:00+08:00"`
+
+<a id="cap-write-sign-205550e3-9f9b-43e5-8216-2a66f-a07504520df5af6898d4c1549753c64a3cd2a2420070956960c8990bebcaea42--interaction-f3e90f56f2c8d26b227454d87a7a831b9fe4805307fbb5ac2596486bd320cd90--ed4b0880184820c53edf1597238fc071191c6ff95683a046a1bed036d1dba85e"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll/production/materials/device/loan#sign`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `signLoanAgreement` · `POST /loan-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `interest_bearing` = `false` · `principal_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-drawdown-request`
+- **详情读取** `GET /loan-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-73-69-67-6e"` · `$["interest_bearing"]` = `false` · `$["principal_fen"]` = `50000000` · `$["signed_at"]` = `"2026-06-02T09:00:00+08:00"`
+
+<a id="cap-write-sign-205550e3-9f9b-43e5-8216-2a66f-a07504520df5af6898d4c1549753c64a3cd2a2420070956960c8990bebcaea42--interaction-f3e90f56f2c8d26b227454d87a7a831b9fe4805307fbb5ac2596486bd320cd90--304a9ca993639895cf994aa9a0b32b37c6cca47cdbc54021c44b6cd9a8c3cb79"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll/production/materials/device/loan#sign`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `signLoanAgreement` · `POST /loan-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `interest_bearing` = `false` · `principal_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-drawdown-request`
+- **详情读取** `GET /loan-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-73-69-67-6e"` · `$["interest_bearing"]` = `false` · `$["principal_fen"]` = `50000000` · `$["signed_at"]` = `"2026-06-02T09:00:00+08:00"`
+
+<a id="cap-write-sign-205550e3-9f9b-43e5-8216-2a66f-a07504520df5af6898d4c1549753c64a3cd2a2420070956960c8990bebcaea42--interaction-f3e90f56f2c8d26b227454d87a7a831b9fe4805307fbb5ac2596486bd320cd90--e843011795aa51a06385a65698d5bf8e2a923eb95183bbd405f3a47401ca7758"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/production/materials/device/loan#sign`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `signLoanAgreement` · `POST /loan-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `interest_bearing` = `false` · `principal_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-drawdown-request`
+- **详情读取** `GET /loan-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-73-69-67-6e"` · `$["interest_bearing"]` = `false` · `$["principal_fen"]` = `50000000` · `$["signed_at"]` = `"2026-06-02T09:00:00+08:00"`
+
+<a id="cap-write-sign-205550e3-9f9b-43e5-8216-2a66f-a07504520df5af6898d4c1549753c64a3cd2a2420070956960c8990bebcaea42--interaction-f3e90f56f2c8d26b227454d87a7a831b9fe4805307fbb5ac2596486bd320cd90--11f6d3b049366119b06481b0979f1a77cfe20dcfccc1f7b1e5b22baa61b7762a"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/device/loan#sign`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `signLoanAgreement` · `POST /loan-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `interest_bearing` = `false` · `principal_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-drawdown-request`
+- **详情读取** `GET /loan-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-73-69-67-6e"` · `$["interest_bearing"]` = `false` · `$["principal_fen"]` = `50000000` · `$["signed_at"]` = `"2026-06-02T09:00:00+08:00"`
+
+<a id="cap-write-sign-205550e3-9f9b-43e5-8216-2a66f-a07504520df5af6898d4c1549753c64a3cd2a2420070956960c8990bebcaea42--interaction-f3e90f56f2c8d26b227454d87a7a831b9fe4805307fbb5ac2596486bd320cd90--2e7894476ddaa6ba81a458aa1ee5c97da893c97d2ea49355a36d2541f8c6fe9f"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/materials/device/loan#sign`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `signLoanAgreement` · `POST /loan-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `interest_bearing` = `false` · `principal_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-drawdown-request`
+- **详情读取** `GET /loan-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-73-69-67-6e"` · `$["interest_bearing"]` = `false` · `$["principal_fen"]` = `50000000` · `$["signed_at"]` = `"2026-06-02T09:00:00+08:00"`
+
+<a id="cap-write-sign-205550e3-9f9b-43e5-8216-2a66f-a07504520df5af6898d4c1549753c64a3cd2a2420070956960c8990bebcaea42--interaction-f3e90f56f2c8d26b227454d87a7a831b9fe4805307fbb5ac2596486bd320cd90--c9852c7528ca8acc0c6e78345a04b23e5cecbd2f13105d09b1e8949f74634d5f"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll/production/materials/device/loan#sign`
+
+- **执行角色** `79ffceca-8e90-4a24-9062-883dd3c90a89`
+- **入口操作** `signLoanAgreement` · `POST /loan-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `interest_bearing` = `false` · `principal_fen` = `50000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-drawdown-request`
+- **详情读取** `GET /loan-agreements/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-6c-6f-61-6e-23-73-69-67-6e"` · `$["interest_bearing"]` = `false` · `$["principal_fen"]` = `50000000` · `$["signed_at"]` = `"2026-06-02T09:00:00+08:00"`
+
+<a id="cap-write-sign-492fbc60-6cc6-4229-a222-d12e4-11c31d4d094cf567cd4135c26ca13c5e75b7e2a88eda44ea2cb4046e030cf449"></a>
+
+## [签署财务核算交接约定，双方权责自此成立](slices/cap-write-sign-492fbc60-6cc6-4229-a222-d12e4-11c31d4d094cf567cd4135c26ca13c5e75b7e2a88eda44ea2cb4046e030cf449.json)
+
+<a id="cap-write-sign-492fbc60-6cc6-4229-a222-d12e4-11c31d4d094cf567cd4135c26ca13c5e75b7e2a88eda44ea2cb4046e030cf449--interaction-267a9648fe299a7cc132ee8e4a78c1445811b44d595f7e18eac6c438c8679a24"></a>
+
+### 财务人员与负责人签署《财务核算交接约定》。
+
+- **角色** `778ab266-6df6-456c-b41c-b64b4eae5aae`
+- **关联任务** [服务端](tasks.md#implementation-task-bc3803646814041350afaa4e177759254f58e63204955104af6e5702eb3282c5) · [前端对接](tasks.md#implementation-task-49a5d28095b19a605529daf7bbb0b47e3a9cd71e595ddcfdb409b84c9d03850d) · [HTTP 验收](tasks.md#implementation-task-7133a2ba6b6d855539ef4a006c32656e2eeac26a5144d68d78eab150f179f6d3)
+- **输入责任** `review_scope` · `user` · `string` · 必填
+- **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `492fbc60-6cc6-4229-a222-d12e4d559791` · `492fbc60-6cc6-4229-a222-d12e4d559791.id` · `492fbc60-6cc6-4229-a222-d12e4d559791.review_scope` · `492fbc60-6cc6-4229-a222-d12e4d559791.signed_at`
+- **失败与恢复** auth.unauthenticated · 停止当前操作
+- **失败与恢复** input.missing\_required · 字段 `/review_scope` · 停止当前操作
+
+<a id="cap-write-sign-492fbc60-6cc6-4229-a222-d12e4-11c31d4d094cf567cd4135c26ca13c5e75b7e2a88eda44ea2cb4046e030cf449--interaction-267a9648fe299a7cc132ee8e4a78c1445811b44d595f7e18eac6c438c8679a24--af3d0988a49675e367dc0a084a02629f2d5bc35b4cfed25fb4169316da0b664e"></a>
+
+#### `financial-accounting.handoff#sign`
+
+- **执行角色** `778ab266-6df6-456c-b41c-b64b4eae5aae`
+- **入口操作** `signFinancialHandoffTerms` · `POST /financial-handoff-termses`
+- **请求示例** `review_scope` = `"财务人员提交已验收收入、验收时实际结转成本与银行实际收款三笔明细。财务负责人复核账实相符并签发五项金额，只出具核对结果。"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-financial-handoff-requests` · `ev:request-financial-handoff-request`
+- **详情读取** `GET /financial-handoff-termses/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-66-69-6e-61-6e-63-69-61-6c-2d-61-63-63-6f-75-6e-74-69-6e-67-2e-68-61-6e-64-6f-66-66-23-73-69-67-6e"` · `$["review_scope"]` = `"财务人员提交已验收收入、验收时实际结转成本与银行实际收款三笔明细。财务负责人复核账实相符并签发五项金额，只出具核对结果。"` · `$["signed_at"]` = `"2026-07-08T09:50:00+08:00"`
+- **拒绝条件** `HTTP 401` `auth.unauthenticated` · `HTTP 403` `role.forbidden` · `HTTP 422` `input.forbiddenField` `/signed_at` · `HTTP 422` `input.invalid` `/review_scope`
+
+<a id="cap-write-sign-492fbc60-6cc6-4229-a222-d12e4-11c31d4d094cf567cd4135c26ca13c5e75b7e2a88eda44ea2cb4046e030cf449--interaction-267a9648fe299a7cc132ee8e4a78c1445811b44d595f7e18eac6c438c8679a24--dc624669acef04d9242ff17682ac975fef927d1bf081a106834b07e889f1a71d"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `financial-accounting.handoff#sign`
+
+- **执行角色** `778ab266-6df6-456c-b41c-b64b4eae5aae`
+- **入口操作** `signFinancialHandoffTerms` · `POST /financial-handoff-termses`
+- **请求示例** `review_scope` = `"财务人员提交已验收收入、验收时实际结转成本与银行实际收款三笔明细。财务负责人复核账实相符并签发五项金额，只出具核对结果。"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-financial-handoff-requests` · `ev:request-financial-handoff-request`
+- **详情读取** `GET /financial-handoff-termses/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-66-69-6e-61-6e-63-69-61-6c-2d-61-63-63-6f-75-6e-74-69-6e-67-2e-68-61-6e-64-6f-66-66-23-73-69-67-6e"` · `$["review_scope"]` = `"财务人员提交已验收收入、验收时实际结转成本与银行实际收款三笔明细。财务负责人复核账实相符并签发五项金额，只出具核对结果。"` · `$["signed_at"]` = `"2026-07-08T09:50:00+08:00"`
+
+<a id="cap-write-sign-492fbc60-6cc6-4229-a222-d12e4-11c31d4d094cf567cd4135c26ca13c5e75b7e2a88eda44ea2cb4046e030cf449--interaction-a7217019f908367b3fbb5069bdba4e86237e52391a4db4db324711cba932f99b"></a>
+
+### 财务人员与负责人签署《财务核算交接约定》。
+
+- **角色** `778ab266-6df6-456c-b41c-b64b4eae5aae`
+- **关联任务** [服务端](tasks.md#implementation-task-bc3803646814041350afaa4e177759254f58e63204955104af6e5702eb3282c5) · [前端对接](tasks.md#implementation-task-49a5d28095b19a605529daf7bbb0b47e3a9cd71e595ddcfdb409b84c9d03850d) · [HTTP 验收](tasks.md#implementation-task-7133a2ba6b6d855539ef4a006c32656e2eeac26a5144d68d78eab150f179f6d3)
+- **输入责任** `review_scope` · `user` · `string` · 必填
+- **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `492fbc60-6cc6-4229-a222-d12e4d559791` · `492fbc60-6cc6-4229-a222-d12e4d559791.id` · `492fbc60-6cc6-4229-a222-d12e4d559791.review_scope` · `492fbc60-6cc6-4229-a222-d12e4d559791.signed_at`
+
+<a id="cap-write-sign-492fbc60-6cc6-4229-a222-d12e4-11c31d4d094cf567cd4135c26ca13c5e75b7e2a88eda44ea2cb4046e030cf449--interaction-a7217019f908367b3fbb5069bdba4e86237e52391a4db4db324711cba932f99b--05c02e3bbeec077ea99ca8e835bb12e6512676c84c56b009dda6ba2b4e2dc350"></a>
+
+#### `financial-accounting` / `financial-accounting.handoff#sign`
+
+- **执行角色** `778ab266-6df6-456c-b41c-b64b4eae5aae`
+- **入口操作** `signFinancialHandoffTerms` · `POST /financial-handoff-termses`
+- **请求示例** `review_scope` = `"财务人员提交已验收收入、验收时实际结转成本与银行实际收款三笔明细。财务负责人复核账实相符并签发五项金额，只出具核对结果。"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-financial-handoff-requests` · `ev:request-financial-handoff-request`
+- **详情读取** `GET /financial-handoff-termses/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-66-69-6e-61-6e-63-69-61-6c-2d-61-63-63-6f-75-6e-74-69-6e-67-2e-68-61-6e-64-6f-66-66-23-73-69-67-6e"` · `$["review_scope"]` = `"财务人员提交已验收收入、验收时实际结转成本与银行实际收款三笔明细。财务负责人复核账实相符并签发五项金额，只出具核对结果。"` · `$["signed_at"]` = `"2026-07-08T09:50:00+08:00"`
+
 <a id="cap-write-sign-5506b871-9077-4470-922c-318c0-27b780d081fd30d60b4972e6875bcda57165515a79899cb6f9a83e3706fb4b90"></a>
 
 ## [签署薪酬协议，双方权责自此成立](slices/cap-write-sign-5506b871-9077-4470-922c-318c0-27b780d081fd30d60b4972e6875bcda57165515a79899cb6f9a83e3706fb4b90.json)
+
+<a id="cap-write-sign-5506b871-9077-4470-922c-318c0-27b780d081fd30d60b4972e6875bcda57165515a79899cb6f9a83e3706fb4b90--interaction-05aa6afea3b6ff57db1c403419a123f464dff23f1a26de092fdea87cca756ac8"></a>
+
+### 远山制造与员工签署《薪酬协议》。
+
+- **角色** `85404c11-56ad-45ce-a119-dd1476045262`
+- **关联任务** [服务端](tasks.md#implementation-task-459509e676d6d5ffb53055d7d72e269b51b57c68739470f2b3aa712c2084bec3) · [前端对接](tasks.md#implementation-task-a62badad8dfeea3d3610b729ae2c32531ce05dbd935faaaec1b8286fcf16a33e) · [HTTP 验收](tasks.md#implementation-task-b577248d8ddb694ed7cea8be8d5775fbb00218672ed22c14e5ae5c7aa90a6bbf)
+- **输入责任** `wage_due_at` · `user` · `timestamp` · 必填
+- **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `5506b871-9077-4470-922c-318c08776eb0` · `5506b871-9077-4470-922c-318c08776eb0.id` · `5506b871-9077-4470-922c-318c08776eb0.wage_due_at` · `5506b871-9077-4470-922c-318c08776eb0.signed_at`
+
+<a id="cap-write-sign-5506b871-9077-4470-922c-318c0-27b780d081fd30d60b4972e6875bcda57165515a79899cb6f9a83e3706fb4b90--interaction-05aa6afea3b6ff57db1c403419a123f464dff23f1a26de092fdea87cca756ac8--7b48b4f2878475b465318ebc7182cbfc703f0d574d07ec3aa2325f9b654df28b"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll#sign`
+
+- **执行角色** `85404c11-56ad-45ce-a119-dd1476045262`
+- **入口操作** `signPayrollTerms` · `POST /payroll-termses`
+- **请求示例** `wage_due_at` = `"2026-07-08T10:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection`
+- **响应中不可用的关系** `ev:request-payroll-wage-payable`
+- **详情读取** `GET /payroll-termses/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-23-73-69-67-6e"` · `$["signed_at"]` = `"2026-06-09T08:00:00+08:00"` · `$["wage_due_at"]` = `"2026-07-08T10:00:00+08:00"`
+
+<a id="cap-write-sign-5506b871-9077-4470-922c-318c0-27b780d081fd30d60b4972e6875bcda57165515a79899cb6f9a83e3706fb4b90--interaction-05aa6afea3b6ff57db1c403419a123f464dff23f1a26de092fdea87cca756ac8--c6c636bf763f673a7549c47810aa98399f7acdd4901bdfb1a8c0b4752fa0ed33"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll#sign`
+
+- **执行角色** `85404c11-56ad-45ce-a119-dd1476045262`
+- **入口操作** `signPayrollTerms` · `POST /payroll-termses`
+- **请求示例** `wage_due_at` = `"2026-07-08T10:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection`
+- **响应中不可用的关系** `ev:request-payroll-wage-payable`
+- **详情读取** `GET /payroll-termses/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-23-73-69-67-6e"` · `$["signed_at"]` = `"2026-06-09T08:00:00+08:00"` · `$["wage_due_at"]` = `"2026-07-08T10:00:00+08:00"`
+
+<a id="cap-write-sign-5506b871-9077-4470-922c-318c0-27b780d081fd30d60b4972e6875bcda57165515a79899cb6f9a83e3706fb4b90--interaction-05aa6afea3b6ff57db1c403419a123f464dff23f1a26de092fdea87cca756ac8--49b2bea3ac2676bd844dedbcc4e45ebf034557607c723cacb3b6f38d01f778b8"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll#sign`
+
+- **执行角色** `85404c11-56ad-45ce-a119-dd1476045262`
+- **入口操作** `signPayrollTerms` · `POST /payroll-termses`
+- **请求示例** `wage_due_at` = `"2026-07-08T10:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection`
+- **响应中不可用的关系** `ev:request-payroll-wage-payable`
+- **详情读取** `GET /payroll-termses/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-23-73-69-67-6e"` · `$["signed_at"]` = `"2026-06-09T08:00:00+08:00"` · `$["wage_due_at"]` = `"2026-07-08T10:00:00+08:00"`
+
+<a id="cap-write-sign-5506b871-9077-4470-922c-318c0-27b780d081fd30d60b4972e6875bcda57165515a79899cb6f9a83e3706fb4b90--interaction-05aa6afea3b6ff57db1c403419a123f464dff23f1a26de092fdea87cca756ac8--95aa7b371e023a52b9a8ed17f6a41dd807770bfb5a4dfe5d285f15269365903f"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll#sign`
+
+- **执行角色** `85404c11-56ad-45ce-a119-dd1476045262`
+- **入口操作** `signPayrollTerms` · `POST /payroll-termses`
+- **请求示例** `wage_due_at` = `"2026-07-08T10:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection`
+- **响应中不可用的关系** `ev:request-payroll-wage-payable`
+- **详情读取** `GET /payroll-termses/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-23-73-69-67-6e"` · `$["signed_at"]` = `"2026-06-09T08:00:00+08:00"` · `$["wage_due_at"]` = `"2026-07-08T10:00:00+08:00"`
 
 <a id="cap-write-sign-5506b871-9077-4470-922c-318c0-27b780d081fd30d60b4972e6875bcda57165515a79899cb6f9a83e3706fb4b90--interaction-0d101b7891e8998e49b84e4ce9f276a5785dd80911a179fa12cf110d6f05613b"></a>
 
 ### 远山制造与员工签署《薪酬协议》。
 
 - **角色** `85404c11-56ad-45ce-a119-dd1476045262`
-- **关联任务** [服务端](tasks.md#implementation-task-09efe6b89359812ff63d7cbaa4b842ea98c2f13958523e2ea98004fc29a77aaf) · [前端对接](tasks.md#implementation-task-4d3b58d3c4773117c1578a78347a15b7b0a35dc85d950a19fc8a9102815db4ce) · [HTTP 验收](tasks.md#implementation-task-ece33c75a1e3caf323f99c90d983893692434f80055cdcf6ef5d1d608f75a88b)
+- **关联任务** [服务端](tasks.md#implementation-task-459509e676d6d5ffb53055d7d72e269b51b57c68739470f2b3aa712c2084bec3) · [前端对接](tasks.md#implementation-task-a62badad8dfeea3d3610b729ae2c32531ce05dbd935faaaec1b8286fcf16a33e) · [HTTP 验收](tasks.md#implementation-task-b577248d8ddb694ed7cea8be8d5775fbb00218672ed22c14e5ae5c7aa90a6bbf)
 - **输入责任** `wage_due_at` · `user` · `timestamp` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -41488,7 +48029,7 @@
 ### 远山制造与员工签署《薪酬协议》。
 
 - **角色** `85404c11-56ad-45ce-a119-dd1476045262`
-- **关联任务** [服务端](tasks.md#implementation-task-09efe6b89359812ff63d7cbaa4b842ea98c2f13958523e2ea98004fc29a77aaf) · [前端对接](tasks.md#implementation-task-4d3b58d3c4773117c1578a78347a15b7b0a35dc85d950a19fc8a9102815db4ce) · [HTTP 验收](tasks.md#implementation-task-ece33c75a1e3caf323f99c90d983893692434f80055cdcf6ef5d1d608f75a88b)
+- **关联任务** [服务端](tasks.md#implementation-task-459509e676d6d5ffb53055d7d72e269b51b57c68739470f2b3aa712c2084bec3) · [前端对接](tasks.md#implementation-task-a62badad8dfeea3d3610b729ae2c32531ce05dbd935faaaec1b8286fcf16a33e) · [HTTP 验收](tasks.md#implementation-task-b577248d8ddb694ed7cea8be8d5775fbb00218672ed22c14e5ae5c7aa90a6bbf)
 - **输入责任** `wage_due_at` · `user` · `timestamp` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -41715,12 +48256,49 @@
 - **详情读取** `GET /payroll-termses/{contractId}`
 - **可读取的响应事实** `$["id"]` = `"story-70-61-79-72-6f-6c-6c-23-73-69-67-6e"` · `$["signed_at"]` = `"2026-06-09T08:00:00+08:00"` · `$["wage_due_at"]` = `"2026-07-08T10:00:00+08:00"`
 
+<a id="cap-write-sign-5506b871-9077-4470-922c-318c0-27b780d081fd30d60b4972e6875bcda57165515a79899cb6f9a83e3706fb4b90--interaction-9ecc2c4f1505cf0419eea8108fee673726152dfa63629bb5850f007c574c70c5"></a>
+
+### 远山制造与员工签署《薪酬协议》。
+
+- **角色** `85404c11-56ad-45ce-a119-dd1476045262`
+- **关联任务** [服务端](tasks.md#implementation-task-459509e676d6d5ffb53055d7d72e269b51b57c68739470f2b3aa712c2084bec3) · [前端对接](tasks.md#implementation-task-a62badad8dfeea3d3610b729ae2c32531ce05dbd935faaaec1b8286fcf16a33e) · [HTTP 验收](tasks.md#implementation-task-b577248d8ddb694ed7cea8be8d5775fbb00218672ed22c14e5ae5c7aa90a6bbf)
+- **输入责任** `wage_due_at` · `user` · `timestamp` · 必填
+- **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `5506b871-9077-4470-922c-318c08776eb0` · `5506b871-9077-4470-922c-318c08776eb0.id` · `5506b871-9077-4470-922c-318c08776eb0.wage_due_at` · `5506b871-9077-4470-922c-318c08776eb0.signed_at`
+
+<a id="cap-write-sign-5506b871-9077-4470-922c-318c0-27b780d081fd30d60b4972e6875bcda57165515a79899cb6f9a83e3706fb4b90--interaction-9ecc2c4f1505cf0419eea8108fee673726152dfa63629bb5850f007c574c70c5--6c660aeaccd44c84d520b1990272fdd931a993fd64048032c7d58dffd56bee4f"></a>
+
+#### `financial-accounting` / `payment/sale/payroll#sign`
+
+- **执行角色** `85404c11-56ad-45ce-a119-dd1476045262`
+- **入口操作** `signPayrollTerms` · `POST /payroll-termses`
+- **请求示例** `wage_due_at` = `"2026-07-08T10:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection`
+- **响应中不可用的关系** `ev:request-payroll-wage-payable`
+- **详情读取** `GET /payroll-termses/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-23-73-69-67-6e"` · `$["signed_at"]` = `"2026-06-09T08:00:00+08:00"` · `$["wage_due_at"]` = `"2026-07-08T10:00:00+08:00"`
+
+<a id="cap-write-sign-5506b871-9077-4470-922c-318c0-27b780d081fd30d60b4972e6875bcda57165515a79899cb6f9a83e3706fb4b90--interaction-9ecc2c4f1505cf0419eea8108fee673726152dfa63629bb5850f007c574c70c5--ebc38780e582c89a78a5d0d6770195cd222a7d8356b6532bfcc05b9bd1e17f22"></a>
+
+#### `financial-accounting` / `payment/payroll#sign`
+
+- **执行角色** `85404c11-56ad-45ce-a119-dd1476045262`
+- **入口操作** `signPayrollTerms` · `POST /payroll-termses`
+- **请求示例** `wage_due_at` = `"2026-07-08T10:00:00+08:00"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection`
+- **响应中不可用的关系** `ev:request-payroll-wage-payable`
+- **详情读取** `GET /payroll-termses/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-23-73-69-67-6e"` · `$["signed_at"]` = `"2026-06-09T08:00:00+08:00"` · `$["wage_due_at"]` = `"2026-07-08T10:00:00+08:00"`
+
 <a id="cap-write-sign-5506b871-9077-4470-922c-318c0-27b780d081fd30d60b4972e6875bcda57165515a79899cb6f9a83e3706fb4b90--interaction-d6800ae46eba48ebf95522b7e2f145bf71340aa8f47f728cf4cc2c9df9dc40b5"></a>
 
 ### 远山制造与员工签署《薪酬协议》。
 
 - **角色** `85404c11-56ad-45ce-a119-dd1476045262`
-- **关联任务** [服务端](tasks.md#implementation-task-09efe6b89359812ff63d7cbaa4b842ea98c2f13958523e2ea98004fc29a77aaf) · [前端对接](tasks.md#implementation-task-4d3b58d3c4773117c1578a78347a15b7b0a35dc85d950a19fc8a9102815db4ce) · [HTTP 验收](tasks.md#implementation-task-ece33c75a1e3caf323f99c90d983893692434f80055cdcf6ef5d1d608f75a88b)
+- **关联任务** [服务端](tasks.md#implementation-task-459509e676d6d5ffb53055d7d72e269b51b57c68739470f2b3aa712c2084bec3) · [前端对接](tasks.md#implementation-task-a62badad8dfeea3d3610b729ae2c32531ce05dbd935faaaec1b8286fcf16a33e) · [HTTP 验收](tasks.md#implementation-task-b577248d8ddb694ed7cea8be8d5775fbb00218672ed22c14e5ae5c7aa90a6bbf)
 - **输入责任** `wage_due_at` · `user` · `timestamp` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -41770,7 +48348,7 @@
 ### 远山制造与员工签署《薪酬协议》。
 
 - **角色** `85404c11-56ad-45ce-a119-dd1476045262`
-- **关联任务** [服务端](tasks.md#implementation-task-09efe6b89359812ff63d7cbaa4b842ea98c2f13958523e2ea98004fc29a77aaf) · [前端对接](tasks.md#implementation-task-4d3b58d3c4773117c1578a78347a15b7b0a35dc85d950a19fc8a9102815db4ce) · [HTTP 验收](tasks.md#implementation-task-ece33c75a1e3caf323f99c90d983893692434f80055cdcf6ef5d1d608f75a88b)
+- **关联任务** [服务端](tasks.md#implementation-task-459509e676d6d5ffb53055d7d72e269b51b57c68739470f2b3aa712c2084bec3) · [前端对接](tasks.md#implementation-task-a62badad8dfeea3d3610b729ae2c32531ce05dbd935faaaec1b8286fcf16a33e) · [HTTP 验收](tasks.md#implementation-task-b577248d8ddb694ed7cea8be8d5775fbb00218672ed22c14e5ae5c7aa90a6bbf)
 - **输入责任** `wage_due_at` · `user` · `timestamp` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -41794,7 +48372,7 @@
 ### 远山制造与员工签署《薪酬协议》。
 
 - **角色** `85404c11-56ad-45ce-a119-dd1476045262`
-- **关联任务** [服务端](tasks.md#implementation-task-09efe6b89359812ff63d7cbaa4b842ea98c2f13958523e2ea98004fc29a77aaf) · [前端对接](tasks.md#implementation-task-4d3b58d3c4773117c1578a78347a15b7b0a35dc85d950a19fc8a9102815db4ce) · [HTTP 验收](tasks.md#implementation-task-ece33c75a1e3caf323f99c90d983893692434f80055cdcf6ef5d1d608f75a88b)
+- **关联任务** [服务端](tasks.md#implementation-task-459509e676d6d5ffb53055d7d72e269b51b57c68739470f2b3aa712c2084bec3) · [前端对接](tasks.md#implementation-task-a62badad8dfeea3d3610b729ae2c32531ce05dbd935faaaec1b8286fcf16a33e) · [HTTP 验收](tasks.md#implementation-task-b577248d8ddb694ed7cea8be8d5775fbb00218672ed22c14e5ae5c7aa90a6bbf)
 - **输入责任** `wage_due_at` · `user` · `timestamp` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -41839,7 +48417,7 @@
 
 - **角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
 - **业务前置** `equity#shared-account`
-- **关联任务** [服务端](tasks.md#implementation-task-1e0ecf4e0ef3965ea99222c17f44d06ffdbd70b0a45bc365522bbd999cc9921d) · [前端对接](tasks.md#implementation-task-3112a39ec26fa39248c796b95d49b0f3adf7296386118729091f7b51b4cb6fb0) · [HTTP 验收](tasks.md#implementation-task-053e8421ae2f62174ff4310cdb9b8ee1ef8667376154fae68b236cf51af84445)
+- **关联任务** [服务端](tasks.md#implementation-task-70a3c22949826ee834d3d79851ad59bfb250ef74ce210e3a0c58c814a8636446) · [前端对接](tasks.md#implementation-task-05ddde006aa229ce233419a37f3221c23b10c25c07efd095673b865cb975f9db) · [HTTP 验收](tasks.md#implementation-task-7a487057fd17a60478d91b8c14d73aa1503ea11cbd3c211b2ff852340157dbf5)
 - **输入责任** `contribution_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -41890,7 +48468,7 @@
 
 - **角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
 - **业务前置** `production/materials/device/equity#shared-account`
-- **关联任务** [服务端](tasks.md#implementation-task-1e0ecf4e0ef3965ea99222c17f44d06ffdbd70b0a45bc365522bbd999cc9921d) · [前端对接](tasks.md#implementation-task-3112a39ec26fa39248c796b95d49b0f3adf7296386118729091f7b51b4cb6fb0) · [HTTP 验收](tasks.md#implementation-task-053e8421ae2f62174ff4310cdb9b8ee1ef8667376154fae68b236cf51af84445)
+- **关联任务** [服务端](tasks.md#implementation-task-70a3c22949826ee834d3d79851ad59bfb250ef74ce210e3a0c58c814a8636446) · [前端对接](tasks.md#implementation-task-05ddde006aa229ce233419a37f3221c23b10c25c07efd095673b865cb975f9db) · [HTTP 验收](tasks.md#implementation-task-7a487057fd17a60478d91b8c14d73aa1503ea11cbd3c211b2ff852340157dbf5)
 - **输入责任** `contribution_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -41914,7 +48492,7 @@
 ### 远山制造与股东签署《出资约定》。
 
 - **角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
-- **关联任务** [服务端](tasks.md#implementation-task-1e0ecf4e0ef3965ea99222c17f44d06ffdbd70b0a45bc365522bbd999cc9921d) · [前端对接](tasks.md#implementation-task-3112a39ec26fa39248c796b95d49b0f3adf7296386118729091f7b51b4cb6fb0) · [HTTP 验收](tasks.md#implementation-task-053e8421ae2f62174ff4310cdb9b8ee1ef8667376154fae68b236cf51af84445)
+- **关联任务** [服务端](tasks.md#implementation-task-70a3c22949826ee834d3d79851ad59bfb250ef74ce210e3a0c58c814a8636446) · [前端对接](tasks.md#implementation-task-05ddde006aa229ce233419a37f3221c23b10c25c07efd095673b865cb975f9db) · [HTTP 验收](tasks.md#implementation-task-7a487057fd17a60478d91b8c14d73aa1503ea11cbd3c211b2ff852340157dbf5)
 - **输入责任** `contribution_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -42172,7 +48750,7 @@
 ### 远山制造与股东签署《出资约定》。
 
 - **角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
-- **关联任务** [服务端](tasks.md#implementation-task-1e0ecf4e0ef3965ea99222c17f44d06ffdbd70b0a45bc365522bbd999cc9921d) · [前端对接](tasks.md#implementation-task-3112a39ec26fa39248c796b95d49b0f3adf7296386118729091f7b51b4cb6fb0) · [HTTP 验收](tasks.md#implementation-task-053e8421ae2f62174ff4310cdb9b8ee1ef8667376154fae68b236cf51af84445)
+- **关联任务** [服务端](tasks.md#implementation-task-70a3c22949826ee834d3d79851ad59bfb250ef74ce210e3a0c58c814a8636446) · [前端对接](tasks.md#implementation-task-05ddde006aa229ce233419a37f3221c23b10c25c07efd095673b865cb975f9db) · [HTTP 验收](tasks.md#implementation-task-7a487057fd17a60478d91b8c14d73aa1503ea11cbd3c211b2ff852340157dbf5)
 - **输入责任** `contribution_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -42418,7 +48996,7 @@
 
 - **角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
 - **业务前置** `equity-funding.receipt#shared-account`
-- **关联任务** [服务端](tasks.md#implementation-task-1e0ecf4e0ef3965ea99222c17f44d06ffdbd70b0a45bc365522bbd999cc9921d) · [前端对接](tasks.md#implementation-task-3112a39ec26fa39248c796b95d49b0f3adf7296386118729091f7b51b4cb6fb0) · [HTTP 验收](tasks.md#implementation-task-053e8421ae2f62174ff4310cdb9b8ee1ef8667376154fae68b236cf51af84445)
+- **关联任务** [服务端](tasks.md#implementation-task-70a3c22949826ee834d3d79851ad59bfb250ef74ce210e3a0c58c814a8636446) · [前端对接](tasks.md#implementation-task-05ddde006aa229ce233419a37f3221c23b10c25c07efd095673b865cb975f9db) · [HTTP 验收](tasks.md#implementation-task-7a487057fd17a60478d91b8c14d73aa1503ea11cbd3c211b2ff852340157dbf5)
 - **输入责任** `contribution_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -42459,7 +49037,7 @@
 
 - **角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
 - **业务前置** `payroll/production/materials/device/equity#shared-account`
-- **关联任务** [服务端](tasks.md#implementation-task-1e0ecf4e0ef3965ea99222c17f44d06ffdbd70b0a45bc365522bbd999cc9921d) · [前端对接](tasks.md#implementation-task-3112a39ec26fa39248c796b95d49b0f3adf7296386118729091f7b51b4cb6fb0) · [HTTP 验收](tasks.md#implementation-task-053e8421ae2f62174ff4310cdb9b8ee1ef8667376154fae68b236cf51af84445)
+- **关联任务** [服务端](tasks.md#implementation-task-70a3c22949826ee834d3d79851ad59bfb250ef74ce210e3a0c58c814a8636446) · [前端对接](tasks.md#implementation-task-05ddde006aa229ce233419a37f3221c23b10c25c07efd095673b865cb975f9db) · [HTTP 验收](tasks.md#implementation-task-7a487057fd17a60478d91b8c14d73aa1503ea11cbd3c211b2ff852340157dbf5)
 - **输入责任** `contribution_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -42509,7 +49087,7 @@
 ### 远山制造与股东签署《出资约定》。
 
 - **角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
-- **关联任务** [服务端](tasks.md#implementation-task-1e0ecf4e0ef3965ea99222c17f44d06ffdbd70b0a45bc365522bbd999cc9921d) · [前端对接](tasks.md#implementation-task-3112a39ec26fa39248c796b95d49b0f3adf7296386118729091f7b51b4cb6fb0) · [HTTP 验收](tasks.md#implementation-task-053e8421ae2f62174ff4310cdb9b8ee1ef8667376154fae68b236cf51af84445)
+- **关联任务** [服务端](tasks.md#implementation-task-70a3c22949826ee834d3d79851ad59bfb250ef74ce210e3a0c58c814a8636446) · [前端对接](tasks.md#implementation-task-05ddde006aa229ce233419a37f3221c23b10c25c07efd095673b865cb975f9db) · [HTTP 验收](tasks.md#implementation-task-7a487057fd17a60478d91b8c14d73aa1503ea11cbd3c211b2ff852340157dbf5)
 - **输入责任** `contribution_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -42560,7 +49138,7 @@
 
 - **角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
 - **业务前置** `payroll/production/materials/device/equity#shared-account`
-- **关联任务** [服务端](tasks.md#implementation-task-1e0ecf4e0ef3965ea99222c17f44d06ffdbd70b0a45bc365522bbd999cc9921d) · [前端对接](tasks.md#implementation-task-3112a39ec26fa39248c796b95d49b0f3adf7296386118729091f7b51b4cb6fb0) · [HTTP 验收](tasks.md#implementation-task-053e8421ae2f62174ff4310cdb9b8ee1ef8667376154fae68b236cf51af84445)
+- **关联任务** [服务端](tasks.md#implementation-task-70a3c22949826ee834d3d79851ad59bfb250ef74ce210e3a0c58c814a8636446) · [前端对接](tasks.md#implementation-task-05ddde006aa229ce233419a37f3221c23b10c25c07efd095673b865cb975f9db) · [HTTP 验收](tasks.md#implementation-task-7a487057fd17a60478d91b8c14d73aa1503ea11cbd3c211b2ff852340157dbf5)
 - **输入责任** `contribution_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -42605,13 +49183,232 @@
 - **详情读取** `GET /equity-agreements/{contractId}`
 - **可读取的响应事实** `$["contribution_fen"]` = `30000000` · `$["id"]` = `"story-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-73-69-67-6e"` · `$["signed_at"]` = `"2026-06-01T09:00:00+08:00"`
 
+<a id="cap-write-sign-755a5b60-4ffb-41c0-a7db-64640-2cdd37f5854162180f1963b82200d4b89f85dde103b13e410ff1f46c3a69454a--interaction-94525fb00f0d0df6ff4055b3e1cefbe9e7e1d54b400e4f59bc51e176ba797e58"></a>
+
+### 远山制造与股东签署《出资约定》。
+
+- **角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **业务前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **关联任务** [服务端](tasks.md#implementation-task-70a3c22949826ee834d3d79851ad59bfb250ef74ce210e3a0c58c814a8636446) · [前端对接](tasks.md#implementation-task-05ddde006aa229ce233419a37f3221c23b10c25c07efd095673b865cb975f9db) · [HTTP 验收](tasks.md#implementation-task-7a487057fd17a60478d91b8c14d73aa1503ea11cbd3c211b2ff852340157dbf5)
+- **输入责任** `contribution_fen` · `user` · `int` · 必填
+- **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `755a5b60-4ffb-41c0-a7db-64640376e6f1` · `755a5b60-4ffb-41c0-a7db-64640376e6f1.id` · `755a5b60-4ffb-41c0-a7db-64640376e6f1.contribution_fen` · `755a5b60-4ffb-41c0-a7db-64640376e6f1.signed_at`
+
+<a id="cap-write-sign-755a5b60-4ffb-41c0-a7db-64640-2cdd37f5854162180f1963b82200d4b89f85dde103b13e410ff1f46c3a69454a--interaction-94525fb00f0d0df6ff4055b3e1cefbe9e7e1d54b400e4f59bc51e176ba797e58--95e9bae780879a7d5817d5d06aeded2e077560eeb13327bfa29620b7c208e4f6"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll/production/materials/device/equity#sign`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `signEquityAgreement` · `POST /equity-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `contribution_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-contribution-request`
+- **详情读取** `GET /equity-agreements/{contractId}`
+- **可读取的响应事实** `$["contribution_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-73-69-67-6e"` · `$["signed_at"]` = `"2026-06-01T09:00:00+08:00"`
+
+<a id="cap-write-sign-755a5b60-4ffb-41c0-a7db-64640-2cdd37f5854162180f1963b82200d4b89f85dde103b13e410ff1f46c3a69454a--interaction-94525fb00f0d0df6ff4055b3e1cefbe9e7e1d54b400e4f59bc51e176ba797e58--e5043310f3f4f9caface91100756e1f56e70fd0ea15ca7f8478d8335f47cbf21"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/production/materials/device/equity#sign`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `signEquityAgreement` · `POST /equity-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `contribution_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-contribution-request`
+- **详情读取** `GET /equity-agreements/{contractId}`
+- **可读取的响应事实** `$["contribution_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-73-69-67-6e"` · `$["signed_at"]` = `"2026-06-01T09:00:00+08:00"`
+
+<a id="cap-write-sign-755a5b60-4ffb-41c0-a7db-64640-2cdd37f5854162180f1963b82200d4b89f85dde103b13e410ff1f46c3a69454a--interaction-94525fb00f0d0df6ff4055b3e1cefbe9e7e1d54b400e4f59bc51e176ba797e58--984d1acd1311185278af90dda1fcfa45beabb48032c3f150245dfa67e64fc955"></a>
+
+#### `financial-accounting.handoff` / `payment/device/equity#sign`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `signEquityAgreement` · `POST /equity-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `contribution_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-contribution-request`
+- **详情读取** `GET /equity-agreements/{contractId}`
+- **可读取的响应事实** `$["contribution_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-73-69-67-6e"` · `$["signed_at"]` = `"2026-06-01T09:00:00+08:00"`
+
+<a id="cap-write-sign-755a5b60-4ffb-41c0-a7db-64640-2cdd37f5854162180f1963b82200d4b89f85dde103b13e410ff1f46c3a69454a--interaction-94525fb00f0d0df6ff4055b3e1cefbe9e7e1d54b400e4f59bc51e176ba797e58--fc73aeb68052a2b7c1ccf2242f6e044db1e7824e58d8839168edc51a39f1fd04"></a>
+
+#### `financial-accounting.handoff` / `payment/materials/device/equity#sign`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `signEquityAgreement` · `POST /equity-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `contribution_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-contribution-request`
+- **详情读取** `GET /equity-agreements/{contractId}`
+- **可读取的响应事实** `$["contribution_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-73-69-67-6e"` · `$["signed_at"]` = `"2026-06-01T09:00:00+08:00"`
+
+<a id="cap-write-sign-755a5b60-4ffb-41c0-a7db-64640-2cdd37f5854162180f1963b82200d4b89f85dde103b13e410ff1f46c3a69454a--interaction-94525fb00f0d0df6ff4055b3e1cefbe9e7e1d54b400e4f59bc51e176ba797e58--90263ddbe124f9dd001b88f9ef0dba224a71e1b5efcf3230d8c3bfe8e403631a"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll/production/materials/device/equity#sign`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `signEquityAgreement` · `POST /equity-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `contribution_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-contribution-request`
+- **详情读取** `GET /equity-agreements/{contractId}`
+- **可读取的响应事实** `$["contribution_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-73-69-67-6e"` · `$["signed_at"]` = `"2026-06-01T09:00:00+08:00"`
+
+<a id="cap-write-sign-755a5b60-4ffb-41c0-a7db-64640-2cdd37f5854162180f1963b82200d4b89f85dde103b13e410ff1f46c3a69454a--interaction-94525fb00f0d0df6ff4055b3e1cefbe9e7e1d54b400e4f59bc51e176ba797e58--3a128e249e8aeec1851c602b4902ac36dafc9685d718a3d65ca9f27aa4a98839"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll/production/materials/device/equity#sign`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `signEquityAgreement` · `POST /equity-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `contribution_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-contribution-request`
+- **详情读取** `GET /equity-agreements/{contractId}`
+- **可读取的响应事实** `$["contribution_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-73-69-67-6e"` · `$["signed_at"]` = `"2026-06-01T09:00:00+08:00"`
+
+<a id="cap-write-sign-755a5b60-4ffb-41c0-a7db-64640-2cdd37f5854162180f1963b82200d4b89f85dde103b13e410ff1f46c3a69454a--interaction-94525fb00f0d0df6ff4055b3e1cefbe9e7e1d54b400e4f59bc51e176ba797e58--2b67d6e0461ad42194760e12785ea99923ea49c6cfe4503174cd35260fbe3678"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/production/materials/device/equity#sign`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `signEquityAgreement` · `POST /equity-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `contribution_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-contribution-request`
+- **详情读取** `GET /equity-agreements/{contractId}`
+- **可读取的响应事实** `$["contribution_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-73-69-67-6e"` · `$["signed_at"]` = `"2026-06-01T09:00:00+08:00"`
+
+<a id="cap-write-sign-755a5b60-4ffb-41c0-a7db-64640-2cdd37f5854162180f1963b82200d4b89f85dde103b13e410ff1f46c3a69454a--interaction-94525fb00f0d0df6ff4055b3e1cefbe9e7e1d54b400e4f59bc51e176ba797e58--72ed1411d624d3282d9e8fe3cacf2365da5fb263fc9831ff182b2c5f615bf4bd"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/device/equity#sign`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `signEquityAgreement` · `POST /equity-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `contribution_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-contribution-request`
+- **详情读取** `GET /equity-agreements/{contractId}`
+- **可读取的响应事实** `$["contribution_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-73-69-67-6e"` · `$["signed_at"]` = `"2026-06-01T09:00:00+08:00"`
+
+<a id="cap-write-sign-755a5b60-4ffb-41c0-a7db-64640-2cdd37f5854162180f1963b82200d4b89f85dde103b13e410ff1f46c3a69454a--interaction-94525fb00f0d0df6ff4055b3e1cefbe9e7e1d54b400e4f59bc51e176ba797e58--3800a01bbdacabdbca5137f04ecdb1723aa29703a5f0028e1263e756fbb7d121"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/materials/device/equity#sign`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `signEquityAgreement` · `POST /equity-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `contribution_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-contribution-request`
+- **详情读取** `GET /equity-agreements/{contractId}`
+- **可读取的响应事实** `$["contribution_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-73-69-67-6e"` · `$["signed_at"]` = `"2026-06-01T09:00:00+08:00"`
+
+<a id="cap-write-sign-755a5b60-4ffb-41c0-a7db-64640-2cdd37f5854162180f1963b82200d4b89f85dde103b13e410ff1f46c3a69454a--interaction-94525fb00f0d0df6ff4055b3e1cefbe9e7e1d54b400e4f59bc51e176ba797e58--8da353d190de01a4835672e29cf2e2448b53bc30976b71ec35cbb594c2a08bab"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll/production/materials/device/equity#sign`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `signEquityAgreement` · `POST /equity-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `contribution_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-contribution-request`
+- **详情读取** `GET /equity-agreements/{contractId}`
+- **可读取的响应事实** `$["contribution_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-73-69-67-6e"` · `$["signed_at"]` = `"2026-06-01T09:00:00+08:00"`
+
+<a id="cap-write-sign-755a5b60-4ffb-41c0-a7db-64640-2cdd37f5854162180f1963b82200d4b89f85dde103b13e410ff1f46c3a69454a--interaction-b637568c7984c0f077c99d5936e3e29a0cd3a4ae9948fc3b54210ae7749636b3"></a>
+
+### 远山制造与股东签署《出资约定》。
+
+- **角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **业务前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **关联任务** [服务端](tasks.md#implementation-task-70a3c22949826ee834d3d79851ad59bfb250ef74ce210e3a0c58c814a8636446) · [前端对接](tasks.md#implementation-task-05ddde006aa229ce233419a37f3221c23b10c25c07efd095673b865cb975f9db) · [HTTP 验收](tasks.md#implementation-task-7a487057fd17a60478d91b8c14d73aa1503ea11cbd3c211b2ff852340157dbf5)
+- **输入责任** `contribution_fen` · `user` · `int` · 必填
+- **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `755a5b60-4ffb-41c0-a7db-64640376e6f1` · `755a5b60-4ffb-41c0-a7db-64640376e6f1.id` · `755a5b60-4ffb-41c0-a7db-64640376e6f1.contribution_fen` · `755a5b60-4ffb-41c0-a7db-64640376e6f1.signed_at`
+
+<a id="cap-write-sign-755a5b60-4ffb-41c0-a7db-64640-2cdd37f5854162180f1963b82200d4b89f85dde103b13e410ff1f46c3a69454a--interaction-b637568c7984c0f077c99d5936e3e29a0cd3a4ae9948fc3b54210ae7749636b3--f8be987f1ea2e4ab5ea0d1fa7c7baed29935eb53ea8884040c884a0161abd0d4"></a>
+
+#### `financial-accounting` / `payment/sale/payroll/production/materials/device/equity#sign`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `signEquityAgreement` · `POST /equity-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `contribution_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-contribution-request`
+- **详情读取** `GET /equity-agreements/{contractId}`
+- **可读取的响应事实** `$["contribution_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-73-69-67-6e"` · `$["signed_at"]` = `"2026-06-01T09:00:00+08:00"`
+
+<a id="cap-write-sign-755a5b60-4ffb-41c0-a7db-64640-2cdd37f5854162180f1963b82200d4b89f85dde103b13e410ff1f46c3a69454a--interaction-b637568c7984c0f077c99d5936e3e29a0cd3a4ae9948fc3b54210ae7749636b3--2b1e54a35f3023f837a44c7e5893ab5d9c8193f34ff0ebd566f98d440d5d2f97"></a>
+
+#### `financial-accounting` / `payment/sale/production/materials/device/equity#sign`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `signEquityAgreement` · `POST /equity-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `contribution_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-contribution-request`
+- **详情读取** `GET /equity-agreements/{contractId}`
+- **可读取的响应事实** `$["contribution_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-73-69-67-6e"` · `$["signed_at"]` = `"2026-06-01T09:00:00+08:00"`
+
+<a id="cap-write-sign-755a5b60-4ffb-41c0-a7db-64640-2cdd37f5854162180f1963b82200d4b89f85dde103b13e410ff1f46c3a69454a--interaction-b637568c7984c0f077c99d5936e3e29a0cd3a4ae9948fc3b54210ae7749636b3--6f7c7c2d1f29a08ff127596dcdc9450bdbb4abc2653d661c4acf665ac4347d75"></a>
+
+#### `financial-accounting` / `payment/device/equity#sign`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `signEquityAgreement` · `POST /equity-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `contribution_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-contribution-request`
+- **详情读取** `GET /equity-agreements/{contractId}`
+- **可读取的响应事实** `$["contribution_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-73-69-67-6e"` · `$["signed_at"]` = `"2026-06-01T09:00:00+08:00"`
+
+<a id="cap-write-sign-755a5b60-4ffb-41c0-a7db-64640-2cdd37f5854162180f1963b82200d4b89f85dde103b13e410ff1f46c3a69454a--interaction-b637568c7984c0f077c99d5936e3e29a0cd3a4ae9948fc3b54210ae7749636b3--d6c3f6eb521a2e4a491042579c8801a1714861194304dda752f811a1f872ee91"></a>
+
+#### `financial-accounting` / `payment/materials/device/equity#sign`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `signEquityAgreement` · `POST /equity-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `contribution_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-contribution-request`
+- **详情读取** `GET /equity-agreements/{contractId}`
+- **可读取的响应事实** `$["contribution_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-73-69-67-6e"` · `$["signed_at"]` = `"2026-06-01T09:00:00+08:00"`
+
+<a id="cap-write-sign-755a5b60-4ffb-41c0-a7db-64640-2cdd37f5854162180f1963b82200d4b89f85dde103b13e410ff1f46c3a69454a--interaction-b637568c7984c0f077c99d5936e3e29a0cd3a4ae9948fc3b54210ae7749636b3--3427403c60fbb22f04ae023dbd1f92aa2c8d51ef9e3a1f73861abbefd8e05f47"></a>
+
+#### `financial-accounting` / `payment/payroll/production/materials/device/equity#sign`
+
+- **执行角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
+- **入口操作** `signEquityAgreement` · `POST /equity-agreements`
+- **场景前置** `payment/sale/payroll/production/materials/device/equity#shared-account`
+- **请求示例** `contribution_fen` = `30000000`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:subject` · `ev:request-contribution-request`
+- **详情读取** `GET /equity-agreements/{contractId}`
+- **可读取的响应事实** `$["contribution_fen"]` = `30000000` · `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-2f-6d-61-74-65-72-69-61-6c-73-2f-64-65-76-69-63-65-2f-65-71-75-69-74-79-23-73-69-67-6e"` · `$["signed_at"]` = `"2026-06-01T09:00:00+08:00"`
+
 <a id="cap-write-sign-755a5b60-4ffb-41c0-a7db-64640-2cdd37f5854162180f1963b82200d4b89f85dde103b13e410ff1f46c3a69454a--interaction-c346e61f57c2604be1f1a453f39fc07b572abe47972ff3884e7889738f90b3f2"></a>
 
 ### 远山制造与股东签署《出资约定》。
 
 - **角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
 - **业务前置** `sale/payroll/production/materials/device/equity#shared-account`
-- **关联任务** [服务端](tasks.md#implementation-task-1e0ecf4e0ef3965ea99222c17f44d06ffdbd70b0a45bc365522bbd999cc9921d) · [前端对接](tasks.md#implementation-task-3112a39ec26fa39248c796b95d49b0f3adf7296386118729091f7b51b4cb6fb0) · [HTTP 验收](tasks.md#implementation-task-053e8421ae2f62174ff4310cdb9b8ee1ef8667376154fae68b236cf51af84445)
+- **关联任务** [服务端](tasks.md#implementation-task-70a3c22949826ee834d3d79851ad59bfb250ef74ce210e3a0c58c814a8636446) · [前端对接](tasks.md#implementation-task-05ddde006aa229ce233419a37f3221c23b10c25c07efd095673b865cb975f9db) · [HTTP 验收](tasks.md#implementation-task-7a487057fd17a60478d91b8c14d73aa1503ea11cbd3c211b2ff852340157dbf5)
 - **输入责任** `contribution_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -43038,7 +49835,7 @@
 ### 远山制造与股东签署《出资约定》。
 
 - **角色** `12027a38-2680-4e94-8b4c-c145e5338ff9`
-- **关联任务** [服务端](tasks.md#implementation-task-1e0ecf4e0ef3965ea99222c17f44d06ffdbd70b0a45bc365522bbd999cc9921d) · [前端对接](tasks.md#implementation-task-3112a39ec26fa39248c796b95d49b0f3adf7296386118729091f7b51b4cb6fb0) · [HTTP 验收](tasks.md#implementation-task-053e8421ae2f62174ff4310cdb9b8ee1ef8667376154fae68b236cf51af84445)
+- **关联任务** [服务端](tasks.md#implementation-task-70a3c22949826ee834d3d79851ad59bfb250ef74ce210e3a0c58c814a8636446) · [前端对接](tasks.md#implementation-task-05ddde006aa229ce233419a37f3221c23b10c25c07efd095673b865cb975f9db) · [HTTP 验收](tasks.md#implementation-task-7a487057fd17a60478d91b8c14d73aa1503ea11cbd3c211b2ff852340157dbf5)
 - **输入责任** `contribution_fen` · `user` · `int` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -43368,7 +50165,7 @@
 ### 管理层与生产部门签署《内部生产任务单》。
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
-- **关联任务** [服务端](tasks.md#implementation-task-804287382c33e42b1cf1dd19f603e6f7604198a7d6b859c793d4fb1882df1e52) · [前端对接](tasks.md#implementation-task-6dfb6f509a671b39681684cf892215b02139d234e470d5013082e6744007454a) · [HTTP 验收](tasks.md#implementation-task-b61c16da667f16585458309a9f21e3b029467964fb50ad3a458514b6601d5fea)
+- **关联任务** [服务端](tasks.md#implementation-task-00311ef137a49584f7f1864543f1f25486f628a50beae68526057c1fe0fae3f7) · [前端对接](tasks.md#implementation-task-f68f9a13ed6bda895ea17142b3ea115207bc36e7ab9e0754fad0e8a14ccc712b) · [HTTP 验收](tasks.md#implementation-task-8b6a2d8387136be06a5cd9fcc8800bc6a089c23e37c42548a6893dbbb5d10a76)
 - **输入责任** `task_number` · `user` · `string` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -43418,7 +50215,7 @@
 ### 管理层与生产部门签署《内部生产任务单》。
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
-- **关联任务** [服务端](tasks.md#implementation-task-804287382c33e42b1cf1dd19f603e6f7604198a7d6b859c793d4fb1882df1e52) · [前端对接](tasks.md#implementation-task-6dfb6f509a671b39681684cf892215b02139d234e470d5013082e6744007454a) · [HTTP 验收](tasks.md#implementation-task-b61c16da667f16585458309a9f21e3b029467964fb50ad3a458514b6601d5fea)
+- **关联任务** [服务端](tasks.md#implementation-task-00311ef137a49584f7f1864543f1f25486f628a50beae68526057c1fe0fae3f7) · [前端对接](tasks.md#implementation-task-f68f9a13ed6bda895ea17142b3ea115207bc36e7ab9e0754fad0e8a14ccc712b) · [HTTP 验收](tasks.md#implementation-task-8b6a2d8387136be06a5cd9fcc8800bc6a089c23e37c42548a6893dbbb5d10a76)
 - **输入责任** `task_number` · `user` · `string` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -43437,12 +50234,62 @@
 - **详情读取** `GET /production-task-termses/{contractId}`
 - **可读取的响应事实** `$["id"]` = `"story-70-72-6f-64-75-63-74-69-6f-6e-23-74-61-73-6b"` · `$["signed_at"]` = `"2026-06-09T08:30:00+08:00"` · `$["task_number"]` = `"SIM-PROD-2026-06"`
 
+<a id="cap-write-sign-f0fe41bf-fd5e-4a31-ae96-7c93e-c41eb332d502d28dcafe8c8ee0c1ca977f5f891609bd1aa0556c308fa0c1f03a--interaction-421cd7f33d0f56500cf3cc603ea29f58a8bddfa22d09ca4bd07a311f501fc75c"></a>
+
+### 管理层与生产部门签署《内部生产任务单》。
+
+- **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **关联任务** [服务端](tasks.md#implementation-task-00311ef137a49584f7f1864543f1f25486f628a50beae68526057c1fe0fae3f7) · [前端对接](tasks.md#implementation-task-f68f9a13ed6bda895ea17142b3ea115207bc36e7ab9e0754fad0e8a14ccc712b) · [HTTP 验收](tasks.md#implementation-task-8b6a2d8387136be06a5cd9fcc8800bc6a089c23e37c42548a6893dbbb5d10a76)
+- **输入责任** `task_number` · `user` · `string` · 必填
+- **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91` · `f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91.id` · `f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91.task_number` · `f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91.signed_at`
+
+<a id="cap-write-sign-f0fe41bf-fd5e-4a31-ae96-7c93e-c41eb332d502d28dcafe8c8ee0c1ca977f5f891609bd1aa0556c308fa0c1f03a--interaction-421cd7f33d0f56500cf3cc603ea29f58a8bddfa22d09ca4bd07a311f501fc75c--fc8b2c9553511dc14ce1e53981f705791262b0d9afe65a0b8a27d47e1d849e00"></a>
+
+#### `financial-accounting` / `payment/sale/payroll/production#task`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `signProductionTaskTerms` · `POST /production-task-termses`
+- **请求示例** `task_number` = `"SIM-PROD-2026-06"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-task-finish-requests` · `ev:child-task-hours-requests` · `ev:child-task-material-requests` · `ev:child-task-wage-requests` · `ev:request-task-finish-request` · `ev:request-task-material-request`
+- **响应中不可用的关系** `ev:request-task-hours-request` · `ev:request-task-wage-request`
+- **详情读取** `GET /production-task-termses/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-74-61-73-6b"` · `$["signed_at"]` = `"2026-06-09T08:30:00+08:00"` · `$["task_number"]` = `"SIM-PROD-2026-06"`
+
+<a id="cap-write-sign-f0fe41bf-fd5e-4a31-ae96-7c93e-c41eb332d502d28dcafe8c8ee0c1ca977f5f891609bd1aa0556c308fa0c1f03a--interaction-421cd7f33d0f56500cf3cc603ea29f58a8bddfa22d09ca4bd07a311f501fc75c--5e54dadf245904d6266cda20c12e6ab883cc40eaaf7edc3d7ddc407abd16be97"></a>
+
+#### `financial-accounting` / `payment/sale/production#task`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `signProductionTaskTerms` · `POST /production-task-termses`
+- **请求示例** `task_number` = `"SIM-PROD-2026-06"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-task-finish-requests` · `ev:child-task-hours-requests` · `ev:child-task-material-requests` · `ev:child-task-wage-requests` · `ev:request-task-finish-request` · `ev:request-task-material-request`
+- **响应中不可用的关系** `ev:request-task-hours-request` · `ev:request-task-wage-request`
+- **详情读取** `GET /production-task-termses/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-74-61-73-6b"` · `$["signed_at"]` = `"2026-06-09T08:30:00+08:00"` · `$["task_number"]` = `"SIM-PROD-2026-06"`
+
+<a id="cap-write-sign-f0fe41bf-fd5e-4a31-ae96-7c93e-c41eb332d502d28dcafe8c8ee0c1ca977f5f891609bd1aa0556c308fa0c1f03a--interaction-421cd7f33d0f56500cf3cc603ea29f58a8bddfa22d09ca4bd07a311f501fc75c--a62ff1940638ead144e3985f1329e5f682c0476ecdce2cc7f26085845d4feec2"></a>
+
+#### `financial-accounting` / `payment/payroll/production#task`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `signProductionTaskTerms` · `POST /production-task-termses`
+- **请求示例** `task_number` = `"SIM-PROD-2026-06"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-task-finish-requests` · `ev:child-task-hours-requests` · `ev:child-task-material-requests` · `ev:child-task-wage-requests` · `ev:request-task-finish-request` · `ev:request-task-material-request`
+- **响应中不可用的关系** `ev:request-task-hours-request` · `ev:request-task-wage-request`
+- **详情读取** `GET /production-task-termses/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-74-61-73-6b"` · `$["signed_at"]` = `"2026-06-09T08:30:00+08:00"` · `$["task_number"]` = `"SIM-PROD-2026-06"`
+
 <a id="cap-write-sign-f0fe41bf-fd5e-4a31-ae96-7c93e-c41eb332d502d28dcafe8c8ee0c1ca977f5f891609bd1aa0556c308fa0c1f03a--interaction-69cc4f25430c125a3e566ade159400309572e05afcfb88a5582fb28f5f23b389"></a>
 
 ### 管理层与生产部门签署《内部生产任务单》。
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
-- **关联任务** [服务端](tasks.md#implementation-task-804287382c33e42b1cf1dd19f603e6f7604198a7d6b859c793d4fb1882df1e52) · [前端对接](tasks.md#implementation-task-6dfb6f509a671b39681684cf892215b02139d234e470d5013082e6744007454a) · [HTTP 验收](tasks.md#implementation-task-b61c16da667f16585458309a9f21e3b029467964fb50ad3a458514b6601d5fea)
+- **关联任务** [服务端](tasks.md#implementation-task-00311ef137a49584f7f1864543f1f25486f628a50beae68526057c1fe0fae3f7) · [前端对接](tasks.md#implementation-task-f68f9a13ed6bda895ea17142b3ea115207bc36e7ab9e0754fad0e8a14ccc712b) · [HTTP 验收](tasks.md#implementation-task-8b6a2d8387136be06a5cd9fcc8800bc6a089c23e37c42548a6893dbbb5d10a76)
 - **输入责任** `task_number` · `user` · `string` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -43674,7 +50521,7 @@
 ### 管理层与生产部门签署《内部生产任务单》。
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
-- **关联任务** [服务端](tasks.md#implementation-task-804287382c33e42b1cf1dd19f603e6f7604198a7d6b859c793d4fb1882df1e52) · [前端对接](tasks.md#implementation-task-6dfb6f509a671b39681684cf892215b02139d234e470d5013082e6744007454a) · [HTTP 验收](tasks.md#implementation-task-b61c16da667f16585458309a9f21e3b029467964fb50ad3a458514b6601d5fea)
+- **关联任务** [服务端](tasks.md#implementation-task-00311ef137a49584f7f1864543f1f25486f628a50beae68526057c1fe0fae3f7) · [前端对接](tasks.md#implementation-task-f68f9a13ed6bda895ea17142b3ea115207bc36e7ab9e0754fad0e8a14ccc712b) · [HTTP 验收](tasks.md#implementation-task-8b6a2d8387136be06a5cd9fcc8800bc6a089c23e37c42548a6893dbbb5d10a76)
 - **输入责任** `task_number` · `user` · `string` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -43719,12 +50566,101 @@
 - **详情读取** `GET /production-task-termses/{contractId}`
 - **可读取的响应事实** `$["id"]` = `"story-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-74-61-73-6b"` · `$["signed_at"]` = `"2026-06-09T08:30:00+08:00"` · `$["task_number"]` = `"SIM-PROD-2026-06"`
 
+<a id="cap-write-sign-f0fe41bf-fd5e-4a31-ae96-7c93e-c41eb332d502d28dcafe8c8ee0c1ca977f5f891609bd1aa0556c308fa0c1f03a--interaction-875a1b16732b8c8e89f1d0dc4fec3bf9852c67c145884f10da4e9d418ae3714a"></a>
+
+### 管理层与生产部门签署《内部生产任务单》。
+
+- **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **关联任务** [服务端](tasks.md#implementation-task-00311ef137a49584f7f1864543f1f25486f628a50beae68526057c1fe0fae3f7) · [前端对接](tasks.md#implementation-task-f68f9a13ed6bda895ea17142b3ea115207bc36e7ab9e0754fad0e8a14ccc712b) · [HTTP 验收](tasks.md#implementation-task-8b6a2d8387136be06a5cd9fcc8800bc6a089c23e37c42548a6893dbbb5d10a76)
+- **输入责任** `task_number` · `user` · `string` · 必填
+- **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
+- **输入责任** `id` · `service` · `id` · 禁填 · service-id
+- **成功结果** `f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91` · `f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91.id` · `f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91.task_number` · `f0fe41bf-fd5e-4a31-ae96-7c93e8c02a91.signed_at`
+
+<a id="cap-write-sign-f0fe41bf-fd5e-4a31-ae96-7c93e-c41eb332d502d28dcafe8c8ee0c1ca977f5f891609bd1aa0556c308fa0c1f03a--interaction-875a1b16732b8c8e89f1d0dc4fec3bf9852c67c145884f10da4e9d418ae3714a--e1431e40ddc01c1879f5703b3845223df86ddd7e4eb64ae4f46d438e258fba47"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/payroll/production#task`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `signProductionTaskTerms` · `POST /production-task-termses`
+- **请求示例** `task_number` = `"SIM-PROD-2026-06"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-task-finish-requests` · `ev:child-task-hours-requests` · `ev:child-task-material-requests` · `ev:child-task-wage-requests` · `ev:request-task-finish-request` · `ev:request-task-material-request`
+- **响应中不可用的关系** `ev:request-task-hours-request` · `ev:request-task-wage-request`
+- **详情读取** `GET /production-task-termses/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-74-61-73-6b"` · `$["signed_at"]` = `"2026-06-09T08:30:00+08:00"` · `$["task_number"]` = `"SIM-PROD-2026-06"`
+
+<a id="cap-write-sign-f0fe41bf-fd5e-4a31-ae96-7c93e-c41eb332d502d28dcafe8c8ee0c1ca977f5f891609bd1aa0556c308fa0c1f03a--interaction-875a1b16732b8c8e89f1d0dc4fec3bf9852c67c145884f10da4e9d418ae3714a--6e40c6ef7f47936789eb48d2fe34550a69794bf5671b2b4793f980a4ab5fb448"></a>
+
+#### `financial-accounting.handoff` / `payment/sale/production#task`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `signProductionTaskTerms` · `POST /production-task-termses`
+- **请求示例** `task_number` = `"SIM-PROD-2026-06"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-task-finish-requests` · `ev:child-task-hours-requests` · `ev:child-task-material-requests` · `ev:child-task-wage-requests` · `ev:request-task-finish-request` · `ev:request-task-material-request`
+- **响应中不可用的关系** `ev:request-task-hours-request` · `ev:request-task-wage-request`
+- **详情读取** `GET /production-task-termses/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-74-61-73-6b"` · `$["signed_at"]` = `"2026-06-09T08:30:00+08:00"` · `$["task_number"]` = `"SIM-PROD-2026-06"`
+
+<a id="cap-write-sign-f0fe41bf-fd5e-4a31-ae96-7c93e-c41eb332d502d28dcafe8c8ee0c1ca977f5f891609bd1aa0556c308fa0c1f03a--interaction-875a1b16732b8c8e89f1d0dc4fec3bf9852c67c145884f10da4e9d418ae3714a--2d15e844db77fe8a2055ccdba3436771f5ea3afbf7e4386b923e69078e457466"></a>
+
+#### `financial-accounting.handoff` / `payment/payroll/production#task`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `signProductionTaskTerms` · `POST /production-task-termses`
+- **请求示例** `task_number` = `"SIM-PROD-2026-06"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-task-finish-requests` · `ev:child-task-hours-requests` · `ev:child-task-material-requests` · `ev:child-task-wage-requests` · `ev:request-task-finish-request` · `ev:request-task-material-request`
+- **响应中不可用的关系** `ev:request-task-hours-request` · `ev:request-task-wage-request`
+- **详情读取** `GET /production-task-termses/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-74-61-73-6b"` · `$["signed_at"]` = `"2026-06-09T08:30:00+08:00"` · `$["task_number"]` = `"SIM-PROD-2026-06"`
+
+<a id="cap-write-sign-f0fe41bf-fd5e-4a31-ae96-7c93e-c41eb332d502d28dcafe8c8ee0c1ca977f5f891609bd1aa0556c308fa0c1f03a--interaction-875a1b16732b8c8e89f1d0dc4fec3bf9852c67c145884f10da4e9d418ae3714a--728405d02d132e60267bb216596812dd60f939622f18edfc66511ab79376d78f"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/payroll/production#task`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `signProductionTaskTerms` · `POST /production-task-termses`
+- **请求示例** `task_number` = `"SIM-PROD-2026-06"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-task-finish-requests` · `ev:child-task-hours-requests` · `ev:child-task-material-requests` · `ev:child-task-wage-requests` · `ev:request-task-finish-request` · `ev:request-task-material-request`
+- **响应中不可用的关系** `ev:request-task-hours-request` · `ev:request-task-wage-request`
+- **详情读取** `GET /production-task-termses/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-74-61-73-6b"` · `$["signed_at"]` = `"2026-06-09T08:30:00+08:00"` · `$["task_number"]` = `"SIM-PROD-2026-06"`
+
+<a id="cap-write-sign-f0fe41bf-fd5e-4a31-ae96-7c93e-c41eb332d502d28dcafe8c8ee0c1ca977f5f891609bd1aa0556c308fa0c1f03a--interaction-875a1b16732b8c8e89f1d0dc4fec3bf9852c67c145884f10da4e9d418ae3714a--e9b0cc485907384e03808c6502d2fdf23d4f2bfc687c88fc70ad6ded59014c85"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/sale/production#task`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `signProductionTaskTerms` · `POST /production-task-termses`
+- **请求示例** `task_number` = `"SIM-PROD-2026-06"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-task-finish-requests` · `ev:child-task-hours-requests` · `ev:child-task-material-requests` · `ev:child-task-wage-requests` · `ev:request-task-finish-request` · `ev:request-task-material-request`
+- **响应中不可用的关系** `ev:request-task-hours-request` · `ev:request-task-wage-request`
+- **详情读取** `GET /production-task-termses/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-73-61-6c-65-2f-70-72-6f-64-75-63-74-69-6f-6e-23-74-61-73-6b"` · `$["signed_at"]` = `"2026-06-09T08:30:00+08:00"` · `$["task_number"]` = `"SIM-PROD-2026-06"`
+
+<a id="cap-write-sign-f0fe41bf-fd5e-4a31-ae96-7c93e-c41eb332d502d28dcafe8c8ee0c1ca977f5f891609bd1aa0556c308fa0c1f03a--interaction-875a1b16732b8c8e89f1d0dc4fec3bf9852c67c145884f10da4e9d418ae3714a--e3bba10bab6bb4126137d97164016581f1d36250f412ba542765c40c8f53ee32"></a>
+
+#### `read.financial-accounting-handoff-a72e9865227a` / `payment/payroll/production#task`
+
+- **执行角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
+- **入口操作** `signProductionTaskTerms` · `POST /production-task-termses`
+- **请求示例** `task_number` = `"SIM-PROD-2026-06"`
+- **响应状态** `201`
+- **响应提供的关系** `self` · `curies` · `collection` · `ev:child-task-finish-requests` · `ev:child-task-hours-requests` · `ev:child-task-material-requests` · `ev:child-task-wage-requests` · `ev:request-task-finish-request` · `ev:request-task-material-request`
+- **响应中不可用的关系** `ev:request-task-hours-request` · `ev:request-task-wage-request`
+- **详情读取** `GET /production-task-termses/{contractId}`
+- **可读取的响应事实** `$["id"]` = `"story-70-61-79-6d-65-6e-74-2f-70-61-79-72-6f-6c-6c-2f-70-72-6f-64-75-63-74-69-6f-6e-23-74-61-73-6b"` · `$["signed_at"]` = `"2026-06-09T08:30:00+08:00"` · `$["task_number"]` = `"SIM-PROD-2026-06"`
+
 <a id="cap-write-sign-f0fe41bf-fd5e-4a31-ae96-7c93e-c41eb332d502d28dcafe8c8ee0c1ca977f5f891609bd1aa0556c308fa0c1f03a--interaction-913ced24dc925f979b06a417e91ba13dcc25c7db03fb9ed7f089d0ba3d7f1f06"></a>
 
 ### 管理层与生产部门签署《内部生产任务单》。
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
-- **关联任务** [服务端](tasks.md#implementation-task-804287382c33e42b1cf1dd19f603e6f7604198a7d6b859c793d4fb1882df1e52) · [前端对接](tasks.md#implementation-task-6dfb6f509a671b39681684cf892215b02139d234e470d5013082e6744007454a) · [HTTP 验收](tasks.md#implementation-task-b61c16da667f16585458309a9f21e3b029467964fb50ad3a458514b6601d5fea)
+- **关联任务** [服务端](tasks.md#implementation-task-00311ef137a49584f7f1864543f1f25486f628a50beae68526057c1fe0fae3f7) · [前端对接](tasks.md#implementation-task-f68f9a13ed6bda895ea17142b3ea115207bc36e7ab9e0754fad0e8a14ccc712b) · [HTTP 验收](tasks.md#implementation-task-8b6a2d8387136be06a5cd9fcc8800bc6a089c23e37c42548a6893dbbb5d10a76)
 - **输入责任** `task_number` · `user` · `string` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -43774,7 +50710,7 @@
 ### 管理层与生产部门签署《内部生产任务单》。
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
-- **关联任务** [服务端](tasks.md#implementation-task-804287382c33e42b1cf1dd19f603e6f7604198a7d6b859c793d4fb1882df1e52) · [前端对接](tasks.md#implementation-task-6dfb6f509a671b39681684cf892215b02139d234e470d5013082e6744007454a) · [HTTP 验收](tasks.md#implementation-task-b61c16da667f16585458309a9f21e3b029467964fb50ad3a458514b6601d5fea)
+- **关联任务** [服务端](tasks.md#implementation-task-00311ef137a49584f7f1864543f1f25486f628a50beae68526057c1fe0fae3f7) · [前端对接](tasks.md#implementation-task-f68f9a13ed6bda895ea17142b3ea115207bc36e7ab9e0754fad0e8a14ccc712b) · [HTTP 验收](tasks.md#implementation-task-8b6a2d8387136be06a5cd9fcc8800bc6a089c23e37c42548a6893dbbb5d10a76)
 - **输入责任** `task_number` · `user` · `string` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id
@@ -44201,7 +51137,7 @@
 ### 管理层与生产部门签署《内部生产任务单》。
 
 - **角色** `555d3226-cad0-423c-99fd-5cdb44e7e3fb`
-- **关联任务** [服务端](tasks.md#implementation-task-804287382c33e42b1cf1dd19f603e6f7604198a7d6b859c793d4fb1882df1e52) · [前端对接](tasks.md#implementation-task-6dfb6f509a671b39681684cf892215b02139d234e470d5013082e6744007454a) · [HTTP 验收](tasks.md#implementation-task-b61c16da667f16585458309a9f21e3b029467964fb50ad3a458514b6601d5fea)
+- **关联任务** [服务端](tasks.md#implementation-task-00311ef137a49584f7f1864543f1f25486f628a50beae68526057c1fe0fae3f7) · [前端对接](tasks.md#implementation-task-f68f9a13ed6bda895ea17142b3ea115207bc36e7ab9e0754fad0e8a14ccc712b) · [HTTP 验收](tasks.md#implementation-task-8b6a2d8387136be06a5cd9fcc8800bc6a089c23e37c42548a6893dbbb5d10a76)
 - **输入责任** `task_number` · `user` · `string` · 必填
 - **输入责任** `signed_at` · `service` · `timestamp` · 禁填 · service-time
 - **输入责任** `id` · `service` · `id` · 禁填 · service-id

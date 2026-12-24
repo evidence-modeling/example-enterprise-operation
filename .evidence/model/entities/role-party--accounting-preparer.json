@@ -1,0 +1,10 @@
+{
+  "type": "entity",
+  "id": "6e29fe9b-bb3e-4df6-902c-6423c768ede3",
+  "key": "accounting-preparer",
+  "kind": "party",
+  "category": "role",
+  "label": "公司财务人员",
+  "name": "Accounting Preparer",
+  "contextRef": "d804fc29-cb10-4f3e-bdaa-bdb0266b6aa0"
+}

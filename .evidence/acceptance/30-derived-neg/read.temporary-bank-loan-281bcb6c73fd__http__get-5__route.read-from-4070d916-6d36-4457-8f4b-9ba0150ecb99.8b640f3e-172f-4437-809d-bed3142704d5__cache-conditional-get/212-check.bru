@@ -5,16 +5,16 @@ meta {
 }
 
 get {
-  url: {{host}}/temporary-draws/{{capture_328_203_1}}/confirmation
+  url: {{host}}/temporary-draws/{{capture_368_203_1}}/confirmation
   body: none
   auth: none
 }
 
 headers {
   Content-Type: application/json
-  If-None-Match: {{conditional_etag_328_211}}
+  If-None-Match: {{conditional_etag_368_211}}
   Authorization: Bearer {{auth_primary_dba15cff09ae9c01}}
-  x-evidence-asof: {{asOf_42}}
+  x-evidence-asof: {{asOf_49}}
 }
 
 assert {
@@ -22,7 +22,7 @@ assert {
 }
 
 tests {
-  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_328_211"});
+  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_368_211"});
 }
 
 settings {

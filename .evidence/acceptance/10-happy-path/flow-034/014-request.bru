@@ -1,5 +1,5 @@
 meta {
-  name: sale/payroll/production/materials/device/loan#credit#completed-sale/payroll/production/materials/device/loan#request
+  name: payment/sale/payroll/production/materials/device/loan#credit#completed-payment/sale/payroll/production/materials/device/loan#request
   type: http
   seq: 14
 }
@@ -22,7 +22,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_37_11", "address_37_11_1", null);
+  globalThis.followEvidenceLink("address_38_11", "address_38_11_1", null);
 }
 
 tests {

@@ -1,0 +1,30 @@
+meta {
+  name: listAccountingVoucher
+  type: http
+  seq: 19
+}
+
+get {
+  url: {{collection_9_4}}
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/hal+json
+  Authorization: Bearer {{auth_primary_20ace33fd453d6db}}
+  x-evidence-asof: {{asOf_13}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+tests {
+  evidenceChecks.summary("ev:accounting-vouchers", "\u007b\"type\":\"object\",\"properties\":\u007b\"_links\":\u007b\"$ref\":\"#/components/schemas/HALLinks\"},\"id\":\u007b\"type\":\"string\",\"title\":\"实例编号\",\"description\":\"服务端生成的资源实例唯一标识。\",\"readOnly\":true},\"posting_kind\":\u007b\"type\":\"string\",\"title\":\"入账口径\",\"description\":\"同一业务事实分别按验收确认收入、验收结转成本或实际回款核销登记。\"},\"source_ref\":\u007b\"type\":\"string\",\"title\":\"原业务凭证定位\",\"description\":\"既有业务记录的稳定定位。演练中使用原故事及步骤定位，结转成本与确认收入同属一次验收。\"},\"basis_ref\":\u007b\"type\":\"string\",\"title\":\"金额依据定位\",\"description\":\"指向原客户验收、原完工入库成本或原回款到账确认。\"},\"bank_reference\":\u007b\"type\":\"string\",\"title\":\"原银行回单流水\",\"description\":\"仅回款凭证登记原到账确认保存的银行流水号。\"},\"business_at\":\u007b\"type\":\"string\",\"format\":\"date-time\",\"title\":\"原业务时点\",\"description\":\"原验收或银行实际到账时点。成本与收入使用同一验收时点。\"},\"debit_fen\":\u007b\"type\":\"integer\",\"title\":\"借方金额（分）\",\"description\":\"按原业务依据核对的借方金额，人民币整数分。\",\"minimum\":1},\"credit_fen\":\u007b\"type\":\"integer\",\"title\":\"贷方金额（分）\",\"description\":\"按原业务依据核对的贷方金额，人民币整数分。\"}},\"required\":[\"_links\",\"id\"],\"additionalProperties\":false,\"components\":\u007b\"schemas\":\u007b\"HALLink\":\u007b\"type\":\"object\",\"properties\":\u007b\"href\":\u007b\"type\":\"string\"},\"templated\":\u007b\"type\":\"boolean\"},\"name\":\u007b\"type\":\"string\"},\"title\":\u007b\"type\":\"string\"},\"type\":\u007b\"type\":\"string\"},\"deprecation\":\u007b\"type\":\"string\"},\"profile\":\u007b\"type\":\"string\"},\"hreflang\":\u007b\"type\":\"string\"}},\"required\":[\"href\"],\"additionalProperties\":false},\"HALLinks\":\u007b\"type\":\"object\",\"properties\":\u007b\"self\":\u007b\"$ref\":\"#/components/schemas/HALLink\"},\"start\":\u007b\"$ref\":\"#/components/schemas/HALLink\"},\"collection\":\u007b\"$ref\":\"#/components/schemas/HALLink\"},\"status\":\u007b\"$ref\":\"#/components/schemas/HALLink\"},\"curies\":\u007b\"type\":\"array\",\"items\":\u007b\"type\":\"object\",\"properties\":\u007b\"href\":\u007b\"type\":\"string\"},\"templated\":\u007b\"type\":\"boolean\",\"enum\":[true]},\"name\":\u007b\"type\":\"string\"},\"title\":\u007b\"type\":\"string\"},\"type\":\u007b\"type\":\"string\"},\"deprecation\":\u007b\"type\":\"string\"},\"profile\":\u007b\"type\":\"string\"},\"hreflang\":\u007b\"type\":\"string\"}},\"required\":[\"href\",\"templated\",\"name\"],\"additionalProperties\":false}}},\"required\":[\"self\"],\"additionalProperties\":\u007b\"anyOf\":[\u007b\"$ref\":\"#/components/schemas/HALLink\"},\u007b\"type\":\"array\",\"items\":\u007b\"$ref\":\"#/components/schemas/HALLink\"}}]}}}}}");
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

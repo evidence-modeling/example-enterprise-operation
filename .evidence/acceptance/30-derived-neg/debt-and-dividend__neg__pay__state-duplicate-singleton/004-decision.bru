@@ -24,9 +24,9 @@ body:json {
 }
 
 vars:post-response {
-  address_109_4: req.getUrl()
-  address_109_4_1: res.body?._links?.["ev:request-dividend-payment-request"]
-  identity_109_4: res.body?.id
+  address_130_4: req.getUrl()
+  address_130_4_1: res.body?._links?.["ev:request-dividend-payment-request"]
+  identity_130_4: res.body?.id
 }
 
 assert {
@@ -42,7 +42,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_109_3", "address_109_3_1", "ev:confirm-dividend-decision", null, {"dividendReviewRequestId":"capture_109_2_1"});
+  globalThis.followEvidenceLink("address_130_3", "address_130_3_1", "ev:confirm-dividend-decision", null, {"dividendReviewRequestId":"capture_130_2_1"});
 }
 
 tests {

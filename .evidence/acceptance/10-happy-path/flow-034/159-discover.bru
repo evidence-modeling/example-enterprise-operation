@@ -1,5 +1,5 @@
 meta {
-  name: sale/production#finish#discover
+  name: payment/sale/production#finish#discover
   type: http
   seq: 159
 }
@@ -13,12 +13,12 @@ get {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_a9673baf18856ce7}}
-  x-evidence-asof: {{asOf_28}}
+  x-evidence-asof: {{asOf_35}}
 }
 
 vars:post-response {
-  address_37_159: req.getUrl()
-  address_37_159_1: res.body?._links?.["ev:confirm-task-finished-receipt"]
+  address_38_159: req.getUrl()
+  address_38_159_1: res.body?._links?.["ev:confirm-task-finished-receipt"]
 }
 
 assert {
@@ -27,7 +27,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_37_158", "address_37_158_1", null);
+  globalThis.followEvidenceLink("address_38_158", "address_38_158_1", null);
 }
 
 tests {

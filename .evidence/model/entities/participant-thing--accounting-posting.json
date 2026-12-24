@@ -1,0 +1,33 @@
+{
+  "type": "entity",
+  "id": "f614972d-0558-4677-98bf-f8fdb2b09e35",
+  "key": "accounting-posting",
+  "kind": "thing",
+  "category": "participant",
+  "label": "记账复核入账记录",
+  "name": "Reviewed Journal Posting",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "reviewed_at",
+      "label": "复核入账时间",
+      "meaning": "财务负责人复核原凭证、金额和借贷方向后确认入账的时点。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    }
+  ],
+  "contextRef": "d804fc29-cb10-4f3e-bdaa-bdb0266b6aa0",
+  "roleRefs": [
+    "c2afa6cd-9daf-4204-9d96-31538163d630"
+  ]
+}

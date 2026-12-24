@@ -5,7 +5,7 @@ meta {
 }
 
 get {
-  url: {{host}}/equipment-sales-termses/{{capture_299_96_1}}/equipment-sales-acceptance-request/confirmation
+  url: {{host}}/equipment-sales-termses/{{capture_323_96_1}}/equipment-sales-acceptance-request/confirmation
   body: none
   auth: none
 }
@@ -13,7 +13,7 @@ get {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
-  x-evidence-asof: {{asOf_35}}
+  x-evidence-asof: {{asOf_42}}
 }
 
 assert {
@@ -21,7 +21,7 @@ assert {
 }
 
 script:post-response {
-  bru.setVar("conditional_etag_299_108", res.getHeader("etag"));
+  bru.setVar("conditional_etag_323_108", res.getHeader("etag"));
 }
 
 tests {

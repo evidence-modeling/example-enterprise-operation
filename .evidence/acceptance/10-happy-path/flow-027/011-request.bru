@@ -1,5 +1,5 @@
 meta {
-  name: sale/payroll/production/materials/device/loan#request
+  name: payroll/production/materials/device/loan#request
   type: http
   seq: 11
 }
@@ -23,10 +23,10 @@ body:json {
 }
 
 vars:post-response {
-  capture_30_11_1: res.body?.id
-  address_30_11: req.getUrl()
-  address_30_11_1: res.headers.location
-  identity_30_11: res.body?.id
+  capture_31_11_1: res.body?.id
+  address_31_11: req.getUrl()
+  address_31_11_1: res.headers.location
+  identity_31_11: res.body?.id
 }
 
 assert {
@@ -35,7 +35,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_30_10", "address_30_10_1", "ev:request-drawdown-request", null, {"contractId":"capture_30_10_1"});
+  globalThis.followEvidenceLink("address_31_10", "address_31_10_1", "ev:request-drawdown-request", null, {"contractId":"capture_31_10_1"});
 }
 
 tests {

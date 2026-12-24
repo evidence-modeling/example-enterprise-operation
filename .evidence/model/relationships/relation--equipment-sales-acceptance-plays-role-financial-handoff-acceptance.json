@@ -1,0 +1,8 @@
+{
+  "sourceRef": "a629a41e-66b1-4c65-87c8-0f2516408299",
+  "targetRef": "6a111e23-7d1e-4427-b5ae-745cd48b184d",
+  "kind": "plays_role",
+  "label": "扮演验收及结转依据",
+  "type": "relationship",
+  "id": "relation.equipment-sales-acceptance-plays-role-financial-handoff-acceptance"
+}

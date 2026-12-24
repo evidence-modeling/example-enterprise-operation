@@ -1,0 +1,115 @@
+{
+  "type": "entity",
+  "id": "567aae8c-ab8c-48a5-a6f1-5f945bbec11a",
+  "key": "accounting-voucher",
+  "kind": "thing",
+  "category": "participant",
+  "label": "记账凭证",
+  "name": "Accounting Voucher",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "posting_kind",
+      "label": "入账口径",
+      "meaning": "同一业务事实分别按验收确认收入、验收结转成本或实际回款核销登记。",
+      "valueType": "string",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "source_ref",
+      "label": "原业务凭证定位",
+      "meaning": "既有业务记录的稳定定位。演练中使用原故事及步骤定位，结转成本与确认收入同属一次验收。",
+      "valueType": "string",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "basis_ref",
+      "label": "金额依据定位",
+      "meaning": "指向原客户验收、原完工入库成本或原回款到账确认。",
+      "valueType": "string",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "bank_reference",
+      "label": "原银行回单流水",
+      "meaning": "仅回款凭证登记原到账确认保存的银行流水号。",
+      "valueType": "string",
+      "required": false,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "business_at",
+      "label": "原业务时点",
+      "meaning": "原验收或银行实际到账时点。成本与收入使用同一验收时点。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "debit_account",
+      "label": "借方科目",
+      "meaning": "本记账凭证的借方科目。",
+      "valueType": "string",
+      "required": true,
+      "keyData": false
+    },
+    {
+      "name": "credit_account",
+      "label": "贷方科目",
+      "meaning": "本记账凭证的贷方科目。",
+      "valueType": "string",
+      "required": true,
+      "keyData": false
+    },
+    {
+      "name": "debit_fen",
+      "label": "借方金额（分）",
+      "meaning": "按原业务依据核对的借方金额，人民币整数分。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    },
+    {
+      "name": "credit_fen",
+      "label": "贷方金额（分）",
+      "meaning": "按原业务依据核对的贷方金额，人民币整数分。",
+      "valueType": "int",
+      "required": true,
+      "keyData": true,
+      "source": {
+        "kind": "fact"
+      }
+    }
+  ],
+  "contextRef": "d804fc29-cb10-4f3e-bdaa-bdb0266b6aa0",
+  "roleRefs": [
+    "6e29fe9b-bb3e-4df6-902c-6423c768ede3"
+  ]
+}

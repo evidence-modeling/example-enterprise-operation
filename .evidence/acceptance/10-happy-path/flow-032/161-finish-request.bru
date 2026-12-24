@@ -1,5 +1,5 @@
 meta {
-  name: sale/production#finish#completed-sale/production#finish-request
+  name: payment/sale/production#finish#completed-payment/sale/production#finish-request
   type: http
   seq: 161
 }
@@ -13,7 +13,7 @@ get {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_a9673baf18856ce7}}
-  x-evidence-asof: {{asOf_28}}
+  x-evidence-asof: {{asOf_35}}
 }
 
 assert {
@@ -22,7 +22,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_35_158", "address_35_158_1", null);
+  globalThis.followEvidenceLink("address_36_158", "address_36_158_1", null);
 }
 
 tests {

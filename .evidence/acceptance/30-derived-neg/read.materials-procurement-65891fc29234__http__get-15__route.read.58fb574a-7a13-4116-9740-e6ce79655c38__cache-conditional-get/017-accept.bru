@@ -13,7 +13,7 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_e9b9ede16399f05a}}
-  x-evidence-asof: {{asOf_14}}
+  x-evidence-asof: {{asOf_21}}
 }
 
 body:json {
@@ -24,9 +24,9 @@ body:json {
 }
 
 vars:post-response {
-  address_218_17: req.getUrl()
-  address_218_17_1: res.body?._links?.["ev:request-equipment-payment-request"]
-  identity_218_17: res.body?.id
+  address_242_17: req.getUrl()
+  address_242_17_1: res.body?._links?.["ev:request-equipment-payment-request"]
+  identity_242_17: res.body?.id
 }
 
 assert {
@@ -36,7 +36,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_218_16", "address_218_16_1", "ev:confirm-equipment-acceptance", null, {"equipmentPurchaseRequestId":"capture_218_15_1"});
+  globalThis.followEvidenceLink("address_242_16", "address_242_16_1", "ev:confirm-equipment-acceptance", null, {"equipmentPurchaseRequestId":"capture_242_15_1"});
 }
 
 tests {

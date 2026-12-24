@@ -1,0 +1,44 @@
+{
+  "type": "entity",
+  "id": "02a48754-5983-47da-b25b-70f66b2b9b8e",
+  "key": "financial-handoff-deadline",
+  "kind": "evidence",
+  "category": "role",
+  "label": "到期回款核对依据",
+  "name": "Deadline Reconciliation Evidence",
+  "contextRef": "7beb1e78-3ab4-4636-aaa6-999fabaa0a1c",
+  "attributes": [
+    {
+      "name": "confirmed_at",
+      "label": "到期核对时刻",
+      "meaning": "原到期核对签发时刻。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": false
+    },
+    {
+      "name": "receivable_fen",
+      "label": "应收（分）",
+      "meaning": "原到期核对应收金额。",
+      "valueType": "int",
+      "required": true,
+      "keyData": false
+    },
+    {
+      "name": "collected_fen",
+      "label": "累计实收（分）",
+      "meaning": "原到期核对累计实收。",
+      "valueType": "int",
+      "required": true,
+      "keyData": false
+    },
+    {
+      "name": "outstanding_fen",
+      "label": "未收（分）",
+      "meaning": "原到期核对未收金额。",
+      "valueType": "int",
+      "required": true,
+      "keyData": false
+    }
+  ]
+}

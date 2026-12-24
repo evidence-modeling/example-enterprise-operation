@@ -1,0 +1,34 @@
+meta {
+  name: financial-accounting.acceptance-to-receipt__domain__draft-revenue__auth-forbidden-role#reject-discover
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{host}}/yuanshan-cny-ledgers/{{capture_89_2_1}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_3257c2687fa6d628}}
+  x-evidence-asof: {{asOf_13}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+script:post-response {
+  bru.setVar("etag_89_3", res.getHeader("etag"));
+}
+
+tests {
+  evidenceChecks.response(200, {"strongVersion":true,"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":true},"required":["self","curies"],"forbidden":["ev:create-accounting-voucher"],"curieHref":"https://evidence.local/rels/{rel}"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

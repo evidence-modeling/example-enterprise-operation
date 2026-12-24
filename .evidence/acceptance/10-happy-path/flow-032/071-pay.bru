@@ -1,5 +1,5 @@
 meta {
-  name: sale/production/materials/device#pay
+  name: payment/sale/production/materials/device#pay
   type: http
   seq: 71
 }
@@ -13,7 +13,7 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_71265530dcf2368c}}
-  x-evidence-asof: {{asOf_15}}
+  x-evidence-asof: {{asOf_22}}
 }
 
 body:json {
@@ -24,7 +24,7 @@ body:json {
 }
 
 vars:post-response {
-  identity_35_71: res.body?.id
+  identity_36_71: res.body?.id
 }
 
 assert {
@@ -37,7 +37,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_35_70", "address_35_70_1", "ev:confirm-equipment-payment", null, {"equipmentPaymentRequestId":"capture_35_69_1"});
+  globalThis.followEvidenceLink("address_36_70", "address_36_70_1", "ev:confirm-equipment-payment", null, {"equipmentPaymentRequestId":"capture_36_69_1"});
 }
 
 tests {

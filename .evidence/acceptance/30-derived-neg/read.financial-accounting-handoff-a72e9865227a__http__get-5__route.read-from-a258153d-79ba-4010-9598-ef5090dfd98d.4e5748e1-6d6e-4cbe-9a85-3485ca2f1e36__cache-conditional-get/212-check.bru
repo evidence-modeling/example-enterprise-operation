@@ -1,0 +1,31 @@
+meta {
+  name: read.financial-accounting-handoff-a72e9865227a__http__get-5__route.read-from-a258153d-79ba-4010-9598-ef5090dfd98d.4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36__cache-conditional-get#check
+  type: http
+  seq: 212
+}
+
+get {
+  url: {{host}}/financial-handoff-requests/{{capture_367_203_1}}/confirmation
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  If-None-Match: {{conditional_etag_367_211}}
+  Authorization: Bearer {{auth_primary_e6903e124622ea95}}
+  x-evidence-asof: {{asOf_47}}
+}
+
+assert {
+  res.status: eq 304
+}
+
+tests {
+  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_367_211"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

@@ -1,0 +1,20 @@
+{
+  "type": "rule",
+  "id": "financial-accounting.unique-source",
+  "label": "同一依据按同一口径只记一次",
+  "description": "在同一人民币总账内，每项原业务事实和入账口径只能有一张凭证，同一银行流水只能核销一次。",
+  "bindings": {
+    "vouchers": {
+      "ref": "567aae8c-ab8c-48a5-a6f1-5f945bbec11a",
+      "cardinality": "many"
+    }
+  },
+  "expression": "vouchers.all(v, vouchers.filter(w, w.posting_kind == v.posting_kind && (w.source_ref == v.source_ref || (v.posting_kind == 'customer-receipt' && has(v.bank_reference) && has(w.bank_reference) && w.bank_reference == v.bank_reference))).size() == 1)",
+  "resultType": "bool",
+  "trigger": {
+    "event": "on_write",
+    "subjectRef": "0622662a-5375-4782-b291-7a709e194b86"
+  },
+  "kind": "invariant",
+  "contextRef": "d804fc29-cb10-4f3e-bdaa-bdb0266b6aa0"
+}

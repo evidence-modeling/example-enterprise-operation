@@ -1,5 +1,5 @@
 meta {
-  name: production/materials#order
+  name: materials#order
   type: http
   seq: 24
 }
@@ -13,7 +13,7 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_2e055434b428483b}}
-  x-evidence-asof: {{asOf_17}}
+  x-evidence-asof: {{asOf_24}}
 }
 
 body:json {
@@ -23,11 +23,11 @@ body:json {
 }
 
 vars:post-response {
-  capture_20_24_1: res.body?.id
-  address_20_24: req.getUrl()
-  address_20_24_1: res.headers.location
-  identity_20_24: res.body?.id
-  collection_20_24: req.getUrl()
+  capture_21_24_1: res.body?.id
+  address_21_24: req.getUrl()
+  address_21_24_1: res.headers.location
+  identity_21_24: res.body?.id
+  collection_21_24: req.getUrl()
 }
 
 assert {
@@ -35,7 +35,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_20_23", "address_20_23_1", "ev:request-materials-purchase-request", null, {"contractId":"capture_20_23_1"});
+  globalThis.followEvidenceLink("address_21_23", "address_21_23_1", "ev:request-materials-purchase-request", null, {"contractId":"capture_21_23_1"});
 }
 
 tests {

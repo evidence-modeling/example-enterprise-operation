@@ -1,0 +1,72 @@
+{
+  "type": "story",
+  "id": "financial-accounting.handoff",
+  "title": "财务核算",
+  "kind": "primary",
+  "primaryContextRef": "7beb1e78-3ab4-4636-aaa6-999fabaa0a1c",
+  "prerequisites": [
+    {
+      "storyId": "partial-payment",
+      "stepId": "review",
+      "alias": "payment"
+    }
+  ],
+  "description": "模拟演练。送审只收《客户到期仅回款四十万元》一套资料，沿用其中同笔客户验收、银行回单和到期核对。财务人员一次提交已验收收入、验收时实际结转成本和银行实收三笔明细，财务负责人核对账实并签发五项金额。分录沿用原明细账。约定登记、办理截止和签发时间为演练安排。",
+  "steps": [
+    {
+      "id": "sign",
+      "sequence": 1,
+      "actorRef": "778ab266-6df6-456c-b41c-b64b4eae5aae",
+      "activity": "签署",
+      "workObjectRef": "492fbc60-6cc6-4229-a222-d12e4d559791",
+      "targetActorRef": "88c64d9b-6323-4fa3-befc-7bcdda574070",
+      "asOf": "2026-07-08T09:50:00+08:00",
+      "basedOn": [],
+      "values": {
+        "review_scope": "财务人员提交已验收收入、验收时实际结转成本与银行实际收款三笔明细。财务负责人复核账实相符并签发五项金额，只出具核对结果。"
+      },
+      "narration": "财务人员与负责人签署《财务核算交接约定》。"
+    },
+    {
+      "id": "handoff",
+      "sequence": 2,
+      "actorRef": "778ab266-6df6-456c-b41c-b64b4eae5aae",
+      "activity": "提交",
+      "workObjectRef": "a258153d-79ba-4010-9598-ef5090dfd98d",
+      "targetActorRef": "88c64d9b-6323-4fa3-befc-7bcdda574070",
+      "asOf": "2026-07-08T10:00:00+08:00",
+      "basedOn": [
+        "sign",
+        "payment#credit",
+        "payment#review"
+      ],
+      "values": {
+        "expired_at": "2026-07-08T17:00:00+08:00"
+      },
+      "narration": "财务人员凭同一套验收、银行回单及到期核对资料提交三笔明细。"
+    },
+    {
+      "id": "review",
+      "sequence": 3,
+      "actorRef": "88c64d9b-6323-4fa3-befc-7bcdda574070",
+      "activity": "签发",
+      "workObjectRef": "4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36",
+      "targetActorRef": "778ab266-6df6-456c-b41c-b64b4eae5aae",
+      "asOf": "2026-07-08T10:05:00+08:00",
+      "basedOn": [
+        "handoff",
+        "payment#credit",
+        "payment#review"
+      ],
+      "values": {},
+      "narration": "财务负责人核对三笔明细并签发《财务核对结果》。",
+      "expect": {
+        "$.revenue_fen": 100000000,
+        "$.cost_fen": 80000000,
+        "$.collected_fen": 40000000,
+        "$.outstanding_fen": 60000000,
+        "$.profit_fen": 20000000
+      }
+    }
+  ]
+}

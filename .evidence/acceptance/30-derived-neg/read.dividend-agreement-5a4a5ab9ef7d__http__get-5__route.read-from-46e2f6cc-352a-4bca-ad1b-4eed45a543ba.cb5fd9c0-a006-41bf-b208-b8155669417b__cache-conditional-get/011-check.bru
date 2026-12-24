@@ -5,14 +5,14 @@ meta {
 }
 
 get {
-  url: {{host}}/dividend-review-requests/{{capture_152_2_1}}/confirmation
+  url: {{host}}/dividend-review-requests/{{capture_176_2_1}}/confirmation
   body: none
   auth: none
 }
 
 headers {
   Content-Type: application/json
-  If-None-Match: {{conditional_etag_152_10}}
+  If-None-Match: {{conditional_etag_176_10}}
   Authorization: Bearer {{auth_primary_0a35856f20b0ed37}}
   x-evidence-asof: {{asOf_9}}
 }
@@ -22,7 +22,7 @@ assert {
 }
 
 tests {
-  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_152_10"});
+  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_176_10"});
 }
 
 settings {

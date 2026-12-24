@@ -1,5 +1,5 @@
 meta {
-  name: equipment-sales.accepted-delivery#request-delivery#discover
+  name: payroll/production/materials/device#pay#discover
   type: http
   seq: 97
 }
@@ -12,25 +12,26 @@ get {
 
 headers {
   Content-Type: application/json
-  Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
-  x-evidence-asof: {{asOf_32}}
+  Authorization: Bearer {{auth_primary_71265530dcf2368c}}
+  x-evidence-asof: {{asOf_22}}
 }
 
 vars:post-response {
-  address_28_97: req.getUrl()
-  address_28_97_1: res.body?._links?.["ev:request-equipment-sales-delivery-request"]
+  address_29_97: req.getUrl()
+  address_29_97_1: res.body?._links?.["ev:confirm-equipment-payment"]
 }
 
 assert {
   res.status: eq 200
+  res.body?.requestState: eq "open"
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_28_96", "address_28_96_1", null);
+  globalThis.followEvidenceLink("address_29_96", "address_29_96_1", null);
 }
 
 tests {
-  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self","curies","collection","ev:child-sales-arrears-requests","ev:subject","ev:request-equipment-sales-delivery-request"],"forbidden":["ev:request-equipment-sales-acceptance-request","ev:request-sales-arrears-request","ev:request-sales-payment-request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self","curies","ev:contract","ev:confirm-equipment-payment"],"curieHref":"https://evidence.local/rels/{rel}"});
 }
 
 settings {

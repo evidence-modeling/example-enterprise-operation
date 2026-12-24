@@ -5,7 +5,7 @@ meta {
 }
 
 get {
-  url: {{host}}/equity-agreements/{{capture_116_2_1}}/contribution-request/confirmation
+  url: {{host}}/equity-agreements/{{capture_137_2_1}}/contribution-request/confirmation
   body: none
   auth: none
 }
@@ -21,7 +21,7 @@ assert {
 }
 
 script:post-response {
-  bru.setVar("conditional_etag_116_9", res.getHeader("etag"));
+  bru.setVar("conditional_etag_137_9", res.getHeader("etag"));
 }
 
 tests {

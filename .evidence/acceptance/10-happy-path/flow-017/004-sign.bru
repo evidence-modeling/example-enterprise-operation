@@ -1,5 +1,5 @@
 meta {
-  name: production/materials/device/equity#sign
+  name: materials/device/equity#sign
   type: http
   seq: 4
 }
@@ -23,11 +23,11 @@ body:json {
 }
 
 vars:post-response {
-  capture_20_4_1: res.body?.id
-  address_20_4: req.getUrl()
-  address_20_4_1: res.body?._links?.["ev:request-contribution-request"]
-  identity_20_4: res.body?.id
-  collection_20_4: req.getUrl()
+  capture_21_4_1: res.body?.id
+  address_21_4: req.getUrl()
+  address_21_4_1: res.body?._links?.["ev:request-contribution-request"]
+  identity_21_4: res.body?.id
+  collection_21_4: req.getUrl()
 }
 
 assert {

@@ -1,5 +1,5 @@
 meta {
-  name: payroll#payable
+  name: payment/payroll#payable
   type: http
   seq: 186
 }
@@ -13,7 +13,7 @@ post {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_ff96b8c9127b2567}}
-  x-evidence-asof: {{asOf_30}}
+  x-evidence-asof: {{asOf_37}}
 }
 
 body:json {
@@ -21,10 +21,7 @@ body:json {
 }
 
 vars:post-response {
-  capture_35_186_1: res.body?.id
-  address_35_186: req.getUrl()
-  address_35_186_1: res.headers.location
-  identity_35_186: res.body?.id
+  identity_36_186: res.body?.id
 }
 
 assert {
@@ -34,7 +31,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_35_185", "address_35_185_1", "ev:request-payroll-wage-payable", null, {"contractId":"capture_35_184_1"});
+  globalThis.followEvidenceLink("address_36_185", "address_36_185_1", "ev:request-payroll-wage-payable", null, {"contractId":"capture_36_184_1"});
 }
 
 tests {

@@ -1,0 +1,19 @@
+{
+  "type": "rule",
+  "id": "financial-handoff.received",
+  "label": "沿用银行实收",
+  "description": "取与到期核对一致的回单金额。",
+  "bindings": {
+    "credit": {
+      "ref": "bb108ae2-89c9-420e-9e99-c10cbe6b1034"
+    }
+  },
+  "expression": "credit.paid_fen",
+  "kind": "derivation",
+  "resultType": "int",
+  "target": {
+    "entityRef": "4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36",
+    "attribute": "collected_fen"
+  },
+  "contextRef": "7beb1e78-3ab4-4636-aaa6-999fabaa0a1c"
+}

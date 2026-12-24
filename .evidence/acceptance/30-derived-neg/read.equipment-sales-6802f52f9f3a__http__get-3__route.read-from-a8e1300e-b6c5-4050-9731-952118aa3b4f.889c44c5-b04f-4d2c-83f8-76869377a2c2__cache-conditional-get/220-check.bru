@@ -5,16 +5,16 @@ meta {
 }
 
 get {
-  url: {{host}}/sales-arrears-requests/{{capture_358_213_1}}/confirmation
+  url: {{host}}/sales-arrears-requests/{{capture_399_213_1}}/confirmation
   body: none
   auth: none
 }
 
 headers {
   Content-Type: application/json
-  If-None-Match: {{conditional_etag_358_219}}
+  If-None-Match: {{conditional_etag_399_219}}
   Authorization: Bearer {{auth_primary_2dc6d552f59ac945}}
-  x-evidence-asof: {{asOf_46}}
+  x-evidence-asof: {{asOf_54}}
 }
 
 assert {
@@ -22,7 +22,7 @@ assert {
 }
 
 tests {
-  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_358_219"});
+  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_399_219"});
 }
 
 settings {

@@ -1,0 +1,46 @@
+meta {
+  name: financial-accounting.handoff#sign
+  type: http
+  seq: 202
+}
+
+post {
+  url: {{host}}/financial-handoff-termses
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_e6903e124622ea95}}
+  x-evidence-asof: {{asOf_50}}
+}
+
+body:json {
+  {
+    "review_scope": "财务人员提交已验收收入、验收时实际结转成本与银行实际收款三笔明细。财务负责人复核账实相符并签发五项金额，只出具核对结果。"
+  }
+}
+
+vars:post-response {
+  capture_33_202_1: res.body?.id
+  address_33_202: req.getUrl()
+  address_33_202_1: res.body?._links?.["ev:request-financial-handoff-request"]
+  identity_33_202: res.body?.id
+  collection_33_202: req.getUrl()
+}
+
+assert {
+  res.status: eq 201
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","collection","ev:child-financial-handoff-requests","ev:request-financial-handoff-request"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"review_scope\"]", () => res.body?.review_scope, () => "财务人员提交已验收收入、验收时实际结转成本与银行实际收款三笔明细。财务负责人复核账实相符并签发五项金额，只出具核对结果。", false);
+  evidenceChecks.value("$[\"signed_at\"]", () => res.body?.signed_at, () => "2026-07-08T09:50:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

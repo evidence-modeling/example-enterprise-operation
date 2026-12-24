@@ -1,5 +1,5 @@
 meta {
-  name: equity-funding.receipt#shared-account
+  name: bank-borrowing.receipt#shared-account
   type: http
   seq: 1
 }
@@ -13,11 +13,11 @@ get {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_175415e6203a7131}}
-  x-evidence-asof: {{asOf_4}}
+  x-evidence-asof: {{asOf}}
 }
 
 vars:post-response {
-  capture_9_1_1: res.body?.id
+  capture_10_1_1: res.body?.id
 }
 
 assert {

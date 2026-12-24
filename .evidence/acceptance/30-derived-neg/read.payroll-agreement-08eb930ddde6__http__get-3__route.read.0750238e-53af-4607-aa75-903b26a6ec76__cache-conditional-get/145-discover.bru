@@ -13,12 +13,12 @@ get {
 headers {
   Content-Type: application/json
   Authorization: Bearer {{auth_primary_a9673baf18856ce7}}
-  x-evidence-asof: {{asOf_22}}
+  x-evidence-asof: {{asOf_29}}
 }
 
 vars:post-response {
-  address_346_145: req.getUrl()
-  address_346_145_1: res.body?._links?.["ev:confirm-task-material-issue"]
+  address_387_145: req.getUrl()
+  address_387_145_1: res.body?._links?.["ev:confirm-task-material-issue"]
 }
 
 assert {
@@ -27,7 +27,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_346_144", "address_346_144_1", null);
+  globalThis.followEvidenceLink("address_387_144", "address_387_144_1", null);
 }
 
 tests {

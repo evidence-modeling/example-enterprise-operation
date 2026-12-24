@@ -1,0 +1,51 @@
+meta {
+  name: bridge-financing.draw#draw
+  type: http
+  seq: 203
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_dba15cff09ae9c01}}
+  x-evidence-asof: {{asOf_48}}
+}
+
+body:json {
+  {
+    "expired_at": "2026-07-08T11:00:00+08:00"
+  }
+}
+
+vars:post-response {
+  capture_32_203_1: res.body?.id
+  address_32_203: req.getUrl()
+  address_32_203_1: res.headers.location
+  identity_32_203: res.body?.id
+  collection_32_203: req.getUrl()
+}
+
+assert {
+  res.status: eq 201
+  res.body?.principal_fen: eq 20000000
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_32_202", "address_32_202_1", "ev:request-temporary-draw", null, {"contractId":"capture_32_202_1"});
+}
+
+tests {
+  evidenceChecks.response(201, {"location":true,"singleton":false,"required":["self","curies","ev:contract"],"forbidden":["ev:confirm-temporary-credit"],"curieHref":"https://evidence.local/rels/{rel}"});
+  evidenceChecks.value("$[\"expired_at\"]", () => res.body?.expired_at, () => "2026-07-08T11:00:00+08:00", false);
+  evidenceChecks.value("$[\"started_at\"]", () => res.body?.started_at, () => "2026-07-08T10:06:00+08:00", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

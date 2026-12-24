@@ -12,10 +12,14 @@ scripts/install-evidence
 scripts/evidence --version
 scripts/evidence check
 scripts/evidence story --flow capital-to-delivery
+scripts/evidence story --flow financial-accounting --format text
+scripts/evidence story --flow financial-accounting.handoff --format text
 for flow in full-payment split-payment partial-payment no-payment bridge-financing debt-and-dividend debt-and-dividend.debt-due debt-and-dividend.no-resolution; do
   scripts/evidence story --flow "$flow" --format text || exit 1
 done
-node --test ledger.test.mjs collections.test.mjs operation.test.mjs
+node --test ledger.test.mjs collections.test.mjs operation.test.mjs accounting.test.mjs
+node accounting-case.mjs > .tools/accounting.json
+node accounting-report.mjs > .tools/accounting.html
 scripts/evidence export --verify
 ```
 
@@ -34,6 +38,16 @@ scripts/evidence export --verify
 
 `ledger.mjs` 是案例侧的 SQLite 参考账本，每个企业一个库。按账户或物料与批次记账，业务时间为毫秒，凭证号唯一，金额和数量是有符号增量。拒绝重复、倒序、负库存和透支；查询使用左闭右开期间，期初承接上期余额。两个连接同时从 100 元支付 80 元和 70 元时，只能成功一笔。`collections.mjs` 在单次演练中区分原催款、违约和关联补款，核对截止前、当时、之后及重复清偿。它是本地业务验算，不是已部署的 HTTP 服务，也不替代桌面端的异常推演。
 
+## 从原单查到三张报表
+
+用浏览器打开 `.tools/accounting.html`。点「客户合格验收确认」或「客户回款到账确认」，再点原单下的记账凭证。验收时借应收、贷收入各 100 万元，借成本、贷库存商品各 80 万元；到账时借银行存款、贷应收各 40 万元。反向查账时，从任一报表项目点凭证行，再点金额来源。没有发生额的项目没有虚构凭证；余额为零但有收发的项目可查全部抵销明细。
+
+- **桌面模型**：总账开立、三笔制单和逐笔复核是财务明细演练。制单金额是样例，不是自动过账。`accounting-case.mjs` 从固定 CLI 的原单重算，检查明细的原单、完工依据或银行流水、业务日期、借贷科目和金额。验收两笔合成同一张四行凭证；复核不重复入账。
+- **案例账簿**：`accounting.mjs` 在单次运行内按企业、账簿、规则及业务依据防重，以人民币整数分核算。主账 `yuanshan-case` 从 6 月 1 日零余额开始，按北京时间自然月结账。查账页截至 7 月 8 日 10:00（含），资产负债表取时点余额，另两表累计自 6 月 1 日。存款、应收、设备各 60 万元，资产 180 = 负债 130 + 权益 50；利润 20；经营、投资、筹资现金净额依次为 40、−60、80 万元，期末现金 60 万元。
+- **完整输出**：`.tools/accounting.json` 包括六月和七月月结、补救和分配各时点。沿 `reports` 项目的 `trace` 查 `journal` 的凭证号与行号，再查 `documents` 和 `reviews`。独立的 `correctionDrill` 把设备错列原料，次月冲销、更正，不改六月历史，不混入主账。
+
+**录制取证**：`financial-accounting` 回放生产、验收、到账、核对直至签发；`financial-accounting.handoff` 单看签约、交接和签发。两者使用同一笔业务。三表和凭证行的点击追溯来自案例查账页，不是桌面自动出表、已部署的财务系统或 HTTP 验收结果。另制的图解应标注「案例核算示意」。
+
 ## 建模审阅记录
 
 桌面 0.1.0-rc.3，公开 CLI 0.1.0-rc.1。对应版本可从本仓库提交历史恢复。只记录公开案例事实与审阅结论，不提供原始对话、运行目录或诊断文件。
@@ -45,6 +59,7 @@ scripts/evidence export --verify
 | `639f0bb`、`ffa5464` | 验收才确认收入；核对资金、原料和成品。 | 拒收守卫试算不通过。桌面重开走到验收；设备付款后现金 20 万元、两项库存期末均为零。 |
 | `6c75967` | 截止看累计而非首笔。 | 首次集合求和被拒，撤回未完成回合；修复 [#96](https://github.com/evidence-modeling/Evidence/issues/96) 后重新打开，按已绑定流水求和。 |
 | `35b1fcc` | 临时借款、两项支付、补款和还本。 | 核对五段故事的现金变化；原借款不消失。 |
-| 当前版 | 分别核对原贷到期、无决议和实付分红。再以“客户一分钱也没付”追加催款与对账。 | 零回款不补造银行回单。多次出现 [桌面同步中断](https://github.com/evidence-modeling/Evidence/issues/101)，以磁盘故事和固定 CLI 独立复验为准，不把中断当作正常完成回执。 |
+| `3167f7a` | 分别核对原贷到期、无决议和实付分红。再以“客户一分钱也没付”追加催款与对账。 | 零回款不补造银行回单。多次出现 [桌面同步中断](https://github.com/evidence-modeling/Evidence/issues/101)，以磁盘故事和固定 CLI 独立复验为准，不把中断当作正常完成回执。 |
+| 当前版 | 开立人民币总账，财务人员制单、负责人逐笔复核。第一次交接调了两份验收单，改为只收部分回款故事的整套资料，成本取验收时实际结转额。 | 7 月 8 日 10:05 签发的收入、成本、实收、未收和利润由原单派生，逐项与案例三表核对。交接不再过账。保存旅程后仍遇到同步中断，按公开 CLI 复验，不视作桌面自动同步通过。 |
 
-已建部分回款故事和 What-If 不是一回事。桌面回款请求只提供未确认和超时，未提供“量额不足”；见 [#97](https://github.com/evidence-modeling/Evidence/issues/97)。不能把已有故事冒充该入口的影响分析。未开展 HTTP 验收、外部快照作业或正式录制。
+已建部分回款故事和 What-If 不是一回事。[主线修复](https://github.com/evidence-modeling/Evidence/issues/115)已能在足额回款请求上试算少收一分；这不会自动生成仅收 40 万元的故事或分支链接。未开展 HTTP 验收、外部快照作业或正式录制。

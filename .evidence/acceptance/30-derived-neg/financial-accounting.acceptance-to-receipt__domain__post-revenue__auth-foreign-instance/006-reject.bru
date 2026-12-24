@@ -1,0 +1,40 @@
+meta {
+  name: financial-accounting.acceptance-to-receipt__domain__post-revenue__auth-foreign-instance#reject
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{host}}/yuanshan-cny-ledgers/{{capture_118_2_1}}/accounting-vouchers/{{capture_118_4_1}}/accounting-posting
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  If-Match: {{etag_118_5}}
+  Authorization: Bearer {{auth_foreign_3257c2687fa6d628}}
+  x-evidence-asof: {{asOf_14}}
+}
+
+body:json {
+  {
+    "reviewed_at": "2026-06-20T10:02:00+08:00"
+  }
+}
+
+assert {
+  res.status: eq 404
+  res.body?.code: eq "resource.missing"
+  res.body?.status: eq 404
+  res.body?.type: eq "https://evidence.local/problems/resource.missing"
+}
+
+tests {
+  evidenceChecks.response(404, {"previousEtag":"etag_118_5"});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

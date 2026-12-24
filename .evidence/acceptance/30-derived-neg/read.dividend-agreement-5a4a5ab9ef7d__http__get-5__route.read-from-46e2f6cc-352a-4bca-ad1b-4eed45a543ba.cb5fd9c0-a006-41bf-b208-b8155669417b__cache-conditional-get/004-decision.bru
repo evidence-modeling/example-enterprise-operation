@@ -24,8 +24,8 @@ body:json {
 }
 
 vars:post-response {
-  capture_152_4_1: res.body?.id
-  identity_152_4: res.body?.id
+  capture_176_4_1: res.body?.id
+  identity_176_4: res.body?.id
 }
 
 assert {
@@ -41,7 +41,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_152_3", "address_152_3_1", "ev:confirm-dividend-decision", null, {"dividendReviewRequestId":"capture_152_2_1"});
+  globalThis.followEvidenceLink("address_176_3", "address_176_3_1", "ev:confirm-dividend-decision", null, {"dividendReviewRequestId":"capture_176_2_1"});
 }
 
 tests {

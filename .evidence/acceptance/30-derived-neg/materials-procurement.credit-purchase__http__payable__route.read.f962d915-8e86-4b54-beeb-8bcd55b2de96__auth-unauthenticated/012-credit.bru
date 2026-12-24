@@ -24,7 +24,7 @@ body:json {
 }
 
 vars:post-response {
-  identity_175_12: res.body?.id
+  identity_199_12: res.body?.id
 }
 
 assert {
@@ -34,7 +34,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_175_11", "address_175_11_1", "ev:confirm-loan-credit", null, {"contractId":"capture_175_9_1"});
+  globalThis.followEvidenceLink("address_199_11", "address_199_11_1", "ev:confirm-loan-credit", null, {"contractId":"capture_199_9_1"});
 }
 
 tests {

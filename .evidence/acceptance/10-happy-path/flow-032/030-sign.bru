@@ -1,5 +1,5 @@
 meta {
-  name: device/loan#sign
+  name: payment/device/loan#sign
   type: http
   seq: 30
 }
@@ -24,10 +24,10 @@ body:json {
 }
 
 vars:post-response {
-  capture_35_30_1: res.body?.id
-  address_35_30: req.getUrl()
-  address_35_30_1: res.body?._links?.["ev:request-drawdown-request"]
-  identity_35_30: res.body?.id
+  capture_36_30_1: res.body?.id
+  address_36_30: req.getUrl()
+  address_36_30_1: res.body?._links?.["ev:request-drawdown-request"]
+  identity_36_30: res.body?.id
 }
 
 assert {

@@ -1,0 +1,67 @@
+meta {
+  name: financial-accounting.acceptance-to-receipt#draft-receipt
+  type: http
+  seq: 12
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  If-Match: {{etag_4_11}}
+  Authorization: Bearer {{auth_primary_20ace33fd453d6db}}
+  x-evidence-asof: {{asOf_17}}
+}
+
+body:json {
+  {
+    "bank_reference": "SIM-PARTIAL-001",
+    "basis_ref": "partial-payment#credit",
+    "business_at": "2026-07-01T09:00:00+08:00",
+    "credit_account": "应收账款",
+    "credit_fen": 40000000,
+    "debit_account": "银行存款",
+    "debit_fen": 40000000,
+    "posting_kind": "customer-receipt",
+    "source_ref": "partial-payment#credit"
+  }
+}
+
+vars:post-response {
+  capture_4_12_1: res.body?.id
+  identity_4_12: res.body?.id
+}
+
+assert {
+  res.status: eq 201
+  res.body?.bank_reference: eq "SIM-PARTIAL-001"
+  res.body?.credit_fen: eq 40000000
+  res.body?.debit_fen: eq 40000000
+  res.body?.posting_kind: eq "customer-receipt"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_4_11", "address_4_11_1", "ev:create-accounting-voucher", null, {"ledgerId":"capture_4_2_1"});
+}
+
+script:post-response {
+  bru.setVar("etag_4_12", res.getHeader("etag"));
+}
+
+tests {
+  evidenceChecks.response(201, {"strongVersion":true,"location":true,"previousEtag":"etag_4_11","singleton":false,"required":["self"]});
+  evidenceChecks.value("$[\"basis_ref\"]", () => res.body?.basis_ref, () => "partial-payment#credit", false);
+  evidenceChecks.value("$[\"business_at\"]", () => res.body?.business_at, () => "2026-07-01T09:00:00+08:00", false);
+  evidenceChecks.value("$[\"credit_account\"]", () => res.body?.credit_account, () => "应收账款", false);
+  evidenceChecks.value("$[\"debit_account\"]", () => res.body?.debit_account, () => "银行存款", false);
+  evidenceChecks.value("$[\"source_ref\"]", () => res.body?.source_ref, () => "partial-payment#credit", false);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

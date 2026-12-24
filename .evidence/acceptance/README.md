@@ -1,6 +1,6 @@
 # Bruno acceptance
 
-Plan digest `sha256:be167595edec27b0efb3da062b4a5f184be87eaff979882d21ee2108dc06a2a6`. The collection runs with official Bruno CLI 4.3.0 in its safe sandbox.
+Plan digest `sha256:d56e04b4f158eb64c639a7f105ca35576e07df6187e7bcc6d46a0b71bbdca19f`. The collection runs with official Bruno CLI 4.3.0 in its safe sandbox.
 
 Pass `--env-var "host=$BRUNO_TEST_HOST"` to target a different test service origin. Set `BRUNO_TEST_HOST` to that origin, for example `http://127.0.0.1:8080`. Evidence manages `environments/test.bru` and its business clocks.
 
@@ -10,13 +10,17 @@ Match each credential to its role reference and identity slot below. Append one 
 
 | Bruno variable | Role reference | Identity slot |
 | --- | --- | --- |
+| `auth_foreign_20ace33fd453d6db` | 6e29fe9b-bb3e-4df6-902c-6423c768ede3 | `foreign` |
+| `auth_foreign_3257c2687fa6d628` | c2afa6cd-9daf-4204-9d96-31538163d630 | `foreign` |
 | `auth_primary_03b0c095155fa68b` | 555d3226-cad0-423c-99fd-5cdb44e7e3fb | `primary` |
 | `auth_primary_0a35856f20b0ed37` | e1f6d52e-15bb-43f7-b4ca-dd820792bc96 | `primary` |
 | `auth_primary_0f6cce20e6dedbf8` | a1fc65c5-d95b-464f-8bd8-8d9d51a6b616 | `primary` |
 | `auth_primary_175415e6203a7131` | 79ffceca-8e90-4a24-9062-883dd3c90a89 | `primary` |
+| `auth_primary_20ace33fd453d6db` | 6e29fe9b-bb3e-4df6-902c-6423c768ede3 | `primary` |
 | `auth_primary_22e3b75ab0178f54` | 25d90c68-f337-4886-a247-269b8e696125 | `primary` |
 | `auth_primary_2dc6d552f59ac945` | 5100af53-f0fd-4854-8d43-2374fc8b6906 | `primary` |
 | `auth_primary_2e055434b428483b` | ba6dec36-43a2-4703-975e-d4e276e0395c | `primary` |
+| `auth_primary_3257c2687fa6d628` | c2afa6cd-9daf-4204-9d96-31538163d630 | `primary` |
 | `auth_primary_3d30a09e8f28fc8a` | 7f5c8762-d57c-48fe-9520-f3edb59f025c | `primary` |
 | `auth_primary_61690bf1dc04932f` | b9723a5c-d8fe-46d4-becf-c5100a82f189 | `primary` |
 | `auth_primary_71265530dcf2368c` | 94a1e292-d17d-4c02-a53e-fb94a3652ac2 | `primary` |
@@ -26,7 +30,9 @@ Match each credential to its role reference and identity slot below. Append one 
 | `auth_primary_b02dbdb041994f87` | 051ebf10-a0dc-4b8d-91a5-b184699ed8a3 | `primary` |
 | `auth_primary_b8ffec92cf724403` | 12027a38-2680-4e94-8b4c-c145e5338ff9 | `primary` |
 | `auth_primary_dba15cff09ae9c01` | b555ae4f-eea2-4513-8dbd-580a1052dcb3 | `primary` |
+| `auth_primary_e6903e124622ea95` | 778ab266-6df6-456c-b41c-b64b4eae5aae | `primary` |
 | `auth_primary_e9b9ede16399f05a` | 8f129bb0-ed58-45c1-8bd3-c864f5603322 | `primary` |
+| `auth_primary_ea929ae26fbde331` | 88c64d9b-6323-4fa3-befc-7bcdda574070 | `primary` |
 | `auth_primary_f9a29a72ecff4517` | 85404c11-56ad-45ce-a119-dd1476045262 | `primary` |
 | `auth_primary_ff96b8c9127b2567` | 52e74955-c091-4203-b4d2-815b4c643c67 | `primary` |
 
@@ -38,13 +44,13 @@ Reset the test ledger and reload seeds before each independent flow, including d
 
 Use tier commands when the test environment provides per-flow isolation.
 
-- smoke (3 flows, 21 mapped requests)
+- smoke (4 flows, 35 mapped requests)
 
   ```sh
   (cd .evidence/acceptance && npx @usebruno/cli run 00-smoke -r --env test --bail)
   ```
 
-- happy (38 flows, 4382 mapped requests)
+- happy (42 flows, 5029 mapped requests)
 
   ```sh
   (cd .evidence/acceptance && npx @usebruno/cli run 10-happy-path -r --env test)
@@ -56,7 +62,7 @@ Use tier commands when the test environment provides per-flow isolation.
   (cd .evidence/acceptance && npx @usebruno/cli run 20-rule-counterexamples -r --env test)
   ```
 
-- full (365 flows, 29130 mapped requests)
+- full (406 flows, 33390 mapped requests)
 
   ```sh
   (cd .evidence/acceptance && npx @usebruno/cli run 00-smoke 10-happy-path 20-rule-counterexamples 30-derived-neg -r --env test)

@@ -1,0 +1,43 @@
+{
+  "type": "entity",
+  "id": "492fbc60-6cc6-4229-a222-d12e4d559791",
+  "key": "financial-handoff-terms",
+  "kind": "contract",
+  "category": "evidence",
+  "label": "财务核算交接约定",
+  "name": "Financial Accounting",
+  "attributes": [
+    {
+      "name": "id",
+      "label": "实例编号",
+      "meaning": "服务端生成的资源实例唯一标识。",
+      "valueType": "id",
+      "required": true
+    },
+    {
+      "name": "review_scope",
+      "label": "复核范围",
+      "meaning": "财务人员提交验收收入、已结转成本和银行实收三笔明细；财务负责人签发账实核对结果，列示收入、成本、到账、未收和利润。核对结果用于复核，不生成记账分录。",
+      "valueType": "string",
+      "required": true,
+      "keyData": false
+    },
+    {
+      "name": "signed_at",
+      "label": "发生时间",
+      "meaning": "该凭证的业务发生时间。",
+      "valueType": "timestamp",
+      "required": true,
+      "keyData": true,
+      "timeRole": "occurrence",
+      "source": {
+        "kind": "fact"
+      }
+    }
+  ],
+  "contextRef": "7beb1e78-3ab4-4636-aaa6-999fabaa0a1c",
+  "roleRefs": [
+    "778ab266-6df6-456c-b41c-b64b4eae5aae",
+    "88c64d9b-6323-4fa3-befc-7bcdda574070"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "rule",
+  "id": "financial-accounting.balanced",
+  "label": "借贷平衡且入账口径正确",
+  "description": "凭证必须有原业务与金额依据，借贷金额相等且为正。回款按原银行流水核销应收。",
+  "bindings": {
+    "next": {
+      "ref": "567aae8c-ab8c-48a5-a6f1-5f945bbec11a"
+    }
+  },
+  "expression": "next.debit_fen > 0 && next.debit_fen == next.credit_fen && size(next.source_ref) > 0 && size(next.basis_ref) > 0 && ((next.posting_kind == 'sales-revenue' && next.debit_account == '应收账款' && next.credit_account == '主营业务收入') || (next.posting_kind == 'sales-cost' && next.debit_account == '主营业务成本' && next.credit_account == '库存商品') || (next.posting_kind == 'customer-receipt' && next.debit_account == '银行存款' && next.credit_account == '应收账款' && has(next.bank_reference) && size(next.bank_reference) > 0))",
+  "resultType": "bool",
+  "trigger": {
+    "event": "before_write",
+    "subjectRef": "567aae8c-ab8c-48a5-a6f1-5f945bbec11a"
+  },
+  "kind": "precondition",
+  "contextRef": "d804fc29-cb10-4f3e-bdaa-bdb0266b6aa0"
+}

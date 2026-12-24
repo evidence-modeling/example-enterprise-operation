@@ -17,8 +17,8 @@ headers {
 }
 
 vars:post-response {
-  address_344_7: req.getUrl()
-  address_344_7_1: res.body?._links?.["ev:confirm-contribution-credit"]
+  address_385_7: req.getUrl()
+  address_385_7_1: res.body?._links?.["ev:confirm-contribution-credit"]
 }
 
 assert {
@@ -27,7 +27,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_344_6", "address_344_6_1", null);
+  globalThis.followEvidenceLink("address_385_6", "address_385_6_1", null);
 }
 
 tests {

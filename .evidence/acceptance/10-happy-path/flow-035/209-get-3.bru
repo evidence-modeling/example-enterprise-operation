@@ -1,0 +1,30 @@
+meta {
+  name: read.temporary-bank-loan-281bcb6c73fd#get-3
+  type: http
+  seq: 209
+}
+
+get {
+  url: {{host}}/temporary-loan-termses
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Authorization: Bearer {{auth_primary_dba15cff09ae9c01}}
+  x-evidence-asof: {{asOf_49}}
+}
+
+assert {
+  res.status: eq 200
+}
+
+tests {
+  evidenceChecks.response(200, {"cache":{"control":["private","no-cache"],"vary":["accept","authorization"],"etag":false},"required":["self"]});
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

@@ -1,0 +1,40 @@
+meta {
+  name: financial-accounting.handoff__http__review__route.confirm.4e5748e1-6d6e-4cbe-9a85-3485ca2f1e36__auth-unauthenticated#check
+  type: http
+  seq: 205
+}
+
+post {
+  url: {{host}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  x-evidence-asof: {{asOf_47}}
+}
+
+body:json {
+  {}
+}
+
+assert {
+  res.status: eq 401
+  res.body?.code: eq "auth.unauthenticated"
+  res.body?.status: eq 401
+  res.body?.type: eq "https://evidence.local/problems/auth.unauthenticated"
+}
+
+script:pre-request {
+  globalThis.followEvidenceLink("address_352_204", "address_352_204_1", "ev:confirm-financial-handoff-result", null, {"financialHandoffRequestId":"capture_352_203_1"});
+}
+
+tests {
+  evidenceChecks.response(401);
+}
+
+settings {
+  followRedirects: false
+  timeout: 5000
+}

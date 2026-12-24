@@ -5,16 +5,16 @@ meta {
 }
 
 get {
-  url: {{host}}/equipment-purchase-requests/{{capture_176_14_1}}/confirmation
+  url: {{host}}/equipment-purchase-requests/{{capture_200_14_1}}/confirmation
   body: none
   auth: none
 }
 
 headers {
   Content-Type: application/json
-  If-None-Match: {{conditional_etag_176_30}}
+  If-None-Match: {{conditional_etag_200_30}}
   Authorization: Bearer {{auth_primary_71265530dcf2368c}}
-  x-evidence-asof: {{asOf_15}}
+  x-evidence-asof: {{asOf_22}}
 }
 
 assert {
@@ -22,7 +22,7 @@ assert {
 }
 
 tests {
-  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_176_30"});
+  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_200_30"});
 }
 
 settings {

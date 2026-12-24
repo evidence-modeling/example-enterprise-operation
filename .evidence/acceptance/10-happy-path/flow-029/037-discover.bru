@@ -1,5 +1,5 @@
 meta {
-  name: materials/device/equity#credit#discover
+  name: payment/materials/device/equity#credit#discover
   type: http
   seq: 37
 }
@@ -17,8 +17,8 @@ headers {
 }
 
 vars:post-response {
-  address_32_37: req.getUrl()
-  address_32_37_1: res.body?._links?.["ev:confirm-contribution-credit"]
+  address_33_37: req.getUrl()
+  address_33_37_1: res.body?._links?.["ev:confirm-contribution-credit"]
 }
 
 assert {
@@ -27,7 +27,7 @@ assert {
 }
 
 script:pre-request {
-  globalThis.followEvidenceLink("address_32_36", "address_32_36_1", null);
+  globalThis.followEvidenceLink("address_33_36", "address_33_36_1", null);
 }
 
 tests {

@@ -5,16 +5,16 @@ meta {
 }
 
 get {
-  url: {{host}}/payroll-termses/{{capture_340_184_1}}/payroll-wage-payable/confirmation
+  url: {{host}}/payroll-termses/{{capture_381_184_1}}/payroll-wage-payable/confirmation
   body: none
   auth: none
 }
 
 headers {
   Content-Type: application/json
-  If-None-Match: {{conditional_etag_340_213}}
+  If-None-Match: {{conditional_etag_381_213}}
   Authorization: Bearer {{auth_primary_ff96b8c9127b2567}}
-  x-evidence-asof: {{asOf_44}}
+  x-evidence-asof: {{asOf_52}}
 }
 
 assert {
@@ -22,7 +22,7 @@ assert {
 }
 
 tests {
-  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_340_213"});
+  evidenceChecks.response(304, {"empty":true,"conditionalEtag":"conditional_etag_381_213"});
 }
 
 settings {
